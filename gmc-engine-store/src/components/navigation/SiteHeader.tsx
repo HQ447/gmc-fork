@@ -6,6 +6,7 @@ import { CatalogueFilter } from './CatalogueFilter';
 import { EngineSearch } from './EngineSearch';
 import { ModelThemeToggle } from './ModelThemeToggle';
 import { ResponsiveNavigation } from './ResponsiveNavigation';
+import { BrandMenuList } from './BrandMenuList';
 
 export function SiteHeader() {
   return <header className="en-header">
@@ -19,12 +20,7 @@ export function SiteHeader() {
       <nav className="en-primary" aria-label="Main navigation">
         <Disclosure id="en-brands-models" label="Brands & Models">
           <div className="en-mega-title"><h2>Find your vehicle</h2><Link prefetch={false} href="/brands">Browse all brands →</Link></div>
-          <CatalogueFilter label="Filter brands and models">
-            <div className="en-brand-grid">{catalogue.brands.map(brand => <section key={brand.href} data-catalogue-group>
-              <h3><Link data-catalogue-link data-search={`${brand.label} ${brand.aliases.join(' ')}`} prefetch={false} href={brand.href}>{brand.label}</Link></h3>
-              <ul>{brand.models.map(model => <li key={model.href}><Link data-catalogue-link data-search={`${brand.label} ${model.label} ${model.aliases.join(' ')}`} prefetch={false} href={model.href}>{model.label}</Link></li>)}</ul>
-            </section>)}</div>
-          </CatalogueFilter>
+          <BrandMenuList brands={catalogue.brands} />
         </Disclosure>
         <Disclosure id="en-engines" label="Engines">
           <div className="en-mega-title"><h2>Find an engine code</h2><Link prefetch={false} href="/engines">Browse all engine hubs →</Link></div>
