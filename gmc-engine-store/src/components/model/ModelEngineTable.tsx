@@ -6,8 +6,10 @@ import Icon from "../Icon";
 import type { ModelPageData } from "@/lib/model";
 
 type Data = ModelPageData["engineTable"];
+type Row = Data["rows"][number] & { variantHref?: string; codeHref?: string; engineHref?: string };
+type TableData = Omit<Data, "rows"> & { rows: Row[] };
 
-export default function ModelEngineTable({ data }: { data: Data }) {
+export default function ModelEngineTable({ data }: { data: TableData }) {
   const [gen, setGen] = useState(data.generations[0]);
   const rows = gen === data.generations[0] ? data.rows : data.rows.filter((row) => row.gen === gen);
 
@@ -38,17 +40,21 @@ export default function ModelEngineTable({ data }: { data: Data }) {
             </thead>
             <tbody>
               {rows.map((row, index) => (
-                <tr key={index} className={index % 2 ? "bg-[#f5f7fb] dark:bg-white/[0.035]" : "bg-white dark:bg-white/[0.015]"}>
-                  <td className="border-t border-line px-4 py-2.5 text-[12.5px] font-extrabold text-ink-900 dark:border-white/10 dark:text-white">{row.variant}</td>
-                  <td className="border-t border-line px-4 py-2.5 text-[12.5px] text-ink-700 dark:border-white/10 dark:text-white/75">{row.code}</td>
+                <tr key={`${row.gen}-${row.variant}-${row.code}-${index}`} className={index % 2 ? "bg-[#f5f7fb] dark:bg-white/[0.035]" : "bg-white dark:bg-white/[0.015]"}>
                   <td className="border-t border-line px-4 py-2.5 text-[12.5px] dark:border-white/10">
-                    {row.href ? <Link href={row.href} className="font-semibold text-primary-600 hover:underline dark:text-primary-400">{row.page}</Link> : <span className="text-ink-400 dark:text-white/40">{row.page}</span>}
+                    {row.variantHref ? <Link href={row.variantHref} className="font-extrabold text-primary-700 hover:underline dark:text-primary-400">{row.variant}</Link> : <span className="font-extrabold text-ink-900 dark:text-white">{row.variant}</span>}
+                  </td>
+                  <td className="border-t border-line px-4 py-2.5 text-[12.5px] dark:border-white/10">
+                    {row.codeHref ? <Link href={row.codeHref} className="font-semibold text-primary-700 hover:underline dark:text-primary-400">{row.code}</Link> : <span className="text-ink-700 dark:text-white/75">{row.code}</span>}
+                  </td>
+                  <td className="border-t border-line px-4 py-2.5 text-[12.5px] dark:border-white/10">
+                    {row.engineHref ? <Link href={row.engineHref} className="font-semibold text-primary-600 hover:underline dark:text-primary-400">{row.page.toLowerCase().includes("pending") ? "View matching listing" : row.page}</Link> : <span className="text-ink-400 dark:text-white/40">{row.page}</span>}
                   </td>
                   <td className="border-t border-line px-4 py-2.5 text-[12.5px] text-ink-700 dark:border-white/10 dark:text-white/75"><span className="inline-flex items-center gap-1.5"><span className={`h-2 w-2 rounded-full ${row.fuel === "Diesel" ? "bg-green-500" : "bg-orange-400"}`} />{row.fuel}</span></td>
                   <td className="whitespace-nowrap border-t border-line px-4 py-2.5 text-[12.5px] text-ink-700 dark:border-white/10 dark:text-white/75">{row.years}</td>
                   <td className="whitespace-nowrap border-t border-line px-4 py-2.5 text-[12.5px] text-ink-700 dark:border-white/10 dark:text-white/75">{row.output}</td>
                   <td className="whitespace-nowrap border-t border-line px-4 py-2.5 dark:border-white/10">
-                    <Link href={row.href || "#"} className="inline-flex items-center gap-1.5 text-[12.5px] font-semibold text-primary-600 hover:underline dark:text-primary-400">View engine <Icon name="arrow-right" className="h-3.5 w-3.5" /></Link>
+                    {row.engineHref ? <Link href={row.engineHref} className="inline-flex items-center gap-1.5 text-[12.5px] font-semibold text-primary-600 hover:underline dark:text-primary-400">View engine <Icon name="arrow-right" className="h-3.5 w-3.5" /></Link> : <span className="text-[12.5px] text-ink-400 dark:text-white/40">No page available</span>}
                   </td>
                 </tr>
               ))}

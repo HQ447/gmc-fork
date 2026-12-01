@@ -1,6 +1,10 @@
 import type { Metadata } from "next";
 import "./globals.css";
+import "@/components/navigation/navigation.css";
 import QuoteModalProvider from "@/components/quote/QuoteModal";
+import { CookiePreferencesProvider, CookieSettingsTrigger } from "@/components/consent/CookiePreferencesProvider";
+import { SiteHeader } from "@/components/navigation/SiteHeader";
+import { SiteFooter } from "@/components/navigation/SiteFooter";
 import { SITE_URL } from "@/lib/site";
 
 export const metadata: Metadata = {
@@ -31,7 +35,13 @@ export default function RootLayout({
         />
       </head>
       <body className="bg-white text-ink-900 antialiased">
-        <QuoteModalProvider>{children}</QuoteModalProvider>
+        <QuoteModalProvider>
+          <CookiePreferencesProvider>
+            <SiteHeader />
+            {children}
+            <SiteFooter cookieSettingsControl={<CookieSettingsTrigger />} />
+          </CookiePreferencesProvider>
+        </QuoteModalProvider>
       </body>
     </html>
   );

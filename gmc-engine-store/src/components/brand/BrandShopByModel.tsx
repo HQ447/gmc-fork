@@ -1,6 +1,5 @@
 "use client";
 
-import { useState } from "react";
 import Link from "next/link";
 import Icon from "../Icon";
 import type { BrandPageData } from "@/lib/brand";
@@ -36,10 +35,6 @@ export default function BrandShopByModel({ data, brand }: { data: Data; brand: s
         return (ai < 0 ? 99 : ai) - (bi < 0 ? 99 : bi);
       })
     : data.models;
-  const [expanded, setExpanded] = useState(false);
-  const models = expanded ? allModels : allModels.slice(0, 8);
-  const canExpand = allModels.length > 8;
-
   return (
     <section id="shop-by-model" className="scroll-mt-20 bg-[#f4f7fb] py-5 sm:py-8">
       <div className="mx-auto max-w-content px-4 sm:px-6 lg:px-8">
@@ -48,16 +43,13 @@ export default function BrandShopByModel({ data, brand }: { data: Data; brand: s
             <h2 className="text-[24px] font-extrabold tracking-tight text-ink-900 sm:text-[28px]">Find {brand} replacement engines by model</h2>
             <p className="mt-1 text-[13px] text-ink-500">{data.subtitle}</p>
           </div>
-          {canExpand ? <button type="button" onClick={() => setExpanded((value) => !value)} aria-expanded={expanded} className="inline-flex items-center gap-1.5 text-[13px] font-bold text-primary-700 underline underline-offset-4 hover:text-primary-600">{expanded ? "Show fewer models" : `View all ${brand} models`} <Icon name={expanded ? "chevron-up" : "arrow-right"} className="h-4 w-4" /></button> : <Link href={data.viewAllHref} className="inline-flex items-center gap-1.5 text-[13px] font-bold text-primary-700 underline underline-offset-4 hover:text-primary-600">View all {brand} models <Icon name="arrow-right" className="h-4 w-4" /></Link>}
+          <span className="text-[12px] font-semibold text-ink-500">{allModels.length} model pages</span>
         </div>
 
         <div className="mt-4 grid grid-cols-2 gap-3 sm:mt-6 lg:grid-cols-4 lg:gap-4">
-          {models.map((model) => <ModelCard key={model.name} model={model} />)}
+          {allModels.map((model) => <ModelCard key={model.name} model={model} />)}
         </div>
 
-        <div className="mt-4 flex justify-center sm:mt-6">
-          {canExpand ? <button type="button" onClick={() => setExpanded((value) => !value)} aria-expanded={expanded} className="inline-flex items-center gap-2 rounded-lg border border-primary-600 bg-white px-5 py-2.5 text-[13px] font-bold text-ink-900 transition hover:bg-primary-600 hover:text-white">{expanded ? "Show fewer models" : "Explore all models"} <Icon name={expanded ? "chevron-up" : "arrow-right"} className="h-4 w-4" /></button> : <Link href={data.viewAllHref} className="inline-flex items-center gap-2 rounded-lg border border-primary-600 bg-white px-5 py-2.5 text-[13px] font-bold text-ink-900 transition hover:bg-primary-600 hover:text-white">Explore all models <Icon name="arrow-right" className="h-4 w-4" /></Link>}
-        </div>
       </div>
     </section>
   );

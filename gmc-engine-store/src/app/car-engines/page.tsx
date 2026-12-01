@@ -1,0 +1,19 @@
+import type { Metadata } from "next";
+import ContentPageShell from "@/components/content/ContentPageShell";
+import MarkdownArticle from "@/components/content/MarkdownArticle";
+import structuredData from "@/data/essentialPageSchemas/car-engines.json";
+import content from "@/data/editorialPages/car-engines.json";
+
+export const metadata: Metadata = {
+  title: "Car Engines Explained | Replacement Engine Buying Guide",
+  description: "Understand how car engines work, compare replacement options and learn what to check before buying a used or reconditioned engine from a supplier.",
+  alternates: { canonical: "/car-engines" },
+  robots: { index: true, follow: true },
+  openGraph: { title: "Car Engines Explained | Replacement Engine Buying Guide", description: "Understand how car engines work, compare replacement options and learn what to check before buying a used or reconditioned engine from a supplier.", url: "/car-engines", type: "article" },
+};
+
+export default function CarEnginesPage() {
+  return <ContentPageShell title="Car engines: how they work and how to choose a replacement" structuredData={structuredData}>
+    <MarkdownArticle markdown={content.markdown} />
+  </ContentPageShell>;
+}

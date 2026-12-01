@@ -2,6 +2,7 @@ import brandPage from "@/data/brandPage.json";
 import hubPage from "@/data/hubPage.json";
 import { pageContext, resolveLinks } from "@/lib/links";
 import { resolveBrandImages } from "@/lib/imageMapping";
+import { brandHubs } from "@/lib/listingRelationships";
 
 // Types are inferred straight from the JSON so new pages/sections stay dynamic.
 export type BrandPageData = (typeof brandPage)[keyof typeof brandPage];
@@ -202,5 +203,22 @@ export function getBrandData(slug: string): BrandPageData | undefined {
   if (!data) return undefined;
   const linked = resolveLinks(data, pageContext(slug));
   const resolvedImages = resolveBrandImages(linked, slug);
-  return resolveBrandPrices(resolvedImages, String(resolvedImages.hero?.brand ?? slug));
+  const priced = resolveBrandPrices(resolvedImages, String(resolvedImages.hero?.brand ?? slug)) as AnyRecord;
+  const families = Array.isArray(priced.engineFamilies?.families) ? priced.engineFamilies.families as AnyRecord[] : [];
+  const hubs = brandHubs(slug);
+  const represented = new Set<string>();
+  const linkedFamilies = families.map((family) => {
+    const hub = hubs.find((candidate) => compact(candidate.code) === compact(String(family.code ?? "")) || candidate.href === String(family.href ?? "").replace(/\/$/, ""));
+    if (!hub) return family;
+    represented.add(hub.href);
+    return { ...family, href: hub.href };
+  });
+  const missingHubs = hubs.filter((hub) => !represented.has(hub.href));
+  return {
+    ...priced,
+    engineFamilies: {
+      ...priced.engineFamilies,
+      families: [...linkedFamilies, ...missingHubs],
+    },
+  } as BrandPageData;
 }

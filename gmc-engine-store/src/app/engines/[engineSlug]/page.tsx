@@ -1,7 +1,5 @@
 import type { Metadata } from "next";
 import { notFound } from "next/navigation";
-import Header from "@/components/Header";
-import Footer from "@/components/Footer";
 import ModelThemeShell from "@/components/model/ModelThemeShell";
 import HubHero from "@/components/hub/HubHero";
 import HubApplications from "@/components/hub/HubApplications";
@@ -9,6 +7,7 @@ import HubTables from "@/components/hub/HubTables";
 import HubWhatYouGet from "@/components/hub/HubWhatYouGet";
 import HubFaqs from "@/components/hub/HubFaqs";
 import { getHubData, hubSlugs } from "@/lib/hub";
+import { getListingsForEngine } from "@/lib/listingRelationships";
 
 type Params = { engineSlug: string };
 
@@ -23,6 +22,7 @@ export function generateMetadata({ params }: { params: Params }): Metadata {
     title: data.seo.title,
     description: data.seo.description,
     alternates: { canonical: `/engines/${params.engineSlug}` },
+    robots: { index: true, follow: true },
   };
 }
 
@@ -33,16 +33,14 @@ export default function EngineHubPage({ params }: { params: Params }) {
   return (
     <>
       <ModelThemeShell>
-        <Header />
-        <main>
+        <main id="main-content">
           <HubHero data={data} />
-          <HubApplications data={data.applications} />
+          <HubApplications data={data.applications} listings={getListingsForEngine(params.engineSlug)} />
           <HubTables compatibility={data.compatibility} prices={data.prices} />
           <HubWhatYouGet data={data.whatYouGet} />
           <HubFaqs faqs={data.faqs} cta={data.cta} />
         </main>
       </ModelThemeShell>
-      <Footer />
     </>
   );
 }

@@ -1,7 +1,5 @@
 import type { Metadata } from "next";
 import Link from "next/link";
-import Header from "@/components/Header";
-import Footer from "@/components/Footer";
 
 export const metadata: Metadata = {
   title: "Terms Of Use | Engined",
@@ -12,8 +10,7 @@ export const metadata: Metadata = {
 export default function TermsPage() {
   return (
     <>
-      <Header />
-      <main className="bg-[#f4f7fb] py-10 sm:py-14">
+      <main id="main-content" className="bg-[#f4f7fb] py-10 sm:py-14">
         <article className="mx-auto max-w-3xl rounded-2xl bg-white px-5 py-8 shadow-card sm:px-8 sm:py-10">
           <nav aria-label="Breadcrumb" className="text-[12px] text-ink-500"><Link href="/" className="hover:text-primary-700">Home</Link><span className="mx-1.5">/</span><span>Terms Of Use</span></nav>
           <h1 className="mt-5 text-3xl font-extrabold tracking-tight text-ink-900">Terms Of Use</h1>
@@ -26,7 +23,6 @@ export default function TermsPage() {
           <p className="mt-2 text-[13px] leading-6 text-ink-600">If you need help using the platform, please <Link href="/contact" className="font-semibold text-primary-700 underline underline-offset-2">contact Engined</Link>.</p>
         </article>
       </main>
-      <Footer />
     </>
   );
 }

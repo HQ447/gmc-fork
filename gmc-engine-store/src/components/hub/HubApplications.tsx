@@ -4,6 +4,7 @@ import { useState } from "react";
 import Link from "next/link";
 import Icon from "../Icon";
 import type { HubPageData } from "@/lib/hub";
+import type { ListingReference } from "@/lib/listingRelationships";
 
 type Data = HubPageData["applications"];
 type Unit = Data["units"][number];
@@ -47,7 +48,7 @@ function UnitCard({ u, ctaText, fav, onFav }: { u: Unit; ctaText: string; fav: b
   );
 }
 
-export default function HubApplications({ data }: { data: Data }) {
+export default function HubApplications({ data, listings = [] }: { data: Data; listings?: ListingReference[] }) {
   const units = data.units;
   const n = units.length;
 
@@ -151,6 +152,45 @@ export default function HubApplications({ data }: { data: Data }) {
             />
           ))}
         </div>
+
+        <details id="all-applications" className="group mt-5 overflow-hidden rounded-xl border border-line bg-[#f7f9fc] shadow-sm dark:border-white/10 dark:bg-white/[0.03]">
+          <summary className="flex cursor-pointer list-none items-center justify-between gap-4 px-4 py-4 text-ink-900 outline-none transition-colors hover:bg-white/70 focus-visible:ring-2 focus-visible:ring-inset focus-visible:ring-primary-500 dark:text-white dark:hover:bg-white/[0.04] [&::-webkit-details-marker]:hidden">
+            <span className="min-w-0">
+              <span className="block text-[13px] font-bold">Browse all engine listings</span>
+              <span className="mt-1 block text-[11.5px] font-medium text-ink-500 dark:text-white/55">See every vehicle application available for this engine family.</span>
+            </span>
+            <span className="flex shrink-0 items-center gap-2">
+              <span className="rounded-full border border-primary-200 bg-primary-50 px-2.5 py-1 text-[10px] font-bold tabular-nums text-primary-700 dark:border-primary-400/25 dark:bg-primary-400/10 dark:text-primary-300">
+                {listings.length} {listings.length === 1 ? "listing" : "listings"}
+              </span>
+              <Icon name="chevron-right" className="h-4 w-4 text-ink-400 transition-transform duration-200 group-open:rotate-90 dark:text-white/50" />
+            </span>
+          </summary>
+          {listings.length ? (
+            <ul className="grid max-h-[560px] grid-cols-1 gap-2 overflow-y-auto border-t border-line p-3 dark:border-white/10 sm:grid-cols-2 sm:p-4 xl:grid-cols-3">
+              {listings.map((listing) => (
+                <li key={listing.href}>
+                  <Link href={listing.href} className="group/item flex min-h-[68px] items-center justify-between gap-3 rounded-lg border border-line bg-white px-3 py-2.5 transition-colors hover:border-primary-300 hover:bg-primary-50/60 focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-primary-500 dark:border-white/10 dark:bg-white/[0.025] dark:hover:border-primary-400/40 dark:hover:bg-primary-400/[0.06]">
+                    <span className="min-w-0">
+                      <span className="block truncate text-[12px] font-semibold leading-snug text-ink-800 group-hover/item:text-primary-700 dark:text-white/90 dark:group-hover/item:text-primary-300">
+                        {listing.fitments[0] || listing.title}
+                      </span>
+                      {listing.fitments[0] && listing.title !== listing.fitments[0] && (
+                        <span className="mt-1 block truncate text-[10.5px] text-ink-500 dark:text-white/50">{listing.title}</span>
+                      )}
+                    </span>
+                    <span className="flex shrink-0 items-center gap-2">
+                      <span className={`whitespace-nowrap rounded-full px-2 py-1 text-[9px] font-bold uppercase tracking-wide ${/recon/i.test(listing.condition) ? "bg-primary-50 text-primary-700 dark:bg-primary-400/10 dark:text-primary-300" : "bg-ink-100 text-ink-600 dark:bg-white/10 dark:text-white/60"}`}>
+                        {/recon/i.test(listing.condition) ? "Reconditioned" : "Used"}
+                      </span>
+                      <Icon name="chevron-right" className="h-3.5 w-3.5 text-ink-400 transition-transform group-hover/item:translate-x-0.5 group-hover/item:text-primary-600 dark:text-white/35" />
+                    </span>
+                  </Link>
+                </li>
+              ))}
+            </ul>
+          ) : <p className="border-t border-line px-4 py-5 text-[12px] text-ink-500 dark:border-white/10 dark:text-white/55">No listing routes are currently indexed for this engine family.</p>}
+        </details>
       </div>
     </section>
   );

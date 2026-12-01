@@ -1,8 +1,8 @@
 import Link from "next/link";
 import Icon from "../Icon";
-import type { HubPageData } from "@/lib/hub";
+import type { HubPageData, HubCompatibilityRow } from "@/lib/hub";
 
-type Compat = HubPageData["compatibility"];
+type Compat = Omit<HubPageData["compatibility"], "rows"> & { rows: HubCompatibilityRow[] };
 type Prices = HubPageData["prices"];
 
 const PANEL =
@@ -37,8 +37,15 @@ export default function HubTables({ compatibility, prices }: { compatibility: Co
               <tbody>
                 {compatibility.rows.map((r, i) => (
                   <tr key={`${r.model}-${r.chassis}-${i}`} className="border-t border-line dark:border-white/[0.08] bg-white dark:bg-transparent">
-                    <td className={`${TD} font-medium text-ink-900 dark:text-white/90`}>{r.model}</td>
-                    <td className={TD}>{r.chassis}</td>
+                    <td className={`${TD} font-medium text-ink-900 dark:text-white/90`}>
+                      {r.modelLinks.length ? r.modelLinks.map((model, modelIndex) => (
+                        <span key={model.href}>
+                          {modelIndex > 0 && <span className="px-1 text-ink-400 dark:text-white/35">/</span>}
+                          <Link href={model.href} className="hover:text-primary-600 hover:underline dark:hover:text-primary-400">{model.name}</Link>
+                        </span>
+                      )) : r.model}
+                    </td>
+                    <td className={TD}>{r.chassisHref ? <Link href={r.chassisHref} className="font-semibold text-primary-600 hover:underline dark:text-primary-400">{r.chassis}</Link> : r.chassis}</td>
                     <td className={TD}>{r.variants}</td>
                     <td className={TD}>{r.years}</td>
                     <td className={TD}>{r.config}</td>

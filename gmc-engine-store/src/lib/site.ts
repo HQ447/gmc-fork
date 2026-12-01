@@ -1,6 +1,12 @@
-// Live domain by default (the bare domain; www.engined.co.uk 308-redirects to it) (never localhost, so a missing env var can't leak into canonicals / leads).
-// Override per environment with NEXT_PUBLIC_SITE_URL.
-export const SITE_URL = (process.env.NEXT_PUBLIC_SITE_URL || "https://engined.co.uk").replace(/\/+$/, "");
-export const SITE_HOST = new URL(SITE_URL).hostname.replace(/^www\./, "");
+// Use the branded www origin for generated canonicals and site URLs.
+// Keep environment-specific hosts, but normalize the production apex host.
+const configuredSiteUrl = new URL(
+  process.env.NEXT_PUBLIC_SITE_URL || "https://www.engined.co.uk",
+);
+if (configuredSiteUrl.hostname.toLowerCase() === "engined.co.uk") {
+  configuredSiteUrl.hostname = "www.engined.co.uk";
+}
+export const SITE_URL = configuredSiteUrl.origin.replace(/\/+$/, "");
+export const SITE_HOST = configuredSiteUrl.hostname;
 export const SITE_NAME = "Engined";
 export const SITE_PHONE = process.env.NEXT_PUBLIC_SITE_PHONE || "";

@@ -2,11 +2,11 @@ import fs from "fs";
 import path from "path";
 import listingPage from "@/data/listingPage.json";
 import defaults from "@/data/listingDefaults.json";
-import modelPage from "@/data/modelPage.json";
 import { hubSlugs } from "@/lib/hub";
 import { pageContext, resolveLinks } from "@/lib/links";
 import { brandSlugFor } from "@/lib/slugs";
 import { resolveListingImages } from "@/lib/imageMapping";
+import { getModelForListing } from "@/lib/listingRelationships";
 
 /**
  * Listing pages come from two places:
@@ -172,19 +172,11 @@ function siblings(engineSlug: string, applicationSlug: string, n = 4) {
 
 /* --------------------------------------------------------------------- merge */
 
-/** The model page this listing belongs to, when one exists (its application slug starts "<brand>-<model>-"). */
-function modelFor(s: Slim) {
-  const brandSlug = brandSlugFor(s.brand);
-  return (Object.values(modelPage) as { slug: string; brandSlug: string; hero: { model: string } }[]).find(
-    (m) => m.brandSlug === brandSlug && s.applicationSlug.startsWith(`${s.brand}-${m.slug}-`),
-  );
-}
-
 function fromSlim(s: Slim): ListingPageData {
   const hub = hubSlugs.includes(s.engineSlug);
   const hubHref = hub ? `/engines/${s.engineSlug}` : "";
-  const brandHref = `/${brandSlugFor(s.brand)}`;
-  const model = modelFor(s);
+  const model = getModelForListing(s.engineSlug, s.applicationSlug);
+  const brandHref = `/${model?.brandSlug ?? brandSlugFor(s.brand)}`;
   const gallery: GalleryItem[] = s.hero.gallery.length
     ? s.hero.gallery.map((g) => ({ ...g, trimmed: g.src.startsWith("/images/listings/engines/") }))
     : [{ src: "/images/listings/engine.png", thumb: "/images/listings/engine_trim.png", kind: "engine" }];
@@ -207,12 +199,10 @@ function fromSlim(s: Slim): ListingPageData {
     engineSlug: s.engineSlug,
     applicationSlug: s.applicationSlug,
     seo: s.seo,
-    // home -> brand -> model (when its page exists) -> engine hub -> this listing; every link is resolved
-    // to the nearest real page in getListingData, so they never 404 while those pages are still being built
+    // home -> brand -> engine family hub -> this listing
     breadcrumb: [
       { label: "Home", href: "/" },
-      { label: `${s.brandName} Engines`, href: brandHref },
-      ...(model ? [{ label: model.hero.model, href: `/${model.brandSlug}/${model.slug}` }] : []),
+      { label: `${model?.brandName ?? s.brandName} Engines`, href: brandHref },
       { label: `${s.engineCode} Engine`, href: `/engines/${s.engineSlug}` },
       { label: shortLabel(s.hero.title), href: "" },
     ],
@@ -281,14 +271,38 @@ function fromLegacy(d: (typeof listingPage)[keyof typeof listingPage]): ListingP
   return { ...(d as unknown as ListingPageData), hero: { ...(h as unknown as ListingPageData["hero"]), gallery } };
 }
 
+/** Keep listing breadcrumbs in the site hierarchy: home > brand > engine hub > listing. */
+function normalizeListingBreadcrumb(data: ListingPageData): ListingPageData {
+  const crumbs = data.breadcrumb;
+  const home = crumbs.find((crumb) => crumb.label.toLowerCase() === "home") ?? { label: "Home", href: "/" };
+  const leaf = crumbs[crumbs.length - 1] ?? { label: data.hero.title, href: "" };
+  const intermediates = crumbs.filter((crumb) => crumb !== home && crumb !== leaf);
+  const pathOf = (href: string) => href.split(/[?#]/, 1)[0].replace(/\/+$/, "") || "/";
+  const brand = intermediates.find((crumb) => {
+    const href = pathOf(crumb.href);
+    return /^\/[^/]+$/.test(href) && href !== "/brands" && href !== "/engines";
+  });
+  const hub = intermediates.find((crumb) => /^\/engines\/[^/]+$/.test(pathOf(crumb.href)));
+
+  return {
+    ...data,
+    breadcrumb: [
+      { ...home, href: "/" },
+      ...(brand ? [brand] : []),
+      ...(hub ? [hub] : []),
+      { ...leaf, href: "" },
+    ],
+  };
+}
+
 /* ------------------------------------------------------------------- exports */
 
 /** Routes are /engines/<engineSlug>/<applicationSlug>. */
 export function getListingData(engineSlug: string, applicationSlug: string): ListingPageData | undefined {
   const hand = (listingPage as Record<string, (typeof listingPage)[keyof typeof listingPage]>)[`${engineSlug}-${applicationSlug}`];
-  if (hand) return resolveListingImages(resolveLinks(fromLegacy(hand)), engineSlug);
+  if (hand) return resolveListingImages(normalizeListingBreadcrumb(resolveLinks(fromLegacy(hand))), engineSlug);
   const slim = readSlim(engineSlug, applicationSlug);
-  return slim ? resolveListingImages(resolveLinks(fromSlim(slim), pageContext(slim.brand)), engineSlug) : undefined;
+  return slim ? resolveListingImages(normalizeListingBreadcrumb(resolveLinks(fromSlim(slim), pageContext(slim.brand))), engineSlug) : undefined;
 }
 
 /** Hand-built pages plus every extracted file. */
