@@ -1,0 +1,114 @@
+{
+  "@context": "https://schema.org",
+  "@graph": [
+    {
+      "@type": [
+        "WebPage",
+        "FAQPage"
+      ],
+      "@id": "https://www.engined.co.uk/rebuilt-engines#webpage",
+      "url": "https://www.engined.co.uk/rebuilt-engines",
+      "name": "Rebuilt engines: understand the description before you buy",
+      "description": "Understand rebuilt engine descriptions, compare them with used and reconditioned offers, and learn what evidence and supplier terms to request.",
+      "inLanguage": "en-GB",
+      "isPartOf": {
+        "@id": "https://www.engined.co.uk/#website"
+      },
+      "publisher": {
+        "@id": "https://www.engined.co.uk/#organization"
+      },
+      "breadcrumb": {
+        "@id": "https://www.engined.co.uk/rebuilt-engines#breadcrumb"
+      },
+      "mainEntity": [
+        {
+          "@type": "Question",
+          "name": "Does ENGINED sell rebuilt engines?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "No. ENGINED does not sell any engines and does not maintain a separate rebuilt-engine listing category. It connects buyers with used and reconditioned engine suppliers; a supplier may separately describe a proposed unit as rebuilt."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "Is rebuilt always better than reconditioned?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "No. Suppliers may use the terms differently or interchangeably. Compare the work record, parts specification, testing and warranty for the actual units rather than treating either label as proof of quality."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "Does a rebuilt engine contain only new parts?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Not necessarily. Rebuilds can retain serviceable components. Ask which parts were new, used, repaired or retained, and obtain the specification in writing."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "Is a rebuilt engine the same as a manufacturer-remanufactured engine?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Not automatically. A manufacturer remanufacturing programme can have its own defined process and controls. An independent rebuilt unit must not be assumed to meet that programme’s specification or warranty."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "Can I book an engine rebuild through ENGINED?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "No. ENGINED does not book or provide engine rebuilding services. Its enquiry service focuses on connecting buyers with suppliers of used and reconditioned replacement engines."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "Will a rebuilt engine fit every car with the same family code?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "No. Your supplier must confirm the exact vehicle application, supplied specification, required component transfers and any adaptations before you buy."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "How should I compare a rebuilt engine quote?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Request the exact engine specification, work and parts record, testing information, total payable, exchange conditions and full warranty. Compare those details against the alternative offers before choosing a supplier."
+          }
+        }
+      ]
+    },
+    {
+      "@type": "BreadcrumbList",
+      "@id": "https://www.engined.co.uk/rebuilt-engines#breadcrumb",
+      "itemListElement": [
+        {
+          "@type": "ListItem",
+          "position": 1,
+          "name": "Home",
+          "item": "https://www.engined.co.uk/"
+        },
+        {
+          "@type": "ListItem",
+          "position": 2,
+          "name": "Rebuilt engines: understand the description before you buy",
+          "item": "https://www.engined.co.uk/rebuilt-engines"
+        }
+      ]
+    },
+    {
+      "@type": "Article",
+      "@id": "https://www.engined.co.uk/rebuilt-engines#article",
+      "headline": "Rebuilt engines: understand the description before you buy",
+      "description": "Understand rebuilt engine descriptions, compare them with used and reconditioned offers, and learn what evidence and supplier terms to request.",
+      "mainEntityOfPage": {
+        "@id": "https://www.engined.co.uk/rebuilt-engines#webpage"
+      },
+      "publisher": {
+        "@id": "https://www.engined.co.uk/#organization"
+      },
+      "inLanguage": "en-GB"
+    }
+  ]
+}

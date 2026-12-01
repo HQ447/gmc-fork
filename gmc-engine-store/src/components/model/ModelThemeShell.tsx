@@ -26,6 +26,14 @@ export default function ModelThemeShell({ children }: { children: React.ReactNod
     localStorage.setItem("gmc-model-theme", theme);
   }, [theme]);
 
+  useEffect(() => {
+    const onThemeChange = (event: Event) => {
+      setTheme((event as CustomEvent<boolean>).detail ? "dark" : "light");
+    };
+    window.addEventListener("engined:model-theme-change", onThemeChange);
+    return () => window.removeEventListener("engined:model-theme-change", onThemeChange);
+  }, []);
+
   const isDark = theme === "dark";
 
   return (

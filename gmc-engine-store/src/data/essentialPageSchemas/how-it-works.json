@@ -1,0 +1,115 @@
+{
+  "@context": "https://schema.org",
+  "@graph": [
+    {
+      "@type": "Organization",
+      "@id": "https://www.engined.co.uk/#organization",
+      "name": "ENGINED",
+      "legalName": "PRESTIGE AUTO ENGINEERING LTD",
+      "url": "https://www.engined.co.uk/",
+      "slogan": "GENUINE MOTOR CONNECTION",
+      "description": "Connecting buyers with independent UK suppliers of used and reconditioned engines.",
+      "identifier": {
+        "@type": "PropertyValue",
+        "propertyID": "Companies House company number",
+        "value": "17406830"
+      },
+      "email": "hello@engined.co.uk",
+      "address": {
+        "@type": "PostalAddress",
+        "streetAddress": "Unit A5 Windsor Road Commercial Estate, Ramsden Heath",
+        "addressLocality": "Billericay",
+        "postalCode": "CM11 1QE",
+        "addressCountry": "GB"
+      },
+      "contactPoint": [
+        {
+          "@type": "ContactPoint",
+          "contactType": "general enquiries",
+          "email": "hello@engined.co.uk"
+        },
+        {
+          "@type": "ContactPoint",
+          "contactType": "complaints",
+          "email": "complaints@engined.co.uk"
+        },
+        {
+          "@type": "ContactPoint",
+          "contactType": "privacy enquiries",
+          "email": "gdpr@engined.co.uk"
+        },
+        {
+          "@type": "ContactPoint",
+          "contactType": "supplier enquiries",
+          "email": "supplier@engined.co.uk"
+        }
+      ]
+    },
+    {
+      "@type": "WebSite",
+      "@id": "https://www.engined.co.uk/#website",
+      "url": "https://www.engined.co.uk/",
+      "name": "ENGINED",
+      "publisher": {
+        "@id": "https://www.engined.co.uk/#organization"
+      },
+      "inLanguage": "en-GB"
+    },
+    {
+      "@type": [
+        "WebPage",
+        "FAQPage"
+      ],
+      "@id": "https://www.engined.co.uk/how-it-works#webpage",
+      "url": "https://www.engined.co.uk/how-it-works",
+      "name": "How ENGINED works",
+      "description": "See how to request free engine quotes, hear from up to 10 suitable suppliers and agree your purchase directly with the business you choose.",
+      "isPartOf": {
+        "@id": "https://www.engined.co.uk/#website"
+      },
+      "publisher": {
+        "@id": "https://www.engined.co.uk/#organization"
+      },
+      "breadcrumb": {
+        "@id": "https://www.engined.co.uk/how-it-works#breadcrumb"
+      },
+      "inLanguage": "en-GB",
+      "mainEntity": [
+        {
+          "@type": "Question",
+          "name": "How many suppliers may contact me?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Up to 10 suitable suppliers may contact you about your enquiry. The actual number of responses depends on engine suitability, stock and supplier availability."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "Does requesting quotes commit me to buying?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "No. Requesting quotes through ENGINED is free for buyers and creates no obligation to purchase."
+          }
+        }
+      ]
+    },
+    {
+      "@type": "BreadcrumbList",
+      "@id": "https://www.engined.co.uk/how-it-works#breadcrumb",
+      "itemListElement": [
+        {
+          "@type": "ListItem",
+          "position": 1,
+          "name": "Home",
+          "item": "https://www.engined.co.uk/"
+        },
+        {
+          "@type": "ListItem",
+          "position": 2,
+          "name": "How ENGINED works",
+          "item": "https://www.engined.co.uk/how-it-works"
+        }
+      ]
+    }
+  ]
+}

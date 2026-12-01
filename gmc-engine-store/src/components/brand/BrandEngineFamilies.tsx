@@ -56,16 +56,15 @@ export default function BrandEngineFamilies({ data, brand, brandSlug }: { data: 
   const [search, setSearch] = useState("");
   const { open } = useQuoteModal();
   const filters = ["All engines", ...(["Diesel", "Petrol", "Shared Platform", "AMG"] as Filter[]).filter((item) => families.some((family) => familyType(family) === item))] as Filter[];
-  const searchActive = search.trim().length > 0;
   const filtered = useMemo(() => {
     const term = search.trim().toLowerCase();
-    const matches = families.filter((family) => {
+    return families.filter((family) => {
       const filterMatch = filter === "All engines" || familyType(family) === filter;
       const searchMatch = !term || `${family.code} ${family.spec}`.toLowerCase().includes(term);
       return filterMatch && searchMatch;
     });
-    return searchActive ? matches : matches.slice(0, 4);
-  }, [families, filter, search, searchActive]);
+  }, [families, filter, search]);
+  const displayFamilies = [...filtered.filter((family) => Boolean(family.href)), ...filtered.filter((family) => !family.href)];
 
   function openFamily(family: Family) {
     const { displacement, fuel } = details(family);
@@ -100,7 +99,18 @@ export default function BrandEngineFamilies({ data, brand, brandSlug }: { data: 
             </div>
           </div>
 
-          {filtered.length ? <div className="mt-4 grid grid-cols-1 gap-3 sm:mt-5 md:grid-cols-2 lg:grid-cols-4">{filtered.map((family) => { const id = `brand-family-${brandSlug}-${family.code.replace(/[^a-z0-9]+/gi, "-").toLowerCase()}`; return <FamilyCard key={family.code} id={id} family={family} brand={brand} onOpen={() => openFamily(family)} />; })}</div> : <div className="mt-4 rounded-xl border border-dashed border-white/20 px-4 py-8 text-center text-[13px] text-white/65 sm:mt-5">No engine families match this search and filter. Clear the search to restore the featured families.</div>}
+          {filtered.length ? (
+            <div className="mt-4 grid grid-cols-1 gap-3 sm:mt-5 sm:grid-cols-2 lg:grid-cols-4" role="list" aria-label={`${brand} engine families`}>
+              {displayFamilies.map((family, index) => {
+                const id = `brand-family-${brandSlug}-${family.code.replace(/[^a-z0-9]+/gi, "-").toLowerCase()}`;
+                return (
+                  <div key={family.code} role="listitem" className={index >= 4 ? "lg:hidden" : ""}>
+                    <FamilyCard id={id} family={family} brand={brand} onOpen={() => openFamily(family)} />
+                  </div>
+                );
+              })}
+            </div>
+          ) : <div className="mt-4 rounded-xl border border-dashed border-white/20 px-4 py-8 text-center text-[13px] text-white/65 sm:mt-5">No engine families match this search and filter. Clear the search to restore the featured families.</div>}
           <p className="mt-4 text-[11px] leading-relaxed text-white/60 sm:mt-5">{data.description} Engine family alone does not confirm fitment. Your supplier checks the exact specification before purchase.</p>
         </div>
       </div>

@@ -1,0 +1,94 @@
+{
+  "@context": "https://schema.org",
+  "@graph": [
+    {
+      "@type": "Organization",
+      "@id": "https://www.engined.co.uk/#organization",
+      "name": "ENGINED",
+      "legalName": "PRESTIGE AUTO ENGINEERING LTD",
+      "url": "https://www.engined.co.uk/",
+      "slogan": "GENUINE MOTOR CONNECTION",
+      "description": "Connecting buyers with independent UK suppliers of used and reconditioned engines.",
+      "identifier": {
+        "@type": "PropertyValue",
+        "propertyID": "Companies House company number",
+        "value": "17406830"
+      },
+      "email": "hello@engined.co.uk",
+      "address": {
+        "@type": "PostalAddress",
+        "streetAddress": "Unit A5 Windsor Road Commercial Estate, Ramsden Heath",
+        "addressLocality": "Billericay",
+        "postalCode": "CM11 1QE",
+        "addressCountry": "GB"
+      },
+      "contactPoint": [
+        {
+          "@type": "ContactPoint",
+          "contactType": "general enquiries",
+          "email": "hello@engined.co.uk"
+        },
+        {
+          "@type": "ContactPoint",
+          "contactType": "complaints",
+          "email": "complaints@engined.co.uk"
+        },
+        {
+          "@type": "ContactPoint",
+          "contactType": "privacy enquiries",
+          "email": "gdpr@engined.co.uk"
+        },
+        {
+          "@type": "ContactPoint",
+          "contactType": "supplier enquiries",
+          "email": "supplier@engined.co.uk"
+        }
+      ]
+    },
+    {
+      "@type": "WebSite",
+      "@id": "https://www.engined.co.uk/#website",
+      "url": "https://www.engined.co.uk/",
+      "name": "ENGINED",
+      "publisher": {
+        "@id": "https://www.engined.co.uk/#organization"
+      },
+      "inLanguage": "en-GB"
+    },
+    {
+      "@type": "WebPage",
+      "@id": "https://www.engined.co.uk/supplier-terms#webpage",
+      "url": "https://www.engined.co.uk/supplier-terms",
+      "name": "Supplier participation terms",
+      "description": "Read ENGINED’s supplier requirements for admission, accurate quotes, buyer data, complaints, suspension and direct responsibility for sales.",
+      "isPartOf": {
+        "@id": "https://www.engined.co.uk/#website"
+      },
+      "publisher": {
+        "@id": "https://www.engined.co.uk/#organization"
+      },
+      "breadcrumb": {
+        "@id": "https://www.engined.co.uk/supplier-terms#breadcrumb"
+      },
+      "inLanguage": "en-GB"
+    },
+    {
+      "@type": "BreadcrumbList",
+      "@id": "https://www.engined.co.uk/supplier-terms#breadcrumb",
+      "itemListElement": [
+        {
+          "@type": "ListItem",
+          "position": 1,
+          "name": "Home",
+          "item": "https://www.engined.co.uk/"
+        },
+        {
+          "@type": "ListItem",
+          "position": 2,
+          "name": "Supplier participation terms",
+          "item": "https://www.engined.co.uk/supplier-terms"
+        }
+      ]
+    }
+  ]
+}

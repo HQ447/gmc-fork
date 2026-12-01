@@ -96,14 +96,35 @@ function bases(engine: string): string[] {
   return out;
 }
 
-/** Listing folders for an engine code: "m57" matches "m57", "bmw-m57", "bmw-m57-recon". */
+/** Listing folders for an engine code or combined family, including its component codes. */
 function foldersFor(engine: string): string[] {
-  const exact = [...listings().keys()].filter(
-    (f) => f === engine || f === `${engine}-recon` || f.endsWith(`-${engine}`) || f.endsWith(`-${engine}-recon`),
-  );
-  if (exact.length) return exact;
+  const folders = [...listings().keys()];
+  const matchesCode = (code: string) =>
+    folders.filter(
+      (f) =>
+        f === code ||
+        f === `${code}-recon` ||
+        f.endsWith(`-${code}`) ||
+        f.endsWith(`-${code}-recon`) ||
+        f.startsWith(`${code}-`),
+    );
+
+  const related = new Set(matchesCode(engine));
+  const componentCodes: string[] = engine.match(/[a-z]+\d+[a-z0-9]*/g) ?? [];
+  const numericFamily = engine.match(/^\d+-\d+(?=-|$)/)?.[0];
+  if (numericFamily) componentCodes.push(numericFamily);
+  for (const code of componentCodes) {
+    for (const folder of matchesCode(code)) related.add(folder);
+  }
+  if (related.size) return [...related].sort();
+
   // a longer variant code: "n47d20" -> the "n47" folder
-  return [...listings().keys()].filter((f) => f.length >= 3 && !f.includes("-") && engine.startsWith(f));
+  return folders.filter((f) => f.length >= 3 && !f.includes("-") && engine.startsWith(f));
+}
+
+/** Concrete listing folders which back an engine family page. */
+export function listingFoldersForEngine(engine: string): string[] {
+  return foldersFor(engine);
 }
 
 /**

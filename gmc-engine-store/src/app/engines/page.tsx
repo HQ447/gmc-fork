@@ -1,7 +1,5 @@
 import type { Metadata } from "next";
 import Link from "next/link";
-import Header from "@/components/Header";
-import Footer from "@/components/Footer";
 import hubPage from "@/data/hubPage.json";
 
 export const metadata: Metadata = {
@@ -19,8 +17,7 @@ export default function EnginesPage() {
 
   return (
     <>
-      <Header />
-      <main className="min-h-screen bg-[#f7f9fc]">
+      <main id="main-content" className="min-h-screen bg-[#f7f9fc]">
         <section className="navy-panel">
           <div className="mx-auto max-w-content px-3 py-10 lg:px-0 lg:py-14">
             <nav aria-label="Breadcrumb" className="text-[12px] text-ink-400">
@@ -53,7 +50,6 @@ export default function EnginesPage() {
           </div>
         </section>
       </main>
-      <Footer />
     </>
   );
 }

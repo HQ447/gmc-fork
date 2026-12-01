@@ -1,0 +1,43 @@
+import type { Metadata } from "next";
+import ContentPageShell from "@/components/content/ContentPageShell";
+import structuredData from "@/data/essentialPageSchemas/supplier-terms.json";
+
+export const metadata: Metadata = {
+  title: "Supplier Terms | Engine Network Participation | ENGINED",
+  description: "Read ENGINED’s supplier requirements for admission, accurate quotes, buyer data, complaints, suspension and direct responsibility for sales.",
+  alternates: { canonical: "/supplier-terms" },
+  robots: { index: true, follow: true },
+};
+
+export default function SupplierTermsPage() {
+  return (
+    <ContentPageShell title="Supplier participation terms" structuredData={structuredData}>
+      <p className="mb-5 text-base leading-8 text-ink-700">These participation terms describe the requirements for suppliers receiving enquiries through ENGINED, operated by PRESTIGE AUTO ENGINEERING LTD, company number 17406830. Registered office: Unit A5 Windsor Road Commercial Estate, Ramsden Heath, Billericay, United Kingdom, CM11 1QE.</p>
+      <h2 className="mb-4 mt-10 border-b border-slate-100 pb-3 text-2xl font-bold tracking-tight text-ink-900">1. Admission and authority</h2>
+      <p className="mb-5 text-base leading-8 text-ink-700">You must be authorised to act for the supplier company. Admission requires a UK Companies House registration number, physical UK trading premises, a working business website and a qualifying combined review record of at least 4.0 out of 5 assessed using available Google, Facebook and Trustpilot feedback.</p>
+      <p className="mb-5 text-base leading-8 text-ink-700">Provide accurate supporting information and notify us promptly of material changes. A correspondence-only address is not sufficient premises. We may request clarification, decline an application or pause onboarding where the criteria cannot be established. Read <a className="font-semibold text-primary-700 underline decoration-primary-300 underline-offset-2 hover:text-primary-900" href="/supplier-standards">Supplier standards</a>.</p>
+      <h2 className="mb-4 mt-10 border-b border-slate-100 pb-3 text-2xl font-bold tracking-tight text-ink-900">2. Independent businesses</h2>
+      <p className="mb-5 text-base leading-8 text-ink-700">ENGINED provides introductions for used and reconditioned engine purchases. You remain an independent seller. You must not represent yourself as ENGINED, its agent, an authorised vehicle manufacturer representative without evidence, or a seller whose engines ENGINED guarantees.</p>
+      <p className="mb-5 text-base leading-8 text-ink-700">Your purchase contract is with the buyer. You are responsible for goods, representations, compatibility confirmation, invoices, payments, delivery, warranties, complaints and applicable statutory remedies. ENGINED does not accept responsibility for your sale or receive payment on your behalf.</p>
+      <h2 className="mb-4 mt-10 border-b border-slate-100 pb-3 text-2xl font-bold tracking-tight text-ink-900">3. Quotes and listings</h2>
+      <p className="mb-5 text-base leading-8 text-ink-700">Provide accurate, current descriptions and prices. Identify condition honestly and distinguish tested facts from unknown history or estimates. Substantiate mileage, OEM, testing and reconditioning claims. Make clear what is included and excluded.</p>
+      <p className="mb-5 text-base leading-8 text-ink-700">Before purchase, give the buyer a written specification, final total including applicable taxes and mandatory charges, any exchange conditions, delivery arrangements and the sale and warranty terms. Correct inaccurate stock or pricing information promptly. You must have the right to supply any images and content you provide to us.</p>
+      <p className="mb-5 text-base leading-8 text-ink-700">Do not use low prices for unavailable specifications to attract enquiries, invent savings or reviews, or conceal mandatory charges. Follow applicable consumer, advertising and product requirements.</p>
+      <h2 className="mb-4 mt-10 border-b border-slate-100 pb-3 text-2xl font-bold tracking-tight text-ink-900">4. Enquiry contact and data</h2>
+      <p className="mb-5 text-base leading-8 text-ink-700">Contact buyers only for the enquiry they submitted and related steps they reasonably request. Identify your business and explain that you received the enquiry through ENGINED. Do not sell, circulate or repurpose enquiry data for unrelated marketing.</p>
+      <p className="mb-5 text-base leading-8 text-ink-700">As an independent controller, you must identify and document your lawful basis, provide appropriate privacy information, apply suitable security and retention, and respond to data rights requests. These terms do not provide blanket marketing consent. Honour requests to stop optional contact and notify us promptly of suspected misuse or a data incident affecting ENGINED enquiries.</p>
+      <h2 className="mb-4 mt-10 border-b border-slate-100 pb-3 text-2xl font-bold tracking-tight text-ink-900">5. Buyer choice and commercial arrangements</h2>
+      <p className="mb-5 text-base leading-8 text-ink-700">Enquiries may be shared with several suitable suppliers; up to 10 may contact the buyer. Buyers need not accept a quote. No exclusive enquiry, minimum volume or conversion rate is promised.</p>
+      <p className="mb-5 text-base leading-8 text-ink-700">Any charges, subscriptions, credits, commercial positioning or other supplier arrangements require a separate written agreement. This page creates no unconfirmed price package. Such arrangements do not permit bypassing admission standards or misleading buyers.</p>
+      <h2 className="mb-4 mt-10 border-b border-slate-100 pb-3 text-2xl font-bold tracking-tight text-ink-900">6. Complaints and network action</h2>
+      <p className="mb-5 text-base leading-8 text-ink-700">Respond fairly and promptly to buyer complaints and provide relevant evidence when we review a report. We may request corrections, pause introductions or suspend or remove membership for failure to meet standards, repeated poor service, substantiated complaints, misleading claims or misuse of data.</p>
+      <p className="mb-5 text-base leading-8 text-ink-700">Serious risk may justify immediate suspension during review. Where appropriate, we will explain the concern and allow a response. A network decision is not a binding judgment on a buyer's contractual claim. Contact <a className="font-semibold text-primary-700 underline decoration-primary-300 underline-offset-2 hover:text-primary-900" href="mailto:supplier@engined.co.uk">supplier@engined.co.uk</a> if you wish us to review a membership decision.</p>
+      <h2 className="mb-4 mt-10 border-b border-slate-100 pb-3 text-2xl font-bold tracking-tight text-ink-900">7. Ending participation</h2>
+      <p className="mb-5 text-base leading-8 text-ink-700">You can ask to leave by emailing our supplier team. Stopping introductions does not cancel your existing buyer contracts, remove statutory obligations or erase data you must lawfully retain. Separate commercial termination provisions apply only where agreed in writing.</p>
+      <h2 className="mb-4 mt-10 border-b border-slate-100 pb-3 text-2xl font-bold tracking-tight text-ink-900">8. General terms</h2>
+      <p className="mb-5 text-base leading-8 text-ink-700">These terms operate alongside our <a className="font-semibold text-primary-700 underline decoration-primary-300 underline-offset-2 hover:text-primary-900" href="/terms-and-conditions">website Terms</a> and <a className="font-semibold text-primary-700 underline decoration-primary-300 underline-offset-2 hover:text-primary-900" href="/privacy-policy">Privacy policy</a>. Nothing excludes liability that cannot lawfully be excluded. English law applies to this business participation framework, subject to mandatory law and any separately agreed terms. Changes apply prospectively and material changes will be communicated to participating suppliers.</p>
+      <p className="mb-5 text-base leading-8 text-ink-700">For applications, use <a className="font-semibold text-primary-700 underline decoration-primary-300 underline-offset-2 hover:text-primary-900" href="/become-a-supplier">Become a supplier</a>. For conduct reports, see <a className="font-semibold text-primary-700 underline decoration-primary-300 underline-offset-2 hover:text-primary-900" href="/complaints">Complaints</a>.</p>
+      <p className="mb-5 text-base leading-8 text-ink-700"><a className="font-semibold text-primary-700 underline decoration-primary-300 underline-offset-2 hover:text-primary-900" href="/legal">Legal, trust and help information</a></p>
+    </ContentPageShell>
+  );
+}
