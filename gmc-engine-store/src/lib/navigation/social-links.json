@@ -1,0 +1,32 @@
+[
+  {
+    "label": "Facebook",
+    "href": "https://www.facebook.com/EnginedUK",
+    "enabled": true,
+    "evidence": "Recovered exact sameAs URL from ENGINED Mercedes and JLR handover packs; platform ownership/login state not independently verified"
+  },
+  {
+    "label": "Instagram",
+    "href": "https://www.instagram.com/EnginedUK/",
+    "enabled": true,
+    "evidence": "Recovered exact sameAs URL from ENGINED Mercedes and JLR handover packs; platform ownership/login state not independently verified"
+  },
+  {
+    "label": "X",
+    "href": "https://x.com/EnginedUK",
+    "enabled": true,
+    "evidence": "Recovered exact sameAs URL from ENGINED Mercedes and JLR handover packs; platform ownership/login state not independently verified"
+  },
+  {
+    "label": "TikTok",
+    "href": "https://www.tiktok.com/@EnginedUK",
+    "enabled": true,
+    "evidence": "Recovered exact sameAs URL from ENGINED Mercedes and JLR handover packs; platform ownership/login state not independently verified"
+  },
+  {
+    "label": "Pinterest",
+    "href": "https://pinterest.com/EnginedUK",
+    "enabled": true,
+    "evidence": "Recovered exact sameAs URL from ENGINED Mercedes and JLR handover packs; platform ownership/login state not independently verified"
+  }
+]

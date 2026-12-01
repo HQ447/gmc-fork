@@ -1,7 +1,5 @@
 import type { Metadata } from "next";
 import { notFound } from "next/navigation";
-import Header from "@/components/Header";
-import Footer from "@/components/Footer";
 import BrandHero from "@/components/BrandHero";
 import BrandHowItWorks from "@/components/brand/BrandHowItWorks";
 import BrandFeaturedEngines from "@/components/brand/BrandFeaturedEngines";
@@ -23,7 +21,12 @@ export function generateStaticParams() {
 export function generateMetadata({ params }: { params: { brandSlug: string } }): Metadata {
   const data = getBrandData(params.brandSlug);
   if (!data) return {};
-  return { title: data.seo.title, description: data.seo.description, alternates: { canonical: `/${params.brandSlug}` } };
+  return {
+    title: data.seo.title,
+    description: data.seo.description,
+    alternates: { canonical: `/${params.brandSlug}` },
+    robots: { index: true, follow: true },
+  };
 }
 
 export default function BrandPage({ params }: { params: { brandSlug: string } }) {
@@ -32,8 +35,7 @@ export default function BrandPage({ params }: { params: { brandSlug: string } })
 
   return (
     <>
-      <Header />
-      <main>
+      <main id="main-content">
         <BrandHero data={data.hero} carImages={data.shopByModel.models.slice(0, 5).map((model) => model.image)} />
         <BrandShopByModel data={data.shopByModel} brand={data.hero.brand} />
         <BrandFeaturedEngines data={data.featuredEngines} brand={data.hero.brand} brandSlug={params.brandSlug} />
@@ -47,7 +49,6 @@ export default function BrandPage({ params }: { params: { brandSlug: string } })
         <BrandWhyUse brand={data.hero.brand} />
         <BrandCta data={data.cta} brand={data.hero.brand} />
       </main>
-      <Footer />
     </>
   );
 }

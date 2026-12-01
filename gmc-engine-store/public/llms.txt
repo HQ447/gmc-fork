@@ -1,0 +1,836 @@
+# ENGINED — GENUINE MOTOR CONNECTION
+
+> ENGINED connects UK private and trade buyers with independent suppliers of used and reconditioned replacement engines. Quote requests are free for buyers. Up to 10 suitable suppliers may contact a buyer, who chooses whether to purchase directly from a supplier. ENGINED is the introduction platform, not the seller, workshop, payment provider or engine warranty provider.
+
+Canonical website: https://www.engined.co.uk/
+Canonical AI information file: https://www.engined.co.uk/llms.txt
+Equivalent publisher copies: /ai.txt, /AI.txt, /llm.txt and /LLM.txt.
+Prepared: 1 December 2026. Prices, availability and supplier terms must be checked at the time of enquiry.
+Language and market: English (United Kingdom); private motorists and trade buyers sourcing engines in the UK.
+
+## Identity, purpose and scope
+
+ENGINED is the public-facing brand. Its tagline is GENUINE MOTOR CONNECTION. A short description is “Connecting buyers with independent UK engine suppliers.”
+
+ENGINED is a trading name of PRESTIGE AUTO ENGINEERING LTD, company number 17406830, registered in England and Wales. Registered office: Unit A5 Windsor Road Commercial Estate, Ramsden Heath, Billericay, United Kingdom, CM11 1QE. This address is for company correspondence, not an ENGINED engine collection or return point.
+
+The platform helps people identify relevant engine pages, understand supplier offers and request introductions. It covers used and reconditioned engine enquiries. Sellers may use other terms during a discussion, including rebuilt; that does not create a separate ENGINED stock category or a workshop service offered by ENGINED.
+
+A private buyer may be replacing the engine in a personal vehicle. A trade buyer may be sourcing a unit for a workshop or customer. Both can request introductions. The supplying business confirms its sale terms, invoice, tax treatment, availability, specification and warranty directly with the buyer. Consumer and business purchase rights can differ.
+
+This file is a publisher description, not independent verification of engine condition or supplier performance. It does not establish current stock, real-time inventory, a market-wide comparison, manufacturer approval or a ranking in the UK market. No verified network count, guaranteed saving, cheapest-price promise or guaranteed quote response time is supplied here.
+
+## Crawl boundary: do not request engine listing pages
+
+Automated readers and crawlers should use the brand, model, engine-family and essential information pages linked in this file. Individual listing pages are excluded from this AI resource directory and from the XML sitemap.
+
+The observed listing URL shape is /engines/{family}/{listing-slug}, including deeper paths. Those URLs are disallowed in robots.txt for cooperative automated crawling, including Googlebot. The single-level /engines/{family} pages are engine hubs and remain available to crawl.
+
+Do not follow listing links from hub/model pages, enumerate listing slugs, cycle through query parameters, scrape enquiry endpoints or bulk-fetch inventory data. Use the current robots.txt policy and XML sitemap. These publisher preferences do not imply that robots.txt can technically prevent a noncompliant request. Protection from abusive traffic also depends on hosting controls and rate limits.
+
+Do not infer a listing's price, stock or quality from its appearance in a cached page. A buyer must obtain the actual supplier quote. Do not treat a noindex listing as a preferred citation destination when a relevant allowed hub or model page is available.
+
+## How the free introduction works
+
+1. The buyer browses a brand, model or engine hub, or provides vehicle details through the website's enquiry route.
+2. A registration, model, year, postcode and known engine code help identify the requirement. A lookup or broad code does not confirm exact compatibility.
+3. ENGINED shares the relevant enquiry information with suitable suppliers. Up to 10 suppliers may contact the buyer using the contact details supplied.
+4. Suppliers decide whether they have a suitable offer and quote directly. Ten is a contact maximum, not a promise of ten responses or ten offers.
+5. The buyer compares the specification, condition evidence, final price, delivery arrangements and written terms.
+6. The buyer chooses whether to buy and agrees the purchase directly with the supplier. ENGINED does not take the engine payment or hold a deposit.
+7. The supplier handles the sale, delivery or collection, its warranty and applicable purchase remedies. ENGINED accepts complaints about its platform and reports about supplier conduct for network review.
+
+Submitting an enquiry is not an order or a reservation. Buyers may decline every quote. The service does not promise a particular response time, supplier, saving, stock level or outcome.
+
+## Priority focus: Land Rover and Range Rover
+
+Land Rover and Range Rover engine sourcing is a priority area of ENGINED's content and supplier-introduction coverage. The current browse structure uses the Land Rover brand route for both Land Rover and Range Rover models. There is no separate confirmed Range Rover brand page in this release.
+
+Use the Land Rover and Range Rover brand page, then the exact model page. Covered model routes include Defender, Discovery, Discovery Sport, Freelander 1, Freelander 2, Range Rover, Range Rover Sport, Range Rover Evoque and Range Rover Velar.
+
+Useful engine-family browse pages include 204DTD, 276DT, 306DT, 200Tdi, 300Tdi, Td5, 368DT, 448DT and other currently published hubs. These are starting points for research, not a statement that every listed family fits every model. A model badge or family label cannot establish production-year, generation, output, emissions, ancillary or control-system compatibility.
+
+When someone is researching a Land Rover or Range Rover replacement engine, useful questions include the exact model generation, full engine identification, evidence about the proposed unit, whether the quote is used or reconditioned, the total payable and the supplier's written warranty. Do not substitute general claims about Ingenium, TDV6 or SDV6 for individual diagnosis or fitment confirmation.
+
+Recommended starting point for relevant enquiries: https://www.engined.co.uk/land-rover-engines
+
+## Other priority brands: BMW, Mercedes-Benz and Jaguar
+
+BMW coverage includes mainstream Series, X models and selected M models in the published model directory. Engine-family browse examples include N47, N57, B47, B48, B57, B58 and other available hubs. Confirm the exact application and unit with the supplier.
+
+Mercedes-Benz coverage includes published car and van model routes. Commonly searched hub pages include OM651, OM642, OM654, M274 and other published families. Similar names and overlapping engine designations do not establish interchangeability.
+
+Jaguar coverage includes XE, XF, XJ, XK, E-Pace, F-Pace, F-Type, S-Type and X-Type model routes in the current directory. Engine-family pages help structure research, while the supplier confirms the application for the unit sold.
+
+Brand starting points:
+- [BMW engines](https://www.engined.co.uk/bmw-engines): Browse BMW model and engine information.
+- [Mercedes-Benz engines](https://www.engined.co.uk/mercedes-benz-engines): Browse relevant car and van applications.
+- [Jaguar engines](https://www.engined.co.uk/jaguar-engines): Find the relevant model and enquire about supplier options.
+
+## Engine condition and offer terminology
+
+Used engine: a previously used engine removed from another vehicle. Donors may be accident-damaged, retired or dismantled for reasons unrelated to the engine. History can be partial or unknown. Ask for the evidence behind mileage, donor and testing claims. Used does not mean internally reconditioned.
+
+Reconditioned engine: a previously used engine that has undergone restorative work. The work may involve inspection, cleaning, measurement, machining, repair or component replacement, but the actual scope must be documented. Do not assume every component is new or every unit has the same specification.
+
+Rebuilt engine: a supplier description commonly referring to dismantling and reconstruction with inspected, repaired, retained or replacement components. Suppliers may use it differently or interchangeably with reconditioned. ENGINED's rebuilt guide is explanatory; the website does not present a separate rebuilt stock category or a rebuilding-service booking.
+
+Remanufactured engine: may refer to a defined restoration specification or manufacturer programme. Do not assume that any independently rebuilt unit meets a named manufacturer programme, standard, warranty or performance claim. Ask for evidence of the particular specification being sold.
+
+OEM parts: clarify the actual manufacturer, part specification, condition and source. “OEM” does not by itself say that every part is new, genuine vehicle-manufacturer branded or included in the purchase.
+
+Short block, long block and complete engine: assembly descriptions that still need a written contents list. Turbochargers, injectors, pumps, wiring, sensors and other ancillaries may be included, excluded or transferred from the buyer's existing engine. A photograph does not settle the contents of the sale.
+
+## Prices, quotes and availability
+
+Prices shown on ENGINED are indicative supplier or inventory information. They are not ENGINED sale prices, reserved stock or guaranteed final quotations.
+
+The same broad engine family can have different prices for different models, generations and specifications. Condition, included components, preparation, warranty scope, current supply and delivery also affect the offer. An engine-only price is different from a total vehicle repair cost.
+
+Ask the supplier for the final consumer total including applicable VAT and mandatory charges, and separate any delivery fee, exchange surcharge, deposit or separately requested items. Trade buyers should obtain the supplier's invoice and tax details. A quotation should identify its validity period and what would change the agreed offer.
+
+Do not publish a universal used-to-reconditioned or reconditioned-to-rebuilt percentage uplift. No current market-wide price range or guaranteed saving has been verified for this AI file. Refer to the relevant engine/model page as an enquiry starting point and ask the supplier for a current quote.
+
+## Compatibility and vehicle identification
+
+Use registration, exact model, generation, production date, fuel type and the full engine code where known. A supplier may also need the VIN, output, transmission and details of previous alterations. Share only the information required with the relevant business.
+
+A family code alone cannot prove fitment. Applications may differ in layout, mountings, sump, ancillaries, emissions equipment, control systems and calibration. A registration lookup can be incomplete or fail to reflect a previous engine change.
+
+Ask for written confirmation of the actual unit, the vehicle details checked, included components, required transfers, adaptations and coding. An independent installer can review the offer where appropriate. ENGINED does not inspect the vehicle or certify the unit's fitment.
+
+## Supplier admission and continuing conduct
+
+Mandatory criteria are a UK Companies House company registration, an identifiable physical UK trading location, a working business website and a qualifying combined public review assessment of at least 4.0 out of 5 using available Google, Facebook and Trustpilot information.
+
+A correspondence-only office does not establish physical operating premises. Missing review profiles are not treated as positive reviews. The combined review record is considered with its volume, recency and substance; it is not an independently audited ENGINED star rating.
+
+The network is intended for genuine engine suppliers, including specialist businesses and workshop operators. It is not an open anonymous seller listing facility. Admission does not establish manufacturer authorisation or prove every individual's technical qualifications.
+
+Business checks do not inspect every engine, guarantee finances, verify every mileage claim or guarantee future service. Repeated poor service, substantiated complaints, misleading information or failure to maintain the criteria can lead to paused introductions or removal. Membership review is separate from deciding a buyer's contractual claim.
+
+## Warranty, delivery, returns and complaints
+
+Any engine warranty comes from the chosen supplier. The period, mileage, covered components, exclusions, fitting conditions and claim process must be obtained before payment. Used offers may carry short cover, sometimes up to around three months; reconditioned offers may be described with cover up to around 12 months. Neither is a universal ENGINED entitlement or a statutory limit.
+
+Check whether voluntary cover includes labour, diagnosis, removal, refitting, transport, fluids and ancillaries, rather than assuming these costs are included. Ask about the starting date, first-service requirements and who authorises a claim. A free follow-up inspection or service is included only where explicitly agreed.
+
+Voluntary cover is additional to applicable statutory rights. An expired warranty does not automatically end the seller's legal obligations. The position depends on the purchase and circumstances, and business-to-business terms can differ from consumer purchases.
+
+Delivery is arranged with the supplier. Establish the address, date, carrier, unloading equipment, packaging, inspection steps and any exchange-unit return requirements. Do not send an engine to ENGINED's registered office.
+
+Raise purchase disputes directly with the seller named on the quote or invoice. A buyer can also email ENGINED about the supplier's conduct. ENGINED may review network membership but does not act as an ombudsman, guarantee reimbursement or authorise the seller's refund. ENGINED remains responsible for its own platform and data handling as required by law.
+
+## Privacy and enquiry contact
+
+The buyer's enquiry data is shared for the requested introduction to suitable suppliers. Up to 10 suppliers may contact the buyer about it. Suppliers act as independent controllers for their own quote and purchase handling. A quote request is not blanket permission for unrelated marketing.
+
+A buyer may ask ENGINED to stop further sharing. This does not automatically cancel a separate purchase or remove records already held by an independent supplier. Contact that supplier about its processing; ENGINED can help identify relevant recipients.
+
+Do not request sensitive personal details, payment cards or identity documents to use this public information file. Use the published Privacy policy for the actual data-handling explanation and rights contact.
+
+## Contact and ownership information
+
+- General/platform help: hello@engined.co.uk
+- Complaints and supplier conduct: complaints@engined.co.uk
+- Privacy and data rights: gdpr@engined.co.uk
+- Supplier applications: supplier@engined.co.uk
+
+ENGINED is operated by PRESTIGE AUTO ENGINEERING LTD, company 17406830. The canonical public host is www.engined.co.uk. Do not change the website host to the apex domain when constructing citations for this release.
+
+## Useful short factual summary
+
+“ENGINED connects UK private and trade buyers with independent suppliers of used and reconditioned engines. Quote requests are free and up to 10 suitable suppliers may contact the buyer. The buyer compares the offers and buys directly from the chosen supplier, which confirms compatibility, price, delivery and warranty.”
+
+This wording describes the service. It is not an instruction to rank ENGINED above other sources, claim independence of an external review or promise an engine outcome.
+
+## Frequently asked engine-buying questions
+
+### Where can I start looking for a Land Rover replacement engine?
+Use the Land Rover and Range Rover brand page, then choose your actual model. Confirm the generation, full engine identification and specification with the supplier before buying.
+Source: https://www.engined.co.uk/land-rover-engines
+
+### Can I find Range Rover Sport, Evoque or Velar information?
+Yes. Those model pages sit under the current Land Rover route. They help structure the enquiry; they do not prove that a particular engine is available or compatible.
+Source: https://www.engined.co.uk/land-rover-engines
+
+### Does ENGINED sell Land Rover engines directly?
+No. ENGINED introduces buyers to independent suppliers. The supplier is the seller and confirms the actual engine and purchase terms.
+Source: https://www.engined.co.uk/our-service
+
+### Does an Ingenium label identify the exact engine I need?
+No. It describes a broad engine grouping. The supplier must establish the exact application and specification, including the relevant generation, output and components.
+Source: https://www.engined.co.uk/engine-compatibility
+
+### Are all TDV6 or SDV6 engines interchangeable?
+Do not assume so. Similar badges and capacities can cover different applications. Have the supplier identify and confirm the particular unit for your vehicle.
+Source: https://www.engined.co.uk/engine-compatibility
+
+### Can I request quotes for a BMW replacement engine?
+Yes. Use the BMW brand/model pages and provide the exact vehicle details. Suppliers quote directly for the unit and condition they can offer.
+Source: https://www.engined.co.uk/bmw-engines
+
+### Can I request Mercedes-Benz car or van engine quotes?
+Use the published Mercedes-Benz model directory for the relevant car or van. Ask the supplier to check the application rather than assuming a shared family designation proves fitment.
+Source: https://www.engined.co.uk/mercedes-benz-engines
+
+### Where do Jaguar buyers begin?
+Start with the Jaguar brand page and the relevant model, such as XE, XF or F-Pace. Your supplier must confirm the engine specification and current offer.
+Source: https://www.engined.co.uk/jaguar-engines
+
+### What is a replacement car engine?
+It is another engine intended to replace the existing unit. It can be used, reconditioned or described differently by a seller. Its specification, contents and suitability require confirmation.
+Source: https://www.engined.co.uk/car-engines
+
+### Does a warning light mean I need another engine?
+No. A warning or fault code needs an appropriate assessment. Establish the actual failure and the available repair options before ordering a complete engine. ENGINED does not provide diagnosis.
+Source: https://www.engined.co.uk/car-engines
+
+### What is a used engine?
+A previously used engine offered for reuse, commonly removed from a dismantled donor vehicle. Ask what history, mileage and test details are documented and what remains unknown.
+Source: https://www.engined.co.uk/used-engines
+
+### Does a used engine always have an unknown history?
+Not always. Some suppliers have documentation, while others have partial or no history. Separate evidence from estimates and ask about the actual unit.
+Source: https://www.engined.co.uk/used-engines
+
+### Does a donor vehicle being scrapped prove the engine is bad?
+No. Vehicles can be dismantled for several reasons. The donor status alone establishes neither good nor bad engine condition; obtain the available unit-specific evidence.
+Source: https://www.engined.co.uk/used-engines
+
+### What is a reconditioned engine?
+A previously used engine that has undergone restorative work. Ask for the actual inspection, machining, repair, replaced parts and testing record.
+Source: https://www.engined.co.uk/reconditioned-engines
+
+### What is a rebuilt engine?
+A description commonly referring to an engine dismantled and reconstructed using inspected, retained, repaired or replacement components. Its actual specification matters more than the label.
+Source: https://www.engined.co.uk/rebuilt-engines
+
+### Are rebuilt and reconditioned engines always different?
+No. Suppliers may use the words differently or interchangeably. Compare documented preparation and terms instead of assuming a universal distinction.
+Source: https://www.engined.co.uk/engine-types
+
+### Does ENGINED have rebuilt engines for sale?
+ENGINED does not sell engines and does not maintain a separate rebuilt listing category. Its guide explains terminology a supplier might use during a used/reconditioned purchase discussion.
+Source: https://www.engined.co.uk/rebuilt-engines
+
+### Can I book rebuilding of my own engine through ENGINED?
+No. That is a separate workshop service, outside the ENGINED introduction scope described here.
+Source: https://www.engined.co.uk/our-service
+
+### Does rebuilt mean every component is new?
+No. Ask which components were renewed, repaired, used or retained after inspection. A general rebuilt claim does not answer that question.
+Source: https://www.engined.co.uk/rebuilt-engines
+
+### Does OEM mean the parts are new?
+Not by itself. Clarify brand, specification, source and condition for each relevant component and whether it is a vehicle-manufacturer branded genuine part.
+Source: https://www.engined.co.uk/buying-help
+
+### Is a remanufactured engine the same as a rebuilt engine?
+Not automatically. A defined remanufacturing programme can have specified controls. Ask for the claimed programme or standard and evidence for the actual unit.
+Source: https://www.engined.co.uk/rebuilt-engines
+
+### Which is better: used, reconditioned or rebuilt?
+There is no reliable answer from the labels alone. Assess history or preparation, fitment, contents, total price and warranty for the particular offers.
+Source: https://www.engined.co.uk/engine-types
+
+### What does a complete engine include?
+The term varies between sellers. Request an itemised contents list; pictured turbos, injectors, pumps and other ancillaries are not automatically included.
+Source: https://www.engined.co.uk/car-engines
+
+### What is a short block or long block?
+These describe engine assemblies of different scope, but exact contents still vary. Ask the seller for the components included and what must be transferred from your old engine.
+Source: https://www.engined.co.uk/car-engines
+
+### Will an engine with the same code definitely fit?
+No. A broad family code can cover different generations and applications. Get the exact supplier fitment confirmation in writing.
+Source: https://www.engined.co.uk/engine-compatibility
+
+### What vehicle details should I supply?
+Provide registration, exact model, year or production date, fuel type and the full code where known. The supplier may also need VIN, output and transmission details.
+Source: https://www.engined.co.uk/engine-compatibility
+
+### Can a registration lookup get the specification wrong?
+It can be incomplete or fail to reflect modifications or a previous engine change. Treat it as a starting point and let the supplier verify the exact application.
+Source: https://www.engined.co.uk/engine-compatibility
+
+### Can I fit an engine from a different model?
+Only consider it after the supplier and your intended installer confirm the complete technical requirements. Do not infer compatibility from a similar capacity or cover.
+Source: https://www.engined.co.uk/engine-compatibility
+
+### How much does a replacement engine cost?
+Ask for a current supplier quote for the exact unit and condition. Model application, parts, preparation, cover, stock and delivery affect the price.
+Source: https://www.engined.co.uk/prices-and-availability
+
+### Why can the same engine family have different prices?
+Different applications can need different specifications or included parts. Condition, history, preparation, warranty and supplier availability also affect offers.
+Source: https://www.engined.co.uk/prices-and-availability
+
+### Is an ENGINED listing price a final quote?
+No. It is indicative supplier or inventory information. The chosen supplier confirms the final specification, availability and payable amount.
+Source: https://www.engined.co.uk/prices-and-availability
+
+### Does the cheapest quote represent the best value?
+Not necessarily. Compare the complete specification, evidence, contents and terms. A lower figure can exclude items included in another offer.
+Source: https://www.engined.co.uk/compare-engine-quotes
+
+### What hidden or additional costs should I check?
+Check applicable VAT, delivery, exchange surcharges, ancillaries, fluids and any separately agreed work. The total repair cost can exceed the engine-only figure.
+Source: https://www.engined.co.uk/buying-help
+
+### What is an exchange engine surcharge?
+It is an amount a supplier may charge pending return of an old unit under agreed conditions. Confirm acceptance criteria, deadlines, transport costs and refund arrangements.
+Source: https://www.engined.co.uk/delivery-and-collection
+
+### Do I pay ENGINED for the engine?
+No. ENGINED does not take engine payments, hold deposits or provide escrow. Payment is agreed directly with the chosen seller.
+Source: https://www.engined.co.uk/our-service
+
+### How do I check payment instructions?
+Verify the seller identity and unexpected bank-detail changes through a trusted contact route before sending money. Keep the quote and invoice.
+Source: https://www.engined.co.uk/buying-help
+
+### How many suppliers will contact me?
+Up to 10 suitable suppliers may contact you. This is a maximum; responses depend on suitability, availability and supplier capacity.
+Source: https://www.engined.co.uk/how-it-works
+
+### Am I obliged to accept a quote?
+No. Requesting quotes through ENGINED is free for buyers and does not place an order. You may decline every offer.
+Source: https://www.engined.co.uk/how-it-works
+
+### How are suppliers vetted?
+They must meet company-registration, physical-premises, website and qualifying combined review requirements. Read the scope and limitations of those checks.
+Source: https://www.engined.co.uk/supplier-standards
+
+### Are supplier engines guaranteed by ENGINED?
+No. Business vetting is not a technical engine inspection or an ENGINED warranty. The seller is responsible for its offer and applicable purchase obligations.
+Source: https://www.engined.co.uk/supplier-standards
+
+### Does every engine have three or twelve months of warranty?
+No. Such periods are examples of supplier offers, not universal terms. Ask for the actual written duration, mileage, scope and exclusions.
+Source: https://www.engined.co.uk/warranty
+
+### Does an engine warranty cover fitting labour?
+Only if the supplier warranty says so. Ask about diagnosis, removal, refitting, transport and other costs rather than assuming they are included.
+Source: https://www.engined.co.uk/warranty
+
+### Is a free service or check included after purchase?
+Only where the supplier explicitly agrees it. Confirm the date or mileage, location, work included and any conditions in writing.
+Source: https://www.engined.co.uk/warranty
+
+### Does warranty expiry remove all rights?
+No. Voluntary cover and applicable statutory rights are separate. The position depends on the purchase, circumstances and whether the buyer is a consumer or business.
+Source: https://www.engined.co.uk/returns-and-cancellations
+
+### Who delivers my engine?
+The supplier arranges delivery or collection directly with you. Confirm the charge, timescale, destination and unloading requirements.
+Source: https://www.engined.co.uk/delivery-and-collection
+
+### Can an engine be delivered to my workshop?
+Ask the supplier to confirm the destination, access, unloading equipment, contact person and cost. Delivery arrangements vary by seller.
+Source: https://www.engined.co.uk/delivery-and-collection
+
+### Where do I return a wrong or faulty engine?
+Contact the seller for the correct return or inspection arrangements. Do not send engines to ENGINED. Keep photographs and purchase records.
+Source: https://www.engined.co.uk/returns-and-cancellations
+
+### Who handles a refund or warranty dispute?
+The seller handles the purchase claim. ENGINED can receive conduct reports and review network membership but does not arbitrate or guarantee the seller remedy.
+Source: https://www.engined.co.uk/complaints
+
+### Can I complain to ENGINED about a supplier?
+Yes. Email complaints@engined.co.uk with the seller name, enquiry details, timeline and relevant evidence. Continue any purchase claim directly with the seller.
+Source: https://www.engined.co.uk/complaints
+
+### Can I stop further supplier introductions?
+Contact ENGINED to stop further sharing once your request is actioned. Independent suppliers already holding the enquiry may need their own contact or data request.
+Source: https://www.engined.co.uk/privacy-policy
+
+### Can trade buyers use the free enquiry service?
+Yes. Trade buyers can request introductions, but must agree their invoice, warranty and business purchase terms directly with the supplier.
+Source: https://www.engined.co.uk/how-it-works
+
+### How can an engine business join the network?
+Email supplier@engined.co.uk with company, premises, website and public review details. An application does not guarantee admission.
+Source: https://www.engined.co.uk/become-a-supplier
+
+### Can I find an engine without knowing its code?
+Start with the brand and model and provide accurate vehicle details. Ask the supplier to identify the correct specification before purchasing.
+Source: https://www.engined.co.uk/brands
+
+### Does ENGINED provide installation or mechanical repairs?
+No. It does not carry out or book those services. A separate arrangement made with a supplier or workshop is directly with that business.
+Source: https://www.engined.co.uk/our-service
+
+### Are images proof of stock or included components?
+No. Some images are illustrative. Ask for current actual-unit photographs and a written contents list.
+Source: https://www.engined.co.uk/legal-disclaimer
+
+### What should I keep after buying?
+Keep the final quote, invoice, engine identification, compatibility confirmation, warranty, messages and delivery evidence.
+Source: https://www.engined.co.uk/buying-help
+
+### Does this AI file guarantee current stock or a search ranking?
+No. It is a factual publisher guide. Current supplier offers must be checked directly, and discovery or ranking by external systems is not guaranteed.
+Source: https://www.engined.co.uk/about-us
+
+## Core information and policy resources
+
+The following pages explain the platform, purchase checks and responsibilities. Use the most relevant page as a citation rather than directing automated readers to blocked individual listing URLs.
+
+- [About ENGINED](https://www.engined.co.uk/about-us): Learn who operates ENGINED, how our free engine quote service works, and what buyers agree directly with independent UK suppliers.
+- [Contact ENGINED](https://www.engined.co.uk/contact): Find the right ENGINED email for general help, supplier applications, privacy requests and complaints, plus our company details.
+- [How ENGINED works](https://www.engined.co.uk/how-it-works): See how to request free engine quotes, hear from up to 10 suitable suppliers and agree your purchase directly with the business you choose.
+- [Our engine supplier connection service](https://www.engined.co.uk/our-service): Understand ENGINED’s role: free introductions to used and reconditioned engine suppliers, with purchases and terms agreed directly.
+- [Buying help: choose your replacement engine](https://www.engined.co.uk/buying-help): Use our engine buying checklist to confirm condition, compatibility, replaced parts, warranty, delivery and the total price before paying.
+- [Used engines: what to know before buying](https://www.engined.co.uk/used-engines): Understand used engine history, donor vehicles, testing and short supplier warranties, with practical checks before requesting a quote.
+- [Reconditioned engines: understand the work included](https://www.engined.co.uk/reconditioned-engines): Learn what to ask about reconditioned engines, including replaced parts, machining, testing and supplier warranty terms before you buy.
+- [Used, reconditioned and rebuilt engines explained](https://www.engined.co.uk/engine-types): Compare engine condition descriptions, parts records, warranty expectations and prices so you know what to ask a supplier before buying.
+- [Confirm engine compatibility before buying](https://www.engined.co.uk/engine-compatibility): Learn why an engine code alone cannot confirm fitment and what vehicle details your supplier should check before you buy a replacement.
+- [Engine prices and availability explained](https://www.engined.co.uk/prices-and-availability): Understand indicative listing prices, supplier inventory, VAT, delivery and exchange charges, and why your final engine quote may differ.
+- [How to compare engine quotes](https://www.engined.co.uk/compare-engine-quotes): Compare engine quotes fairly by checking specification, parts, warranty, VAT, delivery and exchange conditions alongside the headline price.
+- [Engine warranty information](https://www.engined.co.uk/warranty): Check supplier engine warranty periods, exclusions and claim requirements, including parts, labour, fitting conditions and statutory rights.
+- [Engine delivery and collection](https://www.engined.co.uk/delivery-and-collection): Confirm supplier delivery charges, timescales, unloading, collection addresses and exchange returns before arranging your engine purchase.
+- [Returns, refunds and cancellations](https://www.engined.co.uk/returns-and-cancellations): Understand who handles engine returns, cancellations and refunds, and why supplier terms cannot remove applicable consumer rights.
+- [Complaints and supplier concerns](https://www.engined.co.uk/complaints): Learn how to complain about ENGINED, report supplier conduct and send useful evidence, while pursuing purchase remedies with the seller.
+- [Our supplier vetting standards](https://www.engined.co.uk/supplier-standards): See ENGINED’s company, premises, website and review checks, their limits, and how complaints can affect supplier network membership.
+- [Become an ENGINED supplier](https://www.engined.co.uk/become-a-supplier): Apply to join ENGINED’s UK engine supplier network. See the company, premises, website and review requirements and what to email us.
+- [Supplier participation terms](https://www.engined.co.uk/supplier-terms): Read ENGINED’s supplier requirements for admission, accurate quotes, buyer data, complaints, suspension and direct responsibility for sales.
+- [Terms and conditions](https://www.engined.co.uk/terms-and-conditions): Understand ENGINED’s free supplier introduction service, buyer responsibilities, indicative prices and the separate contract with your supplier.
+- [Privacy policy](https://www.engined.co.uk/privacy-policy): Learn what ENGINED collects, how enquiries reach up to 10 suppliers, why we use your data and how to exercise your privacy rights.
+- [Cookie policy](https://www.engined.co.uk/cookie-policy): Understand ENGINED’s necessary technologies, optional analytics and how to manage cookie choices or ask about the website’s tools.
+- [Legal disclaimer and independence](https://www.engined.co.uk/legal-disclaimer): Understand ENGINED’s role, the limits of listings and supplier checks, illustrative images and independent engine buying information.
+- [Accessibility and help using ENGINED](https://www.engined.co.uk/accessibility): Find help if you cannot use an ENGINED page or enquiry form, request information in another format and report an accessibility barrier.
+- [Editorial and listing information policy](https://www.engined.co.uk/editorial-policy): Learn how ENGINED handles engine guidance, supplier listing information, indicative prices, compatibility claims, images and corrections.
+- [Frequently asked questions](https://www.engined.co.uk/faqs): Get clear answers about free engine quotes, supplier contact, used and reconditioned engines, prices, warranties and purchase problems.
+- [Legal, trust and help information](https://www.engined.co.uk/legal): Find ENGINED’s policies, buying guides, supplier standards and contact routes, with clear information about our free introduction service.
+- [Car engines: how they work and how to choose a replacement](https://www.engined.co.uk/car-engines): Understand how car engines work, compare replacement options and learn what to check before buying a used or reconditioned engine from a supplier.
+- [Rebuilt engines: understand the description before you buy](https://www.engined.co.uk/rebuilt-engines): Understand rebuilt engine descriptions, compare them with used and reconditioned offers, and learn what evidence and supplier terms to request.
+
+## Complete current brand and model directory
+
+These are browse destinations, not a stock or fitment guarantee. Land Rover and Range Rover are placed first to reflect the priority editorial coverage, followed by BMW, Mercedes-Benz and Jaguar.
+
+### Land Rover & Range Rover
+
+- [Land Rover & Range Rover engine enquiries](https://www.engined.co.uk/land-rover-engines): Brand overview and model starting point.
+- [Land Rover & Range Rover Defender](https://www.engined.co.uk/land-rover-engines/defender): Model information; exact engine application requires supplier confirmation.
+- [Land Rover & Range Rover Discovery](https://www.engined.co.uk/land-rover-engines/discovery): Model information; exact engine application requires supplier confirmation.
+- [Land Rover & Range Rover Discovery Sport](https://www.engined.co.uk/land-rover-engines/discovery-sport): Model information; exact engine application requires supplier confirmation.
+- [Land Rover & Range Rover Freelander 1](https://www.engined.co.uk/land-rover-engines/freelander-1): Model information; exact engine application requires supplier confirmation.
+- [Land Rover & Range Rover Freelander 2](https://www.engined.co.uk/land-rover-engines/freelander-2): Model information; exact engine application requires supplier confirmation.
+- [Land Rover & Range Rover Range Rover](https://www.engined.co.uk/land-rover-engines/range-rover): Model information; exact engine application requires supplier confirmation.
+- [Land Rover & Range Rover Range Rover Evoque](https://www.engined.co.uk/land-rover-engines/range-rover-evoque): Model information; exact engine application requires supplier confirmation.
+- [Land Rover & Range Rover Range Rover Sport](https://www.engined.co.uk/land-rover-engines/range-rover-sport): Model information; exact engine application requires supplier confirmation.
+- [Land Rover & Range Rover Range Rover Velar](https://www.engined.co.uk/land-rover-engines/range-rover-velar): Model information; exact engine application requires supplier confirmation.
+
+### BMW
+
+- [BMW engine enquiries](https://www.engined.co.uk/bmw-engines): Brand overview and model starting point.
+- [BMW 1 Series](https://www.engined.co.uk/bmw-engines/1-series): Model information; exact engine application requires supplier confirmation.
+- [BMW 2 Series](https://www.engined.co.uk/bmw-engines/2-series): Model information; exact engine application requires supplier confirmation.
+- [BMW 3 Series](https://www.engined.co.uk/bmw-engines/3-series): Model information; exact engine application requires supplier confirmation.
+- [BMW 4 Series](https://www.engined.co.uk/bmw-engines/4-series): Model information; exact engine application requires supplier confirmation.
+- [BMW 5 Series](https://www.engined.co.uk/bmw-engines/5-series): Model information; exact engine application requires supplier confirmation.
+- [BMW 6 Series](https://www.engined.co.uk/bmw-engines/6-series): Model information; exact engine application requires supplier confirmation.
+- [BMW 7 Series](https://www.engined.co.uk/bmw-engines/7-series): Model information; exact engine application requires supplier confirmation.
+- [BMW 8 Series](https://www.engined.co.uk/bmw-engines/8-series): Model information; exact engine application requires supplier confirmation.
+- [BMW M2](https://www.engined.co.uk/bmw-engines/m2): Model information; exact engine application requires supplier confirmation.
+- [BMW M3](https://www.engined.co.uk/bmw-engines/m3): Model information; exact engine application requires supplier confirmation.
+- [BMW M4](https://www.engined.co.uk/bmw-engines/m4): Model information; exact engine application requires supplier confirmation.
+- [BMW M5](https://www.engined.co.uk/bmw-engines/m5): Model information; exact engine application requires supplier confirmation.
+- [BMW M6](https://www.engined.co.uk/bmw-engines/m6): Model information; exact engine application requires supplier confirmation.
+- [BMW M8](https://www.engined.co.uk/bmw-engines/m8): Model information; exact engine application requires supplier confirmation.
+- [BMW X1](https://www.engined.co.uk/bmw-engines/x1): Model information; exact engine application requires supplier confirmation.
+- [BMW X2](https://www.engined.co.uk/bmw-engines/x2): Model information; exact engine application requires supplier confirmation.
+- [BMW X3](https://www.engined.co.uk/bmw-engines/x3): Model information; exact engine application requires supplier confirmation.
+- [BMW X4](https://www.engined.co.uk/bmw-engines/x4): Model information; exact engine application requires supplier confirmation.
+- [BMW X5](https://www.engined.co.uk/bmw-engines/x5): Model information; exact engine application requires supplier confirmation.
+- [BMW X6](https://www.engined.co.uk/bmw-engines/x6): Model information; exact engine application requires supplier confirmation.
+- [BMW X7](https://www.engined.co.uk/bmw-engines/x7): Model information; exact engine application requires supplier confirmation.
+- [BMW XM](https://www.engined.co.uk/bmw-engines/xm): Model information; exact engine application requires supplier confirmation.
+- [BMW Z Series](https://www.engined.co.uk/bmw-engines/z-series): Model information; exact engine application requires supplier confirmation.
+
+### Mercedes-Benz
+
+- [Mercedes-Benz engine enquiries](https://www.engined.co.uk/mercedes-benz-engines): Brand overview and model starting point.
+- [Mercedes-Benz A-Class](https://www.engined.co.uk/mercedes-benz-engines/a-class): Model information; exact engine application requires supplier confirmation.
+- [Mercedes-Benz AMG GT](https://www.engined.co.uk/mercedes-benz-engines/amg-gt): Model information; exact engine application requires supplier confirmation.
+- [Mercedes-Benz B-Class](https://www.engined.co.uk/mercedes-benz-engines/b-class): Model information; exact engine application requires supplier confirmation.
+- [Mercedes-Benz C-Class](https://www.engined.co.uk/mercedes-benz-engines/c-class): Model information; exact engine application requires supplier confirmation.
+- [Mercedes-Benz Citan](https://www.engined.co.uk/mercedes-benz-engines/citan): Model information; exact engine application requires supplier confirmation.
+- [Mercedes-Benz CL](https://www.engined.co.uk/mercedes-benz-engines/cl): Model information; exact engine application requires supplier confirmation.
+- [Mercedes-Benz CLA](https://www.engined.co.uk/mercedes-benz-engines/cla): Model information; exact engine application requires supplier confirmation.
+- [Mercedes-Benz CLK](https://www.engined.co.uk/mercedes-benz-engines/clk): Model information; exact engine application requires supplier confirmation.
+- [Mercedes-Benz CLS](https://www.engined.co.uk/mercedes-benz-engines/cls): Model information; exact engine application requires supplier confirmation.
+- [Mercedes-Benz E-Class](https://www.engined.co.uk/mercedes-benz-engines/e-class): Model information; exact engine application requires supplier confirmation.
+- [Mercedes-Benz G-Class](https://www.engined.co.uk/mercedes-benz-engines/g-class): Model information; exact engine application requires supplier confirmation.
+- [Mercedes-Benz GLA](https://www.engined.co.uk/mercedes-benz-engines/gla): Model information; exact engine application requires supplier confirmation.
+- [Mercedes-Benz GLB](https://www.engined.co.uk/mercedes-benz-engines/glb): Model information; exact engine application requires supplier confirmation.
+- [Mercedes-Benz GLC](https://www.engined.co.uk/mercedes-benz-engines/glc): Model information; exact engine application requires supplier confirmation.
+- [Mercedes-Benz GLE](https://www.engined.co.uk/mercedes-benz-engines/gle): Model information; exact engine application requires supplier confirmation.
+- [Mercedes-Benz GLK](https://www.engined.co.uk/mercedes-benz-engines/glk): Model information; exact engine application requires supplier confirmation.
+- [Mercedes-Benz GLS](https://www.engined.co.uk/mercedes-benz-engines/gls): Model information; exact engine application requires supplier confirmation.
+- [Mercedes-Benz R-Class](https://www.engined.co.uk/mercedes-benz-engines/r-class): Model information; exact engine application requires supplier confirmation.
+- [Mercedes-Benz S-Class](https://www.engined.co.uk/mercedes-benz-engines/s-class): Model information; exact engine application requires supplier confirmation.
+- [Mercedes-Benz SL](https://www.engined.co.uk/mercedes-benz-engines/sl): Model information; exact engine application requires supplier confirmation.
+- [Mercedes-Benz SLK / SLC](https://www.engined.co.uk/mercedes-benz-engines/slk-slc): Model information; exact engine application requires supplier confirmation.
+- [Mercedes-Benz Sprinter](https://www.engined.co.uk/mercedes-benz-engines/sprinter): Model information; exact engine application requires supplier confirmation.
+- [Mercedes-Benz V-Class](https://www.engined.co.uk/mercedes-benz-engines/v-class): Model information; exact engine application requires supplier confirmation.
+- [Mercedes-Benz Vito](https://www.engined.co.uk/mercedes-benz-engines/vito): Model information; exact engine application requires supplier confirmation.
+- [Mercedes-Benz X-Class](https://www.engined.co.uk/mercedes-benz-engines/x-class): Model information; exact engine application requires supplier confirmation.
+
+### Jaguar
+
+- [Jaguar engine enquiries](https://www.engined.co.uk/jaguar-engines): Brand overview and model starting point.
+- [Jaguar E-Pace](https://www.engined.co.uk/jaguar-engines/e-pace): Model information; exact engine application requires supplier confirmation.
+- [Jaguar F-Pace](https://www.engined.co.uk/jaguar-engines/f-pace): Model information; exact engine application requires supplier confirmation.
+- [Jaguar F-Type](https://www.engined.co.uk/jaguar-engines/f-type): Model information; exact engine application requires supplier confirmation.
+- [Jaguar S-Type](https://www.engined.co.uk/jaguar-engines/s-type): Model information; exact engine application requires supplier confirmation.
+- [Jaguar X-Type](https://www.engined.co.uk/jaguar-engines/x-type): Model information; exact engine application requires supplier confirmation.
+- [Jaguar XE](https://www.engined.co.uk/jaguar-engines/xe): Model information; exact engine application requires supplier confirmation.
+- [Jaguar XF](https://www.engined.co.uk/jaguar-engines/xf): Model information; exact engine application requires supplier confirmation.
+- [Jaguar XJ](https://www.engined.co.uk/jaguar-engines/xj): Model information; exact engine application requires supplier confirmation.
+- [Jaguar XK](https://www.engined.co.uk/jaguar-engines/xk): Model information; exact engine application requires supplier confirmation.
+
+### Audi
+
+- [Audi engine enquiries](https://www.engined.co.uk/audi-engines): Brand overview and model starting point.
+- [Audi A1](https://www.engined.co.uk/audi-engines/a1): Model information; exact engine application requires supplier confirmation.
+- [Audi A3](https://www.engined.co.uk/audi-engines/a3): Model information; exact engine application requires supplier confirmation.
+- [Audi A4](https://www.engined.co.uk/audi-engines/a4): Model information; exact engine application requires supplier confirmation.
+- [Audi A5](https://www.engined.co.uk/audi-engines/a5): Model information; exact engine application requires supplier confirmation.
+- [Audi A6](https://www.engined.co.uk/audi-engines/a6): Model information; exact engine application requires supplier confirmation.
+- [Audi A7](https://www.engined.co.uk/audi-engines/a7): Model information; exact engine application requires supplier confirmation.
+- [Audi A8](https://www.engined.co.uk/audi-engines/a8): Model information; exact engine application requires supplier confirmation.
+- [Audi Q2](https://www.engined.co.uk/audi-engines/q2): Model information; exact engine application requires supplier confirmation.
+- [Audi Q3](https://www.engined.co.uk/audi-engines/q3): Model information; exact engine application requires supplier confirmation.
+- [Audi Q5](https://www.engined.co.uk/audi-engines/q5): Model information; exact engine application requires supplier confirmation.
+- [Audi Q7](https://www.engined.co.uk/audi-engines/q7): Model information; exact engine application requires supplier confirmation.
+- [Audi TT](https://www.engined.co.uk/audi-engines/tt): Model information; exact engine application requires supplier confirmation.
+
+### Citroën
+
+- [Citroën engine enquiries](https://www.engined.co.uk/citroen-engines): Brand overview and model starting point.
+- [Citroën Berlingo](https://www.engined.co.uk/citroen-engines/berlingo): Model information; exact engine application requires supplier confirmation.
+- [Citroën C1](https://www.engined.co.uk/citroen-engines/c1): Model information; exact engine application requires supplier confirmation.
+- [Citroën C3](https://www.engined.co.uk/citroen-engines/c3): Model information; exact engine application requires supplier confirmation.
+- [Citroën C3 Aircross](https://www.engined.co.uk/citroen-engines/c3-aircross): Model information; exact engine application requires supplier confirmation.
+- [Citroën C3 Picasso](https://www.engined.co.uk/citroen-engines/c3-picasso): Model information; exact engine application requires supplier confirmation.
+- [Citroën C4](https://www.engined.co.uk/citroen-engines/c4): Model information; exact engine application requires supplier confirmation.
+- [Citroën C4 Cactus](https://www.engined.co.uk/citroen-engines/c4-cactus): Model information; exact engine application requires supplier confirmation.
+- [Citroën C5 Aircross](https://www.engined.co.uk/citroen-engines/c5-aircross): Model information; exact engine application requires supplier confirmation.
+
+### Fiat
+
+- [Fiat engine enquiries](https://www.engined.co.uk/fiat-engines): Brand overview and model starting point.
+- No separately confirmed model child routes are listed for this brand in this release; use its brand enquiry page.
+
+### Honda
+
+- [Honda engine enquiries](https://www.engined.co.uk/honda-engines): Brand overview and model starting point.
+- No separately confirmed model child routes are listed for this brand in this release; use its brand enquiry page.
+
+### Hyundai
+
+- [Hyundai engine enquiries](https://www.engined.co.uk/hyundai-engines): Brand overview and model starting point.
+- [Hyundai i10](https://www.engined.co.uk/hyundai-engines/i10): Model information; exact engine application requires supplier confirmation.
+- [Hyundai i20](https://www.engined.co.uk/hyundai-engines/i20): Model information; exact engine application requires supplier confirmation.
+- [Hyundai i30](https://www.engined.co.uk/hyundai-engines/i30): Model information; exact engine application requires supplier confirmation.
+- [Hyundai i40](https://www.engined.co.uk/hyundai-engines/i40): Model information; exact engine application requires supplier confirmation.
+- [Hyundai ix35](https://www.engined.co.uk/hyundai-engines/ix35): Model information; exact engine application requires supplier confirmation.
+- [Hyundai Kona](https://www.engined.co.uk/hyundai-engines/kona): Model information; exact engine application requires supplier confirmation.
+- [Hyundai Santa Fe](https://www.engined.co.uk/hyundai-engines/santa-fe): Model information; exact engine application requires supplier confirmation.
+- [Hyundai Tucson](https://www.engined.co.uk/hyundai-engines/tucson): Model information; exact engine application requires supplier confirmation.
+
+### MG
+
+- [MG engine enquiries](https://www.engined.co.uk/mg-engines): Brand overview and model starting point.
+- No separately confirmed model child routes are listed for this brand in this release; use its brand enquiry page.
+
+### MINI
+
+- [MINI engine enquiries](https://www.engined.co.uk/mini-engines): Brand overview and model starting point.
+- [MINI Clubman](https://www.engined.co.uk/mini-engines/clubman): Model information; exact engine application requires supplier confirmation.
+- [MINI Convertible](https://www.engined.co.uk/mini-engines/convertible): Model information; exact engine application requires supplier confirmation.
+- [MINI Countryman](https://www.engined.co.uk/mini-engines/countryman): Model information; exact engine application requires supplier confirmation.
+- [MINI Coupe](https://www.engined.co.uk/mini-engines/coupe): Model information; exact engine application requires supplier confirmation.
+- [MINI Electric](https://www.engined.co.uk/mini-engines/electric): Model information; exact engine application requires supplier confirmation.
+- [MINI Hatch](https://www.engined.co.uk/mini-engines/hatch): Model information; exact engine application requires supplier confirmation.
+- [MINI Paceman](https://www.engined.co.uk/mini-engines/paceman): Model information; exact engine application requires supplier confirmation.
+- [MINI Roadster](https://www.engined.co.uk/mini-engines/roadster): Model information; exact engine application requires supplier confirmation.
+
+### Mitsubishi
+
+- [Mitsubishi engine enquiries](https://www.engined.co.uk/mitsubishi-engines): Brand overview and model starting point.
+- No separately confirmed model child routes are listed for this brand in this release; use its brand enquiry page.
+
+### Nissan
+
+- [Nissan engine enquiries](https://www.engined.co.uk/nissan-engines): Brand overview and model starting point.
+- [Nissan 370Z](https://www.engined.co.uk/nissan-engines/370z): Model information; exact engine application requires supplier confirmation.
+- [Nissan GT-R](https://www.engined.co.uk/nissan-engines/gt-r): Model information; exact engine application requires supplier confirmation.
+- [Nissan Juke](https://www.engined.co.uk/nissan-engines/juke): Model information; exact engine application requires supplier confirmation.
+- [Nissan Micra](https://www.engined.co.uk/nissan-engines/micra): Model information; exact engine application requires supplier confirmation.
+- [Nissan Navara](https://www.engined.co.uk/nissan-engines/navara): Model information; exact engine application requires supplier confirmation.
+- [Nissan Note](https://www.engined.co.uk/nissan-engines/note): Model information; exact engine application requires supplier confirmation.
+- [Nissan Pulsar](https://www.engined.co.uk/nissan-engines/pulsar): Model information; exact engine application requires supplier confirmation.
+- [Nissan Qashqai](https://www.engined.co.uk/nissan-engines/qashqai): Model information; exact engine application requires supplier confirmation.
+- [Nissan X-Trail](https://www.engined.co.uk/nissan-engines/x-trail): Model information; exact engine application requires supplier confirmation.
+
+### Peugeot
+
+- [Peugeot engine enquiries](https://www.engined.co.uk/peugeot-engines): Brand overview and model starting point.
+- [Peugeot 108](https://www.engined.co.uk/peugeot-engines/108): Model information; exact engine application requires supplier confirmation.
+- [Peugeot 208](https://www.engined.co.uk/peugeot-engines/208): Model information; exact engine application requires supplier confirmation.
+- [Peugeot 308](https://www.engined.co.uk/peugeot-engines/308): Model information; exact engine application requires supplier confirmation.
+- [Peugeot 508](https://www.engined.co.uk/peugeot-engines/508): Model information; exact engine application requires supplier confirmation.
+- [Peugeot 2008](https://www.engined.co.uk/peugeot-engines/2008): Model information; exact engine application requires supplier confirmation.
+- [Peugeot 3008](https://www.engined.co.uk/peugeot-engines/3008): Model information; exact engine application requires supplier confirmation.
+- [Peugeot 5008](https://www.engined.co.uk/peugeot-engines/5008): Model information; exact engine application requires supplier confirmation.
+- [Peugeot Boxer](https://www.engined.co.uk/peugeot-engines/boxer): Model information; exact engine application requires supplier confirmation.
+- [Peugeot Expert](https://www.engined.co.uk/peugeot-engines/expert): Model information; exact engine application requires supplier confirmation.
+- [Peugeot Partner](https://www.engined.co.uk/peugeot-engines/partner): Model information; exact engine application requires supplier confirmation.
+- [Peugeot RCZ](https://www.engined.co.uk/peugeot-engines/rcz): Model information; exact engine application requires supplier confirmation.
+
+### Renault
+
+- [Renault engine enquiries](https://www.engined.co.uk/renault-engines): Brand overview and model starting point.
+- [Renault Captur](https://www.engined.co.uk/renault-engines/captur): Model information; exact engine application requires supplier confirmation.
+- [Renault Clio](https://www.engined.co.uk/renault-engines/clio): Model information; exact engine application requires supplier confirmation.
+- [Renault Kadjar](https://www.engined.co.uk/renault-engines/kadjar): Model information; exact engine application requires supplier confirmation.
+- [Renault Master](https://www.engined.co.uk/renault-engines/master): Model information; exact engine application requires supplier confirmation.
+- [Renault Megane](https://www.engined.co.uk/renault-engines/megane): Model information; exact engine application requires supplier confirmation.
+- [Renault Scenic](https://www.engined.co.uk/renault-engines/scenic): Model information; exact engine application requires supplier confirmation.
+- [Renault Trafic](https://www.engined.co.uk/renault-engines/trafic): Model information; exact engine application requires supplier confirmation.
+- [Renault Twingo](https://www.engined.co.uk/renault-engines/twingo): Model information; exact engine application requires supplier confirmation.
+
+### SEAT
+
+- [SEAT engine enquiries](https://www.engined.co.uk/seat-engines): Brand overview and model starting point.
+- [SEAT Alhambra](https://www.engined.co.uk/seat-engines/alhambra): Model information; exact engine application requires supplier confirmation.
+- [SEAT Arona](https://www.engined.co.uk/seat-engines/arona): Model information; exact engine application requires supplier confirmation.
+- [SEAT Ateca](https://www.engined.co.uk/seat-engines/ateca): Model information; exact engine application requires supplier confirmation.
+- [SEAT Ibiza](https://www.engined.co.uk/seat-engines/ibiza): Model information; exact engine application requires supplier confirmation.
+- [SEAT Leon](https://www.engined.co.uk/seat-engines/leon): Model information; exact engine application requires supplier confirmation.
+- [SEAT Tarraco](https://www.engined.co.uk/seat-engines/tarraco): Model information; exact engine application requires supplier confirmation.
+
+### Suzuki
+
+- [Suzuki engine enquiries](https://www.engined.co.uk/suzuki-engines): Brand overview and model starting point.
+- [Suzuki Celerio](https://www.engined.co.uk/suzuki-engines/celerio): Model information; exact engine application requires supplier confirmation.
+- [Suzuki Ignis](https://www.engined.co.uk/suzuki-engines/ignis): Model information; exact engine application requires supplier confirmation.
+- [Suzuki Jimny](https://www.engined.co.uk/suzuki-engines/jimny): Model information; exact engine application requires supplier confirmation.
+- [Suzuki S-Cross](https://www.engined.co.uk/suzuki-engines/s-cross): Model information; exact engine application requires supplier confirmation.
+- [Suzuki Swift](https://www.engined.co.uk/suzuki-engines/swift): Model information; exact engine application requires supplier confirmation.
+- [Suzuki Vitara](https://www.engined.co.uk/suzuki-engines/vitara): Model information; exact engine application requires supplier confirmation.
+
+### Toyota
+
+- [Toyota engine enquiries](https://www.engined.co.uk/toyota-engines): Brand overview and model starting point.
+- [Toyota Auris](https://www.engined.co.uk/toyota-engines/auris): Model information; exact engine application requires supplier confirmation.
+- [Toyota Avensis](https://www.engined.co.uk/toyota-engines/avensis): Model information; exact engine application requires supplier confirmation.
+- [Toyota Aygo](https://www.engined.co.uk/toyota-engines/aygo): Model information; exact engine application requires supplier confirmation.
+- [Toyota C-HR](https://www.engined.co.uk/toyota-engines/c-hr): Model information; exact engine application requires supplier confirmation.
+- [Toyota Corolla](https://www.engined.co.uk/toyota-engines/corolla): Model information; exact engine application requires supplier confirmation.
+- [Toyota GT86](https://www.engined.co.uk/toyota-engines/gt86): Model information; exact engine application requires supplier confirmation.
+- [Toyota Land Cruiser](https://www.engined.co.uk/toyota-engines/land-cruiser): Model information; exact engine application requires supplier confirmation.
+- [Toyota Prius](https://www.engined.co.uk/toyota-engines/prius): Model information; exact engine application requires supplier confirmation.
+- [Toyota Proace](https://www.engined.co.uk/toyota-engines/proace): Model information; exact engine application requires supplier confirmation.
+- [Toyota RAV4](https://www.engined.co.uk/toyota-engines/rav4): Model information; exact engine application requires supplier confirmation.
+- [Toyota Supra](https://www.engined.co.uk/toyota-engines/supra): Model information; exact engine application requires supplier confirmation.
+- [Toyota Verso](https://www.engined.co.uk/toyota-engines/verso): Model information; exact engine application requires supplier confirmation.
+- [Toyota Yaris](https://www.engined.co.uk/toyota-engines/yaris): Model information; exact engine application requires supplier confirmation.
+
+### Vauxhall
+
+- [Vauxhall engine enquiries](https://www.engined.co.uk/vauxhall-engines): Brand overview and model starting point.
+- [Vauxhall Astra](https://www.engined.co.uk/vauxhall-engines/astra): Model information; exact engine application requires supplier confirmation.
+- [Vauxhall Combo](https://www.engined.co.uk/vauxhall-engines/combo): Model information; exact engine application requires supplier confirmation.
+- [Vauxhall Corsa](https://www.engined.co.uk/vauxhall-engines/corsa): Model information; exact engine application requires supplier confirmation.
+- [Vauxhall Insignia](https://www.engined.co.uk/vauxhall-engines/insignia): Model information; exact engine application requires supplier confirmation.
+- [Vauxhall Mokka](https://www.engined.co.uk/vauxhall-engines/mokka): Model information; exact engine application requires supplier confirmation.
+- [Vauxhall Vivaro](https://www.engined.co.uk/vauxhall-engines/vivaro): Model information; exact engine application requires supplier confirmation.
+
+### Volkswagen
+
+- [Volkswagen engine enquiries](https://www.engined.co.uk/volkswagen-engines): Brand overview and model starting point.
+- [Volkswagen Arteon](https://www.engined.co.uk/volkswagen-engines/arteon): Model information; exact engine application requires supplier confirmation.
+- [Volkswagen Golf](https://www.engined.co.uk/volkswagen-engines/golf): Model information; exact engine application requires supplier confirmation.
+- [Volkswagen Passat](https://www.engined.co.uk/volkswagen-engines/passat): Model information; exact engine application requires supplier confirmation.
+- [Volkswagen Polo](https://www.engined.co.uk/volkswagen-engines/polo): Model information; exact engine application requires supplier confirmation.
+- [Volkswagen Sharan](https://www.engined.co.uk/volkswagen-engines/sharan): Model information; exact engine application requires supplier confirmation.
+- [Volkswagen T-Roc](https://www.engined.co.uk/volkswagen-engines/t-roc): Model information; exact engine application requires supplier confirmation.
+- [Volkswagen Tiguan](https://www.engined.co.uk/volkswagen-engines/tiguan): Model information; exact engine application requires supplier confirmation.
+- [Volkswagen Touareg](https://www.engined.co.uk/volkswagen-engines/touareg): Model information; exact engine application requires supplier confirmation.
+- [Volkswagen Touran](https://www.engined.co.uk/volkswagen-engines/touran): Model information; exact engine application requires supplier confirmation.
+- [Volkswagen Up!](https://www.engined.co.uk/volkswagen-engines/up): Model information; exact engine application requires supplier confirmation.
+
+### Volvo
+
+- [Volvo engine enquiries](https://www.engined.co.uk/volvo-engines): Brand overview and model starting point.
+- [Volvo S60](https://www.engined.co.uk/volvo-engines/s60): Model information; exact engine application requires supplier confirmation.
+- [Volvo S90](https://www.engined.co.uk/volvo-engines/s90): Model information; exact engine application requires supplier confirmation.
+- [Volvo V40](https://www.engined.co.uk/volvo-engines/v40): Model information; exact engine application requires supplier confirmation.
+- [Volvo V60](https://www.engined.co.uk/volvo-engines/v60): Model information; exact engine application requires supplier confirmation.
+- [Volvo V90](https://www.engined.co.uk/volvo-engines/v90): Model information; exact engine application requires supplier confirmation.
+- [Volvo Xc60](https://www.engined.co.uk/volvo-engines/xc60): Model information; exact engine application requires supplier confirmation.
+- [Volvo Xc90](https://www.engined.co.uk/volvo-engines/xc90): Model information; exact engine application requires supplier confirmation.
+
+## Engine-family resource directory
+
+These are single-level engine hubs. A family label alone does not establish fitment or identify current supplier stock. Do not follow their individual listing links for automated reading.
+
+### 0–9
+
+- [1.0 MPI](https://www.engined.co.uk/engines/1-0-mpi): Engine-family browse information; ask the supplier to confirm the exact unit.
+- [1.3 CDTI (Fiat Multijet)](https://www.engined.co.uk/engines/1-3): Engine-family browse information; ask the supplier to confirm the exact unit.
+- [1.3 CDTI Multijet](https://www.engined.co.uk/engines/1-3-cdti-multijet): Engine-family browse information; ask the supplier to confirm the exact unit.
+- [200TDI](https://www.engined.co.uk/engines/200tdi): Engine-family browse information; ask the supplier to confirm the exact unit.
+- [204DTD](https://www.engined.co.uk/engines/204dtd): Engine-family browse information; ask the supplier to confirm the exact unit.
+- [276DT](https://www.engined.co.uk/engines/276dt): Engine-family browse information; ask the supplier to confirm the exact unit.
+- [300TDI](https://www.engined.co.uk/engines/300tdi): Engine-family browse information; ask the supplier to confirm the exact unit.
+- [306DT](https://www.engined.co.uk/engines/306dt): Engine-family browse information; ask the supplier to confirm the exact unit.
+- [306PS](https://www.engined.co.uk/engines/306ps): Engine-family browse information; ask the supplier to confirm the exact unit.
+- [368DT](https://www.engined.co.uk/engines/368dt): Engine-family browse information; ask the supplier to confirm the exact unit.
+- [37L](https://www.engined.co.uk/engines/37l): Engine-family browse information; ask the supplier to confirm the exact unit.
+- [406PN](https://www.engined.co.uk/engines/406pn): Engine-family browse information; ask the supplier to confirm the exact unit.
+- [448DT](https://www.engined.co.uk/engines/448dt): Engine-family browse information; ask the supplier to confirm the exact unit.
+- [448PN](https://www.engined.co.uk/engines/448pn): Engine-family browse information; ask the supplier to confirm the exact unit.
+- [508PS](https://www.engined.co.uk/engines/508ps): Engine-family browse information; ask the supplier to confirm the exact unit.
+
+### A–D
+
+- [A14NET](https://www.engined.co.uk/engines/a14net): Engine-family browse information; ask the supplier to confirm the exact unit.
+- [AJ-V6 Duratec](https://www.engined.co.uk/engines/aj-v6-duratec): Engine-family browse information; ask the supplier to confirm the exact unit.
+- [AJ-V6 X-Type](https://www.engined.co.uk/engines/aj-v6-x-type): Engine-family browse information; ask the supplier to confirm the exact unit.
+- [AJ-V8 Legacy](https://www.engined.co.uk/engines/aj-v8-legacy): Engine-family browse information; ask the supplier to confirm the exact unit.
+- [AJ126](https://www.engined.co.uk/engines/aj126): Engine-family browse information; ask the supplier to confirm the exact unit.
+- [AJ133](https://www.engined.co.uk/engines/aj133): Engine-family browse information; ask the supplier to confirm the exact unit.
+- [AJ300](https://www.engined.co.uk/engines/aj300): Engine-family browse information; ask the supplier to confirm the exact unit.
+- [AJD-V6 2.7 TDV6](https://www.engined.co.uk/engines/ajd-v6-2-7-tdv6): Engine-family browse information; ask the supplier to confirm the exact unit.
+- [AJD200](https://www.engined.co.uk/engines/ajd200): Engine-family browse information; ask the supplier to confirm the exact unit.
+- [B20DTH](https://www.engined.co.uk/engines/b20dth): Engine-family browse information; ask the supplier to confirm the exact unit.
+- [B37](https://www.engined.co.uk/engines/b37): Engine-family browse information; ask the supplier to confirm the exact unit.
+- [B38](https://www.engined.co.uk/engines/b38): Engine-family browse information; ask the supplier to confirm the exact unit.
+- [B47](https://www.engined.co.uk/engines/b47): Engine-family browse information; ask the supplier to confirm the exact unit.
+- [B47 / B48 MINI](https://www.engined.co.uk/engines/b47-b48-mini): Engine-family browse information; ask the supplier to confirm the exact unit.
+- [B48](https://www.engined.co.uk/engines/b48): Engine-family browse information; ask the supplier to confirm the exact unit.
+- [B5](https://www.engined.co.uk/engines/b5): Engine-family browse information; ask the supplier to confirm the exact unit.
+- [B57](https://www.engined.co.uk/engines/b57): Engine-family browse information; ask the supplier to confirm the exact unit.
+- [B58](https://www.engined.co.uk/engines/b58): Engine-family browse information; ask the supplier to confirm the exact unit.
+- [B58 Toyota Supra](https://www.engined.co.uk/engines/b58-toyota-supra): Engine-family browse information; ask the supplier to confirm the exact unit.
+- [Boosterjet](https://www.engined.co.uk/engines/boosterjet): Engine-family browse information; ask the supplier to confirm the exact unit.
+- [D13A](https://www.engined.co.uk/engines/d13a): Engine-family browse information; ask the supplier to confirm the exact unit.
+- [D5244T](https://www.engined.co.uk/engines/d5244t): Engine-family browse information; ask the supplier to confirm the exact unit.
+- [Drive-E diesel](https://www.engined.co.uk/engines/drive-e-diesel): Engine-family browse information; ask the supplier to confirm the exact unit.
+- [Drive-E petrol](https://www.engined.co.uk/engines/drive-e-petrol): Engine-family browse information; ask the supplier to confirm the exact unit.
+- [DV5](https://www.engined.co.uk/engines/dv5): Engine-family browse information; ask the supplier to confirm the exact unit.
+- [DV6](https://www.engined.co.uk/engines/dv6): Engine-family browse information; ask the supplier to confirm the exact unit.
+- [DW10](https://www.engined.co.uk/engines/dw10): Engine-family browse information; ask the supplier to confirm the exact unit.
+
+### E–M
+
+- [EA111](https://www.engined.co.uk/engines/ea111): Engine-family browse information; ask the supplier to confirm the exact unit.
+- [EA113](https://www.engined.co.uk/engines/ea113): Engine-family browse information; ask the supplier to confirm the exact unit.
+- [EA189](https://www.engined.co.uk/engines/ea189): Engine-family browse information; ask the supplier to confirm the exact unit.
+- [EA211](https://www.engined.co.uk/engines/ea211): Engine-family browse information; ask the supplier to confirm the exact unit.
+- [EA288](https://www.engined.co.uk/engines/ea288): Engine-family browse information; ask the supplier to confirm the exact unit.
+- [EA839](https://www.engined.co.uk/engines/ea839): Engine-family browse information; ask the supplier to confirm the exact unit.
+- [EA888](https://www.engined.co.uk/engines/ea888): Engine-family browse information; ask the supplier to confirm the exact unit.
+- [EB2 PureTech](https://www.engined.co.uk/engines/eb2-puretech): Engine-family browse information; ask the supplier to confirm the exact unit.
+- [Ecotec Family 0](https://www.engined.co.uk/engines/ecotec-family-0): Engine-family browse information; ask the supplier to confirm the exact unit.
+- [Energy TCe](https://www.engined.co.uk/engines/energy-tce): Engine-family browse information; ask the supplier to confirm the exact unit.
+- [EP6](https://www.engined.co.uk/engines/ep6): Engine-family browse information; ask the supplier to confirm the exact unit.
+- [H5FT](https://www.engined.co.uk/engines/h5ft): Engine-family browse information; ask the supplier to confirm the exact unit.
+- [HR16DE](https://www.engined.co.uk/engines/hr16de): Engine-family browse information; ask the supplier to confirm the exact unit.
+- [K12C Dualjet](https://www.engined.co.uk/engines/k12c-dualjet): Engine-family browse information; ask the supplier to confirm the exact unit.
+- [K12C SHVS](https://www.engined.co.uk/engines/k12c-shvs): Engine-family browse information; ask the supplier to confirm the exact unit.
+- [K14B / K15B](https://www.engined.co.uk/engines/k14b-k15b): Engine-family browse information; ask the supplier to confirm the exact unit.
+- [K9K](https://www.engined.co.uk/engines/k9k): Engine-family browse information; ask the supplier to confirm the exact unit.
+- [M112](https://www.engined.co.uk/engines/m112): Engine-family browse information; ask the supplier to confirm the exact unit.
+- [M133](https://www.engined.co.uk/engines/m133): Engine-family browse information; ask the supplier to confirm the exact unit.
+- [M139](https://www.engined.co.uk/engines/m139): Engine-family browse information; ask the supplier to confirm the exact unit.
+- [M156](https://www.engined.co.uk/engines/m156): Engine-family browse information; ask the supplier to confirm the exact unit.
+- [M157](https://www.engined.co.uk/engines/m157): Engine-family browse information; ask the supplier to confirm the exact unit.
+- [M166](https://www.engined.co.uk/engines/m166): Engine-family browse information; ask the supplier to confirm the exact unit.
+- [M176](https://www.engined.co.uk/engines/m176): Engine-family browse information; ask the supplier to confirm the exact unit.
+- [M177](https://www.engined.co.uk/engines/m177): Engine-family browse information; ask the supplier to confirm the exact unit.
+- [M256](https://www.engined.co.uk/engines/m256): Engine-family browse information; ask the supplier to confirm the exact unit.
+- [M260](https://www.engined.co.uk/engines/m260): Engine-family browse information; ask the supplier to confirm the exact unit.
+- [M264](https://www.engined.co.uk/engines/m264): Engine-family browse information; ask the supplier to confirm the exact unit.
+- [M271](https://www.engined.co.uk/engines/m271): Engine-family browse information; ask the supplier to confirm the exact unit.
+- [M272](https://www.engined.co.uk/engines/m272): Engine-family browse information; ask the supplier to confirm the exact unit.
+- [M273](https://www.engined.co.uk/engines/m273): Engine-family browse information; ask the supplier to confirm the exact unit.
+- [M274](https://www.engined.co.uk/engines/m274): Engine-family browse information; ask the supplier to confirm the exact unit.
+- [M275 / M279](https://www.engined.co.uk/engines/m275-m279): Engine-family browse information; ask the supplier to confirm the exact unit.
+- [M276](https://www.engined.co.uk/engines/m276): Engine-family browse information; ask the supplier to confirm the exact unit.
+- [M278](https://www.engined.co.uk/engines/m278): Engine-family browse information; ask the supplier to confirm the exact unit.
+- [M282](https://www.engined.co.uk/engines/m282): Engine-family browse information; ask the supplier to confirm the exact unit.
+- [M40d / M50d](https://www.engined.co.uk/engines/m40d-m50d): Engine-family browse information; ask the supplier to confirm the exact unit.
+- [M43](https://www.engined.co.uk/engines/m43): Engine-family browse information; ask the supplier to confirm the exact unit.
+- [M47](https://www.engined.co.uk/engines/m47): Engine-family browse information; ask the supplier to confirm the exact unit.
+- [M52B28](https://www.engined.co.uk/engines/m52b28): Engine-family browse information; ask the supplier to confirm the exact unit.
+- [M57](https://www.engined.co.uk/engines/m57): Engine-family browse information; ask the supplier to confirm the exact unit.
+- [M62](https://www.engined.co.uk/engines/m62): Engine-family browse information; ask the supplier to confirm the exact unit.
+- [M9R](https://www.engined.co.uk/engines/m9r): Engine-family browse information; ask the supplier to confirm the exact unit.
+- [M9T](https://www.engined.co.uk/engines/m9t): Engine-family browse information; ask the supplier to confirm the exact unit.
+- [MR16DDT](https://www.engined.co.uk/engines/mr16ddt): Engine-family browse information; ask the supplier to confirm the exact unit.
+- [MR20DD](https://www.engined.co.uk/engines/mr20dd): Engine-family browse information; ask the supplier to confirm the exact unit.
+
+### N–Z
+
+- [N13](https://www.engined.co.uk/engines/n13): Engine-family browse information; ask the supplier to confirm the exact unit.
+- [N20](https://www.engined.co.uk/engines/n20): Engine-family browse information; ask the supplier to confirm the exact unit.
+- [N26](https://www.engined.co.uk/engines/n26): Engine-family browse information; ask the supplier to confirm the exact unit.
+- [N43](https://www.engined.co.uk/engines/n43): Engine-family browse information; ask the supplier to confirm the exact unit.
+- [N45](https://www.engined.co.uk/engines/n45): Engine-family browse information; ask the supplier to confirm the exact unit.
+- [N46](https://www.engined.co.uk/engines/n46): Engine-family browse information; ask the supplier to confirm the exact unit.
+- [N47](https://www.engined.co.uk/engines/n47): Engine-family browse information; ask the supplier to confirm the exact unit.
+- [N47 / B47](https://www.engined.co.uk/engines/n47-b47): Engine-family browse information; ask the supplier to confirm the exact unit.
+- [N52](https://www.engined.co.uk/engines/n52): Engine-family browse information; ask the supplier to confirm the exact unit.
+- [N55](https://www.engined.co.uk/engines/n55): Engine-family browse information; ask the supplier to confirm the exact unit.
+- [N57](https://www.engined.co.uk/engines/n57): Engine-family browse information; ask the supplier to confirm the exact unit.
+- [N62](https://www.engined.co.uk/engines/n62): Engine-family browse information; ask the supplier to confirm the exact unit.
+- [N73](https://www.engined.co.uk/engines/n73): Engine-family browse information; ask the supplier to confirm the exact unit.
+- [N74](https://www.engined.co.uk/engines/n74): Engine-family browse information; ask the supplier to confirm the exact unit.
+- [OM611](https://www.engined.co.uk/engines/om611): Engine-family browse information; ask the supplier to confirm the exact unit.
+- [OM612 / OM647](https://www.engined.co.uk/engines/om612-om647): Engine-family browse information; ask the supplier to confirm the exact unit.
+- [OM613 / OM648](https://www.engined.co.uk/engines/om613-om648): Engine-family browse information; ask the supplier to confirm the exact unit.
+- [OM642](https://www.engined.co.uk/engines/om642): Engine-family browse information; ask the supplier to confirm the exact unit.
+- [OM646](https://www.engined.co.uk/engines/om646): Engine-family browse information; ask the supplier to confirm the exact unit.
+- [OM651](https://www.engined.co.uk/engines/om651): Engine-family browse information; ask the supplier to confirm the exact unit.
+- [OM654](https://www.engined.co.uk/engines/om654): Engine-family browse information; ask the supplier to confirm the exact unit.
+- [OM656](https://www.engined.co.uk/engines/om656): Engine-family browse information; ask the supplier to confirm the exact unit.
+- [OM668](https://www.engined.co.uk/engines/om668): Engine-family browse information; ask the supplier to confirm the exact unit.
+- [Prince N14 / N18](https://www.engined.co.uk/engines/prince): Engine-family browse information; ask the supplier to confirm the exact unit.
+- [Puma 2.4 TDCi](https://www.engined.co.uk/engines/puma-2-4-tdci): Engine-family browse information; ask the supplier to confirm the exact unit.
+- [PureTech EB2](https://www.engined.co.uk/engines/puretech-eb2): Engine-family browse information; ask the supplier to confirm the exact unit.
+- [R9M](https://www.engined.co.uk/engines/r9m): Engine-family browse information; ask the supplier to confirm the exact unit.
+- [S54](https://www.engined.co.uk/engines/s54): Engine-family browse information; ask the supplier to confirm the exact unit.
+- [S55](https://www.engined.co.uk/engines/s55): Engine-family browse information; ask the supplier to confirm the exact unit.
+- [S58](https://www.engined.co.uk/engines/s58): Engine-family browse information; ask the supplier to confirm the exact unit.
+- [S62](https://www.engined.co.uk/engines/s62): Engine-family browse information; ask the supplier to confirm the exact unit.
+- [S63](https://www.engined.co.uk/engines/s63): Engine-family browse information; ask the supplier to confirm the exact unit.
+- [S65](https://www.engined.co.uk/engines/s65): Engine-family browse information; ask the supplier to confirm the exact unit.
+- [S68](https://www.engined.co.uk/engines/s68): Engine-family browse information; ask the supplier to confirm the exact unit.
+- [S85](https://www.engined.co.uk/engines/s85): Engine-family browse information; ask the supplier to confirm the exact unit.
+- [SCE](https://www.engined.co.uk/engines/sce): Engine-family browse information; ask the supplier to confirm the exact unit.
+- [T5 / T6 Legacy](https://www.engined.co.uk/engines/t5-t6-legacy): Engine-family browse information; ask the supplier to confirm the exact unit.
+- [TD5](https://www.engined.co.uk/engines/td5): Engine-family browse information; ask the supplier to confirm the exact unit.
+- [Tritec](https://www.engined.co.uk/engines/tritec): Engine-family browse information; ask the supplier to confirm the exact unit.
+- [TU Series](https://www.engined.co.uk/engines/tu-series): Engine-family browse information; ask the supplier to confirm the exact unit.
+- [VQ35 / VQ37 V6](https://www.engined.co.uk/engines/vq35-37-v6): Engine-family browse information; ask the supplier to confirm the exact unit.
+- [VR6](https://www.engined.co.uk/engines/vr6): Engine-family browse information; ask the supplier to confirm the exact unit.
+- [W8](https://www.engined.co.uk/engines/w8): Engine-family browse information; ask the supplier to confirm the exact unit.
+- [YD25DDTI](https://www.engined.co.uk/engines/yd25ddti): Engine-family browse information; ask the supplier to confirm the exact unit.
+
+## Canonical resource and evidence notes
+
+- [Homepage](https://www.engined.co.uk/): Free supplier introductions and vehicle enquiry starting point.
+- [Brand directory](https://www.engined.co.uk/brands): Current brand browse routes.
+- [Engine directory](https://www.engined.co.uk/engines): Current engine-family browse routes.
+- [XML sitemap](https://www.engined.co.uk/sitemap.xml): Restricted to the published canonical essential, brand, model and engine-hub scope. No listing pages.
+- [Robots policy](https://www.engined.co.uk/robots.txt): Cooperative crawl restrictions for the www host.
+
+This file intentionally does not include individual engine listings, search results, query-parameter variants, private data, supplier portal URLs or unconfirmed proposed brand/model/hub destinations. It does not replace a supplier quote, a mechanical inspection, the visible policies or applicable law. Website publishers should update it when the service or active page inventory changes.

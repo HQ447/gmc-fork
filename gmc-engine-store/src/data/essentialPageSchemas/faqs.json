@@ -1,0 +1,211 @@
+{
+  "@context": "https://schema.org",
+  "@graph": [
+    {
+      "@type": "Organization",
+      "@id": "https://www.engined.co.uk/#organization",
+      "name": "ENGINED",
+      "legalName": "PRESTIGE AUTO ENGINEERING LTD",
+      "url": "https://www.engined.co.uk/",
+      "slogan": "GENUINE MOTOR CONNECTION",
+      "description": "Connecting buyers with independent UK suppliers of used and reconditioned engines.",
+      "identifier": {
+        "@type": "PropertyValue",
+        "propertyID": "Companies House company number",
+        "value": "17406830"
+      },
+      "email": "hello@engined.co.uk",
+      "address": {
+        "@type": "PostalAddress",
+        "streetAddress": "Unit A5 Windsor Road Commercial Estate, Ramsden Heath",
+        "addressLocality": "Billericay",
+        "postalCode": "CM11 1QE",
+        "addressCountry": "GB"
+      },
+      "contactPoint": [
+        {
+          "@type": "ContactPoint",
+          "contactType": "general enquiries",
+          "email": "hello@engined.co.uk"
+        },
+        {
+          "@type": "ContactPoint",
+          "contactType": "complaints",
+          "email": "complaints@engined.co.uk"
+        },
+        {
+          "@type": "ContactPoint",
+          "contactType": "privacy enquiries",
+          "email": "gdpr@engined.co.uk"
+        },
+        {
+          "@type": "ContactPoint",
+          "contactType": "supplier enquiries",
+          "email": "supplier@engined.co.uk"
+        }
+      ]
+    },
+    {
+      "@type": "WebSite",
+      "@id": "https://www.engined.co.uk/#website",
+      "url": "https://www.engined.co.uk/",
+      "name": "ENGINED",
+      "publisher": {
+        "@id": "https://www.engined.co.uk/#organization"
+      },
+      "inLanguage": "en-GB"
+    },
+    {
+      "@type": [
+        "WebPage",
+        "FAQPage"
+      ],
+      "@id": "https://www.engined.co.uk/faqs#webpage",
+      "url": "https://www.engined.co.uk/faqs",
+      "name": "Frequently asked questions",
+      "description": "Get clear answers about free engine quotes, supplier contact, used and reconditioned engines, prices, warranties and purchase problems.",
+      "isPartOf": {
+        "@id": "https://www.engined.co.uk/#website"
+      },
+      "publisher": {
+        "@id": "https://www.engined.co.uk/#organization"
+      },
+      "breadcrumb": {
+        "@id": "https://www.engined.co.uk/faqs#breadcrumb"
+      },
+      "inLanguage": "en-GB",
+      "mainEntity": [
+        {
+          "@type": "Question",
+          "name": "What is ENGINED?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "ENGINED — GENUINE MOTOR CONNECTION connects buyers with independent UK suppliers of used and reconditioned engines. It is a trading name of PRESTIGE AUTO ENGINEERING LTD."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "Does ENGINED charge buyers for quotes?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "No. Requesting engine quotes through ENGINED is free for buyers and there is no obligation to buy."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "How many suppliers may contact me?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Up to 10 suitable suppliers may contact you about your enquiry. The number of replies depends on suitability, stock and supplier availability; ten quotes are not guaranteed."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "Who sells me the engine?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Your chosen supplier is the seller. You agree the specification, price, payment, delivery, warranty and purchase terms directly with that business."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "Does ENGINED provide fitting or rebuild services?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "No. ENGINED does not carry out or book workshop services. Its platform focuses on connecting buyers with suppliers of used and reconditioned engines."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "What does a vetted supplier mean?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Suppliers must have a UK Companies House number, physical UK trading premises, a website and a qualifying combined review record of at least 4.0 out of 5 assessed using available Google, Facebook and Trustpilot feedback. These checks do not guarantee an individual engine or sale."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "Are listing prices guaranteed?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "No. They are indicative supplier or inventory prices. The seller confirms the current engine specification, stock and final total."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "Does an engine code prove compatibility?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "No. A supplier must check the exact vehicle application and unit offered. Model generation, production date, specification and components can affect fitment."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "Will a used engine have a known history?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Not necessarily. History may be partial or unknown. Ask the supplier for evidence of any claimed mileage, donor information or testing."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "Are reconditioned and rebuilt engines identical?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Suppliers may use these descriptions differently. Ask for the actual inspection, machining, replacement parts and testing record rather than assuming a standard scope."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "Does every engine include the same warranty?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "No. Supplier warranty periods and scope vary. Used offers may include up to around three months and reconditioned offers up to around 12 months, but no universal period is promised. Applicable statutory rights remain separate."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "Who handles a return or purchase complaint?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Contact the supplier that sold the engine. You can also report conduct to complaints@engined.co.uk so ENGINED can review network membership, but ENGINED does not arbitrate the purchase dispute."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "Can I stop further supplier introductions?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Yes. Contact hello@engined.co.uk to ask ENGINED to stop further sharing. Suppliers that already received the enquiry may require a direct request to stop contact or address their own records."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "How can my business join the network?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Email supplier@engined.co.uk with company registration, physical trading location, website and review profile details. Admission is subject to checking the criteria and completing onboarding."
+          }
+        }
+      ]
+    },
+    {
+      "@type": "BreadcrumbList",
+      "@id": "https://www.engined.co.uk/faqs#breadcrumb",
+      "itemListElement": [
+        {
+          "@type": "ListItem",
+          "position": 1,
+          "name": "Home",
+          "item": "https://www.engined.co.uk/"
+        },
+        {
+          "@type": "ListItem",
+          "position": 2,
+          "name": "Frequently asked questions",
+          "item": "https://www.engined.co.uk/faqs"
+        }
+      ]
+    }
+  ]
+}

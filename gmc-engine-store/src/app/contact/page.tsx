@@ -1,128 +1,52 @@
 import type { Metadata } from "next";
-import Link from "next/link";
-import Header from "@/components/Header";
-import Footer from "@/components/Footer";
-import Icon from "@/components/Icon";
-import QuoteForm from "@/components/quote/QuoteForm";
-import data from "@/data/contact.json";
+import ContentPageShell from "@/components/content/ContentPageShell";
+import structuredData from "@/data/essentialPageSchemas/contact.json";
 
 export const metadata: Metadata = {
-  title: data.seo.title,
-  description: data.seo.description,
-  alternates: { canonical: data.seo.path },
+  title: "Contact ENGINED | Enquiries, Complaints & Supplier Support",
+  description: "Find the right ENGINED email for general help, supplier applications, privacy requests and complaints, plus our company details.",
+  alternates: { canonical: "/contact" },
+  robots: { index: true, follow: true },
 };
 
-type Detail = { icon: string; label: string; value: string; href?: string };
-
-/** Only the contact details that have been filled in contact.json are shown. */
-function detailRows(): Detail[] {
-  const d = data.details;
-  const rows: Detail[] = [];
-  if (d.phone) rows.push({ icon: "phone", label: "Call us", value: d.phone, href: `tel:${d.phone.replace(/[^\d+]/g, "")}` });
-  if (d.whatsapp) rows.push({ icon: "phone", label: "WhatsApp", value: d.whatsapp, href: `https://wa.me/${d.whatsapp.replace(/\D/g, "")}` });
-  if (d.email) rows.push({ icon: "mail", label: "Email", value: d.email, href: `mailto:${d.email}` });
-  if (d.address) rows.push({ icon: "pin", label: "Address", value: d.address });
-  if (d.hours) rows.push({ icon: "clock", label: "Opening hours", value: d.hours });
-  return rows;
-}
-
 export default function ContactPage() {
-  const rows = detailRows();
   return (
-    <>
-      <Header />
-      <main>
-        {/* hero band */}
-        <section className="navy-panel relative overflow-hidden">
-          <div className="hero-dots absolute inset-0 opacity-40" />
-          <div className="relative mx-auto max-w-content px-3 py-9 lg:px-0 lg:py-14">
-            <nav aria-label="Breadcrumb" className="text-[12px] text-ink-400">
-              <Link href="/" className="hover:text-white">Home</Link>
-              <span className="mx-1.5 opacity-50">/</span>
-              <span className="text-white/80">Contact</span>
-            </nav>
-            <p className="mt-4 text-[12px] font-bold uppercase tracking-[0.2em] text-primary-400">{data.hero.kicker}</p>
-            <h1 className="mt-2 text-[30px] font-extrabold leading-[1.1] tracking-tight text-white sm:text-[40px] lg:text-[48px]">
-              {data.hero.title} <span className="text-primary-500">{data.hero.highlight}</span>
-            </h1>
-            <p className="mt-3 max-w-2xl text-[14px] leading-relaxed text-ink-400 sm:text-[15px]">{data.hero.description}</p>
-            <ul className="mt-5 flex flex-wrap gap-x-6 gap-y-2">
-              {data.reasons.map((r) => (
-                <li key={r.title} className="inline-flex items-center gap-2 text-[13px] font-medium text-white/80">
-                  <Icon name={r.icon} className="h-5 w-5 text-primary-400" />
-                  {r.title}
-                </li>
-              ))}
-            </ul>
-          </div>
-        </section>
-
-        {/* form + side cards */}
-        <section className="bg-[#f7f9fc] py-8 lg:py-12">
-          <div className="mx-auto grid max-w-content grid-cols-1 gap-5 px-3 lg:grid-cols-[1.25fr_1fr] lg:gap-6 lg:px-0">
-            <div id="enquiry-form" className="scroll-mt-24 rounded-2xl border border-line bg-white p-5 shadow-card sm:p-7">
-              <h2 className="text-[22px] font-extrabold tracking-tight text-ink-900">{data.form.title}</h2>
-              <p className="mb-4 mt-1 text-[13px] text-ink-500">{data.form.description}</p>
-              <QuoteForm source="contact-page" idPrefix="contact" />
-            </div>
-
-            <div className="flex flex-col gap-5">
-              <div className="rounded-2xl border border-line bg-white p-5 shadow-card sm:p-6">
-                <h2 className="text-[18px] font-bold text-ink-900">{data.steps.title}</h2>
-                <ol className="mt-4 space-y-4">
-                  {data.steps.items.map((s, i) => (
-                    <li key={s.title} className="flex items-start gap-3">
-                      <span className="grid h-12 w-12 shrink-0 place-items-center rounded-full border border-primary-200 bg-primary-50 text-primary-600">
-                        <Icon name={s.icon} className="h-[26px] w-[26px]" />
-                      </span>
-                      <div>
-                        <p className="text-[14px] font-bold leading-snug text-ink-900">{i + 1}. {s.title}</p>
-                        <p className="mt-1 text-[12.5px] leading-snug text-ink-500">{s.description}</p>
-                      </div>
-                    </li>
-                  ))}
-                </ol>
-              </div>
-
-              {rows.length > 0 && (
-                <div className="rounded-2xl border border-line bg-white p-5 shadow-card sm:p-6">
-                  <h2 className="text-[18px] font-bold text-ink-900">{data.details.title}</h2>
-                  <ul className="mt-4 space-y-3.5">
-                    {rows.map((r) => (
-                      <li key={r.label} className="flex items-start gap-3">
-                        <span className="grid h-11 w-11 shrink-0 place-items-center rounded-full border border-primary-200 bg-primary-50 text-primary-600">
-                          <Icon name={r.icon} className="h-6 w-6" />
-                        </span>
-                        <div className="min-w-0">
-                          <p className="text-[12px] font-semibold uppercase tracking-wide text-ink-500">{r.label}</p>
-                          {r.href ? (
-                            <a href={r.href} className="break-words text-[14px] font-bold text-ink-900 hover:text-primary-600">{r.value}</a>
-                          ) : (
-                            <p className="text-[14px] font-bold text-ink-900">{r.value}</p>
-                          )}
-                        </div>
-                      </li>
-                    ))}
-                  </ul>
-                </div>
-              )}
-
-              <div className="grid grid-cols-3 gap-3">
-                {data.reasons.map((r) => (
-                  <div key={r.title} className="rounded-xl border border-line bg-white px-2 py-4 text-center shadow-card">
-                    <span className="mx-auto grid h-12 w-12 place-items-center rounded-full border border-primary-200 bg-primary-50 text-primary-600">
-                      <Icon name={r.icon} className="h-[26px] w-[26px]" />
-                    </span>
-                    <p className="mt-2 text-[12.5px] font-bold leading-tight text-ink-900">{r.title}</p>
-                    <p className="mt-0.5 text-[11px] leading-tight text-ink-500">{r.subtitle}</p>
-                  </div>
-                ))}
-              </div>
-            </div>
-          </div>
-        </section>
-      </main>
-      <Footer />
-    </>
+    <ContentPageShell title="Contact ENGINED" structuredData={structuredData}>
+      <p className="mb-5 text-base leading-8 text-ink-700">Contact ENGINED about the platform, an enquiry you submitted, supplier membership or how we handle your information. For a specific engine quote or an existing order, contact the supplier concerned.</p>
+      <h2 className="mb-4 mt-10 border-b border-slate-100 pb-3 text-2xl font-bold tracking-tight text-ink-900">Choose the right contact</h2>
+      <div className="my-6 overflow-x-auto rounded-xl border border-slate-200"><table className="min-w-full border-collapse text-left text-sm"><thead><tr>
+      <th className="border-b bg-slate-50 px-4 py-3 font-semibold text-ink-900">What you need</th>
+      <th className="border-b bg-slate-50 px-4 py-3 font-semibold text-ink-900">Email</th>
+      </tr></thead><tbody>
+      <tr>
+      <td className="border-b border-slate-100 px-4 py-3 align-top leading-6 text-ink-700">General help, website problems or enquiry updates</td>
+      <td className="border-b border-slate-100 px-4 py-3 align-top leading-6 text-ink-700"><a className="font-semibold text-primary-700 underline decoration-primary-300 underline-offset-2 hover:text-primary-900" href="mailto:hello@engined.co.uk">hello@engined.co.uk</a></td>
+      </tr>
+      <tr>
+      <td className="border-b border-slate-100 px-4 py-3 align-top leading-6 text-ink-700">Complaints about ENGINED or feedback about a supplier</td>
+      <td className="border-b border-slate-100 px-4 py-3 align-top leading-6 text-ink-700"><a className="font-semibold text-primary-700 underline decoration-primary-300 underline-offset-2 hover:text-primary-900" href="mailto:complaints@engined.co.uk">complaints@engined.co.uk</a></td>
+      </tr>
+      <tr>
+      <td className="border-b border-slate-100 px-4 py-3 align-top leading-6 text-ink-700">Privacy questions and personal data rights</td>
+      <td className="border-b border-slate-100 px-4 py-3 align-top leading-6 text-ink-700"><a className="font-semibold text-primary-700 underline decoration-primary-300 underline-offset-2 hover:text-primary-900" href="mailto:gdpr@engined.co.uk">gdpr@engined.co.uk</a></td>
+      </tr>
+      <tr>
+      <td className="border-b border-slate-100 px-4 py-3 align-top leading-6 text-ink-700">Supplier applications and network enquiries</td>
+      <td className="border-b border-slate-100 px-4 py-3 align-top leading-6 text-ink-700"><a className="font-semibold text-primary-700 underline decoration-primary-300 underline-offset-2 hover:text-primary-900" href="mailto:supplier@engined.co.uk">supplier@engined.co.uk</a></td>
+      </tr>
+      </tbody></table></div>
+      <h2 className="mb-4 mt-10 border-b border-slate-100 pb-3 text-2xl font-bold tracking-tight text-ink-900">Help us identify your enquiry</h2>
+      <p className="mb-5 text-base leading-8 text-ink-700">Include your name, the email address used for your enquiry, its approximate date and an enquiry reference if you have one. For an engine query, the vehicle registration and supplier name may also help. Describe what you need and the best way to reply.</p>
+      <p className="mb-5 text-base leading-8 text-ink-700">Please do not send payment card details, passwords, identity documents or unnecessary personal information. Remove unrelated personal details from any invoices or screenshots you attach. See our <a className="font-semibold text-primary-700 underline decoration-primary-300 underline-offset-2 hover:text-primary-900" href="/privacy-policy">Privacy policy</a>.</p>
+      <h2 className="mb-4 mt-10 border-b border-slate-100 pb-3 text-2xl font-bold tracking-tight text-ink-900">Questions about an engine purchase</h2>
+      <p className="mb-5 text-base leading-8 text-ink-700">Your supplier confirms stock, engine condition, fitment, final price and delivery. They also handle payment, warranty claims and returns under your contract and applicable law. ENGINED does not have access to a supplier's order system and cannot cancel an order or authorise a refund on their behalf.</p>
+      <p className="mb-5 text-base leading-8 text-ink-700">If you are unhappy with a supplier, raise the issue with them in writing. You can also send us relevant evidence so we can assess their continued network membership. See <a className="font-semibold text-primary-700 underline decoration-primary-300 underline-offset-2 hover:text-primary-900" href="/complaints">Complaints</a>, <a className="font-semibold text-primary-700 underline decoration-primary-300 underline-offset-2 hover:text-primary-900" href="/warranty">Warranty information</a> and <a className="font-semibold text-primary-700 underline decoration-primary-300 underline-offset-2 hover:text-primary-900" href="/returns-and-cancellations">Returns and cancellations</a>.</p>
+      <h2 className="mb-4 mt-10 border-b border-slate-100 pb-3 text-2xl font-bold tracking-tight text-ink-900">Company correspondence</h2>
+      <p className="mb-5 text-base leading-8 text-ink-700">ENGINED is a trading name of PRESTIGE AUTO ENGINEERING LTD, company number 17406830, registered in England and Wales.</p>
+      <p className="mb-5 text-base leading-8 text-ink-700">Registered office: Unit A5 Windsor Road Commercial Estate, Ramsden Heath, Billericay, United Kingdom, CM11 1QE.</p>
+      <p className="mb-5 text-base leading-8 text-ink-700">This address is for company correspondence. Do not send engines, returned goods or exchange units here. Agree any collection, inspection or return location with your supplier first.</p>
+      <p className="mb-5 text-base leading-8 text-ink-700">Before requesting an engine, read <a className="font-semibold text-primary-700 underline decoration-primary-300 underline-offset-2 hover:text-primary-900" href="/how-it-works">How it works</a>. Businesses interested in joining should use <a className="font-semibold text-primary-700 underline decoration-primary-300 underline-offset-2 hover:text-primary-900" href="/become-a-supplier">Become a supplier</a>.</p>
+      <p className="mb-5 text-base leading-8 text-ink-700"><a className="font-semibold text-primary-700 underline decoration-primary-300 underline-offset-2 hover:text-primary-900" href="/legal">Legal, trust and help information</a></p>
+    </ContentPageShell>
   );
 }

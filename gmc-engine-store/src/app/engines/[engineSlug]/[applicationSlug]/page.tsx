@@ -1,7 +1,5 @@
 import type { Metadata } from "next";
 import { notFound } from "next/navigation";
-import Header from "@/components/Header";
-import Footer from "@/components/Footer";
 import ModelThemeShell from "@/components/model/ModelThemeShell";
 import ListingHero from "@/components/listing/ListingHero";
 import ListingAbout from "@/components/listing/ListingAbout";
@@ -29,6 +27,7 @@ export function generateMetadata({ params }: { params: Params }): Metadata {
     title: data.seo.title,
     description: data.seo.description,
     alternates: { canonical: `/engines/${params.engineSlug}/${params.applicationSlug}` },
+    robots: { index: false, follow: true },
   };
 }
 
@@ -39,8 +38,7 @@ export default function ListingPage({ params }: { params: Params }) {
   return (
     <>
       <ModelThemeShell>
-        <Header />
-        <main>
+        <main id="main-content">
           <ListingHero data={data} />
           <ListingAbout data={data} />
           <ListingCompatible data={data.compatible} />
@@ -49,7 +47,6 @@ export default function ListingPage({ params }: { params: Params }) {
           {data.faqs && <ListingFaqs data={data.faqs} />}
         </main>
       </ModelThemeShell>
-      <Footer />
     </>
   );
 }

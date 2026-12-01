@@ -1,0 +1,163 @@
+{
+  "groups": [
+    {
+      "label": "ENGINED",
+      "links": [
+        {
+          "label": "About ENGINED",
+          "href": "/about-us"
+        },
+        {
+          "label": "Our service",
+          "href": "/our-service"
+        },
+        {
+          "label": "How it works",
+          "href": "/how-it-works"
+        },
+        {
+          "label": "Blog",
+          "href": "/blog"
+        },
+        {
+          "label": "Contact",
+          "href": "/contact"
+        }
+      ]
+    },
+    {
+      "label": "Buying help",
+      "links": [
+        {
+          "label": "Buying checklist",
+          "href": "/buying-help"
+        },
+        {
+          "label": "Engine types",
+          "href": "/engine-types"
+        },
+        {
+          "label": "Car engines guide",
+          "href": "/car-engines"
+        },
+        {
+          "label": "Rebuilt engines explained",
+          "href": "/rebuilt-engines"
+        },
+        {
+          "label": "Compatibility",
+          "href": "/engine-compatibility"
+        },
+        {
+          "label": "Compare quotes",
+          "href": "/compare-engine-quotes"
+        },
+        {
+          "label": "Prices & availability",
+          "href": "/prices-and-availability"
+        },
+        {
+          "label": "FAQs",
+          "href": "/faqs"
+        }
+      ]
+    },
+    {
+      "label": "Engine purchases",
+      "links": [
+        {
+          "label": "Used engines",
+          "href": "/used-engines"
+        },
+        {
+          "label": "Reconditioned engines",
+          "href": "/reconditioned-engines"
+        },
+        {
+          "label": "Supplier warranties",
+          "href": "/warranty"
+        },
+        {
+          "label": "Delivery & collection",
+          "href": "/delivery-and-collection"
+        },
+        {
+          "label": "Returns & cancellations",
+          "href": "/returns-and-cancellations"
+        }
+      ]
+    },
+    {
+      "label": "Suppliers & trust",
+      "links": [
+        {
+          "label": "Supplier standards",
+          "href": "/supplier-standards"
+        },
+        {
+          "label": "Become a supplier",
+          "href": "/become-a-supplier"
+        },
+        {
+          "label": "Supplier terms",
+          "href": "/supplier-terms"
+        },
+        {
+          "label": "Complaints",
+          "href": "/complaints"
+        },
+        {
+          "label": "Editorial policy",
+          "href": "/editorial-policy"
+        },
+        {
+          "label": "Accessibility",
+          "href": "/accessibility"
+        }
+      ]
+    },
+    {
+      "label": "Legal & privacy",
+      "links": [
+        {
+          "label": "Terms & conditions",
+          "href": "/terms-and-conditions"
+        },
+        {
+          "label": "Privacy policy",
+          "href": "/privacy-policy"
+        },
+        {
+          "label": "Cookie policy",
+          "href": "/cookie-policy"
+        },
+        {
+          "label": "Legal disclaimer",
+          "href": "/legal-disclaimer"
+        },
+        {
+          "label": "All legal & help pages",
+          "href": "/legal"
+        }
+      ]
+    }
+  ],
+  "contacts": [
+    {
+      "label": "General",
+      "email": "hello@engined.co.uk"
+    },
+    {
+      "label": "Complaints",
+      "email": "complaints@engined.co.uk"
+    },
+    {
+      "label": "Privacy",
+      "email": "gdpr@engined.co.uk"
+    },
+    {
+      "label": "Suppliers",
+      "email": "supplier@engined.co.uk"
+    }
+  ]
+}

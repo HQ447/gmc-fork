@@ -1,0 +1,91 @@
+# ENGINED — GENUINE MOTOR CONNECTION
+# Canonical website: https://www.engined.co.uk/
+# Policy prepared: 2026-12-01
+# This file controls cooperative crawling, not authentication or guaranteed deindexing.
+# Listing pages retain their noindex metadata, but blocked crawlers cannot read it.
+# No listing URL is included in our XML sitemap or AI resource directories.
+
+User-agent: *
+# Nested /engines/{family}/{listing...} URLs are listing pages.
+# Single-level /engines/{family} URLs remain crawlable engine hubs.
+Disallow: /engines/*/
+
+# Defensive product/listing namespaces, if present now or introduced later.
+Disallow: /listing/
+Disallow: /listings/
+Disallow: /product/
+Disallow: /products/
+Disallow: /inventory/
+
+# Internal query variants and search-result crawl traps.
+Disallow: /*?
+Disallow: /search
+
+# Operational endpoints are not public content directories.
+Disallow: /admin/
+Disallow: /private/
+Disallow: /api/
+# Image endpoints remain available for rendering allowed pages.
+Allow: /api/images/
+Allow: /_next/
+Allow: /images/
+
+User-agent: Googlebot
+User-agent: Googlebot-Image
+User-agent: Googlebot-Video
+# Nested /engines/{family}/{listing...} URLs are listing pages.
+# Single-level /engines/{family} URLs remain crawlable engine hubs.
+Disallow: /engines/*/
+
+# Defensive product/listing namespaces, if present now or introduced later.
+Disallow: /listing/
+Disallow: /listings/
+Disallow: /product/
+Disallow: /products/
+Disallow: /inventory/
+
+# Internal query variants and search-result crawl traps.
+Disallow: /*?
+Disallow: /search
+
+# Operational endpoints are not public content directories.
+Disallow: /admin/
+Disallow: /private/
+Disallow: /api/
+# Image endpoints remain available for rendering allowed pages.
+Allow: /api/images/
+Allow: /_next/
+Allow: /images/
+
+User-agent: AdsBot-Google
+User-agent: AdsBot-Google-Mobile
+User-agent: Mediapartners-Google
+# Nested /engines/{family}/{listing...} URLs are listing pages.
+# Single-level /engines/{family} URLs remain crawlable engine hubs.
+Disallow: /engines/*/
+
+# Defensive product/listing namespaces, if present now or introduced later.
+Disallow: /listing/
+Disallow: /listings/
+Disallow: /product/
+Disallow: /products/
+Disallow: /inventory/
+
+# Internal query variants and search-result crawl traps.
+Disallow: /*?
+Disallow: /search
+
+# Operational endpoints are not public content directories.
+Disallow: /admin/
+Disallow: /private/
+Disallow: /api/
+# Image endpoints remain available for rendering allowed pages.
+Allow: /api/images/
+Allow: /_next/
+Allow: /images/
+
+Sitemap: https://www.engined.co.uk/sitemap.xml
+
+# Publisher information for automated reading:
+# https://www.engined.co.uk/llms.txt
+# https://www.engined.co.uk/ai.txt
