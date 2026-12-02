@@ -147,7 +147,9 @@ def bullet_plain_text(bullet: str) -> str:
     return bullet
 
 
-def parse_hero_description(body: str) -> dict[str, Any]:
+def parse_hero_description(
+    body: str, *, max_lead_length: int | None = MAX_HERO_DESCRIPTION_LENGTH
+) -> dict[str, Any]:
     """Parse a lead paragraph, an optional Markdown bullet list, and an optional closing paragraph."""
     intro_lines: list[str] = []
     bullets: list[str] = []
@@ -182,9 +184,9 @@ def parse_hero_description(body: str) -> dict[str, Any]:
     validate_plain_text("Description under H1", intro)
     if closing:
         validate_plain_text("Description under H1 closing text", closing)
-    if len(intro) > MAX_HERO_DESCRIPTION_LENGTH:
+    if max_lead_length is not None and len(intro) > max_lead_length:
         raise InputError(
-            f"Description under H1 lead text is {len(intro)} characters; maximum is {MAX_HERO_DESCRIPTION_LENGTH}."
+            f"Description under H1 lead text is {len(intro)} characters; maximum is {max_lead_length}."
         )
 
     normalized_bullets: list[str] = []
@@ -243,13 +245,19 @@ def parse_markdown(path: Path) -> dict[str, Any]:
             raise InputError(f"Required text field '{name}' is empty.")
         validate_plain_text(name, values[name])
 
-    hero_content = parse_hero_description(values["Description under H1"])
+    schema_raw, schema = parse_schema_section(values["Schema"])
+    schema_page, _ = canonical_page_entity(schema)
+    route_parts = urlsplit(schema_page["url"]).path.strip("/").split("/")
+    is_engine_hub = len(route_parts) == 2 and route_parts[0] == "engines"
+    hero_content = parse_hero_description(
+        values["Description under H1"],
+        max_lead_length=None if is_engine_hub else MAX_HERO_DESCRIPTION_LENGTH,
+    )
 
     for name, limit in MAX_LENGTHS.items():
         if len(values[name]) > limit:
             raise InputError(f"'{name}' is {len(values[name])} characters; maximum is {limit}.")
 
-    schema_raw, schema = parse_schema_section(values["Schema"])
     return {
         "h1": values["H1"],
         **hero_content,
@@ -257,6 +265,9 @@ def parse_markdown(path: Path) -> dict[str, Any]:
         "meta_description": values["Meta description"],
         "schema_json": schema_raw,
         "schema": schema,
+        "hero_description_limit_exempt": (
+            is_engine_hub and len(hero_content["hero_description"]) > MAX_HERO_DESCRIPTION_LENGTH
+        ),
     }
 
 
@@ -1127,8 +1138,7 @@ def proposed_fields(
         fields["compatibility"] = relationships
     if page_kind in {"model", "hub"}:
         fields["hero_bullets"] = data["hero_bullets"]
-        if page_kind == "model" or data["hero_description_after_bullets"]:
-            fields["hero_description_after_bullets"] = data["hero_description_after_bullets"]
+        fields["hero_description_after_bullets"] = data["hero_description_after_bullets"]
     return fields
 
 
@@ -1171,6 +1181,11 @@ def plan_files(
         rows.append(row)
         try:
             data = parse_markdown(path)
+            if data["hero_description_limit_exempt"]:
+                row["warnings"].append(
+                    f"Engine-hub Description under H1 lead text is {len(data['hero_description'])} characters; "
+                    f"accepted under the relaxed hub limit (standard limit: {MAX_HERO_DESCRIPTION_LENGTH})."
+                )
             page_entity, graph = canonical_page_entity(data["schema"])
             row["target_page_url"] = page_entity["url"]
             validate_schema_texts(data, page_entity, graph)
@@ -1244,8 +1259,7 @@ def plan_files(
         required_fields = {"h1", "hero_description", "meta_title", "meta_description", "schema_html"}
         if record.get("page_kind") in {"model", "hub"}:
             required_fields.add("hero_bullets")
-            if record.get("page_kind") == "model" or data["hero_description_after_bullets"]:
-                required_fields.add("hero_description_after_bullets")
+            required_fields.add("hero_description_after_bullets")
         elif data["hero_bullets"]:
             errors.append("The matched page does not expose a visible hero bullet list.")
         if data["hero_bullets"] and capabilities.get("hero_bullets") is not True:

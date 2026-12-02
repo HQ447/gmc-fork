@@ -5,8 +5,10 @@ import Icon from "../Icon";
 import UkFlag from "../UkFlag";
 import { useRegCheck } from "../quote/QuoteModal";
 import type { HubPageData } from "@/lib/hub";
+import AccentHeading from "@/components/hero/AccentHeading";
+import HeroBulletList from "@/components/hero/HeroBulletList";
 
-type Hero = HubPageData["hero"] & { heading?: string };
+type Hero = HubPageData["hero"] & { heading?: string; bullets?: string[] };
 type Spec = Hero["specCards"][number];
 
 /* Per-card tilt and lateral shift, top → bottom. The middle cards sit closest to
@@ -66,6 +68,7 @@ function SpecCard({ s, i }: { s: Spec; i: number }) {
 
 export default function HubHero({ data }: { data: HubPageData & { hero: Hero } }) {
   const h = data.hero;
+  const hasApprovedHeroCopy = Boolean(h.heading);
   const rc = useRegCheck();
 
   // "Mercedes OM651 Engine -" ends in a dash, and a normal space lets that dash
@@ -81,12 +84,12 @@ export default function HubHero({ data }: { data: HubPageData & { hero: Hero } }
     // Flat black / flat white, which is also exactly what the hero artwork was
     // rendered on — so the cutout's soft outer halo blends away instead of
     // showing as a patch, the way it would over a gradient.
-    <section className="relative overflow-hidden bg-white dark:bg-black lg:h-[calc(100svh-69px)] [@media(max-height:720px)]:lg:h-auto">
+    <section className={`relative overflow-hidden bg-white dark:bg-black ${hasApprovedHeroCopy ? "lg:min-h-[calc(100svh-69px)]" : "lg:h-[calc(100svh-69px)] [@media(max-height:720px)]:lg:h-auto"}`}>
       {/* kept (faint): backdrop-filter needs some high-frequency detail behind it
           or the glass spec cards read as flat painted panels */}
       <div aria-hidden className="hero-dots pointer-events-none absolute inset-0 opacity-25 dark:opacity-50" />
 
-      <div className="relative mx-auto flex h-full w-full max-w-[1440px] flex-col px-4 sm:px-6 lg:px-10 xl:px-14 pt-3 pb-4 lg:pt-3">
+      <div className={`relative mx-auto flex ${hasApprovedHeroCopy ? "lg:min-h-[calc(100svh-69px)]" : "h-full"} w-full max-w-[1440px] flex-col px-4 sm:px-6 lg:px-10 xl:px-14 pt-3 pb-4 lg:pt-3`}>
         {/* ================= BREADCRUMB ================= */}
         <nav className="flex shrink-0 flex-wrap items-center gap-x-2 gap-y-1 text-[12px] lg:text-[13px] text-ink-500 dark:text-white/60">
           {data.breadcrumb.map((b, i) => (
@@ -107,7 +110,7 @@ export default function HubHero({ data }: { data: HubPageData & { hero: Hero } }
             exactly as the mobile reference shows. From lg they rejoin one column. */}
         <div className="mt-3 grid min-h-0 flex-1 grid-cols-1 items-stretch gap-3 sm:gap-4 lg:mt-2 lg:grid-cols-[minmax(0,1.04fr)_minmax(0,0.96fr)] lg:gap-16 xl:gap-20">
           <div className="contents lg:flex lg:min-w-0 lg:flex-col lg:justify-center">
-            {/* ---- A: brand, title, alias ---- */}
+            {/* ---- A: brand, title, approved hero copy ---- */}
             <div className="order-1 min-w-0 lg:order-none">
               <div className="hidden items-center gap-3 lg:flex">
                 {/* eslint-disable-next-line @next/next/no-img-element */}
@@ -120,10 +123,18 @@ export default function HubHero({ data }: { data: HubPageData & { hero: Hero } }
                   own line. clamp() shrinks it just enough to keep that first line
                   whole on any phone, and caps at the old 30px on wider screens. */}
               <h1 className="mt-0 text-[clamp(21px,6.6vw,30px)] leading-[1.08] sm:text-[36px] lg:mt-3 lg:text-[42px] xl:text-[46px] [@media(max-height:820px)]:lg:text-[38px] font-extrabold tracking-tight text-ink-900 dark:text-white">
-                {h.heading ? h.heading : <>{titleLead}<br /><span className="text-primary-600 dark:text-primary-500">{h.titleHighlight}</span>{h.titleTail}</>}
+                {h.heading ? <AccentHeading text={h.heading} accentClassName="text-primary-600 dark:text-primary-400" /> : <>{titleLead}<br /><span className="text-primary-600 dark:text-primary-400">{h.titleHighlight}</span>{h.titleTail}</>}
               </h1>
 
-              <p className="mt-2 text-[13.5px] sm:text-[15px] lg:text-[15.5px] text-ink-600 dark:text-white/70">{h.alsoKnownAs}</p>
+              {hasApprovedHeroCopy ? (
+                <div className="mt-3 max-w-[520px]">
+                  <p className="text-[13.5px] sm:text-[15px] leading-[1.65] text-ink-700 dark:text-white/80">{h.description}</p>
+                  <HeroBulletList items={h.bullets} label="Compatible vehicle applications and guide prices" className="mt-2" textClassName="text-[13.5px] leading-[1.65] text-ink-700 dark:text-white/80 sm:text-[15px]" />
+                  {h.descriptionAfterBullets && <p className="mt-2 text-[13.5px] sm:text-[15px] leading-[1.65] text-ink-700 dark:text-white/80">{h.descriptionAfterBullets}</p>}
+                </div>
+              ) : (
+                h.alsoKnownAs && <p className="mt-2 text-[13.5px] sm:text-[15px] lg:text-[15.5px] text-ink-600 dark:text-white/70">{h.alsoKnownAs}</p>
+              )}
             </div>
 
             {/* ---- B: quick specs, blurb, reg check ---- */}
@@ -143,7 +154,7 @@ export default function HubHero({ data }: { data: HubPageData & { hero: Hero } }
                 ))}
               </div>
 
-              <p className="mt-4 max-w-[520px] text-[13.5px] sm:text-[15px] leading-[1.65] text-ink-700 dark:text-white/80 lg:mt-5">{h.description}</p>
+              {!hasApprovedHeroCopy && <p className="mt-4 max-w-[520px] text-[13.5px] sm:text-[15px] leading-[1.65] text-ink-700 dark:text-white/80 lg:mt-5">{h.description}</p>}
 
               {/* reg lookup — solid white pill, as in both references */}
               <form id="reg-check" onSubmit={rc.onSubmit} className="mt-4 flex max-w-[560px] items-stretch overflow-hidden rounded-xl border border-line bg-white p-1 shadow-[0_18px_40px_-18px_rgba(8,16,32,0.45)] dark:border-white/12 lg:mt-5">

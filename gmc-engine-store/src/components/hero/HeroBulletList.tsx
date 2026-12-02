@@ -26,8 +26,8 @@ export default function HeroBulletList({ items, label, className = "", textClass
       {items.map((text, index) => {
         const bullet = splitBullet(text);
         return (
-          <li key={`${index}-${text}`} className={`flex items-start gap-1.5 text-[11px] leading-[1.4] sm:text-[12px] ${textClassName}`}>
-            <Icon name="chevron-right" className="mt-[1px] h-3.5 w-3.5 shrink-0 text-primary-400" />
+          <li key={`${index}-${text}`} className={`flex items-start gap-1.5 ${textClassName}`}>
+            <Icon name="chevron-right" className="mt-[4px] h-3.5 w-3.5 shrink-0 text-primary-400" />
             <span className="min-w-0">
               {bullet.label && <strong className="font-bold">{bullet.label}:</strong>}
               {bullet.label ? ` ${bullet.detail}` : bullet.detail}
