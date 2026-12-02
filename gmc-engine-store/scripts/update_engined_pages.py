@@ -29,6 +29,34 @@ TEXT_FIELD_NAMES = ["H1", "Meta title", "Meta description"]
 MAX_LENGTHS = {"Meta title": 65, "Meta description": 170}
 MAX_HERO_DESCRIPTION_LENGTH = 120
 SPECIAL_DEDUP_TYPES = {"Organization", "WebSite", "BreadcrumbList", "FAQPage"}
+
+# These alternate SEO URLs are confirmed by the user to describe one existing
+# page. They are used only to explain why an input is skipped; the updater never
+# rewrites a source canonical URL or uses an alias as a page-record match.
+CONFIRMED_PAGE_URL_ALIASES = {
+    "https://www.engined.co.uk/land-rover-engines/defender-classic":
+        "https://www.engined.co.uk/land-rover-engines/defender",
+    "https://www.engined.co.uk/land-rover-engines/defender-new":
+        "https://www.engined.co.uk/land-rover-engines/defender",
+    "https://www.engined.co.uk/land-rover-engines/discovery-1-2":
+        "https://www.engined.co.uk/land-rover-engines/discovery",
+    "https://www.engined.co.uk/land-rover-engines/discovery-3":
+        "https://www.engined.co.uk/land-rover-engines/discovery",
+    "https://www.engined.co.uk/land-rover-engines/discovery-4":
+        "https://www.engined.co.uk/land-rover-engines/discovery",
+    "https://www.engined.co.uk/land-rover-engines/discovery-5":
+        "https://www.engined.co.uk/land-rover-engines/discovery",
+    "https://www.engined.co.uk/land-rover-engines/range-rover-classic-p38":
+        "https://www.engined.co.uk/land-rover-engines/range-rover",
+    "https://www.engined.co.uk/land-rover-engines/range-rover-l322":
+        "https://www.engined.co.uk/land-rover-engines/range-rover",
+    "https://www.engined.co.uk/land-rover-engines/range-rover-l405":
+        "https://www.engined.co.uk/land-rover-engines/range-rover",
+    "https://www.engined.co.uk/land-rover-engines/range-rover-l460":
+        "https://www.engined.co.uk/land-rover-engines/range-rover",
+    "https://www.engined.co.uk/mercedes-benz-engines/sls-amg-gt":
+        "https://www.engined.co.uk/mercedes-benz-engines/amg-gt",
+}
 REPORT_VERSION = 1
 
 
@@ -305,7 +333,16 @@ def validate_schema_texts(
     about_descriptions = values_named(page.get("about"), "description")
     about_descriptions = [value for value in about_descriptions if isinstance(value, str)]
     expected_description = data.get("schema_hero_description", data["hero_description"])
-    if any(value != expected_description for value in about_descriptions):
+
+    def normalize_hero_description(value: str) -> str:
+        # Markdown bullets are joined with " - " for comparison. Some approved
+        # schemas use sentence spacing instead of a final list separator; ignore
+        # only this presentation delimiter while still comparing every word.
+        value = re.sub(r"\s+-\s+", " ", value)
+        return re.sub(r"\s+", " ", value).strip()
+
+    normalized_expected = normalize_hero_description(expected_description)
+    if any(normalize_hero_description(value) != normalized_expected for value in about_descriptions):
         raise InputError("A schema description under the primary page's 'about' property does not match Description under H1.")
 
 
@@ -541,7 +578,13 @@ class LocalSiteData:
             if not isinstance(heading, str):
                 heading = " ".join(str(hero.get(key) or "").strip() for key in ("model", "titleSuffix", "highlight")).strip()
             table = record.get("engineTable") or {}
-            capabilities["compatibility"] = bool(self._rows_for(record))
+            engine_table = record.get("engineTable")
+            # An empty rows array is still a mapped, renderable catalogue
+            # component. Approved relationships may populate it from existing
+            # engine-family records during apply.
+            capabilities["compatibility"] = (
+                isinstance(engine_table, dict) and isinstance(engine_table.get("rows"), list)
+            )
             for index, row in enumerate(self._rows_for(record), start=1):
                 if not isinstance(row, dict):
                     continue
@@ -791,9 +834,18 @@ class LocalSiteData:
                 row = self._new_engine_row(item, record)
             row["variant"] = row.get("variant") or code
             row["code"] = code
-            row["page"] = item["name"] if item.get("url") else "No page available"
-            row["href"] = urlsplit(item["url"]).path if item.get("url") else ""
-            row["suppressEngineLink"] = not bool(item.get("url"))
+            if item.get("url"):
+                row["page"] = item["name"]
+                row["href"] = urlsplit(item["url"]).path
+                row["suppressEngineLink"] = False
+            elif isinstance(row.get("href"), str) and row.get("href") and not row.get("suppressEngineLink"):
+                # Keep an already stored destination; the input supplied no new
+                # URL, so this preserves existing data without inventing one.
+                row["page"] = row.get("page") or item["name"]
+            else:
+                row["page"] = "No page available"
+                row["href"] = ""
+                row["suppressEngineLink"] = True
             rows.append(row)
         list_names = [item.get("list_name") for item in relationships if item.get("list_name")]
         if list_names:
@@ -1012,11 +1064,30 @@ def catalogue_status(relationships: list[dict[str, Any]] | None, page_record: di
     records = page_record.get("catalogue_records")
     if not isinstance(records, list):
         return "blocked", "Existing local engine-family records are unavailable for relationship verification."
+    problems: list[str] = []
     for item in relationships:
         component = item.get("component")
         component_records = [record for record in records if isinstance(record, dict) and record.get("component") == component]
         if component == "unknown":
-            return "blocked", f"Cannot map ItemList '{item.get('list_name')}' to a visible page component."
+            problems.append(f"Cannot map ItemList '{item.get('list_name')}' to a visible page component")
+            continue
+        if not item.get("url") and not item.get("engine_code"):
+            # A label may say "CZSE engine" while the existing local record is
+            # simply named "CZSE". Accept only one exact, delimited code already
+            # present in this page's approved catalogue records.
+            named_codes: dict[str, str] = {}
+            for record in component_records:
+                code = str(record.get("engine_code") or "").strip()
+                if code and re.search(r"(?<![A-Za-z0-9])" + re.escape(code) + r"(?![A-Za-z0-9])", item["name"], re.I):
+                    named_codes.setdefault(code_key(code), code)
+            if len(named_codes) == 1:
+                item["engine_code"] = next(iter(named_codes.values()))
+            elif len(named_codes) > 1:
+                problems.append(
+                    f"ItemList item '{item['name']}' contains multiple existing engine codes "
+                    f"({', '.join(sorted(named_codes.values()))}); its relationship is ambiguous"
+                )
+                continue
         if item["url"]:
             candidates = [record for record in component_records if record.get("url") == item["url"]]
         elif item.get("engine_code"):
@@ -1034,7 +1105,9 @@ def catalogue_status(relationships: list[dict[str, Any]] | None, page_record: di
                 candidates = exact
         approved = [record for record in candidates if record.get("approved_for_page_update") is True]
         if len(approved) != 1:
-            return "blocked", f"No unique existing local {component} record matches '{item['name']}' exactly."
+            problems.append(f"No unique existing local {component} record matches '{item['name']}' exactly")
+    if problems:
+        return "blocked", "Cannot render every ItemList relationship: " + "; ".join(problems) + "."
     return "ready", None
 
 
@@ -1075,7 +1148,9 @@ def collect_inputs(inputs: list[Path]) -> list[Path]:
     return list(dict.fromkeys(p.resolve() for p in found))
 
 
-def plan_files(files: list[Path], pages: list[dict[str, Any]]) -> list[dict[str, Any]]:
+def plan_files(
+    files: list[Path], pages: list[dict[str, Any]], *, update_compatibility: bool = False
+) -> list[dict[str, Any]]:
     rows: list[dict[str, Any]] = []
     parsed: list[tuple[int, dict[str, Any], dict[str, Any], dict[str, Any], list[dict[str, Any]]]] = []
     for path in files:
@@ -1120,7 +1195,9 @@ def plan_files(files: list[Path], pages: list[dict[str, Any]]) -> list[dict[str,
         if index in duplicate_indices:
             row["validation_result"] = "failed"
             row["final_update_status"] = "skipped"
-            row["errors"].append("Duplicate target canonical URL occurs in this input batch; all files for this URL were skipped.")
+            row["errors"].append(
+                "Duplicate target canonical URL occurs in this input batch; all files for this URL were skipped."
+            )
             continue
         data, page_entity, extras = parsed_by_index[index]
         try:
@@ -1133,7 +1210,17 @@ def plan_files(files: list[Path], pages: list[dict[str, Any]]) -> list[dict[str,
         if record is None:
             row["validation_result"] = "skipped"
             row["final_update_status"] = "skipped"
-            row["errors"].append("No exact existing local page-data record matches this canonical URL; page creation is disabled.")
+            alias = CONFIRMED_PAGE_URL_ALIASES.get(row["target_page_url"])
+            if alias:
+                row["errors"].append(
+                    f"This confirmed alternate source URL refers to the existing page {alias}, but the "
+                    "schema's canonical URL is different. Exact canonical matching is required, so the "
+                    "updater will not rewrite it; use one consolidated approved file with the existing page URL."
+                )
+            else:
+                row["errors"].append(
+                    "No exact existing local page-data record matches this canonical URL; page creation is disabled."
+                )
             continue
         if not isinstance(record.get("fields"), dict):
             row["validation_result"] = "failed"
@@ -1165,7 +1252,7 @@ def plan_files(files: list[Path], pages: list[dict[str, Any]]) -> list[dict[str,
             errors.append("The matched page does not expose a visible hero bullet list.")
         if faqs is not None:
             required_fields.add("faqs")
-        if relationships is not None:
+        if relationships is not None and update_compatibility:
             required_fields.add("compatibility")
         missing_fields = sorted(required_fields - set(record["fields"]))
         if missing_fields:
@@ -1177,11 +1264,16 @@ def plan_files(files: list[Path], pages: list[dict[str, Any]]) -> list[dict[str,
         if faqs is not None and capabilities.get("faqs") is not True:
             row["faq_update_status"] = "blocked"
             errors.append("The existing page does not expose a visible FAQ component that can be replaced from FAQPage.")
-        if relationships is not None:
+        if relationships is not None and update_compatibility:
             status, error = catalogue_status(relationships, record)
             row["compatibility_update_status"] = status
             if error:
                 errors.append(error)
+        elif relationships is not None:
+            row["compatibility_update_status"] = "not_requested"
+            row["warnings"].append(
+                "ItemList relationships were retained in the approved JSON-LD; visible engine catalogue data was not requested for this run."
+            )
 
         try:
             final_schema = remove_global_duplicates(data["schema"], global_schema_entities(record))
@@ -1195,7 +1287,13 @@ def plan_files(files: list[Path], pages: list[dict[str, Any]]) -> list[dict[str,
             row["warnings"].append("Conflicting page-level schema was withheld because a visible FAQ or catalogue update could not be verified.")
             continue
 
-        updates = proposed_fields(data, final_schema, faqs, relationships, record.get("page_kind", ""))
+        updates = proposed_fields(
+            data,
+            final_schema,
+            faqs,
+            relationships if update_compatibility else None,
+            record.get("page_kind", ""),
+        )
         previous = record["fields"]
         changed = {key: value for key, value in updates.items() if previous.get(key) != value}
         row["validation_result"] = "passed"
@@ -1430,6 +1528,11 @@ def build_parser() -> argparse.ArgumentParser:
     parser.add_argument("--source-dir", type=Path, default=Path.home() / "Desktop" / "md-files", help="default recursive Markdown input directory")
     parser.add_argument("--site-root", type=Path, default=Path(__file__).resolve().parents[1], help="Next.js project root containing src/data")
     parser.add_argument("--site-origin", default=os.environ.get("NEXT_PUBLIC_SITE_URL", "https://www.engined.co.uk"), help="canonical site origin used to match local routes")
+    parser.add_argument(
+        "--update-compatibility",
+        action="store_true",
+        help="also replace visible engine catalogue rows from schema ItemList entries; disabled by default for content-only page updates",
+    )
     parser.add_argument("--report", type=Path, default=Path("engined-page-update-report.json"), help="JSON report path")
     parser.add_argument("--csv-report", type=Path, help="also write a CSV report")
     parser.add_argument("--backup-dir", type=Path, default=Path("engined-updater-backups"), help="backup directory used in apply mode")
@@ -1489,7 +1592,7 @@ def main(argv: list[str] | None = None) -> int:
             [args.report, args.csv_report],
             [*files, *site.paths.values(), args.approved_report],
         )
-        rows = plan_files(files, site.list_pages())
+        rows = plan_files(files, site.list_pages(), update_compatibility=args.update_compatibility)
         fingerprint = plan_fingerprint(rows)
         backup_file = None
         execution_mode = "apply" if args.apply else "dry_run"
