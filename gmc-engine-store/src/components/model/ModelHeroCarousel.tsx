@@ -18,13 +18,24 @@ export function EngineCard({
   onActivate?: () => void;
 }) {
   return (
-    <button type="button" onClick={onActivate} aria-label={`${card.code} engine`} className="group relative block w-full text-center outline-none focus-visible:ring-2 focus-visible:ring-primary-300 focus-visible:ring-offset-2 focus-visible:ring-offset-[#050913]">
-      <span className="pointer-events-none absolute inset-0 rounded-2xl transition-opacity duration-500" style={{ opacity: isCenter ? 1 : 0.7, boxShadow: isCenter ? "0 0 34px -5px rgba(45,135,255,0.75), 0 22px 38px -16px rgba(0,0,0,0.85)" : "0 18px 32px -18px rgba(0,0,0,0.8)" }} />
-      <span className="relative block min-h-[205px] overflow-hidden rounded-2xl border p-2.5 sm:min-h-[250px] sm:p-3 lg:min-h-[230px]" style={{ borderColor: isCenter ? "rgba(92,170,255,0.96)" : "rgba(92,154,235,0.58)", background: isCenter ? "linear-gradient(160deg, rgba(25,71,155,0.9) 0%, rgba(8,26,68,0.94) 55%, rgba(5,11,28,0.96) 100%)" : "linear-gradient(160deg, rgba(25,57,126,0.84) 0%, rgba(8,22,57,0.93) 58%, rgba(4,9,24,0.96) 100%)" }}>
-        <span className="pointer-events-none absolute inset-0 rounded-2xl" style={{ background: "linear-gradient(135deg, rgba(255,255,255,0.16), transparent 34%), radial-gradient(90px 70px at 8% 0%, rgba(80,160,255,0.25), transparent 72%)" }} />
+    <button type="button" onClick={onActivate} aria-label={`${card.code} engine${isCenter ? ", Popular Engine" : ""}`} className="group relative block w-full text-center outline-none focus-visible:ring-2 focus-visible:ring-primary-300 focus-visible:ring-offset-2 focus-visible:ring-offset-[#050913]">
+      <span className={`model-engine-card-glow pointer-events-none absolute inset-0 rounded-2xl transition-opacity duration-500 ${isCenter ? "model-engine-card-glow-active" : ""}`} />
+      {isCenter && (
+        <span className="model-engine-popular model-engine-popular-position model-engine-popular-mobile-position model-engine-popular-active pointer-events-none absolute left-[62%] z-20 whitespace-nowrap sm:left-[66%] lg:left-[112%]" aria-hidden="true">
+          <span className="block -rotate-[9deg]">Popular Engine</span>
+          <svg aria-hidden="true" viewBox="0 0 160 32" className="model-engine-popular-arrow model-engine-popular-arrow-mobile sm:hidden" fill="none">
+            <path d="M158 2C138 7 119 13 96 18C70 24 38 24 12 24M12 24Q16 20 20 16M12 24Q18 24 24 27" stroke="currentColor" strokeLinecap="round" strokeLinejoin="round" strokeWidth="1.8" />
+          </svg>
+          <svg aria-hidden="true" viewBox="0 0 64 42" className="model-engine-popular-arrow model-engine-popular-arrow-wide hidden sm:block" fill="none">
+            <path d="M59 5C42 5 28 12 24 27c-1 3-1 6 0 9m0 0-6-6m6 6 7-5" stroke="currentColor" strokeLinecap="round" strokeLinejoin="round" strokeWidth="1.8" />
+          </svg>
+        </span>
+      )}
+      <span className={`model-engine-card-face relative block min-h-[205px] overflow-hidden rounded-2xl border p-2.5 sm:min-h-[250px] sm:p-3 lg:min-h-[230px] ${isCenter ? "model-engine-card-face-active" : ""}`} style={{ borderColor: isCenter ? "rgba(126,190,255,0.82)" : "rgba(142,184,231,0.36)", background: isCenter ? "linear-gradient(148deg, rgba(26,73,139,0.62) 0%, rgba(8,25,53,0.76) 54%, rgba(4,10,22,0.84) 100%)" : "linear-gradient(148deg, rgba(20,49,91,0.48) 0%, rgba(7,19,40,0.66) 56%, rgba(3,8,18,0.78) 100%)", backdropFilter: "saturate(135%) blur(16px)", WebkitBackdropFilter: "saturate(135%) blur(16px)" }}>
+        <span className="model-engine-card-highlight pointer-events-none absolute inset-0 rounded-2xl" />
         <span className="relative block text-[23px] font-extrabold leading-none tracking-tight text-white sm:text-[31px] [text-shadow:0_2px_4px_rgba(0,0,0,0.55)]">{card.code}</span>
         <span className="relative mt-1 block truncate text-[10px] font-medium text-white/80 sm:text-[13px]">{card.spec}</span>
-        <span className="relative mt-2 flex h-[116px] items-center justify-center sm:mt-3 sm:h-[142px] lg:h-[124px]">
+        <span className="relative mt-2 flex h-[108px] items-center justify-center sm:mt-3 sm:h-[132px] lg:h-[112px]">
           {/* eslint-disable-next-line @next/next/no-img-element */}
           <img src={card.image} alt="" draggable={false} className="h-full w-full scale-105 object-contain drop-shadow-[0_10px_12px_rgba(0,0,0,0.7)]" />
         </span>
@@ -43,6 +54,9 @@ export default function ModelHeroCarousel({ cards, desktop = false }: { cards: C
   const total = cards.length;
   const featuredIndex = Math.max(0, cards.findIndex((c) => "featured" in c && c.featured));
   const [center, setCenter] = useState(featuredIndex);
+  const [railWidth, setRailWidth] = useState(0);
+  const [viewportWidth, setViewportWidth] = useState(0);
+  const railRef = useRef<HTMLDivElement>(null);
   const dragX = useRef(0);
   const moved = useRef(0);
   const animLock = useRef(0);
@@ -54,6 +68,23 @@ export default function ModelHeroCarousel({ cards, desktop = false }: { cards: C
     }, 4500);
     return () => window.clearInterval(id);
   }, [total]);
+
+  useEffect(() => {
+    const updateWidth = () => setViewportWidth(window.innerWidth);
+    updateWidth();
+    window.addEventListener("resize", updateWidth);
+    return () => window.removeEventListener("resize", updateWidth);
+  }, []);
+
+  useEffect(() => {
+    const rail = railRef.current;
+    if (!rail) return;
+    const updateWidth = () => setRailWidth(rail.clientWidth);
+    updateWidth();
+    const observer = new ResizeObserver(updateWidth);
+    observer.observe(rail);
+    return () => observer.disconnect();
+  }, [desktop]);
 
   const go = (dir: number) => {
     const now = Date.now();
@@ -78,40 +109,59 @@ export default function ModelHeroCarousel({ cards, desktop = false }: { cards: C
     setTimeout(() => (moved.current = 0), 0);
   };
 
+  const cardWidth = desktop ? 198 : viewportWidth >= 640 ? 184 : railWidth > 0 && railWidth < 360 ? 112 : 126;
+  const desiredOffset = desktop ? 165 : 104;
+  const availableOffset = railWidth > 0
+    ? Math.max(0, (railWidth - cardWidth * 0.78) / 2 - 48)
+    : desktop ? 165 : 84;
+  const sideCardOffset = Math.min(desiredOffset, availableOffset);
+  const navigationInset = railWidth > 0
+    ? Math.max(6, railWidth / 2 - sideCardOffset - (cardWidth * 0.78) / 2 - 14 - 36)
+    : 6;
+
   return (
-    <div className={desktop ? "absolute inset-x-0 top-[-8px] z-[60]" : "relative lg:hidden"}>
+    <div className={desktop ? "absolute inset-x-0 top-0 z-[60]" : "relative lg:hidden"}>
       <div
-        className={`relative mx-auto ${desktop ? "h-[220px] max-w-[900px] overflow-visible" : "h-[288px] overflow-hidden"} select-none`}
+        ref={railRef}
+        className={`relative mx-auto w-full ${desktop ? "h-[220px] max-w-[900px] overflow-visible" : "h-[288px] overflow-hidden sm:overflow-visible"} select-none`}
         style={{ touchAction: "pan-y" }}
         onPointerDown={onDown}
         onPointerMove={onMove}
         onPointerUp={onUp}
         onPointerLeave={onUp}
       >
-        <button
-          type="button"
-          onClick={() => go(-1)}
-          aria-label="Previous engine"
-          className="absolute left-0 top-1/2 z-[80] grid h-9 w-9 -translate-y-1/2 place-items-center rounded-full border border-primary-400/60 bg-primary-500/10 text-primary-300 backdrop-blur-xl transition-all hover:bg-primary-500/25 hover:text-white"
-        >
-          <Icon name="chevron-left" className="h-4 w-4" />
-        </button>
-        <button
-          type="button"
-          onClick={() => go(1)}
-          aria-label="Next engine"
-          className="absolute right-0 top-1/2 z-[80] grid h-9 w-9 -translate-y-1/2 place-items-center rounded-full border border-primary-400/60 bg-primary-500/10 text-primary-300 backdrop-blur-xl transition-all hover:bg-primary-500/25 hover:text-white"
-        >
-          <Icon name="chevron-right" className="h-4 w-4" />
-        </button>
+        {total > 1 && (
+          <>
+            <button
+              type="button"
+              onClick={() => go(-1)}
+              aria-label="Previous engine"
+              className="model-engine-carousel-arrow absolute top-1/2 z-[80] grid h-9 w-9 -translate-y-1/2 place-items-center rounded-full border text-primary-200 transition-all hover:text-white"
+              style={{ left: `${navigationInset}px` }}
+            >
+              <Icon name="chevron-left" className="h-4 w-4" />
+            </button>
+            <button
+              type="button"
+              onClick={() => go(1)}
+              aria-label="Next engine"
+              className="model-engine-carousel-arrow absolute top-1/2 z-[80] grid h-9 w-9 -translate-y-1/2 place-items-center rounded-full border text-primary-200 transition-all hover:text-white"
+              style={{ right: `${navigationInset}px` }}
+            >
+              <Icon name="chevron-right" className="h-4 w-4" />
+            </button>
+          </>
+        )}
 
         {cards.map((card, cardIdx) => {
           const forwardOffset = (cardIdx - center + total) % total;
-          const offset = forwardOffset > total / 2 ? forwardOffset - total : forwardOffset;
+          const offset = total === 2 && cardIdx !== center
+            ? (center === 0 ? 1 : -1)
+            : forwardOffset > total / 2 ? forwardOffset - total : forwardOffset;
           const distance = Math.abs(offset);
           const isCenter = offset === 0;
           const isSide = distance === 1;
-          const xOffset = offset * (desktop ? 165 : 104);
+          const xOffset = offset * sideCardOffset;
           const yOffset = isCenter ? 0 : isSide ? 8 : 18;
           const scale = isCenter ? 1 : isSide ? 0.78 : 0.56;
           const opacity = isCenter ? 1 : isSide ? 0.72 : 0;
@@ -135,7 +185,7 @@ export default function ModelHeroCarousel({ cards, desktop = false }: { cards: C
                 initial={false}
                 animate={{ x: xOffset, y: yOffset, scale, opacity, rotate }}
                 transition={{ duration: 0.85, ease: [0.22, 1, 0.36, 1] }}
-                className="w-[126px] sm:w-[184px] lg:w-[198px]"
+                className={`w-[126px] sm:w-[184px] lg:w-[198px] ${railWidth > 0 && !desktop && railWidth < 360 ? "max-[420px]:w-[112px]" : ""}`}
               >
                 <div className="hero-float" style={floatVars}>
                   <EngineCard

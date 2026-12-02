@@ -3,17 +3,32 @@ import Icon from "../Icon";
 import type { ModelPageData } from "@/lib/model";
 import { resolveHref } from "@/lib/links";
 import { brandSlugFor } from "@/lib/slugs";
+import { hubSlugs } from "@/lib/hub";
 import ModelHeroCarousel from "./ModelHeroCarousel";
 import AccentHeading from "@/components/hero/AccentHeading";
 import HeroBulletList from "@/components/hero/HeroBulletList";
 
 type Data = ModelPageData["hero"] & { heading?: string; bullets?: string[] };
 
+const engineHubByCode = new Map(hubSlugs.map((slug) => [slug.replace(/[^a-z0-9]/gi, "").toLowerCase(), slug]));
+
+function getEngineBulletLinks(bullets?: string[]): Record<string, string> {
+  const links: Record<string, string> = {};
+  for (const bullet of bullets ?? []) {
+    const label = bullet.match(/^\s*(?:[-*+]\s*)?\*\*(.+?):\*\*/)?.[1];
+    if (!label) continue;
+    const slug = engineHubByCode.get(label.replace(/[^a-z0-9]/gi, "").toLowerCase());
+    if (slug) links[label] = `/engines/${slug}`;
+  }
+  return links;
+}
+
 export default function ModelHero({ data, trustBadges }: { data: Data; trustBadges: Data["trustBadges"] }) {
+  const engineBulletLinks = getEngineBulletLinks(data.bullets);
   return (
-    <section className="hero-bg relative overflow-hidden pb-5 text-white sm:pb-0">
+    <section className="model-hero hero-bg relative overflow-hidden pb-5 text-white sm:pb-0">
       <div className="hero-dots pointer-events-none absolute inset-0 overflow-hidden" />
-      <div className="relative z-10 mx-auto w-full max-w-[1400px] px-4 pb-2 pt-4 sm:px-6 lg:px-8 lg:pb-6 lg:pt-6">
+      <div className="relative z-10 mx-auto w-full max-w-content px-4 pb-2 pt-4 sm:px-6 lg:px-8 lg:pb-6 lg:pt-6">
         <nav aria-label="Breadcrumb" className="flex flex-wrap items-center gap-2 text-[11px] font-semibold text-white/55">
           <Link href="/" className="transition-colors hover:text-white">Home</Link>
           <Icon name="chevron-right" className="h-3 w-3 opacity-60" />
@@ -31,7 +46,7 @@ export default function ModelHero({ data, trustBadges }: { data: Data; trustBadg
               <img src={data.logo} alt="" draggable={false} className="h-11 w-11 object-contain drop-shadow-[0_4px_12px_rgba(0,0,0,0.5)] lg:h-[60px] lg:w-[60px]" />
               <span className="text-[15px] font-semibold text-white/75">{data.brand}</span>
             </div>
-            <h1 className="mt-1 text-[30px] font-extrabold leading-[1.05] tracking-tight text-white sm:text-4xl lg:text-[46px]">
+            <h1 className="mt-1 text-[30px] font-extrabold leading-[1.16] tracking-tight text-white sm:text-4xl lg:text-[46px]">
               {data.heading ? (
                 <span className="block"><AccentHeading text={data.heading} accentClassName="text-primary-400" /></span>
               ) : (
@@ -42,8 +57,19 @@ export default function ModelHero({ data, trustBadges }: { data: Data; trustBadg
                 </>
               )}
             </h1>
+            <svg aria-hidden="true" viewBox="0 0 160 18" className="model-hero-title-accent" fill="none">
+              <defs>
+                <linearGradient id="model-title-accent-gradient" x1="3" y1="14" x2="158" y2="4" gradientUnits="userSpaceOnUse">
+                  <stop stopColor="#8ec5ff" />
+                  <stop offset="0.48" stopColor="#3b82f6" />
+                  <stop offset="0.86" stopColor="#2563eb" />
+                  <stop offset="1" stopColor="#2563eb" stopOpacity="0" />
+                </linearGradient>
+              </defs>
+              <path d="M3 14C47 7 100 2 157 5" stroke="url(#model-title-accent-gradient)" strokeLinecap="round" strokeWidth="4.5" />
+            </svg>
             <p className="mt-3 max-w-md text-[13px] leading-relaxed text-white/75 sm:text-[14px]">{data.description}</p>
-            <HeroBulletList items={data.bullets} label="Engine family guide prices" className="mt-2 max-w-[560px]" textClassName="text-[13px] leading-relaxed text-white/85 sm:text-[14px]" />
+            <HeroBulletList items={data.bullets} label="Engine family guide prices" className="model-hero-bullets mt-2 max-w-[560px]" textClassName="text-[13px] leading-relaxed text-white/85 sm:text-[14px]" expandParentheticals labelLinks={engineBulletLinks} />
             {data.longDescription && <p className="mt-2 max-w-lg text-[12px] leading-relaxed text-white/55">{data.longDescription}</p>}
 
             <form id="reg-check" className="relative mt-5 h-[54px] w-full max-w-[580px] overflow-hidden rounded-lg border border-primary-500/30 bg-white shadow-[0_18px_40px_-18px_rgba(0,0,0,0.65),0_0_30px_-14px_rgba(96,165,250,0.55)] lg:mt-6 lg:h-[60px]">
@@ -59,33 +85,33 @@ export default function ModelHero({ data, trustBadges }: { data: Data; trustBadg
             </form>
           </div>
 
-          <div className="relative min-w-0 lg:col-span-3 lg:-translate-x-10">
-            <div className="relative z-20 mt-0 hidden h-[218px] sm:h-[268px] lg:-translate-y-8 lg:block lg:h-[235px]">
+          <div className="relative min-w-0 lg:col-span-3">
+            <div className="relative z-20 mt-0 hidden h-[218px] sm:h-[268px] lg:block lg:h-[235px]">
               <div className="relative mx-auto h-full max-w-[900px]">
                 <ModelHeroCarousel cards={data.cards} desktop />
               </div>
             </div>
-            <div className="relative z-20 lg:hidden">
+            <div className="relative z-20 sm:mt-8 lg:hidden">
               <ModelHeroCarousel cards={data.cards} />
             </div>
 
-            <div className="brand-hero-plate lg:-mt-12">
-              <svg viewBox="0 0 1000 320" preserveAspectRatio="none" className="pointer-events-none absolute bottom-0 left-1/2 h-[96px] w-[96%] -translate-x-1/2 sm:h-[112px] sm:w-[92%] lg:h-[180px] lg:w-[96%]" fill="none" style={{ filter: "drop-shadow(0 0 5px rgba(72,150,255,0.95)) drop-shadow(0 0 16px rgba(37,99,235,0.72))", zIndex: 1 }}>
+            <div className="model-hero-plate lg:-mt-12">
+              <svg viewBox="0 0 1000 320" preserveAspectRatio="none" className="pointer-events-none absolute bottom-0 left-1/2 h-[96px] w-full -translate-x-1/2 sm:h-[112px] sm:w-[96%] lg:h-[180px] lg:w-full" fill="none" style={{ filter: "drop-shadow(0 0 5px rgba(72,150,255,0.95)) drop-shadow(0 0 16px rgba(37,99,235,0.72))", zIndex: 1 }}>
                 <ellipse cx="500" cy="270" rx="450" ry="54" stroke="#67b1ff" strokeWidth="2.5" opacity="0.9" />
                 <ellipse cx="500" cy="270" rx="350" ry="38" stroke="#83c2ff" strokeWidth="1.5" opacity="0.62" />
                 <ellipse cx="500" cy="270" rx="220" ry="22" stroke="#8ecbff" strokeWidth="1.5" opacity="0.42" />
               </svg>
               {/* eslint-disable-next-line @next/next/no-img-element */}
-              <img src={data.carImage} alt={data.model} draggable={false} className="vehicle-cutout brand-hero-car pointer-events-none select-none" />
+              <img src={data.carImage} alt={data.model} draggable={false} className="vehicle-cutout model-hero-car pointer-events-none select-none" />
             </div>
           </div>
         </div>
 
-        <div className="mt-8 border-t border-white/15 pt-5 lg:mt-2 lg:pt-6">
-          <div className="grid grid-cols-1 gap-4 sm:grid-cols-2 lg:grid-cols-4 lg:divide-x lg:divide-white/15">
+        <div className="mt-8 lg:mt-2">
+          <div className="grid grid-cols-1 gap-2 sm:grid-cols-2 lg:grid-cols-4">
             {trustBadges.map((badge) => (
-              <div key={badge.title} className="flex items-start gap-3 lg:px-5 first:lg:pl-0">
-                <Icon name={badge.icon} className="mt-0.5 h-7 w-7 shrink-0 text-primary-400" />
+              <div key={badge.title} className="model-hero-badge flex min-h-[54px] items-center gap-3 px-4 py-2">
+                <Icon name={badge.icon} className="h-6 w-6 shrink-0 text-primary-300" />
                 <div>
                   <p className="text-[13px] font-bold leading-tight text-white">{badge.title}</p>
                   <p className="mt-1 text-[11px] leading-snug text-white/60">{badge.subtitle}</p>

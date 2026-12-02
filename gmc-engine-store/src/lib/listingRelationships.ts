@@ -125,6 +125,32 @@ function modelAliases(model: ModelReference): string[] {
   return [...new Set(aliases.map(compact).filter(Boolean))];
 }
 
+let heroBulletModelPrefixes: { model: ModelReference; prefix: string }[] | undefined;
+
+/** Match the vehicle-name prefix in a hub hero bullet to a real model route. */
+export function modelLinkForHeroBullet(label: string): { text: string; href: string } | undefined {
+  if (!heroBulletModelPrefixes) {
+    heroBulletModelPrefixes = modelReferences()
+      .flatMap((model) => {
+        const prefixes = [`${model.brandName} ${model.name}`];
+        if (model.brandSlug === "volkswagen-engines") prefixes.push(`VW ${model.name}`);
+        if (model.brandSlug === "mercedes-benz-engines") prefixes.push(`Mercedes ${model.name}`);
+        return [...new Set(prefixes)].map((prefix) => ({ model, prefix }));
+      })
+      .sort((a, b) => b.prefix.length - a.prefix.length);
+  }
+
+  for (const { model, prefix } of heroBulletModelPrefixes) {
+    const matched = label.slice(0, prefix.length);
+    const boundary = label[prefix.length];
+    if (matched.toLowerCase() === prefix.toLowerCase() && (!boundary || /\s/.test(boundary) || boundary === "(" || boundary === "[")) {
+      return { text: matched, href: model.href };
+    }
+  }
+
+  return undefined;
+}
+
 function phraseInText(text: string, phrase: string): boolean {
   if (!phrase) return false;
   return (`-${compact(text)}-`).includes(`-${phrase}-`);

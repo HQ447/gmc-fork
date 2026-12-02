@@ -1,5 +1,6 @@
 "use client";
 
+import { useEffect, useId, useRef, useState } from "react";
 import Link from "next/link";
 import Icon from "../Icon";
 import UkFlag from "../UkFlag";
@@ -62,6 +63,65 @@ function SpecCard({ s, i }: { s: Spec; i: number }) {
         <span className="min-w-0 truncate text-[12px] sm:text-[14px] lg:text-[15.5px] font-bold leading-tight text-ink-900 dark:text-white">{s.value}</span>
       </div>
       <p className="relative mt-0.5 truncate pl-[26px] text-[10px] sm:pl-[30px] sm:text-[11.5px] lg:pl-[32px] lg:text-[12.5px] leading-none text-ink-500 dark:text-white/55">{s.label}</p>
+    </div>
+  );
+}
+
+function ExpandableAfterBullets({ text }: { text: string }) {
+  const paragraphId = useId();
+  const measureRef = useRef<HTMLParagraphElement>(null);
+  const [expanded, setExpanded] = useState(false);
+  const [canExpand, setCanExpand] = useState(false);
+  const [heights, setHeights] = useState({ full: 0, collapsed: 0 });
+
+  useEffect(() => {
+    const measure = measureRef.current;
+    if (!measure) return;
+
+    const update = () => {
+      const style = window.getComputedStyle(measure);
+      const lineHeight = Number.parseFloat(style.lineHeight) || 24;
+      const full = measure.getBoundingClientRect().height;
+      const collapsed = lineHeight * 3;
+      setHeights({ full, collapsed });
+      setCanExpand(full > collapsed + 1);
+    };
+
+    update();
+    const observer = new ResizeObserver(update);
+    observer.observe(measure);
+    return () => observer.disconnect();
+  }, [text]);
+
+  const copyClassName = "text-[13.5px] leading-[1.65] text-ink-700 dark:text-white/80 sm:text-[15px]";
+
+  return (
+    <div className="relative mt-2 max-w-full">
+      <p
+        id={paragraphId}
+        className={`${copyClassName} overflow-hidden transition-[max-height] duration-300 ease-out ${canExpand && !expanded ? "hub-hero-after-bullets-clamped pr-8" : ""}`}
+        style={canExpand ? { maxHeight: `${expanded ? heights.full : heights.collapsed}px` } : undefined}
+      >
+        {text}
+      </p>
+      <p ref={measureRef} aria-hidden="true" className={`hub-hero-after-bullets-measure ${copyClassName} pr-8`}>
+        {text}
+      </p>
+      {canExpand && (
+        <button
+          type="button"
+          aria-label={expanded ? "Collapse compatibility note" : "Expand full compatibility note"}
+          aria-expanded={expanded}
+          aria-controls={paragraphId}
+          onClick={() => setExpanded((value) => !value)}
+          className={expanded
+            ? "ml-auto mt-1.5 flex h-6 w-7 items-center justify-center rounded-md text-primary-600 transition-colors hover:bg-ink-100 focus-visible:outline focus-visible:outline-2 focus-visible:outline-primary-500 dark:text-primary-300 dark:hover:bg-white/10"
+            : "absolute bottom-0 right-0 inline-flex h-[1.65em] w-7 items-center justify-end rounded-md bg-gradient-to-l from-white via-white/95 to-transparent pl-1 text-primary-600 focus-visible:outline focus-visible:outline-2 focus-visible:outline-primary-500 dark:from-black dark:via-black/95 dark:text-primary-300"
+          }
+        >
+          <Icon name="chevron-down" className={`h-3.5 w-3.5 transition-transform duration-200 ${expanded ? "rotate-180" : ""}`} />
+        </button>
+      )}
     </div>
   );
 }
@@ -129,8 +189,8 @@ export default function HubHero({ data }: { data: HubPageData & { hero: Hero } }
               {hasApprovedHeroCopy ? (
                 <div className="mt-3 max-w-[520px]">
                   <p className="text-[13.5px] sm:text-[15px] leading-[1.65] text-ink-700 dark:text-white/80">{h.description}</p>
-                  <HeroBulletList items={h.bullets} label="Compatible vehicle applications and guide prices" className="mt-2" textClassName="text-[13.5px] leading-[1.65] text-ink-700 dark:text-white/80 sm:text-[15px]" />
-                  {h.descriptionAfterBullets && <p className="mt-2 text-[13.5px] sm:text-[15px] leading-[1.65] text-ink-700 dark:text-white/80">{h.descriptionAfterBullets}</p>}
+                  <HeroBulletList items={h.bullets} label="Compatible vehicle applications and guide prices" className="mt-2" textClassName="text-[13.5px] leading-[1.65] text-ink-700 dark:text-white/80 sm:text-[15px]" labelLinks={h.bulletLabelLinks} />
+                  {h.descriptionAfterBullets && <ExpandableAfterBullets text={h.descriptionAfterBullets} />}
                 </div>
               ) : (
                 h.alsoKnownAs && <p className="mt-2 text-[13.5px] sm:text-[15px] lg:text-[15.5px] text-ink-600 dark:text-white/70">{h.alsoKnownAs}</p>
