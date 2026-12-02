@@ -94,7 +94,7 @@ function readListings(): ListingReference[] {
 
 function modelReferences(): ModelReference[] {
   if (modelCache) return modelCache;
-  modelCache = (Object.values(modelPage) as any[]).map((model) => ({
+  modelCache = Object.values(modelPage as Record<string, any>).map((model) => ({
     brandSlug: model.brandSlug,
     modelSlug: model.slug,
     href: `/${model.brandSlug}/${model.slug}`,

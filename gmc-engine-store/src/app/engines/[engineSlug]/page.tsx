@@ -30,7 +30,7 @@ export function generateMetadata({ params }: { params: Params }): Metadata {
 export default function EngineHubPage({ params }: { params: Params }) {
   const data = getHubData(params.engineSlug);
   if (!data) notFound();
-  const schema = (data as typeof data & { schema?: Record<string, unknown> }).schema;
+  const schema = (data as typeof data & { schema?: string | Record<string, unknown> }).schema;
 
   return (
     <>

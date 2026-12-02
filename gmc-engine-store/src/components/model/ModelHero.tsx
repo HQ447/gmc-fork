@@ -4,8 +4,10 @@ import type { ModelPageData } from "@/lib/model";
 import { resolveHref } from "@/lib/links";
 import { brandSlugFor } from "@/lib/slugs";
 import ModelHeroCarousel from "./ModelHeroCarousel";
+import AccentHeading from "@/components/hero/AccentHeading";
+import HeroBulletList from "@/components/hero/HeroBulletList";
 
-type Data = ModelPageData["hero"] & { heading?: string };
+type Data = ModelPageData["hero"] & { heading?: string; bullets?: string[] };
 
 export default function ModelHero({ data, trustBadges }: { data: Data; trustBadges: Data["trustBadges"] }) {
   return (
@@ -31,7 +33,7 @@ export default function ModelHero({ data, trustBadges }: { data: Data; trustBadg
             </div>
             <h1 className="mt-1 text-[30px] font-extrabold leading-[1.05] tracking-tight text-white sm:text-4xl lg:text-[46px]">
               {data.heading ? (
-                <span className="block">{data.heading}</span>
+                <span className="block"><AccentHeading text={data.heading} accentClassName="text-primary-400" /></span>
               ) : (
                 <>
                   <span className="block">{data.model}</span>
@@ -41,7 +43,8 @@ export default function ModelHero({ data, trustBadges }: { data: Data; trustBadg
               )}
             </h1>
             <p className="mt-3 max-w-md text-[13px] leading-relaxed text-white/75 sm:text-[14px]">{data.description}</p>
-            <p className="mt-2 max-w-lg text-[12px] leading-relaxed text-white/55">{data.longDescription}</p>
+            <HeroBulletList items={data.bullets} label="Engine family guide prices" className="mt-2 max-w-[560px]" textClassName="text-white/85" />
+            {data.longDescription && <p className="mt-2 max-w-lg text-[12px] leading-relaxed text-white/55">{data.longDescription}</p>}
 
             <form id="reg-check" className="relative mt-5 h-[54px] w-full max-w-[580px] overflow-hidden rounded-lg border border-primary-500/30 bg-white shadow-[0_18px_40px_-18px_rgba(0,0,0,0.65),0_0_30px_-14px_rgba(96,165,250,0.55)] lg:mt-6 lg:h-[60px]">
               <div className="relative flex h-full items-stretch">

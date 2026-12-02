@@ -11,14 +11,16 @@ import ModelFaqs from "@/components/model/ModelFaqs";
 import ModelRelated from "@/components/model/ModelRelated";
 import ModelCta from "@/components/model/ModelCta";
 import PageJsonLd from "@/components/PageJsonLd";
-import modelPage from "@/data/modelPage.json";
-import { getModelData } from "@/lib/model";
+import { getModelData, modelSlugs } from "@/lib/model";
 import { getListingsForModel, withModelEngineRowLinks } from "@/lib/listingRelationships";
 
 type Params = { brandSlug: string; modelSlug: string };
 
 export function generateStaticParams() {
-  return Object.values(modelPage).map((m) => ({ brandSlug: m.brandSlug, modelSlug: m.slug }));
+  return modelSlugs.flatMap((modelSlug) => {
+    const model = getModelData(modelSlug);
+    return model ? [{ brandSlug: model.brandSlug, modelSlug: model.slug }] : [];
+  });
 }
 
 export function generateMetadata({ params }: { params: Params }): Metadata {
@@ -40,7 +42,7 @@ export default function ModelPage({ params }: { params: Params }) {
     ...data.engineTable,
     rows: withModelEngineRowLinks(data.engineTable.rows, compatibleListings),
   };
-  const schema = (data as typeof data & { schema?: Record<string, unknown> }).schema;
+  const schema = (data as typeof data & { schema?: string | Record<string, unknown> }).schema;
 
   return (
     <>

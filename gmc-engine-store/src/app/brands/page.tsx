@@ -9,7 +9,7 @@ export const metadata: Metadata = {
 };
 
 export default function BrandsPage() {
-  const brands = Object.entries(brandPage).sort(([, a], [, b]) => a.hero.name.localeCompare(b.hero.name));
+  const brands = Object.entries(brandPage as Record<string, any>).sort(([, a], [, b]) => a.hero.name.localeCompare(b.hero.name));
 
   return (
     <>

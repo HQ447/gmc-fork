@@ -9,7 +9,7 @@ export const metadata: Metadata = {
 };
 
 export default function EnginesPage() {
-  const hubs = Object.entries(hubPage).sort(([, a], [, b]) => {
+  const hubs = Object.entries(hubPage as Record<string, any>).sort(([, a], [, b]) => {
     const left = `${a.hero.brand} ${a.engineSlug}`;
     const right = `${b.hero.brand} ${b.engineSlug}`;
     return left.localeCompare(right);

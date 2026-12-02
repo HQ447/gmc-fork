@@ -9,11 +9,11 @@ export type NavMenu = { engines: NavMenuItem[]; brands: NavMenuItem[] };
  * per engine hub), so the menu never links to a 404 and grows as pages are added.
  */
 export function getNavMenu(): NavMenu {
-  const brands = Object.entries(brandPage).map(([slug, p]) => ({
+  const brands = Object.entries(brandPage as Record<string, any>).map(([slug, p]) => ({
     label: (p as { hero: { name?: string; brand?: string } }).hero.name || (p as { hero: { brand?: string } }).hero.brand || slug,
     href: `/${slug}`,
   }));
-  const engines = Object.entries(hubPage).map(([slug, p]) => ({
+  const engines = Object.entries(hubPage as Record<string, any>).map(([slug, p]) => ({
     label: `${(p as { hero: { brand: string } }).hero.brand} ${slug.toUpperCase()} engine`,
     href: `/engines/${slug}`,
   }));

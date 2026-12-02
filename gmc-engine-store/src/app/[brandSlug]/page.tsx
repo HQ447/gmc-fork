@@ -33,7 +33,7 @@ export function generateMetadata({ params }: { params: { brandSlug: string } }):
 export default function BrandPage({ params }: { params: { brandSlug: string } }) {
   const data = getBrandData(params.brandSlug);
   if (!data) notFound();
-  const schema = (data as typeof data & { schema?: Record<string, unknown> }).schema;
+  const schema = (data as typeof data & { schema?: string | Record<string, unknown> }).schema;
 
   return (
     <>

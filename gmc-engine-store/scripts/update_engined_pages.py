@@ -25,8 +25,9 @@ from urllib.parse import urlsplit
 
 
 SECTION_NAMES = ["H1", "Description under H1", "Meta title", "Meta description", "Schema"]
-TEXT_FIELD_NAMES = ["H1", "Description under H1", "Meta title", "Meta description"]
-MAX_LENGTHS = {"Description under H1": 120, "Meta title": 65, "Meta description": 170}
+TEXT_FIELD_NAMES = ["H1", "Meta title", "Meta description"]
+MAX_LENGTHS = {"Meta title": 65, "Meta description": 170}
+MAX_HERO_DESCRIPTION_LENGTH = 120
 SPECIAL_DEDUP_TYPES = {"Organization", "WebSite", "BreadcrumbList", "FAQPage"}
 REPORT_VERSION = 1
 
@@ -97,6 +98,86 @@ def parse_schema_section(body: str) -> tuple[str, dict[str, Any]]:
     return raw, parsed
 
 
+def validate_plain_text(name: str, value: str) -> None:
+    if "```" in value or "~~~" in value:
+        raise InputError(f"'{name}' must contain plain text, not a fenced code block.")
+    if re.search(
+        r"\[[^\]]+\]\([^)]+\)|<\/?[A-Za-z][^>]*>|^\s*(?:#{1,6}\s|[-*+]\s|\d+[.)]\s|>)",
+        value,
+        re.M,
+    ):
+        raise InputError(f"'{name}' must contain plain text without Markdown links, HTML, or block formatting.")
+
+
+def bullet_plain_text(bullet: str) -> str:
+    """Convert the supported bold bullet label to plain text for schema matching."""
+    match = re.match(r"^\*\*(.+?):\*\*\s*(.*)$", bullet) or re.match(r"^\*\*(.+?)\*\*:\s*(.*)$", bullet)
+    if match:
+        return f"{match.group(1)}: {match.group(2)}".rstrip()
+    if re.search(r"[`*_~]", bullet):
+        raise InputError("Description bullets may use bold only for a leading label; other Markdown formatting is unsupported.")
+    return bullet
+
+
+def parse_hero_description(body: str) -> dict[str, Any]:
+    """Parse a lead paragraph, an optional Markdown bullet list, and an optional closing paragraph."""
+    intro_lines: list[str] = []
+    bullets: list[str] = []
+    closing_lines: list[str] = []
+    state = "intro"
+
+    for raw_line in body.splitlines():
+        if not raw_line.strip():
+            continue
+        bullet_match = re.match(r"^[ \t]*[-*+][ \t]+(.+?)[ \t]*$", raw_line)
+        if bullet_match:
+            if state == "closing":
+                raise InputError("Description bullets must be one contiguous list before any closing paragraph.")
+            state = "bullets"
+            bullets.append(bullet_match.group(1).strip())
+            continue
+
+        content = raw_line.strip()
+        if state == "intro":
+            intro_lines.append(content)
+        elif state == "bullets" and raw_line[:1].isspace() and bullets:
+            # Support a wrapped bullet detail only when the continuation is indented.
+            bullets[-1] = f"{bullets[-1]} {content}"
+        else:
+            state = "closing"
+            closing_lines.append(content)
+
+    intro = " ".join(intro_lines).strip()
+    closing = " ".join(closing_lines).strip()
+    if not intro:
+        raise InputError("'Description under H1' must start with a non-empty plain-text description.")
+    validate_plain_text("Description under H1", intro)
+    if closing:
+        validate_plain_text("Description under H1 closing text", closing)
+    if len(intro) > MAX_HERO_DESCRIPTION_LENGTH:
+        raise InputError(
+            f"Description under H1 lead text is {len(intro)} characters; maximum is {MAX_HERO_DESCRIPTION_LENGTH}."
+        )
+
+    normalized_bullets: list[str] = []
+    for index, bullet in enumerate(bullets, start=1):
+        if not bullet:
+            raise InputError(f"Description bullet {index} is empty.")
+        if re.search(r"\[[^\]]+\]\([^)]+\)|<\/?[A-Za-z][^>]*>|```|~~~", bullet):
+            raise InputError(f"Description bullet {index} contains unsupported Markdown link, HTML, or code formatting.")
+        normalized_bullets.append(bullet_plain_text(bullet))
+
+    schema_parts = [intro, *normalized_bullets]
+    if closing:
+        schema_parts.append(closing)
+    return {
+        "hero_description": intro,
+        "hero_bullets": bullets,
+        "hero_description_after_bullets": closing,
+        "schema_hero_description": " - ".join(schema_parts),
+    }
+
+
 def parse_markdown(path: Path) -> dict[str, Any]:
     try:
         text = path.read_text(encoding="utf-8")
@@ -132,10 +213,9 @@ def parse_markdown(path: Path) -> dict[str, Any]:
     for name in TEXT_FIELD_NAMES:
         if not values[name]:
             raise InputError(f"Required text field '{name}' is empty.")
-        if "```" in values[name] or "~~~" in values[name]:
-            raise InputError(f"'{name}' must contain plain text, not a fenced code block.")
-        if re.search(r"\[[^\]]+\]\([^)]+\)|<\/?[A-Za-z][^>]*>|^\s*(?:#{1,6}\s|[-*+]\s|\d+[.)]\s|>)", values[name], re.M):
-            raise InputError(f"'{name}' must contain plain text without Markdown links, HTML, or block formatting.")
+        validate_plain_text(name, values[name])
+
+    hero_content = parse_hero_description(values["Description under H1"])
 
     for name, limit in MAX_LENGTHS.items():
         if len(values[name]) > limit:
@@ -144,7 +224,7 @@ def parse_markdown(path: Path) -> dict[str, Any]:
     schema_raw, schema = parse_schema_section(values["Schema"])
     return {
         "h1": values["H1"],
-        "hero_description": values["Description under H1"],
+        **hero_content,
         "meta_title": values["Meta title"],
         "meta_description": values["Meta description"],
         "schema_json": schema_raw,
@@ -224,7 +304,8 @@ def validate_schema_texts(
         raise InputError("Schema description does not exactly match the Meta description.")
     about_descriptions = values_named(page.get("about"), "description")
     about_descriptions = [value for value in about_descriptions if isinstance(value, str)]
-    if any(value != data["hero_description"] for value in about_descriptions):
+    expected_description = data.get("schema_hero_description", data["hero_description"])
+    if any(value != expected_description for value in about_descriptions):
         raise InputError("A schema description under the primary page's 'about' property does not match Description under H1.")
 
 
@@ -426,12 +507,28 @@ class LocalSiteData:
             ],
         }
 
+    @staticmethod
+    def _schema_object(value: Any, page_url: str) -> dict[str, Any] | None:
+        if isinstance(value, str):
+            try:
+                value = json.loads(value)
+            except json.JSONDecodeError as exc:
+                raise PlanError(f"Stored JSON-LD for {page_url} is invalid JSON: {exc}") from exc
+        if value is None:
+            return None
+        if not isinstance(value, dict):
+            raise PlanError(f"Stored JSON-LD for {page_url} must be a JSON object or serialized JSON object.")
+        return value
+
     def _page_record(self, kind: str, slug: str, record: dict[str, Any]) -> dict[str, Any]:
         seo = record.get("seo") or {}
         hero = record.get("hero") or {}
         page_url = ""
         current_relationships: list[dict[str, Any]] = []
-        capabilities = {"faqs": isinstance((record.get("faqs") or {}).get("items"), list)}
+        capabilities = {
+            "faqs": isinstance((record.get("faqs") or {}).get("items"), list),
+            "hero_bullets": kind in {"model", "hub"},
+        }
         catalogue_records: list[dict[str, Any]] = []
 
         if kind == "model":
@@ -535,7 +632,7 @@ class LocalSiteData:
                         "approved_for_page_update": True,
                     })
 
-        schema = record.get("schema")
+        schema = self._schema_object(record.get("schema"), page_url)
         comparable_relationships = [
             {key: value for key, value in item.items() if key != "aliases"}
             for item in current_relationships
@@ -548,17 +645,25 @@ class LocalSiteData:
                     comparable_relationships = schema_relationships
             except InputError:
                 pass
+        fields = {
+            "h1": heading,
+            "hero_description": hero.get("description", ""),
+            "meta_title": seo.get("title", ""),
+            "meta_description": seo.get("description", ""),
+            "schema_html": render_json_ld(schema) if schema is not None else "",
+            "faqs": self._faq_values(record),
+            "compatibility": comparable_relationships,
+        }
+        if kind in {"model", "hub"}:
+            fields["hero_bullets"] = copy.deepcopy(hero.get("bullets") or [])
+            if kind == "model":
+                fields["hero_description_after_bullets"] = hero.get("longDescription", "")
+            else:
+                fields["hero_description_after_bullets"] = hero.get("descriptionAfterBullets", "")
+
         return {
             "url": page_url, "record_key": slug, "storage_file": self.relative_paths[kind], "page_kind": kind,
-            "fields": {
-                "h1": heading,
-                "hero_description": hero.get("description", ""),
-                "meta_title": seo.get("title", ""),
-                "meta_description": seo.get("description", ""),
-                "schema_html": render_json_ld(schema) if isinstance(schema, dict) else "",
-                "faqs": self._faq_values(record),
-                "compatibility": comparable_relationships,
-            },
+            "fields": fields,
             "global_schema_json": {"@context": "https://schema.org", "@graph": []},
             "capabilities": capabilities,
             "catalogue_records": catalogue_records if kind != "model" else self._model_catalogue_records(slug, record),
@@ -566,19 +671,10 @@ class LocalSiteData:
 
     def _model_catalogue_records(self, slug: str, record: dict[str, Any]) -> list[dict[str, Any]]:
         brand = str((record.get("hero") or {}).get("brand") or "")
-        brand_key = code_key(brand)
         result: list[dict[str, Any]] = []
         known_codes: set[str] = set()
         for hub_slug, hub in self.data["hub"].items():
             if not isinstance(hub, dict):
-                continue
-            hub_hero = hub.get("hero") or {}
-            hub_brand = str(hub_hero.get("brand") or "")
-            hub_identity = code_key(" ".join([
-                str((hub.get("seo") or {}).get("title") or ""),
-                str(hub_hero.get("titleLead") or ""),
-            ]))
-            if code_key(hub_brand) != brand_key and brand_key not in hub_identity:
                 continue
             engine_code = str(hub_slug).upper()
             known_codes.add(code_key(engine_code))
@@ -824,13 +920,24 @@ class LocalSiteData:
                 hero["heading"] = value
             elif field == "hero_description":
                 hero["description"] = value
+            elif field == "hero_bullets":
+                hero["bullets"] = value
+            elif field == "hero_description_after_bullets":
+                if page["page_kind"] == "model":
+                    hero["longDescription"] = value
+                elif page["page_kind"] == "hub":
+                    hero["descriptionAfterBullets"] = value
+                else:
+                    raise PlanError("This page type has no visible hero description after its bullet list.")
             elif field == "meta_title":
                 seo["title"] = value
             elif field == "meta_description":
                 seo["description"] = value
             elif field == "schema_html":
                 schema = self._schema_from_html(value)
-                record["schema"] = schema
+                # Keep large JSON-LD graphs out of the inferred TypeScript type
+                # of the main page data JSON import. The rendered schema is identical.
+                record["schema"] = json_text(schema)
             elif field == "faqs":
                 faqs = record.setdefault("faqs", {})
                 faqs["title"] = value.get("title") or faqs.get("title", "")
@@ -931,7 +1038,9 @@ def catalogue_status(relationships: list[dict[str, Any]] | None, page_record: di
     return "ready", None
 
 
-def proposed_fields(data: dict[str, Any], schema: dict[str, Any], faqs: Any, relationships: Any) -> dict[str, Any]:
+def proposed_fields(
+    data: dict[str, Any], schema: dict[str, Any], faqs: Any, relationships: Any, page_kind: str
+) -> dict[str, Any]:
     fields: dict[str, Any] = {
         "h1": data["h1"],
         "hero_description": data["hero_description"],
@@ -943,6 +1052,10 @@ def proposed_fields(data: dict[str, Any], schema: dict[str, Any], faqs: Any, rel
         fields["faqs"] = faqs
     if relationships is not None:
         fields["compatibility"] = relationships
+    if page_kind in {"model", "hub"}:
+        fields["hero_bullets"] = data["hero_bullets"]
+        if page_kind == "model" or data["hero_description_after_bullets"]:
+            fields["hero_description_after_bullets"] = data["hero_description_after_bullets"]
     return fields
 
 
@@ -1042,6 +1155,14 @@ def plan_files(files: list[Path], pages: list[dict[str, Any]]) -> list[dict[str,
         errors: list[str] = []
         capabilities = record.get("capabilities") or {}
         required_fields = {"h1", "hero_description", "meta_title", "meta_description", "schema_html"}
+        if record.get("page_kind") in {"model", "hub"}:
+            required_fields.add("hero_bullets")
+            if record.get("page_kind") == "model" or data["hero_description_after_bullets"]:
+                required_fields.add("hero_description_after_bullets")
+        elif data["hero_bullets"]:
+            errors.append("The matched page does not expose a visible hero bullet list.")
+        if data["hero_bullets"] and capabilities.get("hero_bullets") is not True:
+            errors.append("The matched page does not expose a visible hero bullet list.")
         if faqs is not None:
             required_fields.add("faqs")
         if relationships is not None:
@@ -1074,7 +1195,7 @@ def plan_files(files: list[Path], pages: list[dict[str, Any]]) -> list[dict[str,
             row["warnings"].append("Conflicting page-level schema was withheld because a visible FAQ or catalogue update could not be verified.")
             continue
 
-        updates = proposed_fields(data, final_schema, faqs, relationships)
+        updates = proposed_fields(data, final_schema, faqs, relationships, record.get("page_kind", ""))
         previous = record["fields"]
         changed = {key: value for key, value in updates.items() if previous.get(key) != value}
         row["validation_result"] = "passed"
@@ -1180,6 +1301,70 @@ def write_reports(report: dict[str, Any], json_path: Path | None, csv_path: Path
                 })
 
 
+def print_console_report(report: dict[str, Any], json_path: Path | None, csv_path: Path | None) -> None:
+    """Print a concise per-page result and a human-readable execution summary."""
+    mode = str(report.get("execution_mode", "execution")).replace("_", " ").upper()
+    pages = report.get("pages", [])
+    summary = report.get("summary", {})
+    status_labels = {
+        "would_update": "WOULD UPDATE",
+        "updated": "UPDATED",
+        "unchanged": "UNCHANGED",
+        "skipped": "SKIPPED",
+        "failed": "FAILED",
+        "restored": "RESTORED",
+    }
+
+    print(f"\nENGINED PAGE UPDATER - {mode}")
+    print("-" * 72)
+    for row in pages:
+        input_name = row.get("input_filename")
+        label = Path(input_name).name if isinstance(input_name, str) and input_name else "rollback record"
+        status = str(row.get("final_update_status", "unknown"))
+        status_label = status_labels.get(status, status.upper())
+        if row.get("validation_result") == "failed" and status == "skipped":
+            status_label = "VALIDATION FAILED - SKIPPED"
+        print(f"[{status_label}] {label}")
+        target_url = row.get("target_page_url")
+        if target_url:
+            print(f"  Page: {target_url}")
+        validation = row.get("validation_result")
+        if validation:
+            print(f"  Validation: {validation}")
+        changed = row.get("fields_changed") or []
+        if changed:
+            print("  Fields changed: " + ", ".join(changed))
+        for label_key, key in (("FAQ update", "faq_update_status"), ("Catalogue update", "compatibility_update_status")):
+            value = row.get(key)
+            if value and value != "not_applicable":
+                print(f"  {label_key}: {value}")
+        for error in row.get("errors") or []:
+            print(f"  ERROR: {error}")
+        for warning in row.get("warnings") or []:
+            print(f"  WARNING: {warning}")
+
+    print("\nSUMMARY")
+    print(f"  Files processed: {summary.get('total_files_processed', len(pages))}")
+    print(f"  Pages validated: {summary.get('pages_validated', 0)}")
+    if mode == "DRY RUN":
+        proposed = sum(row.get("final_update_status") == "would_update" for row in pages)
+        print(f"  Pages proposed for update: {proposed}")
+    validation_failures = sum(row.get("validation_result") == "failed" for row in pages)
+    print(f"  Pages with validation errors: {validation_failures}")
+    print(f"  Pages updated/restored: {summary.get('pages_updated', 0)}")
+    print(f"  Unchanged pages: {summary.get('unchanged_pages', 0)}")
+    print(f"  Skipped pages: {summary.get('skipped_pages', 0)}")
+    print(f"  Failed pages: {summary.get('failed_pages', 0)}")
+    if report.get("backup_file"):
+        print(f"  Backup: {report['backup_file']}")
+    elif mode == "APPLY":
+        print("  Backup: not created (no page data changed).")
+    if json_path:
+        print(f"  JSON report: {json_path}")
+    if csv_path:
+        print(f"  CSV report: {csv_path}")
+
+
 def apply_updates(site: LocalSiteData, rows: list[dict[str, Any]], backup_dir: Path) -> Path | None:
     candidates = [row for row in rows if row["validation_result"] == "passed" and row["fields_changed"]]
     if not candidates:
@@ -1256,6 +1441,9 @@ def build_parser() -> argparse.ArgumentParser:
 
 
 def main(argv: list[str] | None = None) -> int:
+    for stream in (sys.stdout, sys.stderr):
+        if hasattr(stream, "reconfigure"):
+            stream.reconfigure(encoding="utf-8", errors="replace")
     parser = build_parser()
     args = parser.parse_args(argv)
     try:
@@ -1282,8 +1470,8 @@ def main(argv: list[str] | None = None) -> int:
                 },
             }
             write_reports(report, args.report, args.csv_report)
-            print(json_text({"execution_mode": "rollback", "summary": report["summary"], "report_file": str(args.report)}, pretty=True))
-            return 0 if not report["summary"]["failed_pages"] else 1
+            print_console_report(report, args.report, args.csv_report)
+            return 1 if any(row.get("final_update_status") == "failed" for row in rows) else 0
 
         if args.confirm_rollback:
             raise PlanError("--confirm-rollback is only valid with --rollback.")
@@ -1328,14 +1516,11 @@ def main(argv: list[str] | None = None) -> int:
             "summary": summary_for(rows),
         }
         write_reports(report, args.report, args.csv_report)
-        print(json_text({
-            "execution_mode": execution_mode,
-            "plan_fingerprint": fingerprint,
-            "backup_file": str(backup_file) if backup_file else None,
-            "summary": report["summary"],
-            "report_file": str(args.report),
-        }, pretty=True))
-        return 0 if not report["summary"]["failed_pages"] else 1
+        print_console_report(report, args.report, args.csv_report)
+        return 1 if any(
+            row.get("validation_result") == "failed" or row.get("final_update_status") == "failed"
+            for row in rows
+        ) else 0
     except PlanError as exc:
         parser.error(str(exc))
     return 2
