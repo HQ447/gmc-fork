@@ -6,6 +6,7 @@ import HubApplications from "@/components/hub/HubApplications";
 import HubTables from "@/components/hub/HubTables";
 import HubWhatYouGet from "@/components/hub/HubWhatYouGet";
 import HubFaqs from "@/components/hub/HubFaqs";
+import PageJsonLd from "@/components/PageJsonLd";
 import { getHubData, hubSlugs } from "@/lib/hub";
 import { getListingsForEngine } from "@/lib/listingRelationships";
 
@@ -29,9 +30,11 @@ export function generateMetadata({ params }: { params: Params }): Metadata {
 export default function EngineHubPage({ params }: { params: Params }) {
   const data = getHubData(params.engineSlug);
   if (!data) notFound();
+  const schema = (data as typeof data & { schema?: Record<string, unknown> }).schema;
 
   return (
     <>
+      {schema && <PageJsonLd schema={schema} />}
       <ModelThemeShell>
         <main id="main-content">
           <HubHero data={data} />

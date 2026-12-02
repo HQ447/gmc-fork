@@ -44412,8 +44412,8 @@
     "slug": "1-series",
     "brandSlug": "bmw-engines",
     "seo": {
-      "title": "BMW 1 series Engines for Sale | Used & Reconditioned",
-      "description": ""
+      "title": "BMW 1 Series Replacement Engines – Used & Reconditioned",
+      "description": "BMW 1 Series E8x/F2x used & reconditioned replacement engines: N47, B38, B47. Reconditioned N47 from £1,950, 12-month warranty. Supply & fit or delivery."
     },
     "hero": {
       "brand": "BMW",
@@ -44421,7 +44421,7 @@
       "logo": "/images/brands/logo-bmw.png",
       "titleSuffix": "Engines for Sale —",
       "highlight": "Used & Reconditioned",
-      "description": "",
+      "description": "Find BMW 1 Series replacement engines. N47 guide prices: used from £1,095, reconditioned from £1,950.",
       "longDescription": "",
       "carImage": "/images/models/Modelpage_car.png",
       "carImageLight": "/images/models/Modelpage_car.png",
@@ -44550,7 +44550,8 @@
             "z": 20
           }
         }
-      ]
+      ],
+      "heading": "BMW 1 Series Engines for Sale – Used & Reconditioned"
     },
     "featured": {
       "title": "Featured 1 Series Engines in Stock",
@@ -44722,7 +44723,7 @@
       ]
     },
     "engineTable": {
-      "title": "Every Engine Fitted to the BMW 1 series",
+      "title": "BMW 1 Series compatible engine families (by application)",
       "subtitle": "",
       "generations": [
         "All Generations"
@@ -44735,138 +44736,162 @@
         "Years",
         "Output"
       ],
-      "viewAllText": "View all 13 engine families",
+      "viewAllText": "View all 14 engine families",
       "viewAllHref": "#engine-families",
       "rows": [
         {
           "gen": "",
           "variant": "M47",
           "code": "M47",
-          "page": "Hub pending",
-          "href": "",
+          "page": "BMW M47 Engine",
+          "href": "/engines/m47",
           "fuel": "DIESEL",
           "years": "2004 – 2007",
-          "output": "116 – 122 PS"
+          "output": "116 – 122 PS",
+          "suppressEngineLink": false
         },
         {
           "gen": "",
-          "variant": "N47",
-          "code": "N47",
-          "page": "Hub pending",
-          "href": "",
-          "fuel": "DIESEL",
-          "years": "2004 – 2013",
-          "output": "116 – 224 PS"
-        },
-        {
-          "gen": "",
-          "variant": "N43",
-          "code": "N43",
-          "page": "Hub pending",
-          "href": "",
+          "variant": "N45",
+          "code": "N45",
+          "page": "BMW N45 Engine",
+          "href": "/engines/n45",
           "fuel": "PETROL",
-          "years": "2007 – 2013",
-          "output": "122 – 170 PS"
+          "years": "2004-2007",
+          "output": "",
+          "suppressEngineLink": false
         },
         {
           "gen": "",
           "variant": "N46",
           "code": "N46",
-          "page": "Hub pending",
-          "href": "",
+          "page": "BMW N46 Engine",
+          "href": "/engines/n46",
           "fuel": "PETROL",
           "years": "2004 – 2007",
-          "output": "150 PS"
+          "output": "150 PS",
+          "suppressEngineLink": false
+        },
+        {
+          "gen": "",
+          "variant": "N43",
+          "code": "N43",
+          "page": "BMW N43 Engine",
+          "href": "/engines/n43",
+          "fuel": "PETROL",
+          "years": "2007 – 2013",
+          "output": "122 – 170 PS",
+          "suppressEngineLink": false
+        },
+        {
+          "gen": "",
+          "variant": "N47",
+          "code": "N47",
+          "page": "BMW N47 Engine",
+          "href": "/engines/n47",
+          "fuel": "DIESEL",
+          "years": "2004 – 2013",
+          "output": "116 – 224 PS",
+          "suppressEngineLink": false
         },
         {
           "gen": "",
           "variant": "N52",
           "code": "N52",
-          "page": "Hub pending",
-          "href": "",
+          "page": "BMW N52 Engine",
+          "href": "/engines/n52",
           "fuel": "PETROL",
           "years": "2005 – 2011",
-          "output": "258 – 265 PS"
+          "output": "258 – 265 PS",
+          "suppressEngineLink": false
         },
         {
           "gen": "",
           "variant": "N54",
           "code": "N54",
-          "page": "Hub pending",
+          "page": "No page available",
           "href": "",
           "fuel": "PETROL",
           "years": "2007 – 2011",
-          "output": "306 – 340 PS"
+          "output": "306 – 340 PS",
+          "suppressEngineLink": true
         },
         {
           "gen": "",
           "variant": "N55",
           "code": "N55",
-          "page": "Hub pending",
-          "href": "",
+          "page": "BMW N55 Engine",
+          "href": "/engines/n55",
           "fuel": "PETROL",
           "years": "2009 – 2016",
-          "output": "306 – 326 PS"
+          "output": "306 – 326 PS",
+          "suppressEngineLink": false
         },
         {
           "gen": "",
           "variant": "N13",
           "code": "N13",
-          "page": "Hub pending",
-          "href": "",
+          "page": "BMW N13 Engine",
+          "href": "/engines/n13",
           "fuel": "PETROL",
           "years": "2011 – 2015",
-          "output": "136 – 170 PS"
+          "output": "136 – 170 PS",
+          "suppressEngineLink": false
         },
         {
           "gen": "",
-          "variant": "N20",
-          "code": "N20",
-          "page": "Hub pending",
-          "href": "",
-          "fuel": "PETROL",
-          "years": "2012 – 2016",
-          "output": "184 PS"
+          "variant": "B37",
+          "code": "B37",
+          "page": "BMW B37 Engine",
+          "href": "/engines/b37",
+          "fuel": "DIESEL",
+          "years": "2014-present",
+          "output": "150 PS",
+          "suppressEngineLink": false
         },
         {
           "gen": "",
           "variant": "B38",
           "code": "B38",
-          "page": "Hub pending",
-          "href": "",
+          "page": "BMW B38 Engine",
+          "href": "/engines/b38",
           "fuel": "PETROL",
           "years": "2015 – Present",
-          "output": "109 – 136 PS"
+          "output": "109 – 136 PS",
+          "suppressEngineLink": false
         },
         {
           "gen": "",
           "variant": "B47",
           "code": "B47",
-          "page": "Hub pending",
-          "href": "",
+          "page": "BMW B47 Engine",
+          "href": "/engines/b47",
           "fuel": "DIESEL",
           "years": "2014 – Present",
-          "output": "148 – 197 PS"
+          "output": "148 – 197 PS",
+          "suppressEngineLink": false
         },
         {
           "gen": "",
           "variant": "B48",
           "code": "B48",
-          "page": "Hub pending",
-          "href": "",
+          "page": "BMW B48 Engine",
+          "href": "/engines/b48",
           "fuel": "PETROL",
           "years": "2015 – Present",
-          "output": "178 – 306 PS"
+          "output": "178 – 306 PS",
+          "suppressEngineLink": false
         },
         {
           "gen": "",
           "variant": "B58",
           "code": "B58",
-          "page": "Hub pending",
-          "href": "",
+          "page": "BMW B58 Engine",
+          "href": "/engines/b58",
           "fuel": "PETROL",
           "years": "2016 – 2019",
-          "output": "340 PS"
+          "output": "340 PS",
+          "suppressEngineLink": false
         }
       ]
     },
@@ -44887,23 +44912,31 @@
       "items": []
     },
     "faqs": {
-      "title": "FAQ Source Facts (4 fixed slots)",
+      "title": "BMW 1 Series engine buying FAQs",
       "items": [
         {
-          "q": "Q1 — Which engines were fitted to the BMW 1 Series?",
-          "a": "13 confirmed engine families across four generations since 2004, spanning BMW's N-series through to the current B-series modular family."
+          "q": "Which engines were fitted to the BMW 1 Series?",
+          "a": "BMW 1 Series models have used petrol and diesel engine families including M47, N45, N46, N43, N47, N52, N54, N55, N13, B37, B38, B47, B48, B58. Compatibility depends on the generation, production date and exact engine specification."
         },
         {
-          "q": "Q2 — How do I know which engine my 1 Series has?",
-          "a": "Use the registration checker on this page — it confirms your exact generation and factory-fitted engine code from DVLA data. This model has had several mid-generation engine transitions (116i alone used N45, N43, N13, and B38), so this is worth checking carefully."
+          "q": "How do I know which engine my BMW 1 Series has?",
+          "a": "Enter your vehicle registration to help identify your engine. Your chosen supplier should confirm the exact engine code and compatibility before you order. Rear-wheel-drive F20/F21 and front-wheel-drive F40/F70 applications require different installation specifications; the M140i uses a B58, not an ordinary 118i engine."
         },
         {
-          "q": "Q3 — Should I buy a used or reconditioned 1 Series engine?",
-          "a": "High-supply generations (E8x N43/N46, F20/F21 N13/N20) favour used. Current B-series engines have thinner used supply given their relative currency, so reconditioned is more commonly selected."
+          "q": "Should I buy a used or reconditioned BMW 1 Series engine?",
+          "a": "Compare the cost and condition for your particular BMW 1 Series application. A used engine can be suitable for a lower-value vehicle; a reconditioned engine may be preferable if you plan to keep it. Ask what is included and how condition was documented."
         },
         {
-          "q": "Q4 — What warranty and delivery come with a 1 Series engine?",
-          "a": "Reconditioned engines carry a 12-month, unlimited-mileage warranty on internal mechanical components. UK mainland delivery by kerbside pallet, typically 2–4 working days, with 14-day uninstalled returns."
+          "q": "How much does a replacement BMW 1 Series engine cost?",
+          "a": "Indicative engine-only guide for E8x/F2x N47: used from £1,095 and reconditioned from £1,950. Confirm availability, final price, VAT, exchange charges, fitting or delivery with the supplier."
+        },
+        {
+          "q": "What warranty and delivery options are available for BMW 1 Series engines?",
+          "a": "Reconditioned engines carry a 12-month supplier warranty where offered under the stated terms. Confirm the written coverage, exclusions and claims process with the supplier. Ask for supply & fit or delivery; fitting is not included in the engine-only guide."
+        },
+        {
+          "q": "Who supplies the BMW 1 Series engine?",
+          "a": "Engined connects buyers with independent engine suppliers. The supplier confirms compatibility, availability, final pricing, payment and all sale terms. An enquiry is not an order."
         }
       ]
     },
@@ -44935,6 +44968,354 @@
       "buttonText": "Check Fitment by Reg",
       "buttonHref": "#reg-check",
       "image": "/images/engines/pop-om642.png"
+    },
+    "schema": {
+      "@context": "https://schema.org",
+      "@graph": [
+        {
+          "@type": "Organization",
+          "@id": "https://www.engined.co.uk/#organization",
+          "name": "Engined",
+          "alternateName": "Genuine Motor Connection",
+          "legalName": "Prestige Auto Engineering Limited",
+          "url": "https://www.engined.co.uk/",
+          "description": "UK replacement engine marketplace connecting buyers with independent suppliers.",
+          "identifier": {
+            "@type": "PropertyValue",
+            "propertyID": "UK Companies House",
+            "value": "17406830"
+          },
+          "address": {
+            "@type": "PostalAddress",
+            "streetAddress": "Unit A5, Windsor Road Commercial Estate, Ramsden Heath",
+            "addressLocality": "Billericay",
+            "addressRegion": "Essex",
+            "postalCode": "CM11 1QE",
+            "addressCountry": "GB"
+          },
+          "areaServed": {
+            "@type": "Country",
+            "name": "United Kingdom"
+          },
+          "sameAs": [
+            "https://www.facebook.com/EnginedUK",
+            "https://x.com/EnginedUK",
+            "https://www.instagram.com/EnginedUK/",
+            "https://www.tiktok.com/@EnginedUK",
+            "https://pinterest.com/EnginedUK"
+          ],
+          "contactPoint": {
+            "@type": "ContactPoint",
+            "@id": "https://www.engined.co.uk/#customer-support",
+            "contactType": "Customer support",
+            "url": "https://www.engined.co.uk/contact",
+            "areaServed": "GB",
+            "availableLanguage": "en-GB",
+            "hoursAvailable": [
+              {
+                "@type": "OpeningHoursSpecification",
+                "dayOfWeek": [
+                  "https://schema.org/Monday",
+                  "https://schema.org/Tuesday",
+                  "https://schema.org/Wednesday",
+                  "https://schema.org/Thursday",
+                  "https://schema.org/Friday"
+                ],
+                "opens": "09:00",
+                "closes": "17:00"
+              },
+              {
+                "@type": "OpeningHoursSpecification",
+                "dayOfWeek": "https://schema.org/Saturday",
+                "opens": "11:00",
+                "closes": "14:00"
+              }
+            ]
+          }
+        },
+        {
+          "@type": "WebSite",
+          "@id": "https://www.engined.co.uk/#website",
+          "url": "https://www.engined.co.uk/",
+          "name": "Engined",
+          "alternateName": "Genuine Motor Connection",
+          "inLanguage": "en-GB",
+          "publisher": {
+            "@id": "https://www.engined.co.uk/#organization"
+          }
+        },
+        {
+          "@type": "Brand",
+          "@id": "https://www.engined.co.uk/bmw-engines#brand",
+          "name": "BMW"
+        },
+        {
+          "@type": "CollectionPage",
+          "@id": "https://www.engined.co.uk/bmw-engines/1-series#webpage",
+          "url": "https://www.engined.co.uk/bmw-engines/1-series",
+          "name": "BMW 1 Series Replacement Engines – Used & Reconditioned",
+          "headline": "BMW 1 Series Engines for Sale – Used & Reconditioned",
+          "description": "BMW 1 Series E8x/F2x used & reconditioned replacement engines: N47, B38, B47. Reconditioned N47 from £1,950, 12-month warranty. Supply & fit or delivery.",
+          "inLanguage": "en-GB",
+          "isPartOf": {
+            "@id": "https://www.engined.co.uk/#website"
+          },
+          "publisher": {
+            "@id": "https://www.engined.co.uk/#organization"
+          },
+          "about": [
+            {
+              "@id": "https://www.engined.co.uk/bmw-engines#brand"
+            },
+            {
+              "@type": "Thing",
+              "name": "BMW 1 Series replacement engines",
+              "description": "Find BMW 1 Series replacement engines. N47 guide prices: used from £1,095, reconditioned from £1,950."
+            }
+          ],
+          "breadcrumb": {
+            "@id": "https://www.engined.co.uk/bmw-engines/1-series#breadcrumb"
+          },
+          "mainEntity": [
+            {
+              "@id": "https://www.engined.co.uk/bmw-engines/1-series#engine-families"
+            }
+          ],
+          "hasPart": {
+            "@id": "https://www.engined.co.uk/bmw-engines/1-series#faq"
+          }
+        },
+        {
+          "@type": "BreadcrumbList",
+          "@id": "https://www.engined.co.uk/bmw-engines/1-series#breadcrumb",
+          "itemListElement": [
+            {
+              "@type": "ListItem",
+              "position": 1,
+              "name": "Home",
+              "item": "https://www.engined.co.uk/"
+            },
+            {
+              "@type": "ListItem",
+              "position": 2,
+              "name": "BMW Engines",
+              "item": "https://www.engined.co.uk/bmw-engines"
+            },
+            {
+              "@type": "ListItem",
+              "position": 3,
+              "name": "BMW 1 Series Engines",
+              "item": "https://www.engined.co.uk/bmw-engines/1-series"
+            }
+          ]
+        },
+        {
+          "@type": "ItemList",
+          "@id": "https://www.engined.co.uk/bmw-engines/1-series#engine-families",
+          "name": "BMW 1 Series compatible engine families (by application)",
+          "itemListOrder": "https://schema.org/ItemListUnordered",
+          "numberOfItems": 14,
+          "itemListElement": [
+            {
+              "@type": "ListItem",
+              "position": 1,
+              "item": {
+                "@type": "WebPage",
+                "name": "BMW M47 Engine",
+                "url": "https://www.engined.co.uk/engines/m47",
+                "@id": "https://www.engined.co.uk/engines/m47#webpage"
+              }
+            },
+            {
+              "@type": "ListItem",
+              "position": 2,
+              "item": {
+                "@type": "WebPage",
+                "name": "BMW N45 Engine",
+                "url": "https://www.engined.co.uk/engines/n45",
+                "@id": "https://www.engined.co.uk/engines/n45#webpage"
+              }
+            },
+            {
+              "@type": "ListItem",
+              "position": 3,
+              "item": {
+                "@type": "WebPage",
+                "name": "BMW N46 Engine",
+                "url": "https://www.engined.co.uk/engines/n46",
+                "@id": "https://www.engined.co.uk/engines/n46#webpage"
+              }
+            },
+            {
+              "@type": "ListItem",
+              "position": 4,
+              "item": {
+                "@type": "WebPage",
+                "name": "BMW N43 Engine",
+                "url": "https://www.engined.co.uk/engines/n43",
+                "@id": "https://www.engined.co.uk/engines/n43#webpage"
+              }
+            },
+            {
+              "@type": "ListItem",
+              "position": 5,
+              "item": {
+                "@type": "WebPage",
+                "name": "BMW N47 Engine",
+                "url": "https://www.engined.co.uk/engines/n47",
+                "@id": "https://www.engined.co.uk/engines/n47#webpage"
+              }
+            },
+            {
+              "@type": "ListItem",
+              "position": 6,
+              "item": {
+                "@type": "WebPage",
+                "name": "BMW N52 Engine",
+                "url": "https://www.engined.co.uk/engines/n52",
+                "@id": "https://www.engined.co.uk/engines/n52#webpage"
+              }
+            },
+            {
+              "@type": "ListItem",
+              "position": 7,
+              "item": {
+                "@type": "Thing",
+                "name": "BMW N54 Engine"
+              }
+            },
+            {
+              "@type": "ListItem",
+              "position": 8,
+              "item": {
+                "@type": "WebPage",
+                "name": "BMW N55 Engine",
+                "url": "https://www.engined.co.uk/engines/n55",
+                "@id": "https://www.engined.co.uk/engines/n55#webpage"
+              }
+            },
+            {
+              "@type": "ListItem",
+              "position": 9,
+              "item": {
+                "@type": "WebPage",
+                "name": "BMW N13 Engine",
+                "url": "https://www.engined.co.uk/engines/n13",
+                "@id": "https://www.engined.co.uk/engines/n13#webpage"
+              }
+            },
+            {
+              "@type": "ListItem",
+              "position": 10,
+              "item": {
+                "@type": "WebPage",
+                "name": "BMW B37 Engine",
+                "url": "https://www.engined.co.uk/engines/b37",
+                "@id": "https://www.engined.co.uk/engines/b37#webpage"
+              }
+            },
+            {
+              "@type": "ListItem",
+              "position": 11,
+              "item": {
+                "@type": "WebPage",
+                "name": "BMW B38 Engine",
+                "url": "https://www.engined.co.uk/engines/b38",
+                "@id": "https://www.engined.co.uk/engines/b38#webpage"
+              }
+            },
+            {
+              "@type": "ListItem",
+              "position": 12,
+              "item": {
+                "@type": "WebPage",
+                "name": "BMW B47 Engine",
+                "url": "https://www.engined.co.uk/engines/b47",
+                "@id": "https://www.engined.co.uk/engines/b47#webpage"
+              }
+            },
+            {
+              "@type": "ListItem",
+              "position": 13,
+              "item": {
+                "@type": "WebPage",
+                "name": "BMW B48 Engine",
+                "url": "https://www.engined.co.uk/engines/b48",
+                "@id": "https://www.engined.co.uk/engines/b48#webpage"
+              }
+            },
+            {
+              "@type": "ListItem",
+              "position": 14,
+              "item": {
+                "@type": "WebPage",
+                "name": "BMW B58 Engine",
+                "url": "https://www.engined.co.uk/engines/b58",
+                "@id": "https://www.engined.co.uk/engines/b58#webpage"
+              }
+            }
+          ]
+        },
+        {
+          "@type": "FAQPage",
+          "@id": "https://www.engined.co.uk/bmw-engines/1-series#faq",
+          "name": "BMW 1 Series engine buying FAQs",
+          "isPartOf": {
+            "@id": "https://www.engined.co.uk/bmw-engines/1-series#webpage"
+          },
+          "inLanguage": "en-GB",
+          "mainEntity": [
+            {
+              "@type": "Question",
+              "name": "Which engines were fitted to the BMW 1 Series?",
+              "acceptedAnswer": {
+                "@type": "Answer",
+                "text": "BMW 1 Series models have used petrol and diesel engine families including M47, N45, N46, N43, N47, N52, N54, N55, N13, B37, B38, B47, B48, B58. Compatibility depends on the generation, production date and exact engine specification."
+              }
+            },
+            {
+              "@type": "Question",
+              "name": "How do I know which engine my BMW 1 Series has?",
+              "acceptedAnswer": {
+                "@type": "Answer",
+                "text": "Enter your vehicle registration to help identify your engine. Your chosen supplier should confirm the exact engine code and compatibility before you order. Rear-wheel-drive F20/F21 and front-wheel-drive F40/F70 applications require different installation specifications; the M140i uses a B58, not an ordinary 118i engine."
+              }
+            },
+            {
+              "@type": "Question",
+              "name": "Should I buy a used or reconditioned BMW 1 Series engine?",
+              "acceptedAnswer": {
+                "@type": "Answer",
+                "text": "Compare the cost and condition for your particular BMW 1 Series application. A used engine can be suitable for a lower-value vehicle; a reconditioned engine may be preferable if you plan to keep it. Ask what is included and how condition was documented."
+              }
+            },
+            {
+              "@type": "Question",
+              "name": "How much does a replacement BMW 1 Series engine cost?",
+              "acceptedAnswer": {
+                "@type": "Answer",
+                "text": "Indicative engine-only guide for E8x/F2x N47: used from £1,095 and reconditioned from £1,950. Confirm availability, final price, VAT, exchange charges, fitting or delivery with the supplier."
+              }
+            },
+            {
+              "@type": "Question",
+              "name": "What warranty and delivery options are available for BMW 1 Series engines?",
+              "acceptedAnswer": {
+                "@type": "Answer",
+                "text": "Reconditioned engines carry a 12-month supplier warranty where offered under the stated terms. Confirm the written coverage, exclusions and claims process with the supplier. Ask for supply & fit or delivery; fitting is not included in the engine-only guide."
+              }
+            },
+            {
+              "@type": "Question",
+              "name": "Who supplies the BMW 1 Series engine?",
+              "acceptedAnswer": {
+                "@type": "Answer",
+                "text": "Engined connects buyers with independent engine suppliers. The supplier confirms compatibility, availability, final pricing, payment and all sale terms. An enquiry is not an order."
+              }
+            }
+          ]
+        }
+      ]
     }
   },
   "2-series": {

@@ -7,27 +7,16 @@ import type { BrandPageData } from "@/lib/brand";
 
 type Data = BrandPageData["faqs"];
 
-function questions(brand: string) {
-  return [
-    { q: `Does Engined sell ${brand} engines directly?`, a: "No. Engined connects buyers with UK engine suppliers. You arrange your purchase or service directly with your chosen supplier." },
-    { q: `Can I request used and reconditioned ${brand} engines?`, a: `Yes. You can enquire about used or reconditioned ${brand} engines where suitable suppliers offer them. Confirm the engine condition, included components and any reconditioning work with the supplier.` },
-    { q: "How is the correct engine specification confirmed?", a: "Enter your vehicle registration or share the vehicle model, year and engine details. Your supplier confirms the exact application, engine code and fitment before quoting." },
-    { q: "Are the displayed prices final quotes?", a: "No. Displayed prices are indicative starting prices or listing prices. The chosen supplier confirms compatibility, availability, delivery, fitting and the final quote." },
-    { q: "Can I request supply and fit or an engine rebuild?", a: "Yes. Tell us whether you need supply only, supply and fit, or a rebuild enquiry. Any workshop work and service terms are arranged directly with the chosen supplier." },
-    { q: "Who handles warranties, delivery and refunds?", a: "The supplier you choose sets and handles the warranty, delivery, return and refund terms. Confirm those terms before purchasing or authorising work." },
-  ];
-}
-
 export default function BrandFaqs({ data, brand }: { data: Data; brand: string }) {
-  const items = questions(brand);
+  const items = data.items;
   const [open, setOpen] = useState<number | null>(0);
 
   return (
     <section className="bg-white py-5 sm:py-6">
       <div className="mx-auto grid max-w-content gap-7 px-4 sm:px-6 lg:grid-cols-[0.7fr_1.6fr] lg:gap-10 lg:px-8">
         <div>
-          <h2 className="text-[25px] font-extrabold leading-tight tracking-tight text-ink-900 sm:text-[30px]">{brand} engine buying FAQs</h2>
-          <p className="mt-2 text-[13px] leading-relaxed text-ink-500">Practical answers before you request supplier quotes.</p>
+          <h2 className="text-[25px] font-extrabold leading-tight tracking-tight text-ink-900 sm:text-[30px]">{data.title || `${brand} engine buying FAQs`}</h2>
+          <p className="mt-2 text-[13px] leading-relaxed text-ink-500">{data.subtitle}</p>
           <Link href="#supplier-quote" className="mt-6 inline-flex items-center gap-2 text-[13px] font-bold text-primary-700 hover:text-primary-600"><span className="grid h-8 w-8 place-items-center rounded-full border-2 border-primary-600"><Icon name="chat" className="h-4 w-4" /></span>Get engine quotes <Icon name="arrow-right" className="h-4 w-4" /></Link>
         </div>
         <div>

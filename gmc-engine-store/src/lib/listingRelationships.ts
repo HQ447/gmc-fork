@@ -192,6 +192,9 @@ export function withModelEngineRowLinks<T extends ModelEngineRow>(rows: T[], lis
   };
 
   return rows.map((row) => {
+    if ((row as T & { suppressEngineLink?: boolean }).suppressEngineLink) {
+      return { ...row, variantHref: undefined, codeHref: undefined, engineHref: undefined };
+    }
     const requestedCodes = row.code.split(/[,&/]+/).map(codeKey).filter(Boolean);
     const codeListings = listings.filter((listing) => {
       const listingCodes = [listing.engineCode, ...(listing.engineSlug.match(/[a-z]+\d+[a-z0-9]*/gi) ?? [])].map(codeKey);

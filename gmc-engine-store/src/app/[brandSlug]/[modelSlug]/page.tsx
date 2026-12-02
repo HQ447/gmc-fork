@@ -10,6 +10,7 @@ import ModelUsedGenerations from "@/components/model/ModelUsedGenerations";
 import ModelFaqs from "@/components/model/ModelFaqs";
 import ModelRelated from "@/components/model/ModelRelated";
 import ModelCta from "@/components/model/ModelCta";
+import PageJsonLd from "@/components/PageJsonLd";
 import modelPage from "@/data/modelPage.json";
 import { getModelData } from "@/lib/model";
 import { getListingsForModel, withModelEngineRowLinks } from "@/lib/listingRelationships";
@@ -39,9 +40,11 @@ export default function ModelPage({ params }: { params: Params }) {
     ...data.engineTable,
     rows: withModelEngineRowLinks(data.engineTable.rows, compatibleListings),
   };
+  const schema = (data as typeof data & { schema?: Record<string, unknown> }).schema;
 
   return (
     <>
+      {schema && <PageJsonLd schema={schema} />}
       <ModelThemeShell>
         <main id="main-content">
           <ModelHero data={data.hero} trustBadges={data.hero.trustBadges} />

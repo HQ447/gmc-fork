@@ -5,7 +5,7 @@ import { resolveHref } from "@/lib/links";
 import { brandSlugFor } from "@/lib/slugs";
 import ModelHeroCarousel from "./ModelHeroCarousel";
 
-type Data = ModelPageData["hero"];
+type Data = ModelPageData["hero"] & { heading?: string };
 
 export default function ModelHero({ data, trustBadges }: { data: Data; trustBadges: Data["trustBadges"] }) {
   return (
@@ -30,9 +30,15 @@ export default function ModelHero({ data, trustBadges }: { data: Data; trustBadg
               <span className="text-[15px] font-semibold text-white/75">{data.brand}</span>
             </div>
             <h1 className="mt-1 text-[30px] font-extrabold leading-[1.05] tracking-tight text-white sm:text-4xl lg:text-[46px]">
-              <span className="block">{data.model}</span>
-              <span className="mt-1 block text-[22px] sm:text-3xl lg:text-[30px]">{data.titleSuffix}</span>
-              <span className="mt-1 block text-[26px] text-primary-400 sm:text-4xl lg:text-[46px]">{data.highlight}</span>
+              {data.heading ? (
+                <span className="block">{data.heading}</span>
+              ) : (
+                <>
+                  <span className="block">{data.model}</span>
+                  <span className="mt-1 block text-[22px] sm:text-3xl lg:text-[30px]">{data.titleSuffix}</span>
+                  <span className="mt-1 block text-[26px] text-primary-400 sm:text-4xl lg:text-[46px]">{data.highlight}</span>
+                </>
+              )}
             </h1>
             <p className="mt-3 max-w-md text-[13px] leading-relaxed text-white/75 sm:text-[14px]">{data.description}</p>
             <p className="mt-2 max-w-lg text-[12px] leading-relaxed text-white/55">{data.longDescription}</p>

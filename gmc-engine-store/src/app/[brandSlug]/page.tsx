@@ -12,6 +12,7 @@ import BrandWarrantyDelivery from "@/components/brand/BrandWarrantyDelivery";
 import BrandFaqs from "@/components/brand/BrandFaqs";
 import BrandCta from "@/components/brand/BrandCta";
 import BrandWhyUse from "@/components/brand/BrandWhyUse";
+import PageJsonLd from "@/components/PageJsonLd";
 import { brandSlugs, getBrandData } from "@/lib/brand";
 
 export function generateStaticParams() {
@@ -32,11 +33,13 @@ export function generateMetadata({ params }: { params: { brandSlug: string } }):
 export default function BrandPage({ params }: { params: { brandSlug: string } }) {
   const data = getBrandData(params.brandSlug);
   if (!data) notFound();
+  const schema = (data as typeof data & { schema?: Record<string, unknown> }).schema;
 
   return (
     <>
+      {schema && <PageJsonLd schema={schema} />}
       <main id="main-content">
-        <BrandHero data={data.hero} carImages={data.shopByModel.models.slice(0, 5).map((model) => model.image)} />
+        <BrandHero data={data.hero as typeof data.hero & { heading?: string }} carImages={data.shopByModel.models.slice(0, 5).map((model) => model.image)} />
         <BrandShopByModel data={data.shopByModel} brand={data.hero.brand} />
         <BrandFeaturedEngines data={data.featuredEngines} brand={data.hero.brand} brandSlug={params.brandSlug} />
         <BrandEngineFamilies data={data.engineFamilies} brand={data.hero.brand} brandSlug={params.brandSlug} />

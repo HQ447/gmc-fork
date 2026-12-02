@@ -6,7 +6,7 @@ import UkFlag from "../UkFlag";
 import { useRegCheck } from "../quote/QuoteModal";
 import type { HubPageData } from "@/lib/hub";
 
-type Hero = HubPageData["hero"];
+type Hero = HubPageData["hero"] & { heading?: string };
 type Spec = Hero["specCards"][number];
 
 /* Per-card tilt and lateral shift, top → bottom. The middle cards sit closest to
@@ -64,7 +64,7 @@ function SpecCard({ s, i }: { s: Spec; i: number }) {
   );
 }
 
-export default function HubHero({ data }: { data: HubPageData }) {
+export default function HubHero({ data }: { data: HubPageData & { hero: Hero } }) {
   const h = data.hero;
   const rc = useRegCheck();
 
@@ -120,10 +120,7 @@ export default function HubHero({ data }: { data: HubPageData }) {
                   own line. clamp() shrinks it just enough to keep that first line
                   whole on any phone, and caps at the old 30px on wider screens. */}
               <h1 className="mt-0 text-[clamp(21px,6.6vw,30px)] leading-[1.08] sm:text-[36px] lg:mt-3 lg:text-[42px] xl:text-[46px] [@media(max-height:820px)]:lg:text-[38px] font-extrabold tracking-tight text-ink-900 dark:text-white">
-                {titleLead}
-                <br />
-                <span className="text-primary-600 dark:text-primary-500">{h.titleHighlight}</span>
-                {h.titleTail}
+                {h.heading ? h.heading : <>{titleLead}<br /><span className="text-primary-600 dark:text-primary-500">{h.titleHighlight}</span>{h.titleTail}</>}
               </h1>
 
               <p className="mt-2 text-[13.5px] sm:text-[15px] lg:text-[15.5px] text-ink-600 dark:text-white/70">{h.alsoKnownAs}</p>
