@@ -1,0 +1,284 @@
+{
+  "brand": "Audi",
+  "brandUrl": "/audi-engines",
+  "priceGuide": {
+    "heading": "Audi Replacement Engine Price Guide",
+    "intro": "Explore indicative engine-only starting prices for Audi engine families. Select an engine code to view its applications, or request quotes for your exact vehicle.",
+    "columns": [
+      "Engine family",
+      "Used from",
+      "Reconditioned from",
+      "Application note"
+    ],
+    "updated": "December 2026",
+    "footnote": "Engine-only guide prices updated December 2026. These are indicative starting prices, not confirmed offers. Prices vary by exact specification, condition, included components and availability. Delivery, fitting and any exchange charges are confirmed by your chosen supplier. Request a quote where no approved price is shown. Model examples do not establish fitment.",
+    "rows": [
+      {
+        "id": "EH045",
+        "engine": "EA189 diesel",
+        "used": 1295,
+        "reconditioned": 2150,
+        "href": "/engines/ea189",
+        "note": "Confirm exact engine code and application with your supplier.",
+        "stage": "live",
+        "status": "Approved",
+        "sourceIds": [
+          "EH045"
+        ]
+      },
+      {
+        "id": "EH047",
+        "engine": "EA288 diesel",
+        "used": 1695,
+        "reconditioned": 2595,
+        "href": "/engines/ea288",
+        "note": "Confirm exact engine code and application with your supplier.",
+        "stage": "live",
+        "status": "Approved",
+        "sourceIds": [
+          "EH047"
+        ]
+      },
+      {
+        "id": "EH049",
+        "engine": "EA888 petrol",
+        "used": 1495,
+        "reconditioned": 2250,
+        "href": "/engines/ea888",
+        "note": "Confirm exact engine code and application with your supplier.",
+        "stage": "live",
+        "status": "Approved",
+        "sourceIds": [
+          "EH049"
+        ]
+      },
+      {
+        "id": "EH046",
+        "engine": "EA211 petrol",
+        "used": 895,
+        "reconditioned": 1450,
+        "href": "/engines/ea211",
+        "note": "Confirm exact engine code and application with your supplier.",
+        "stage": "live",
+        "status": "Approved",
+        "sourceIds": [
+          "EH046"
+        ]
+      },
+      {
+        "id": "HUB-0176",
+        "engine": "EA855 2.5 TFSI",
+        "used": 3500,
+        "reconditioned": 6000,
+        "href": null,
+        "note": "Confirm exact engine code and application with your supplier.",
+        "stage": "planned",
+        "status": "Approved",
+        "sourceIds": [
+          "HUB-0176"
+        ]
+      },
+      {
+        "id": "EH043",
+        "engine": "EA111",
+        "used": 895,
+        "reconditioned": 1650,
+        "href": "/engines/ea111",
+        "note": "Confirm exact engine code and application with your supplier.",
+        "stage": "live",
+        "status": "Approved",
+        "sourceIds": [
+          "EH043"
+        ]
+      },
+      {
+        "id": "EH044",
+        "engine": "EA113",
+        "used": 750,
+        "reconditioned": 1800,
+        "href": "/engines/ea113",
+        "note": "Confirm exact engine code and application with your supplier.",
+        "stage": "live",
+        "status": "Approved",
+        "sourceIds": [
+          "EH044"
+        ]
+      },
+      {
+        "id": "EH048",
+        "engine": "EA839",
+        "used": 2995,
+        "reconditioned": 4200,
+        "href": "/engines/ea839",
+        "note": "Confirm exact engine code and application with your supplier.",
+        "stage": "live",
+        "status": "Approved",
+        "sourceIds": [
+          "EH048"
+        ]
+      },
+      {
+        "id": "EH050",
+        "engine": "EA896",
+        "used": 3495,
+        "reconditioned": 5200,
+        "href": "/engines/ea896",
+        "note": "Confirm exact engine code and application with your supplier.",
+        "stage": "live",
+        "status": "Approved",
+        "sourceIds": [
+          "EH050"
+        ]
+      },
+      {
+        "id": "HUB-0175",
+        "engine": "EA837",
+        "used": 2500,
+        "reconditioned": 4000,
+        "href": null,
+        "note": "Confirm exact engine code and application with your supplier.",
+        "stage": "planned",
+        "status": "Approved",
+        "sourceIds": [
+          "HUB-0175"
+        ]
+      },
+      {
+        "id": "HUB-0177",
+        "engine": "EA897 3.0 TDI",
+        "used": 3000,
+        "reconditioned": 4800,
+        "href": null,
+        "note": "Confirm exact engine code and application with your supplier.",
+        "stage": "planned",
+        "status": "Approved",
+        "sourceIds": [
+          "HUB-0177"
+        ]
+      },
+      {
+        "id": "HOLD-audi-01",
+        "engine": "4.0 TFSI V8",
+        "used": null,
+        "reconditioned": null,
+        "href": null,
+        "note": "Request a supplier quote for your exact engine specification.",
+        "stage": "review",
+        "status": "Quote only",
+        "sourceIds": []
+      },
+      {
+        "id": "HOLD-audi-02",
+        "engine": "4.2 FSI V8",
+        "used": null,
+        "reconditioned": null,
+        "href": null,
+        "note": "Request a supplier quote for your exact engine specification.",
+        "stage": "review",
+        "status": "Quote only",
+        "sourceIds": []
+      }
+    ]
+  },
+  "beforeYouOrder": {
+    "label": "Before you order",
+    "sections": [
+      {
+        "heading": "How Much Does a Replacement Audi Engine Cost?",
+        "paragraphs": [
+          "Prices vary by engine code, specification, condition and supplier. The table below compares five selected engine families. Check the total price and what is included in your supplier’s quote before buying."
+        ],
+        "after": [
+          "For more Audi engine families, see the full engine price guide above. Enter your registration or provide your engine code to request quotes."
+        ]
+      },
+      {
+        "heading": "What Components Come With a Replacement Audi Engine?",
+        "paragraphs": [
+          "A replacement Audi engine is typically supplied as a long block, with the cylinder block and cylinder head assembled. Used engines are removed from donor vehicles, often vehicles that were running before dismantling. This does not mean the engine has been independently tested. Donor mileage, service history and testing records may be incomplete or unavailable. Reconditioned engine preparation and testing also vary by supplier."
+        ],
+        "listLabel": "Not normally included in a long-block engine price:",
+        "items": [
+          "Turbocharger, where applicable",
+          "Fuel injectors and high-pressure fuel pump, where applicable",
+          "Ancillaries such as the alternator, starter motor and air-conditioning compressor",
+          "Fitting or installation labour"
+        ],
+        "after": [
+          "Your garage may be able to transfer suitable components from your original engine. Ask the supplier to confirm the exact components, condition, any available history and testing evidence, and the price of any additional parts before you buy."
+        ]
+      },
+      {
+        "heading": "Can I Have My Audi Engine Delivered to My Garage?",
+        "paragraphs": [
+          "Yes. You can request delivery directly to your garage or workshop, or another suitable UK address. Arrange delivery directly with your chosen supplier and confirm availability for your postcode.",
+          "Engines are usually transported on a pallet. Check that your garage or delivery address has suitable access and unloading arrangements. Agree delivery charges, timescales and unloading requirements with the supplier before you order."
+        ]
+      },
+      {
+        "heading": "Do I Need to Return My Old Audi Engine?",
+        "paragraphs": [
+          "Not necessarily. For a non-exchange engine purchase, you can normally keep your old engine. Some suppliers offer replacement engines on an exchange basis, which may require the old unit to be returned or an additional surcharge to be paid.",
+          "If you arrange fitting separately with a supplier or garage, confirm who will keep, return or dispose of your old engine. Check any collection charges, return requirements and refundable deposits before ordering.",
+          "Do not send your old engine to ENGINED; arrange any return or collection directly with your supplier."
+        ]
+      }
+    ],
+    "closingNote": "ENGINED connects buyers with independent UK engine suppliers. Purchases, warranty, delivery, returns and other terms are agreed directly with your chosen supplier, subject to applicable law.",
+    "displayTitle": "Buying a Audi engine – what to know before you enquire",
+    "intro": "Check guide pricing, included components, delivery arrangements and old-engine return terms before choosing a supplier.",
+    "summaryGuide": {
+      "rows": [
+        {
+          "id": "EH045",
+          "label": "EA189 diesel"
+        },
+        {
+          "id": "EH047",
+          "label": "EA288 diesel"
+        },
+        {
+          "id": "EH049",
+          "label": "EA888 petrol"
+        },
+        {
+          "id": "EH046",
+          "label": "EA211 petrol"
+        },
+        {
+          "id": "HUB-0176",
+          "label": "EA855 2.5 TFSI"
+        }
+      ],
+      "footnote": "These are indicative engine-only starting prices for the selected families, not averages or confirmed offers. Final prices and included components depend on the supplier, specification, condition and availability."
+    }
+  },
+  "additionalFaqs": [
+    {
+      "question": "Does it cost anything to request Audi engine quotes?",
+      "answer": "No. Requesting engine quotes through ENGINED is free for buyers and there is no obligation to buy."
+    },
+    {
+      "question": "Can I request a Audi engine if it is not listed on this page?",
+      "answer": "Yes. Enter your vehicle registration or provide the model, year and engine details in your enquiry. Suitable suppliers can confirm whether they can source the engine and provide a quote. Availability is not guaranteed."
+    }
+  ],
+  "heldRecords": [
+    {
+      "reason": "EH050 and HUB-0177 are separate 3.0 TDI generations/families, not a common 3.0 TDI price. Verify mapping before replacing generic 3.0 TDI row."
+    },
+    {
+      "reason": "4.0/4.2 V8: hold unverified family mapping."
+    },
+    {
+      "engine": "4.0 TFSI V8",
+      "reason": "Confirm generation and engine code; older and newer V8 families must not share an unverified price."
+    },
+    {
+      "engine": "4.2 FSI V8",
+      "reason": "No confirmed matching price row selected."
+    }
+  ],
+  "version": "2.0",
+  "releaseNote": "Staging candidate: reconcile full guide with production compatibility and existing hub routes before replacement. The compact summary uses five approved workbook rows. Existing FAQ text/schema untouched; optional FAQs require separate approval."
+}

@@ -1,0 +1,646 @@
+{
+  "brand": "Mercedes-Benz",
+  "brandUrl": "/mercedes-benz-engines",
+  "priceGuide": {
+    "heading": "Mercedes-Benz Replacement Engine Price Guide",
+    "intro": "Explore indicative engine-only starting prices for Mercedes-Benz engine families. Select an engine code to view its applications, or request quotes for your exact vehicle.",
+    "columns": [
+      "Engine family",
+      "Used from",
+      "Reconditioned from",
+      "Application note"
+    ],
+    "updated": "December 2026",
+    "footnote": "Engine-only guide prices updated December 2026. These are indicative starting prices, not confirmed offers. Prices vary by exact specification, condition, included components and availability. Delivery, fitting and any exchange charges are confirmed by your chosen supplier. Request a quote where no approved price is shown. Model examples do not establish fitment.",
+    "rows": [
+      {
+        "id": "EH109",
+        "engine": "OM651 2.1 diesel",
+        "used": 895,
+        "reconditioned": 1795,
+        "href": "/engines/om651",
+        "note": "Confirm exact engine code and application with your supplier.",
+        "stage": "live",
+        "status": "Approved",
+        "sourceIds": [
+          "EH109"
+        ]
+      },
+      {
+        "id": "EH107",
+        "engine": "OM642 3.0 V6 diesel",
+        "used": 1795,
+        "reconditioned": 2695,
+        "href": "/engines/om642",
+        "note": "Confirm exact engine code and application with your supplier.",
+        "stage": "live",
+        "status": "Approved",
+        "sourceIds": [
+          "EH107"
+        ]
+      },
+      {
+        "id": "EH072",
+        "engine": "M271 petrol",
+        "used": 850,
+        "reconditioned": 1950,
+        "href": "/engines/m271",
+        "note": "Confirm exact engine code and application with your supplier.",
+        "stage": "live",
+        "status": "Approved",
+        "sourceIds": [
+          "EH072"
+        ]
+      },
+      {
+        "id": "EH075",
+        "engine": "M274 petrol",
+        "used": 1300,
+        "reconditioned": 2600,
+        "href": "/engines/m274",
+        "note": "Confirm exact engine code and application with your supplier.",
+        "stage": "live",
+        "status": "Approved",
+        "sourceIds": [
+          "EH075"
+        ]
+      },
+      {
+        "id": "EH064",
+        "engine": "M156 AMG V8 petrol",
+        "used": 4495,
+        "reconditioned": 7995,
+        "href": "/engines/m156",
+        "note": "Confirm exact engine code and application with your supplier.",
+        "stage": "live",
+        "status": "Approved",
+        "sourceIds": [
+          "EH064"
+        ]
+      },
+      {
+        "id": "EH061",
+        "engine": "M112",
+        "used": 695,
+        "reconditioned": 1800,
+        "href": "/engines/m112",
+        "note": "Confirm exact engine code and application with your supplier.",
+        "stage": "live",
+        "status": "Approved",
+        "sourceIds": [
+          "EH061"
+        ]
+      },
+      {
+        "id": "EH062",
+        "engine": "M133",
+        "used": 2800,
+        "reconditioned": 4800,
+        "href": "/engines/m133",
+        "note": "Confirm exact engine code and application with your supplier.",
+        "stage": "live",
+        "status": "Approved",
+        "sourceIds": [
+          "EH062"
+        ]
+      },
+      {
+        "id": "EH063",
+        "engine": "M139",
+        "used": 5495,
+        "reconditioned": 7295,
+        "href": "/engines/m139",
+        "note": "Confirm exact engine code and application with your supplier.",
+        "stage": "live",
+        "status": "Approved",
+        "sourceIds": [
+          "EH063"
+        ]
+      },
+      {
+        "id": "EH065",
+        "engine": "M157",
+        "used": 2800,
+        "reconditioned": 4800,
+        "href": "/engines/m157",
+        "note": "Confirm exact engine code and application with your supplier.",
+        "stage": "live",
+        "status": "Approved",
+        "sourceIds": [
+          "EH065"
+        ]
+      },
+      {
+        "id": "EH066",
+        "engine": "M166",
+        "used": 695,
+        "reconditioned": 1495,
+        "href": "/engines/m166",
+        "note": "Confirm exact engine code and application with your supplier.",
+        "stage": "live",
+        "status": "Approved",
+        "sourceIds": [
+          "EH066"
+        ]
+      },
+      {
+        "id": "EH067",
+        "engine": "M176",
+        "used": 5995,
+        "reconditioned": 7500,
+        "href": "/engines/m176",
+        "note": "Confirm exact engine code and application with your supplier.",
+        "stage": "live",
+        "status": "Approved",
+        "sourceIds": [
+          "EH067"
+        ]
+      },
+      {
+        "id": "EH068",
+        "engine": "M177",
+        "used": 10500,
+        "reconditioned": 16500,
+        "href": "/engines/m177",
+        "note": "Confirm exact engine code and application with your supplier.",
+        "stage": "live",
+        "status": "Approved",
+        "sourceIds": [
+          "EH068"
+        ]
+      },
+      {
+        "id": "EH069",
+        "engine": "M256",
+        "used": 6500,
+        "reconditioned": 9500,
+        "href": "/engines/m256",
+        "note": "Confirm exact engine code and application with your supplier.",
+        "stage": "live",
+        "status": "Approved",
+        "sourceIds": [
+          "EH069"
+        ]
+      },
+      {
+        "id": "EH070",
+        "engine": "M260",
+        "used": 1500,
+        "reconditioned": 3500,
+        "href": "/engines/m260",
+        "note": "Confirm exact engine code and application with your supplier.",
+        "stage": "live",
+        "status": "Approved",
+        "sourceIds": [
+          "EH070"
+        ]
+      },
+      {
+        "id": "EH071",
+        "engine": "M264",
+        "used": 2195,
+        "reconditioned": 3500,
+        "href": "/engines/m264",
+        "note": "Confirm exact engine code and application with your supplier.",
+        "stage": "live",
+        "status": "Approved",
+        "sourceIds": [
+          "EH071"
+        ]
+      },
+      {
+        "id": "EH073",
+        "engine": "M272",
+        "used": 1195,
+        "reconditioned": 2150,
+        "href": "/engines/m272",
+        "note": "Confirm exact engine code and application with your supplier.",
+        "stage": "live",
+        "status": "Approved",
+        "sourceIds": [
+          "EH073"
+        ]
+      },
+      {
+        "id": "EH074",
+        "engine": "M273",
+        "used": 1895,
+        "reconditioned": 3200,
+        "href": "/engines/m273",
+        "note": "Confirm exact engine code and application with your supplier.",
+        "stage": "live",
+        "status": "Approved",
+        "sourceIds": [
+          "EH074"
+        ]
+      },
+      {
+        "id": "EH076",
+        "engine": "M275-M279",
+        "used": null,
+        "reconditioned": 11500,
+        "href": "/engines/m275-m279",
+        "note": "Confirm exact engine code and application with your supplier.",
+        "stage": "live",
+        "status": "Approved",
+        "sourceIds": [
+          "EH076"
+        ]
+      },
+      {
+        "id": "EH077",
+        "engine": "M276",
+        "used": 1100,
+        "reconditioned": 2500,
+        "href": "/engines/m276",
+        "note": "Confirm exact engine code and application with your supplier.",
+        "stage": "live",
+        "status": "Approved",
+        "sourceIds": [
+          "EH077"
+        ]
+      },
+      {
+        "id": "EH078",
+        "engine": "M278",
+        "used": 4200,
+        "reconditioned": 6800,
+        "href": "/engines/m278",
+        "note": "Confirm exact engine code and application with your supplier.",
+        "stage": "live",
+        "status": "Approved",
+        "sourceIds": [
+          "EH078"
+        ]
+      },
+      {
+        "id": "EH079",
+        "engine": "M282",
+        "used": 2295,
+        "reconditioned": 2500,
+        "href": "/engines/m282",
+        "note": "Confirm exact engine code and application with your supplier.",
+        "stage": "live",
+        "status": "Approved",
+        "sourceIds": [
+          "EH079"
+        ]
+      },
+      {
+        "id": "EH104",
+        "engine": "OM611",
+        "used": 1195,
+        "reconditioned": 1850,
+        "href": "/engines/om611",
+        "note": "Confirm exact engine code and application with your supplier.",
+        "stage": "live",
+        "status": "Approved",
+        "sourceIds": [
+          "EH104"
+        ]
+      },
+      {
+        "id": "EH105",
+        "engine": "OM612-OM647",
+        "used": 1095,
+        "reconditioned": 2150,
+        "href": "/engines/om612-om647",
+        "note": "Confirm exact engine code and application with your supplier.",
+        "stage": "live",
+        "status": "Approved",
+        "sourceIds": [
+          "EH105"
+        ]
+      },
+      {
+        "id": "EH106",
+        "engine": "OM613-OM648",
+        "used": 1195,
+        "reconditioned": 2200,
+        "href": "/engines/om613-om648",
+        "note": "Confirm exact engine code and application with your supplier.",
+        "stage": "live",
+        "status": "Approved",
+        "sourceIds": [
+          "EH106"
+        ]
+      },
+      {
+        "id": "EH108",
+        "engine": "OM646",
+        "used": 1095,
+        "reconditioned": 1900,
+        "href": "/engines/om646",
+        "note": "Confirm exact engine code and application with your supplier.",
+        "stage": "live",
+        "status": "Approved",
+        "sourceIds": [
+          "EH108"
+        ]
+      },
+      {
+        "id": "EH110",
+        "engine": "OM654",
+        "used": 1800,
+        "reconditioned": 3200,
+        "href": "/engines/om654",
+        "note": "Confirm exact engine code and application with your supplier.",
+        "stage": "live",
+        "status": "Approved",
+        "sourceIds": [
+          "EH110"
+        ]
+      },
+      {
+        "id": "EH112",
+        "engine": "OM668",
+        "used": null,
+        "reconditioned": 995,
+        "href": "/engines/om668",
+        "note": "Confirm exact engine code and application with your supplier.",
+        "stage": "live",
+        "status": "Approved",
+        "sourceIds": [
+          "EH112"
+        ]
+      },
+      {
+        "id": "HUB-0072",
+        "engine": "M111",
+        "used": 825,
+        "reconditioned": 2000,
+        "href": null,
+        "note": "Confirm exact engine code and application with your supplier.",
+        "stage": "planned",
+        "status": "Approved",
+        "sourceIds": [
+          "HUB-0072"
+        ]
+      },
+      {
+        "id": "HUB-0073",
+        "engine": "M113",
+        "used": 1600,
+        "reconditioned": 3100,
+        "href": null,
+        "note": "Confirm exact engine code and application with your supplier.",
+        "stage": "planned",
+        "status": "Approved",
+        "sourceIds": [
+          "HUB-0073"
+        ]
+      },
+      {
+        "id": "HUB-0074",
+        "engine": "M137",
+        "used": null,
+        "reconditioned": null,
+        "href": null,
+        "note": "Specialist enquiry; no approved numerical guide.",
+        "stage": "planned",
+        "status": "(Estimated)",
+        "sourceIds": [
+          "HUB-0074"
+        ]
+      },
+      {
+        "id": "HUB-0075",
+        "engine": "M159",
+        "used": null,
+        "reconditioned": null,
+        "href": null,
+        "note": "Specialist enquiry; no approved numerical guide.",
+        "stage": "planned",
+        "status": "(Estimated)",
+        "sourceIds": [
+          "HUB-0075"
+        ]
+      },
+      {
+        "id": "HUB-0076",
+        "engine": "M200",
+        "used": null,
+        "reconditioned": null,
+        "href": null,
+        "note": "Specialist enquiry; no approved numerical guide.",
+        "stage": "planned",
+        "status": "(Estimated)",
+        "sourceIds": [
+          "HUB-0076"
+        ]
+      },
+      {
+        "id": "HUB-0077",
+        "engine": "M254",
+        "used": 3100,
+        "reconditioned": 4350,
+        "href": null,
+        "note": "Confirm exact engine code and application with your supplier.",
+        "stage": "planned",
+        "status": "Approved",
+        "sourceIds": [
+          "HUB-0077"
+        ]
+      },
+      {
+        "id": "HUB-0078",
+        "engine": "M266",
+        "used": 675,
+        "reconditioned": 1500,
+        "href": null,
+        "note": "Confirm exact engine code and application with your supplier.",
+        "stage": "planned",
+        "status": "Approved",
+        "sourceIds": [
+          "HUB-0078"
+        ]
+      },
+      {
+        "id": "HUB-0079",
+        "engine": "OM601",
+        "used": 975,
+        "reconditioned": 1875,
+        "href": null,
+        "note": "Confirm exact engine code and application with your supplier.",
+        "stage": "planned",
+        "status": "Approved",
+        "sourceIds": [
+          "HUB-0079"
+        ]
+      },
+      {
+        "id": "HUB-0080",
+        "engine": "OM602",
+        "used": 975,
+        "reconditioned": 1875,
+        "href": null,
+        "note": "Confirm exact engine code and application with your supplier.",
+        "stage": "planned",
+        "status": "Approved",
+        "sourceIds": [
+          "HUB-0080"
+        ]
+      },
+      {
+        "id": "HUB-0081",
+        "engine": "OM628",
+        "used": 2500,
+        "reconditioned": 4000,
+        "href": null,
+        "note": "Confirm exact engine code and application with your supplier.",
+        "stage": "planned",
+        "status": "Approved",
+        "sourceIds": [
+          "HUB-0081"
+        ]
+      },
+      {
+        "id": "HUB-0082",
+        "engine": "OM629",
+        "used": 2500,
+        "reconditioned": 4000,
+        "href": null,
+        "note": "Confirm exact engine code and application with your supplier.",
+        "stage": "planned",
+        "status": "Approved",
+        "sourceIds": [
+          "HUB-0082"
+        ]
+      },
+      {
+        "id": "HUB-0083",
+        "engine": "OM640",
+        "used": 725,
+        "reconditioned": 1600,
+        "href": null,
+        "note": "Confirm exact engine code and application with your supplier.",
+        "stage": "planned",
+        "status": "Approved",
+        "sourceIds": [
+          "HUB-0083"
+        ]
+      },
+      {
+        "id": "GAP-H218",
+        "engine": "OM622 transverse/longitudinal configuration to confirm",
+        "used": 1725,
+        "reconditioned": 2525,
+        "href": null,
+        "note": "Confirm exact engine code and application with your supplier.",
+        "stage": "planned",
+        "status": "Approved",
+        "sourceIds": [
+          "GAP-H218"
+        ]
+      },
+      {
+        "id": "HOLD-mercedes-benz-01",
+        "engine": "OM656",
+        "used": null,
+        "reconditioned": null,
+        "href": null,
+        "note": "Request a supplier quote for your exact engine specification.",
+        "stage": "review",
+        "status": "Quote only",
+        "sourceIds": []
+      }
+    ]
+  },
+  "beforeYouOrder": {
+    "label": "Before you order",
+    "sections": [
+      {
+        "heading": "How Much Does a Replacement Mercedes-Benz Engine Cost?",
+        "paragraphs": [
+          "Prices vary by engine code, specification, condition and supplier. The table below compares five selected engine families. Check the total price and what is included in your supplier’s quote before buying."
+        ],
+        "after": [
+          "For more Mercedes-Benz engine families, see the full engine price guide above. Enter your registration or provide your engine code to request quotes."
+        ]
+      },
+      {
+        "heading": "What Components Come With a Replacement Mercedes-Benz Engine?",
+        "paragraphs": [
+          "A replacement Mercedes-Benz engine is typically supplied as a long block, with the cylinder block and cylinder head assembled. Used engines are removed from donor vehicles, often vehicles that were running before dismantling. This does not mean the engine has been independently tested. Donor mileage, service history and testing records may be incomplete or unavailable. Reconditioned engine preparation and testing also vary by supplier."
+        ],
+        "listLabel": "Not normally included in a long-block engine price:",
+        "items": [
+          "Turbocharger, where applicable",
+          "Fuel injectors and high-pressure fuel pump, where applicable",
+          "Ancillaries such as the alternator, starter motor and air-conditioning compressor",
+          "Fitting or installation labour"
+        ],
+        "after": [
+          "Your garage may be able to transfer suitable components from your original engine. Ask the supplier to confirm the exact components, condition, any available history and testing evidence, and the price of any additional parts before you buy."
+        ]
+      },
+      {
+        "heading": "Can I Have My Mercedes-Benz Engine Delivered to My Garage?",
+        "paragraphs": [
+          "Yes. You can request delivery directly to your garage or workshop, or another suitable UK address. Arrange delivery directly with your chosen supplier and confirm availability for your postcode.",
+          "Engines are usually transported on a pallet. Check that your garage or delivery address has suitable access and unloading arrangements. Agree delivery charges, timescales and unloading requirements with the supplier before you order."
+        ]
+      },
+      {
+        "heading": "Do I Need to Return My Old Mercedes-Benz Engine?",
+        "paragraphs": [
+          "Not necessarily. For a non-exchange engine purchase, you can normally keep your old engine. Some suppliers offer replacement engines on an exchange basis, which may require the old unit to be returned or an additional surcharge to be paid.",
+          "If you arrange fitting separately with a supplier or garage, confirm who will keep, return or dispose of your old engine. Check any collection charges, return requirements and refundable deposits before ordering.",
+          "Do not send your old engine to ENGINED; arrange any return or collection directly with your supplier."
+        ]
+      }
+    ],
+    "closingNote": "ENGINED connects buyers with independent UK engine suppliers. Purchases, warranty, delivery, returns and other terms are agreed directly with your chosen supplier, subject to applicable law.",
+    "displayTitle": "Buying a Mercedes-Benz engine – what to know before you enquire",
+    "intro": "Check guide pricing, included components, delivery arrangements and old-engine return terms before choosing a supplier.",
+    "summaryGuide": {
+      "rows": [
+        {
+          "id": "EH109",
+          "label": "OM651 2.1 diesel"
+        },
+        {
+          "id": "EH107",
+          "label": "OM642 3.0 V6 diesel"
+        },
+        {
+          "id": "EH072",
+          "label": "M271 petrol"
+        },
+        {
+          "id": "EH075",
+          "label": "M274 petrol"
+        },
+        {
+          "id": "EH064",
+          "label": "M156 AMG V8 petrol"
+        }
+      ],
+      "footnote": "These are indicative engine-only starting prices for the selected families, not averages or confirmed offers. Final prices and included components depend on the supplier, specification, condition and availability."
+    }
+  },
+  "additionalFaqs": [
+    {
+      "question": "Does it cost anything to request Mercedes-Benz engine quotes?",
+      "answer": "No. Requesting engine quotes through ENGINED is free for buyers and there is no obligation to buy."
+    },
+    {
+      "question": "Can I request a Mercedes-Benz engine if it is not listed on this page?",
+      "answer": "Yes. Enter your vehicle registration or provide the model, year and engine details in your enquiry. Suitable suppliers can confirm whether they can source the engine and provide a quote. Availability is not guaranteed."
+    }
+  ],
+  "heldRecords": [
+    {
+      "reason": "Renault K9K/R9M source family prices are not treated as Mercedes-specific OM607/OM622/OM626 prices."
+    },
+    {
+      "reason": "OM656 approved source has used price higher than reconditioned; hold numerical publication pending scope review."
+    },
+    {
+      "engine": "OM656",
+      "reason": "Guide condition ordering needs scope confirmation; request a quote."
+    }
+  ],
+  "version": "2.0",
+  "releaseNote": "Staging candidate: reconcile full guide with production compatibility and existing hub routes before replacement. The compact summary uses five approved workbook rows. Existing FAQ text/schema untouched; optional FAQs require separate approval."
+}

@@ -1,0 +1,267 @@
+{
+  "brand": "Jaguar",
+  "brandUrl": "/jaguar-engines",
+  "priceGuide": {
+    "heading": "Jaguar Replacement Engine Price Guide",
+    "intro": "Explore indicative engine-only starting prices for Jaguar engine families. Select an engine code to view its applications, or request quotes for your exact vehicle.",
+    "columns": [
+      "Engine family",
+      "Used from",
+      "Reconditioned from",
+      "Application note"
+    ],
+    "updated": "December 2026",
+    "footnote": "Engine-only guide prices updated December 2026. These are indicative starting prices, not confirmed offers. Prices vary by exact specification, condition, included components and availability. Delivery, fitting and any exchange charges are confirmed by your chosen supplier. Request a quote where no approved price is shown. Model examples do not establish fitment.",
+    "rows": [
+      {
+        "id": "EH005",
+        "engine": "204DTD 2.0 diesel",
+        "used": 2395,
+        "reconditioned": 2900,
+        "href": "/engines/204dtd",
+        "note": "Confirm exact engine code and application with your supplier.",
+        "stage": "live",
+        "status": "Approved",
+        "sourceIds": [
+          "EH005"
+        ]
+      },
+      {
+        "id": "HUB-0056",
+        "engine": "224DT 2.2 diesel",
+        "used": 972,
+        "reconditioned": 2462,
+        "href": null,
+        "note": "Confirm exact engine code and application with your supplier.",
+        "stage": "planned",
+        "status": "Approved",
+        "sourceIds": [
+          "HUB-0056"
+        ]
+      },
+      {
+        "id": "HUB-0224",
+        "engine": "AJ200P / PT204 2.0 petrol",
+        "used": 2500,
+        "reconditioned": 3500,
+        "href": null,
+        "note": "Confirm exact engine code and application with your supplier.",
+        "stage": "planned",
+        "status": "Approved",
+        "sourceIds": [
+          "HUB-0224"
+        ]
+      },
+      {
+        "id": "EH020",
+        "engine": "AJ126 3.0 V6 petrol",
+        "used": 3295,
+        "reconditioned": 4500,
+        "href": "/engines/aj126",
+        "note": "Confirm exact engine code and application with your supplier.",
+        "stage": "live",
+        "status": "Approved",
+        "sourceIds": [
+          "EH020"
+        ]
+      },
+      {
+        "id": "EH021",
+        "engine": "AJ133 5.0 V8 petrol",
+        "used": 3200,
+        "reconditioned": 5200,
+        "href": "/engines/aj133",
+        "note": "Confirm exact engine code and application with your supplier.",
+        "stage": "live",
+        "status": "Approved",
+        "sourceIds": [
+          "EH021"
+        ]
+      },
+      {
+        "id": "EH008",
+        "engine": "306DT",
+        "used": 2495,
+        "reconditioned": 2995,
+        "href": "/engines/306dt",
+        "note": "Confirm exact engine code and application with your supplier.",
+        "stage": "live",
+        "status": "Approved",
+        "sourceIds": [
+          "EH008"
+        ]
+      },
+      {
+        "id": "EH017",
+        "engine": "AJ-V6-DURATEC",
+        "used": 795,
+        "reconditioned": 1500,
+        "href": "/engines/aj-v6-duratec",
+        "note": "Confirm exact engine code and application with your supplier.",
+        "stage": "live",
+        "status": "Approved",
+        "sourceIds": [
+          "EH017"
+        ]
+      },
+      {
+        "id": "EH018",
+        "engine": "AJ-V6-X-TYPE",
+        "used": 695,
+        "reconditioned": 1450,
+        "href": "/engines/aj-v6-x-type",
+        "note": "Confirm exact engine code and application with your supplier.",
+        "stage": "live",
+        "status": "Approved",
+        "sourceIds": [
+          "EH018"
+        ]
+      },
+      {
+        "id": "EH019",
+        "engine": "AJ-V8-LEGACY",
+        "used": 1995,
+        "reconditioned": 2900,
+        "href": "/engines/aj-v8-legacy",
+        "note": "Confirm exact engine code and application with your supplier.",
+        "stage": "live",
+        "status": "Approved",
+        "sourceIds": [
+          "EH019"
+        ]
+      },
+      {
+        "id": "EH022",
+        "engine": "AJ300",
+        "used": 4500,
+        "reconditioned": 5500,
+        "href": "/engines/aj300",
+        "note": "Confirm exact engine code and application with your supplier.",
+        "stage": "live",
+        "status": "Approved",
+        "sourceIds": [
+          "EH022"
+        ]
+      },
+      {
+        "id": "EH023",
+        "engine": "AJD-V6-2-7-TDV6",
+        "used": 1495,
+        "reconditioned": 2750,
+        "href": "/engines/ajd-v6-2-7-tdv6",
+        "note": "Confirm exact engine code and application with your supplier.",
+        "stage": "live",
+        "status": "Approved",
+        "sourceIds": [
+          "EH023"
+        ]
+      },
+      {
+        "id": "HUB-0057",
+        "engine": "AJ150P",
+        "used": 2200,
+        "reconditioned": 3250,
+        "href": null,
+        "note": "Confirm exact engine code and application with your supplier.",
+        "stage": "planned",
+        "status": "Approved",
+        "sourceIds": [
+          "HUB-0057"
+        ]
+      }
+    ]
+  },
+  "beforeYouOrder": {
+    "label": "Before you order",
+    "sections": [
+      {
+        "heading": "How Much Does a Replacement Jaguar Engine Cost?",
+        "paragraphs": [
+          "Prices vary by engine code, specification, condition and supplier. The table below compares five selected engine families. Check the total price and what is included in your supplier’s quote before buying."
+        ],
+        "after": [
+          "For more Jaguar engine families, see the full engine price guide above. Enter your registration or provide your engine code to request quotes."
+        ]
+      },
+      {
+        "heading": "What Components Come With a Replacement Jaguar Engine?",
+        "paragraphs": [
+          "A replacement Jaguar engine is typically supplied as a long block, with the cylinder block and cylinder head assembled. Used engines are removed from donor vehicles, often vehicles that were running before dismantling. This does not mean the engine has been independently tested. Donor mileage, service history and testing records may be incomplete or unavailable. Reconditioned engine preparation and testing also vary by supplier."
+        ],
+        "listLabel": "Not normally included in a long-block engine price:",
+        "items": [
+          "Turbocharger, where applicable",
+          "Fuel injectors and high-pressure fuel pump, where applicable",
+          "Ancillaries such as the alternator, starter motor and air-conditioning compressor",
+          "Fitting or installation labour"
+        ],
+        "after": [
+          "Your garage may be able to transfer suitable components from your original engine. Ask the supplier to confirm the exact components, condition, any available history and testing evidence, and the price of any additional parts before you buy."
+        ]
+      },
+      {
+        "heading": "Can I Have My Jaguar Engine Delivered to My Garage?",
+        "paragraphs": [
+          "Yes. You can request delivery directly to your garage or workshop, or another suitable UK address. Arrange delivery directly with your chosen supplier and confirm availability for your postcode.",
+          "Engines are usually transported on a pallet. Check that your garage or delivery address has suitable access and unloading arrangements. Agree delivery charges, timescales and unloading requirements with the supplier before you order."
+        ]
+      },
+      {
+        "heading": "Do I Need to Return My Old Jaguar Engine?",
+        "paragraphs": [
+          "Not necessarily. For a non-exchange engine purchase, you can normally keep your old engine. Some suppliers offer replacement engines on an exchange basis, which may require the old unit to be returned or an additional surcharge to be paid.",
+          "If you arrange fitting separately with a supplier or garage, confirm who will keep, return or dispose of your old engine. Check any collection charges, return requirements and refundable deposits before ordering.",
+          "Do not send your old engine to ENGINED; arrange any return or collection directly with your supplier."
+        ]
+      }
+    ],
+    "closingNote": "ENGINED connects buyers with independent UK engine suppliers. Purchases, warranty, delivery, returns and other terms are agreed directly with your chosen supplier, subject to applicable law.",
+    "displayTitle": "Buying a Jaguar engine – what to know before you enquire",
+    "intro": "Check guide pricing, included components, delivery arrangements and old-engine return terms before choosing a supplier.",
+    "summaryGuide": {
+      "rows": [
+        {
+          "id": "EH005",
+          "label": "204DTD 2.0 diesel"
+        },
+        {
+          "id": "HUB-0056",
+          "label": "224DT 2.2 diesel"
+        },
+        {
+          "id": "HUB-0224",
+          "label": "AJ200P / PT204 2.0 petrol"
+        },
+        {
+          "id": "EH020",
+          "label": "AJ126 3.0 V6 petrol"
+        },
+        {
+          "id": "EH021",
+          "label": "AJ133 5.0 V8 petrol"
+        }
+      ],
+      "footnote": "These are indicative engine-only starting prices for the selected families, not averages or confirmed offers. Final prices and included components depend on the supplier, specification, condition and availability."
+    }
+  },
+  "additionalFaqs": [
+    {
+      "question": "Does it cost anything to request Jaguar engine quotes?",
+      "answer": "No. Requesting engine quotes through ENGINED is free for buyers and there is no obligation to buy."
+    },
+    {
+      "question": "Can I request a Jaguar engine if it is not listed on this page?",
+      "answer": "Yes. Enter your vehicle registration or provide the model, year and engine details in your enquiry. Suitable suppliers can confirm whether they can source the engine and provide a quote. Availability is not guaranteed."
+    }
+  ],
+  "heldRecords": [
+    {
+      "reason": "AJ-V6 X-Type and AJ-V6 Duratec rows have distinct scope; do not duplicate generic AJ-V6 label."
+    },
+    {
+      "reason": "276DT and AJD-V6 2.7 overlap; use EH023 for Jaguar instead of EH006 Land Rover catalogue row."
+    }
+  ],
+  "version": "2.0",
+  "releaseNote": "Staging candidate: reconcile full guide with production compatibility and existing hub routes before replacement. The compact summary uses five approved workbook rows. Existing FAQ text/schema untouched; optional FAQs require separate approval."
+}

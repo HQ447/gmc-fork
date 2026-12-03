@@ -1,0 +1,428 @@
+{
+  "brand": "Land Rover",
+  "brandUrl": "/land-rover-engines",
+  "priceGuide": {
+    "heading": "Land Rover Replacement Engine Price Guide",
+    "intro": "Explore indicative engine-only starting prices for Land Rover engine families. Select an engine code to view its applications, or request quotes for your exact vehicle.",
+    "columns": [
+      "Engine family",
+      "Used from",
+      "Reconditioned from",
+      "Application note"
+    ],
+    "updated": "December 2026",
+    "footnote": "Engine-only guide prices updated December 2026. These are indicative starting prices, not confirmed offers. Prices vary by exact specification, condition, included components and availability. Delivery, fitting and any exchange charges are confirmed by your chosen supplier. Request a quote where no approved price is shown. Model examples do not establish fitment.",
+    "rows": [
+      {
+        "id": "EH005",
+        "engine": "204DTD 2.0 diesel",
+        "used": 2395,
+        "reconditioned": 2900,
+        "href": "/engines/204dtd",
+        "note": "Confirm exact engine code and application with your supplier.",
+        "stage": "live",
+        "status": "Approved",
+        "sourceIds": [
+          "EH005"
+        ]
+      },
+      {
+        "id": "EH008",
+        "engine": "306DT 3.0 V6 diesel",
+        "used": 2495,
+        "reconditioned": 2995,
+        "href": "/engines/306dt",
+        "note": "Confirm exact engine code and application with your supplier.",
+        "stage": "live",
+        "status": "Approved",
+        "sourceIds": [
+          "EH008"
+        ]
+      },
+      {
+        "id": "HUB-0056",
+        "engine": "224DT 2.2 diesel",
+        "used": 972,
+        "reconditioned": 2462,
+        "href": null,
+        "note": "Confirm exact engine code and application with your supplier.",
+        "stage": "planned",
+        "status": "Approved",
+        "sourceIds": [
+          "HUB-0056"
+        ]
+      },
+      {
+        "id": "HUB-0224",
+        "engine": "AJ200P / PT204 2.0 petrol",
+        "used": 2500,
+        "reconditioned": 3500,
+        "href": null,
+        "note": "Confirm exact engine code and application with your supplier.",
+        "stage": "planned",
+        "status": "Approved",
+        "sourceIds": [
+          "HUB-0224"
+        ]
+      },
+      {
+        "id": "EH009",
+        "engine": "306PS 3.0 V6 petrol",
+        "used": 3195,
+        "reconditioned": 4295,
+        "href": "/engines/306ps",
+        "note": "Confirm exact engine code and application with your supplier.",
+        "stage": "live",
+        "status": "Approved",
+        "sourceIds": [
+          "EH009"
+        ]
+      },
+      {
+        "id": "EH004",
+        "engine": "200TDI",
+        "used": 1000,
+        "reconditioned": 3200,
+        "href": "/engines/200tdi",
+        "note": "Confirm exact engine code and application with your supplier.",
+        "stage": "live",
+        "status": "Approved",
+        "sourceIds": [
+          "EH004"
+        ]
+      },
+      {
+        "id": "EH006",
+        "engine": "276DT",
+        "used": 1495,
+        "reconditioned": 2750,
+        "href": "/engines/276dt",
+        "note": "Confirm exact engine code and application with your supplier.",
+        "stage": "live",
+        "status": "Approved",
+        "sourceIds": [
+          "EH006"
+        ]
+      },
+      {
+        "id": "EH007",
+        "engine": "300TDI",
+        "used": 2370,
+        "reconditioned": 2500,
+        "href": "/engines/300tdi",
+        "note": "Confirm exact engine code and application with your supplier.",
+        "stage": "live",
+        "status": "Approved",
+        "sourceIds": [
+          "EH007"
+        ]
+      },
+      {
+        "id": "EH010",
+        "engine": "368DT",
+        "used": 2395,
+        "reconditioned": 3995,
+        "href": "/engines/368dt",
+        "note": "Confirm exact engine code and application with your supplier.",
+        "stage": "live",
+        "status": "Approved",
+        "sourceIds": [
+          "EH010"
+        ]
+      },
+      {
+        "id": "EH011",
+        "engine": "37L",
+        "used": null,
+        "reconditioned": null,
+        "href": "/engines/37l",
+        "note": "Confirm exact engine code and application with your supplier.",
+        "stage": "live",
+        "status": "Approved",
+        "sourceIds": [
+          "EH011"
+        ]
+      },
+      {
+        "id": "EH012",
+        "engine": "406PN",
+        "used": 2495,
+        "reconditioned": 3195,
+        "href": "/engines/406pn",
+        "note": "Confirm exact engine code and application with your supplier.",
+        "stage": "live",
+        "status": "Approved",
+        "sourceIds": [
+          "EH012"
+        ]
+      },
+      {
+        "id": "EH013",
+        "engine": "448DT",
+        "used": 3145,
+        "reconditioned": 6000,
+        "href": "/engines/448dt",
+        "note": "Confirm exact engine code and application with your supplier.",
+        "stage": "live",
+        "status": "Approved",
+        "sourceIds": [
+          "EH013"
+        ]
+      },
+      {
+        "id": "EH014",
+        "engine": "448PN",
+        "used": 1650,
+        "reconditioned": 2800,
+        "href": "/engines/448pn",
+        "note": "Confirm exact engine code and application with your supplier.",
+        "stage": "live",
+        "status": "Approved",
+        "sourceIds": [
+          "EH014"
+        ]
+      },
+      {
+        "id": "EH015",
+        "engine": "508PS",
+        "used": null,
+        "reconditioned": 8625,
+        "href": "/engines/508ps",
+        "note": "Confirm exact engine code and application with your supplier.",
+        "stage": "live",
+        "status": "Approved",
+        "sourceIds": [
+          "EH015"
+        ]
+      },
+      {
+        "id": "EH024",
+        "engine": "AJD200",
+        "used": 3250,
+        "reconditioned": 4495,
+        "href": "/engines/ajd200",
+        "note": "Confirm exact engine code and application with your supplier.",
+        "stage": "live",
+        "status": "Approved",
+        "sourceIds": [
+          "EH024"
+        ]
+      },
+      {
+        "id": "EH114",
+        "engine": "PUMA-2-4-TDCI",
+        "used": 4250,
+        "reconditioned": 3200,
+        "href": "/engines/puma-2-4-tdci",
+        "note": "Confirm exact engine code and application with your supplier.",
+        "stage": "live",
+        "status": "Approved",
+        "sourceIds": [
+          "EH114"
+        ]
+      },
+      {
+        "id": "EH127",
+        "engine": "TD5",
+        "used": 1895,
+        "reconditioned": 6770,
+        "href": "/engines/td5",
+        "note": "Confirm exact engine code and application with your supplier.",
+        "stage": "live",
+        "status": "Approved",
+        "sourceIds": [
+          "EH127"
+        ]
+      },
+      {
+        "id": "HUB-0020",
+        "engine": "BMW M51",
+        "used": 950,
+        "reconditioned": 1950,
+        "href": null,
+        "note": "Confirm exact engine code and application with your supplier.",
+        "stage": "planned",
+        "status": "Approved",
+        "sourceIds": [
+          "HUB-0020"
+        ]
+      },
+      {
+        "id": "HUB-0057",
+        "engine": "AJ150P",
+        "used": 2200,
+        "reconditioned": 3250,
+        "href": null,
+        "note": "Confirm exact engine code and application with your supplier.",
+        "stage": "planned",
+        "status": "Approved",
+        "sourceIds": [
+          "HUB-0057"
+        ]
+      },
+      {
+        "id": "HUB-0115",
+        "engine": "Rover L-series diesel",
+        "used": 675,
+        "reconditioned": 1450,
+        "href": null,
+        "note": "Confirm exact engine code and application with your supplier.",
+        "stage": "planned",
+        "status": "Approved",
+        "sourceIds": [
+          "HUB-0115"
+        ]
+      },
+      {
+        "id": "HUB-0211",
+        "engine": "KV6",
+        "used": 825,
+        "reconditioned": 1800,
+        "href": null,
+        "note": "Confirm exact engine code and application with your supplier.",
+        "stage": "planned",
+        "status": "Approved",
+        "sourceIds": [
+          "HUB-0211"
+        ]
+      },
+      {
+        "id": "HUB-0212",
+        "engine": "Rover K-Series",
+        "used": 550,
+        "reconditioned": 1300,
+        "href": null,
+        "note": "Confirm exact engine code and application with your supplier.",
+        "stage": "planned",
+        "status": "Approved",
+        "sourceIds": [
+          "HUB-0212"
+        ]
+      },
+      {
+        "id": "GAP-H231",
+        "engine": "Rover 4.0/4.6 V8",
+        "used": 1375,
+        "reconditioned": 2850,
+        "href": null,
+        "note": "Confirm exact engine code and application with your supplier.",
+        "stage": "planned",
+        "status": "Approved",
+        "sourceIds": [
+          "GAP-H231"
+        ]
+      },
+      {
+        "id": "HOLD-land-rover-01",
+        "engine": "Puma 2.2 TDCi",
+        "used": null,
+        "reconditioned": null,
+        "href": null,
+        "note": "Request a supplier quote for your exact engine specification.",
+        "stage": "review",
+        "status": "Quote only",
+        "sourceIds": []
+      }
+    ]
+  },
+  "beforeYouOrder": {
+    "label": "Before you order",
+    "sections": [
+      {
+        "heading": "How Much Does a Replacement Land Rover Engine Cost?",
+        "paragraphs": [
+          "Prices vary by engine code, specification, condition and supplier. The table below compares five selected engine families. Check the total price and what is included in your supplier’s quote before buying."
+        ],
+        "after": [
+          "For more Land Rover engine families, see the full engine price guide above. Enter your registration or provide your engine code to request quotes."
+        ]
+      },
+      {
+        "heading": "What Components Come With a Replacement Land Rover Engine?",
+        "paragraphs": [
+          "A replacement Land Rover engine is typically supplied as a long block, with the cylinder block and cylinder head assembled. Used engines are removed from donor vehicles, often vehicles that were running before dismantling. This does not mean the engine has been independently tested. Donor mileage, service history and testing records may be incomplete or unavailable. Reconditioned engine preparation and testing also vary by supplier."
+        ],
+        "listLabel": "Not normally included in a long-block engine price:",
+        "items": [
+          "Turbocharger, where applicable",
+          "Fuel injectors and high-pressure fuel pump, where applicable",
+          "Ancillaries such as the alternator, starter motor and air-conditioning compressor",
+          "Fitting or installation labour"
+        ],
+        "after": [
+          "Your garage may be able to transfer suitable components from your original engine. Ask the supplier to confirm the exact components, condition, any available history and testing evidence, and the price of any additional parts before you buy."
+        ]
+      },
+      {
+        "heading": "Can I Have My Land Rover Engine Delivered to My Garage?",
+        "paragraphs": [
+          "Yes. You can request delivery directly to your garage or workshop, or another suitable UK address. Arrange delivery directly with your chosen supplier and confirm availability for your postcode.",
+          "Engines are usually transported on a pallet. Check that your garage or delivery address has suitable access and unloading arrangements. Agree delivery charges, timescales and unloading requirements with the supplier before you order."
+        ]
+      },
+      {
+        "heading": "Do I Need to Return My Old Land Rover Engine?",
+        "paragraphs": [
+          "Not necessarily. For a non-exchange engine purchase, you can normally keep your old engine. Some suppliers offer replacement engines on an exchange basis, which may require the old unit to be returned or an additional surcharge to be paid.",
+          "If you arrange fitting separately with a supplier or garage, confirm who will keep, return or dispose of your old engine. Check any collection charges, return requirements and refundable deposits before ordering.",
+          "Do not send your old engine to ENGINED; arrange any return or collection directly with your supplier."
+        ]
+      }
+    ],
+    "closingNote": "ENGINED connects buyers with independent UK engine suppliers. Purchases, warranty, delivery, returns and other terms are agreed directly with your chosen supplier, subject to applicable law.",
+    "displayTitle": "Buying a Land Rover engine – what to know before you enquire",
+    "intro": "Check guide pricing, included components, delivery arrangements and old-engine return terms before choosing a supplier.",
+    "summaryGuide": {
+      "rows": [
+        {
+          "id": "EH005",
+          "label": "204DTD 2.0 diesel"
+        },
+        {
+          "id": "EH008",
+          "label": "306DT 3.0 V6 diesel"
+        },
+        {
+          "id": "HUB-0056",
+          "label": "224DT 2.2 diesel"
+        },
+        {
+          "id": "HUB-0224",
+          "label": "AJ200P / PT204 2.0 petrol"
+        },
+        {
+          "id": "EH009",
+          "label": "306PS 3.0 V6 petrol"
+        }
+      ],
+      "footnote": "These are indicative engine-only starting prices for the selected families, not averages or confirmed offers. Final prices and included components depend on the supplier, specification, condition and availability."
+    }
+  },
+  "additionalFaqs": [
+    {
+      "question": "Does it cost anything to request Land Rover engine quotes?",
+      "answer": "No. Requesting engine quotes through ENGINED is free for buyers and there is no obligation to buy."
+    },
+    {
+      "question": "Can I request a Land Rover engine if it is not listed on this page?",
+      "answer": "Yes. Enter your vehicle registration or provide the model, year and engine details in your enquiry. Suitable suppliers can confirm whether they can source the engine and provide a quote. Availability is not guaranteed."
+    }
+  ],
+  "heldRecords": [
+    {
+      "reason": "M52B28/M57/M62 legacy BMW-derived or market-specific rows require Land Rover application-specific confirmation; do not reuse BMW prices."
+    },
+    {
+      "reason": "HUB-0224 shared JLR petrol scope; exact hybrid assembly must be confirmed."
+    },
+    {
+      "reason": "HUB-0056 224DT used/recon figures are specific to approved JLR scope, not Ford 2.2 Puma."
+    },
+    {
+      "engine": "Puma 2.2 TDCi",
+      "reason": "Ford-specific price not applied to Defender; confirm Defender-specific scope."
+    }
+  ],
+  "version": "2.0",
+  "releaseNote": "Staging candidate: reconcile full guide with production compatibility and existing hub routes before replacement. The compact summary uses five approved workbook rows. Existing FAQ text/schema untouched; optional FAQs require separate approval."
+}

@@ -1,0 +1,516 @@
+{
+  "brand": "Toyota",
+  "brandUrl": "/toyota-engines",
+  "priceGuide": {
+    "heading": "Toyota Replacement Engine Price Guide",
+    "intro": "Explore indicative engine-only starting prices for Toyota engine families. Select an engine code to view its applications, or request quotes for your exact vehicle.",
+    "columns": [
+      "Engine family",
+      "Used from",
+      "Reconditioned from",
+      "Application note"
+    ],
+    "updated": "December 2026",
+    "footnote": "Engine-only guide prices updated December 2026. These are indicative starting prices, not confirmed offers. Prices vary by exact specification, condition, included components and availability. Delivery, fitting and any exchange charges are confirmed by your chosen supplier. Request a quote where no approved price is shown. Model examples do not establish fitment.",
+    "rows": [
+      {
+        "id": "HUB-0140",
+        "engine": "1AD-FTV diesel",
+        "used": 975,
+        "reconditioned": 2000,
+        "href": null,
+        "note": "Confirm exact engine code and application with your supplier.",
+        "stage": "planned",
+        "status": "Approved",
+        "sourceIds": [
+          "HUB-0140"
+        ]
+      },
+      {
+        "id": "HUB-0149",
+        "engine": "1ND-TV 1.4 diesel",
+        "used": 675,
+        "reconditioned": 1450,
+        "href": null,
+        "note": "Confirm exact engine code and application with your supplier.",
+        "stage": "planned",
+        "status": "Approved",
+        "sourceIds": [
+          "HUB-0149"
+        ]
+      },
+      {
+        "id": "HUB-0147",
+        "engine": "1KR-FE 1.0 petrol",
+        "used": 525,
+        "reconditioned": 1150,
+        "href": null,
+        "note": "Confirm exact engine code and application with your supplier.",
+        "stage": "planned",
+        "status": "Approved",
+        "sourceIds": [
+          "HUB-0147"
+        ]
+      },
+      {
+        "id": "HUB-0153",
+        "engine": "1ZR-FAE petrol",
+        "used": 850,
+        "reconditioned": 1700,
+        "href": null,
+        "note": "Confirm exact engine code and application with your supplier.",
+        "stage": "planned",
+        "status": "Approved",
+        "sourceIds": [
+          "HUB-0153"
+        ]
+      },
+      {
+        "id": "HUB-0167",
+        "engine": "2ZR-FXE hybrid petrol",
+        "used": 1200,
+        "reconditioned": 2250,
+        "href": null,
+        "note": "Confirm exact engine code and application with your supplier.",
+        "stage": "planned",
+        "status": "Approved",
+        "sourceIds": [
+          "HUB-0167"
+        ]
+      },
+      {
+        "id": "EH034",
+        "engine": "B58-TOYOTA-SUPRA",
+        "used": 3495,
+        "reconditioned": 4500,
+        "href": "/engines/b58-toyota-supra",
+        "note": "Confirm exact engine code and application with your supplier.",
+        "stage": "live",
+        "status": "Approved",
+        "sourceIds": [
+          "EH034"
+        ]
+      },
+      {
+        "id": "HUB-0099",
+        "engine": "DV4",
+        "used": 525,
+        "reconditioned": 1200,
+        "href": null,
+        "note": "Confirm exact engine code and application with your supplier.",
+        "stage": "planned",
+        "status": "Approved",
+        "sourceIds": [
+          "HUB-0099"
+        ]
+      },
+      {
+        "id": "HUB-0141",
+        "engine": "1AZ-FE",
+        "used": null,
+        "reconditioned": null,
+        "href": null,
+        "note": "Specialist enquiry; no approved numerical guide.",
+        "stage": "planned",
+        "status": "(Estimated)",
+        "sourceIds": [
+          "HUB-0141"
+        ]
+      },
+      {
+        "id": "HUB-0142",
+        "engine": "1AZ-FSE",
+        "used": null,
+        "reconditioned": null,
+        "href": null,
+        "note": "Specialist enquiry; no approved numerical guide.",
+        "stage": "planned",
+        "status": "(Estimated)",
+        "sourceIds": [
+          "HUB-0142"
+        ]
+      },
+      {
+        "id": "HUB-0143",
+        "engine": "1CD-FTV",
+        "used": 975,
+        "reconditioned": 2000,
+        "href": null,
+        "note": "Confirm exact engine code and application with your supplier.",
+        "stage": "planned",
+        "status": "Approved",
+        "sourceIds": [
+          "HUB-0143"
+        ]
+      },
+      {
+        "id": "HUB-0144",
+        "engine": "1GD-FTV",
+        "used": 2500,
+        "reconditioned": 3600,
+        "href": null,
+        "note": "Confirm exact engine code and application with your supplier.",
+        "stage": "planned",
+        "status": "Approved",
+        "sourceIds": [
+          "HUB-0144"
+        ]
+      },
+      {
+        "id": "HUB-0145",
+        "engine": "1JZ-GTE",
+        "used": null,
+        "reconditioned": null,
+        "href": null,
+        "note": "Specialist enquiry; no approved numerical guide.",
+        "stage": "planned",
+        "status": "(Estimated)",
+        "sourceIds": [
+          "HUB-0145"
+        ]
+      },
+      {
+        "id": "HUB-0146",
+        "engine": "1KD-FTV",
+        "used": 1950,
+        "reconditioned": 3100,
+        "href": null,
+        "note": "Confirm exact engine code and application with your supplier.",
+        "stage": "planned",
+        "status": "Approved",
+        "sourceIds": [
+          "HUB-0146"
+        ]
+      },
+      {
+        "id": "HUB-0148",
+        "engine": "1KZ-TE",
+        "used": 1375,
+        "reconditioned": 2400,
+        "href": null,
+        "note": "Confirm exact engine code and application with your supplier.",
+        "stage": "planned",
+        "status": "Approved",
+        "sourceIds": [
+          "HUB-0148"
+        ]
+      },
+      {
+        "id": "HUB-0150",
+        "engine": "1NR-FE",
+        "used": 675,
+        "reconditioned": 1450,
+        "href": null,
+        "note": "Confirm exact engine code and application with your supplier.",
+        "stage": "planned",
+        "status": "Approved",
+        "sourceIds": [
+          "HUB-0150"
+        ]
+      },
+      {
+        "id": "HUB-0151",
+        "engine": "1NZ-FXE",
+        "used": 1200,
+        "reconditioned": 2250,
+        "href": null,
+        "note": "Confirm exact engine code and application with your supplier.",
+        "stage": "planned",
+        "status": "Approved",
+        "sourceIds": [
+          "HUB-0151"
+        ]
+      },
+      {
+        "id": "HUB-0152",
+        "engine": "1SZ-FE",
+        "used": 675,
+        "reconditioned": 1450,
+        "href": null,
+        "note": "Confirm exact engine code and application with your supplier.",
+        "stage": "planned",
+        "status": "Approved",
+        "sourceIds": [
+          "HUB-0152"
+        ]
+      },
+      {
+        "id": "HUB-0154",
+        "engine": "1ZZ-FE",
+        "used": 850,
+        "reconditioned": 1700,
+        "href": null,
+        "note": "Confirm exact engine code and application with your supplier.",
+        "stage": "planned",
+        "status": "Approved",
+        "sourceIds": [
+          "HUB-0154"
+        ]
+      },
+      {
+        "id": "HUB-0155",
+        "engine": "2AR-FXE",
+        "used": null,
+        "reconditioned": null,
+        "href": null,
+        "note": "Specialist enquiry; no approved numerical guide.",
+        "stage": "planned",
+        "status": "(Estimated)",
+        "sourceIds": [
+          "HUB-0155"
+        ]
+      },
+      {
+        "id": "HUB-0156",
+        "engine": "2AZ-FE",
+        "used": null,
+        "reconditioned": null,
+        "href": null,
+        "note": "Specialist enquiry; no approved numerical guide.",
+        "stage": "planned",
+        "status": "(Estimated)",
+        "sourceIds": [
+          "HUB-0156"
+        ]
+      },
+      {
+        "id": "HUB-0157",
+        "engine": "2ZR-FAE",
+        "used": 850,
+        "reconditioned": 1700,
+        "href": null,
+        "note": "Confirm exact engine code and application with your supplier.",
+        "stage": "planned",
+        "status": "Approved",
+        "sourceIds": [
+          "HUB-0157"
+        ]
+      },
+      {
+        "id": "HUB-0158",
+        "engine": "3ZZ-FE",
+        "used": 850,
+        "reconditioned": 1700,
+        "href": null,
+        "note": "Confirm exact engine code and application with your supplier.",
+        "stage": "planned",
+        "status": "Approved",
+        "sourceIds": [
+          "HUB-0158"
+        ]
+      },
+      {
+        "id": "HUB-0159",
+        "engine": "4ZZ-FE",
+        "used": 850,
+        "reconditioned": 1700,
+        "href": null,
+        "note": "Confirm exact engine code and application with your supplier.",
+        "stage": "planned",
+        "status": "Approved",
+        "sourceIds": [
+          "HUB-0159"
+        ]
+      },
+      {
+        "id": "HUB-0160",
+        "engine": "8NR-FTS",
+        "used": null,
+        "reconditioned": null,
+        "href": null,
+        "note": "Specialist enquiry; no approved numerical guide.",
+        "stage": "planned",
+        "status": "(Estimated)",
+        "sourceIds": [
+          "HUB-0160"
+        ]
+      },
+      {
+        "id": "HUB-0161",
+        "engine": "G16E-GTS",
+        "used": null,
+        "reconditioned": null,
+        "href": null,
+        "note": "Specialist enquiry; no approved numerical guide.",
+        "stage": "planned",
+        "status": "(Estimated)",
+        "sourceIds": [
+          "HUB-0161"
+        ]
+      },
+      {
+        "id": "HUB-0162",
+        "engine": "M15A-FXE",
+        "used": 1200,
+        "reconditioned": 2250,
+        "href": null,
+        "note": "Confirm exact engine code and application with your supplier.",
+        "stage": "planned",
+        "status": "Approved",
+        "sourceIds": [
+          "HUB-0162"
+        ]
+      },
+      {
+        "id": "HUB-0170",
+        "engine": "A25A-FXS",
+        "used": 1200,
+        "reconditioned": 2250,
+        "href": null,
+        "note": "Confirm exact engine code and application with your supplier.",
+        "stage": "planned",
+        "status": "Approved",
+        "sourceIds": [
+          "HUB-0170"
+        ]
+      },
+      {
+        "id": "HUB-0172",
+        "engine": "M20A-FXS",
+        "used": 1200,
+        "reconditioned": 2250,
+        "href": null,
+        "note": "Confirm exact engine code and application with your supplier.",
+        "stage": "planned",
+        "status": "Approved",
+        "sourceIds": [
+          "HUB-0172"
+        ]
+      },
+      {
+        "id": "GAP-H028",
+        "engine": "2AD",
+        "used": 975,
+        "reconditioned": 2000,
+        "href": null,
+        "note": "Confirm exact engine code and application with your supplier.",
+        "stage": "planned",
+        "status": "Approved",
+        "sourceIds": [
+          "GAP-H028"
+        ]
+      },
+      {
+        "id": "GAP-H029",
+        "engine": "2AD-FTV",
+        "used": 975,
+        "reconditioned": 2000,
+        "href": null,
+        "note": "Confirm exact engine code and application with your supplier.",
+        "stage": "planned",
+        "status": "Approved",
+        "sourceIds": [
+          "GAP-H029"
+        ]
+      },
+      {
+        "id": "HOLD-toyota-01",
+        "engine": "N47-derived diesel (Toyota application)",
+        "used": null,
+        "reconditioned": null,
+        "href": null,
+        "note": "Request a supplier quote for your exact engine specification.",
+        "stage": "review",
+        "status": "Quote only",
+        "sourceIds": []
+      }
+    ]
+  },
+  "beforeYouOrder": {
+    "label": "Before you order",
+    "sections": [
+      {
+        "heading": "How Much Does a Replacement Toyota Engine Cost?",
+        "paragraphs": [
+          "Prices vary by engine code, specification, condition and supplier. The table below compares five selected engine families. Check the total price and what is included in your supplier’s quote before buying."
+        ],
+        "after": [
+          "For more Toyota engine families, see the full engine price guide above. Enter your registration or provide your engine code to request quotes."
+        ]
+      },
+      {
+        "heading": "What Components Come With a Replacement Toyota Engine?",
+        "paragraphs": [
+          "A replacement Toyota engine is typically supplied as a long block, with the cylinder block and cylinder head assembled. Used engines are removed from donor vehicles, often vehicles that were running before dismantling. This does not mean the engine has been independently tested. Donor mileage, service history and testing records may be incomplete or unavailable. Reconditioned engine preparation and testing also vary by supplier."
+        ],
+        "listLabel": "Not normally included in a long-block engine price:",
+        "items": [
+          "Turbocharger, where applicable",
+          "Fuel injectors and high-pressure fuel pump, where applicable",
+          "Ancillaries such as the alternator, starter motor and air-conditioning compressor",
+          "Fitting or installation labour"
+        ],
+        "after": [
+          "Your garage may be able to transfer suitable components from your original engine. Ask the supplier to confirm the exact components, condition, any available history and testing evidence, and the price of any additional parts before you buy."
+        ]
+      },
+      {
+        "heading": "Can I Have My Toyota Engine Delivered to My Garage?",
+        "paragraphs": [
+          "Yes. You can request delivery directly to your garage or workshop, or another suitable UK address. Arrange delivery directly with your chosen supplier and confirm availability for your postcode.",
+          "Engines are usually transported on a pallet. Check that your garage or delivery address has suitable access and unloading arrangements. Agree delivery charges, timescales and unloading requirements with the supplier before you order."
+        ]
+      },
+      {
+        "heading": "Do I Need to Return My Old Toyota Engine?",
+        "paragraphs": [
+          "Not necessarily. For a non-exchange engine purchase, you can normally keep your old engine. Some suppliers offer replacement engines on an exchange basis, which may require the old unit to be returned or an additional surcharge to be paid.",
+          "If you arrange fitting separately with a supplier or garage, confirm who will keep, return or dispose of your old engine. Check any collection charges, return requirements and refundable deposits before ordering.",
+          "Do not send your old engine to ENGINED; arrange any return or collection directly with your supplier."
+        ]
+      }
+    ],
+    "closingNote": "ENGINED connects buyers with independent UK engine suppliers. Purchases, warranty, delivery, returns and other terms are agreed directly with your chosen supplier, subject to applicable law.",
+    "displayTitle": "Buying a Toyota engine – what to know before you enquire",
+    "intro": "Check guide pricing, included components, delivery arrangements and old-engine return terms before choosing a supplier.",
+    "summaryGuide": {
+      "rows": [
+        {
+          "id": "HUB-0140",
+          "label": "1AD-FTV diesel"
+        },
+        {
+          "id": "HUB-0149",
+          "label": "1ND-TV 1.4 diesel"
+        },
+        {
+          "id": "HUB-0147",
+          "label": "1KR-FE 1.0 petrol"
+        },
+        {
+          "id": "HUB-0153",
+          "label": "1ZR-FAE petrol"
+        },
+        {
+          "id": "HUB-0167",
+          "label": "2ZR-FXE hybrid petrol"
+        }
+      ],
+      "footnote": "These are indicative engine-only starting prices for the selected families, not averages or confirmed offers. Final prices and included components depend on the supplier, specification, condition and availability."
+    }
+  },
+  "additionalFaqs": [
+    {
+      "question": "Does it cost anything to request Toyota engine quotes?",
+      "answer": "No. Requesting engine quotes through ENGINED is free for buyers and there is no obligation to buy."
+    },
+    {
+      "question": "Can I request a Toyota engine if it is not listed on this page?",
+      "answer": "Yes. Enter your vehicle registration or provide the model, year and engine details in your enquiry. Suitable suppliers can confirm whether they can source the engine and provide a quote. Availability is not guaranteed."
+    }
+  ],
+  "heldRecords": [
+    {
+      "reason": "EH034 B58 Toyota Supra distinct scope from BMW EH033."
+    },
+    {
+      "reason": "Hybrid codes refer to combustion engines only; confirm included hybrid components separately."
+    },
+    {
+      "engine": "N47-derived diesel (Toyota application)",
+      "reason": "Confirm Toyota-specific scope; do not use BMW price or merged N47-B47 figure."
+    }
+  ],
+  "version": "2.0",
+  "releaseNote": "Staging candidate: reconcile full guide with production compatibility and existing hub routes before replacement. The compact summary uses five approved workbook rows. Existing FAQ text/schema untouched; optional FAQs require separate approval."
+}

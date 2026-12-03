@@ -1,0 +1,303 @@
+{
+  "brand": "Honda",
+  "brandUrl": "/honda-engines",
+  "priceGuide": {
+    "heading": "Honda Replacement Engine Price Guide",
+    "intro": "Explore indicative engine-only starting prices for Honda engine families. Select an engine code to view its applications, or request quotes for your exact vehicle.",
+    "columns": [
+      "Engine family",
+      "Used from",
+      "Reconditioned from",
+      "Application note"
+    ],
+    "updated": "December 2026",
+    "footnote": "Engine-only guide prices updated December 2026. These are indicative starting prices, not confirmed offers. Prices vary by exact specification, condition, included components and availability. Delivery, fitting and any exchange charges are confirmed by your chosen supplier. Request a quote where no approved price is shown. Model examples do not establish fitment.",
+    "rows": [
+      {
+        "id": "HUB-0206",
+        "engine": "N16 1.6 i-DTEC",
+        "used": 1200,
+        "reconditioned": 2400,
+        "href": null,
+        "note": "Confirm exact engine code and application with your supplier.",
+        "stage": "planned",
+        "status": "Approved",
+        "sourceIds": [
+          "HUB-0206"
+        ]
+      },
+      {
+        "id": "HUB-0207",
+        "engine": "N22 2.2 diesel",
+        "used": 851,
+        "reconditioned": 2250,
+        "href": null,
+        "note": "Confirm exact engine code and application with your supplier.",
+        "stage": "planned",
+        "status": "Approved",
+        "sourceIds": [
+          "HUB-0207"
+        ]
+      },
+      {
+        "id": "HUB-0209",
+        "engine": "R18 1.8 i-VTEC",
+        "used": 825,
+        "reconditioned": 2150,
+        "href": null,
+        "note": "Confirm exact engine code and application with your supplier.",
+        "stage": "planned",
+        "status": "Approved",
+        "sourceIds": [
+          "HUB-0209"
+        ]
+      },
+      {
+        "id": "HUB-0205",
+        "engine": "L15B 1.5 petrol",
+        "used": 1350,
+        "reconditioned": 2500,
+        "href": null,
+        "note": "Confirm exact engine code and application with your supplier.",
+        "stage": "planned",
+        "status": "Approved",
+        "sourceIds": [
+          "HUB-0205"
+        ]
+      },
+      {
+        "id": "HUB-0203",
+        "engine": "K20C petrol",
+        "used": 1750,
+        "reconditioned": 3000,
+        "href": null,
+        "note": "Confirm exact engine code and application with your supplier.",
+        "stage": "planned",
+        "status": "Approved",
+        "sourceIds": [
+          "HUB-0203"
+        ]
+      },
+      {
+        "id": "HUB-0200",
+        "engine": "1.5 e:HEV",
+        "used": 1700,
+        "reconditioned": 2900,
+        "href": null,
+        "note": "Confirm exact engine code and application with your supplier.",
+        "stage": "planned",
+        "status": "Approved",
+        "sourceIds": [
+          "HUB-0200"
+        ]
+      },
+      {
+        "id": "HUB-0201",
+        "engine": "2.0 e:HEV",
+        "used": 1700,
+        "reconditioned": 2900,
+        "href": null,
+        "note": "Confirm exact engine code and application with your supplier.",
+        "stage": "planned",
+        "status": "Approved",
+        "sourceIds": [
+          "HUB-0201"
+        ]
+      },
+      {
+        "id": "HUB-0202",
+        "engine": "K20/K24",
+        "used": 1750,
+        "reconditioned": 3000,
+        "href": null,
+        "note": "Confirm exact engine code and application with your supplier.",
+        "stage": "planned",
+        "status": "Approved",
+        "sourceIds": [
+          "HUB-0202"
+        ]
+      },
+      {
+        "id": "HUB-0204",
+        "engine": "L12/L13",
+        "used": 625,
+        "reconditioned": 1250,
+        "href": null,
+        "note": "Confirm exact engine code and application with your supplier.",
+        "stage": "planned",
+        "status": "Approved",
+        "sourceIds": [
+          "HUB-0204"
+        ]
+      },
+      {
+        "id": "HUB-0208",
+        "engine": "P10A",
+        "used": 1075,
+        "reconditioned": 2150,
+        "href": null,
+        "note": "Confirm exact engine code and application with your supplier.",
+        "stage": "planned",
+        "status": "Approved",
+        "sourceIds": [
+          "HUB-0208"
+        ]
+      },
+      {
+        "id": "HUB-0210",
+        "engine": "R20",
+        "used": 825,
+        "reconditioned": 2150,
+        "href": null,
+        "note": "Confirm exact engine code and application with your supplier.",
+        "stage": "planned",
+        "status": "Approved",
+        "sourceIds": [
+          "HUB-0210"
+        ]
+      },
+      {
+        "id": "HUB-0059",
+        "engine": "LDA",
+        "used": 750,
+        "reconditioned": 1650,
+        "href": null,
+        "note": "Confirm exact engine code and application with your supplier.",
+        "stage": "planned",
+        "status": "Approved",
+        "sourceIds": [
+          "HUB-0059"
+        ]
+      },
+      {
+        "id": "HUB-0060",
+        "engine": "LDA3",
+        "used": 750,
+        "reconditioned": 1650,
+        "href": null,
+        "note": "Confirm exact engine code and application with your supplier.",
+        "stage": "planned",
+        "status": "Approved",
+        "sourceIds": [
+          "HUB-0060"
+        ]
+      },
+      {
+        "id": "HUB-0061",
+        "engine": "LEA",
+        "used": 750,
+        "reconditioned": 1650,
+        "href": null,
+        "note": "Confirm exact engine code and application with your supplier.",
+        "stage": "planned",
+        "status": "Approved",
+        "sourceIds": [
+          "HUB-0061"
+        ]
+      },
+      {
+        "id": "HUB-0041",
+        "engine": "F20C",
+        "used": null,
+        "reconditioned": null,
+        "href": null,
+        "note": "Specialist enquiry; no approved numerical guide.",
+        "stage": "planned",
+        "status": "(Estimated)",
+        "sourceIds": [
+          "HUB-0041"
+        ]
+      }
+    ]
+  },
+  "beforeYouOrder": {
+    "label": "Before you order",
+    "sections": [
+      {
+        "heading": "How Much Does a Replacement Honda Engine Cost?",
+        "paragraphs": [
+          "Prices vary by engine code, specification, condition and supplier. The table below compares five selected engine families. Check the total price and what is included in your supplier’s quote before buying."
+        ],
+        "after": [
+          "For more Honda engine families, see the full engine price guide above. Enter your registration or provide your engine code to request quotes."
+        ]
+      },
+      {
+        "heading": "What Components Come With a Replacement Honda Engine?",
+        "paragraphs": [
+          "A replacement Honda engine is typically supplied as a long block, with the cylinder block and cylinder head assembled. Used engines are removed from donor vehicles, often vehicles that were running before dismantling. This does not mean the engine has been independently tested. Donor mileage, service history and testing records may be incomplete or unavailable. Reconditioned engine preparation and testing also vary by supplier."
+        ],
+        "listLabel": "Not normally included in a long-block engine price:",
+        "items": [
+          "Turbocharger, where applicable",
+          "Fuel injectors and high-pressure fuel pump, where applicable",
+          "Ancillaries such as the alternator, starter motor and air-conditioning compressor",
+          "Fitting or installation labour"
+        ],
+        "after": [
+          "Your garage may be able to transfer suitable components from your original engine. Ask the supplier to confirm the exact components, condition, any available history and testing evidence, and the price of any additional parts before you buy."
+        ]
+      },
+      {
+        "heading": "Can I Have My Honda Engine Delivered to My Garage?",
+        "paragraphs": [
+          "Yes. You can request delivery directly to your garage or workshop, or another suitable UK address. Arrange delivery directly with your chosen supplier and confirm availability for your postcode.",
+          "Engines are usually transported on a pallet. Check that your garage or delivery address has suitable access and unloading arrangements. Agree delivery charges, timescales and unloading requirements with the supplier before you order."
+        ]
+      },
+      {
+        "heading": "Do I Need to Return My Old Honda Engine?",
+        "paragraphs": [
+          "Not necessarily. For a non-exchange engine purchase, you can normally keep your old engine. Some suppliers offer replacement engines on an exchange basis, which may require the old unit to be returned or an additional surcharge to be paid.",
+          "If you arrange fitting separately with a supplier or garage, confirm who will keep, return or dispose of your old engine. Check any collection charges, return requirements and refundable deposits before ordering.",
+          "Do not send your old engine to ENGINED; arrange any return or collection directly with your supplier."
+        ]
+      }
+    ],
+    "closingNote": "ENGINED connects buyers with independent UK engine suppliers. Purchases, warranty, delivery, returns and other terms are agreed directly with your chosen supplier, subject to applicable law.",
+    "displayTitle": "Buying a Honda engine – what to know before you enquire",
+    "intro": "Check guide pricing, included components, delivery arrangements and old-engine return terms before choosing a supplier.",
+    "summaryGuide": {
+      "rows": [
+        {
+          "id": "HUB-0206",
+          "label": "N16 1.6 i-DTEC"
+        },
+        {
+          "id": "HUB-0207",
+          "label": "N22 2.2 diesel"
+        },
+        {
+          "id": "HUB-0209",
+          "label": "R18 1.8 i-VTEC"
+        },
+        {
+          "id": "HUB-0205",
+          "label": "L15B 1.5 petrol"
+        },
+        {
+          "id": "HUB-0203",
+          "label": "K20C petrol"
+        }
+      ],
+      "footnote": "These are indicative engine-only starting prices for the selected families, not averages or confirmed offers. Final prices and included components depend on the supplier, specification, condition and availability."
+    }
+  },
+  "additionalFaqs": [
+    {
+      "question": "Does it cost anything to request Honda engine quotes?",
+      "answer": "No. Requesting engine quotes through ENGINED is free for buyers and there is no obligation to buy."
+    },
+    {
+      "question": "Can I request a Honda engine if it is not listed on this page?",
+      "answer": "Yes. Enter your vehicle registration or provide the model, year and engine details in your enquiry. Suitable suppliers can confirm whether they can source the engine and provide a quote. Availability is not guaranteed."
+    }
+  ],
+  "heldRecords": [
+    {
+      "reason": "K20/K24 grouped family and dedicated K20C application record have same workbook price but distinct scope; exact variant must be confirmed."
+    }
+  ],
+  "version": "2.0",
+  "releaseNote": "Staging candidate: reconcile full guide with production compatibility and existing hub routes before replacement. The compact summary uses five approved workbook rows. Existing FAQ text/schema untouched; optional FAQs require separate approval."
+}

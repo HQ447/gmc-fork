@@ -1,0 +1,353 @@
+{
+  "brand": "Hyundai",
+  "brandUrl": "/hyundai-engines",
+  "priceGuide": {
+    "heading": "Hyundai Replacement Engine Price Guide",
+    "intro": "Explore indicative engine-only starting prices for Hyundai engine families. Select an engine code to view its applications, or request quotes for your exact vehicle.",
+    "columns": [
+      "Engine family",
+      "Used from",
+      "Reconditioned from",
+      "Application note"
+    ],
+    "updated": "December 2026",
+    "footnote": "Engine-only guide prices updated December 2026. These are indicative starting prices, not confirmed offers. Prices vary by exact specification, condition, included components and availability. Delivery, fitting and any exchange charges are confirmed by your chosen supplier. Request a quote where no approved price is shown. Model examples do not establish fitment.",
+    "rows": [
+      {
+        "id": "HUB-0053",
+        "engine": "D4FB 1.6 CRDi",
+        "used": 1098,
+        "reconditioned": 1700,
+        "href": null,
+        "note": "Confirm exact engine code and application with your supplier.",
+        "stage": "planned",
+        "status": "Approved",
+        "sourceIds": [
+          "HUB-0053"
+        ]
+      },
+      {
+        "id": "HUB-0049",
+        "engine": "D4HA 2.0 CRDi",
+        "used": 950,
+        "reconditioned": 2150,
+        "href": null,
+        "note": "Confirm exact engine code and application with your supplier.",
+        "stage": "planned",
+        "status": "Approved",
+        "sourceIds": [
+          "HUB-0049"
+        ]
+      },
+      {
+        "id": "HUB-0046",
+        "engine": "G4FD 1.6 GDi",
+        "used": 700,
+        "reconditioned": 1200,
+        "href": null,
+        "note": "Confirm exact engine code and application with your supplier.",
+        "stage": "planned",
+        "status": "Approved",
+        "sourceIds": [
+          "HUB-0046"
+        ]
+      },
+      {
+        "id": "HUB-0048",
+        "engine": "Kappa 1.0 T-GDi",
+        "used": 925,
+        "reconditioned": 1750,
+        "href": null,
+        "note": "Confirm exact engine code and application with your supplier.",
+        "stage": "planned",
+        "status": "Approved",
+        "sourceIds": [
+          "HUB-0048"
+        ]
+      },
+      {
+        "id": "HUB-0047",
+        "engine": "G4FJ 1.6 T-GDi",
+        "used": 1200,
+        "reconditioned": 2125,
+        "href": null,
+        "note": "Confirm exact engine code and application with your supplier.",
+        "stage": "planned",
+        "status": "Approved",
+        "sourceIds": [
+          "HUB-0047"
+        ]
+      },
+      {
+        "id": "HUB-0019",
+        "engine": "Beta 2.0",
+        "used": 675,
+        "reconditioned": 1450,
+        "href": null,
+        "note": "Confirm exact engine code and application with your supplier.",
+        "stage": "planned",
+        "status": "Approved",
+        "sourceIds": [
+          "HUB-0019"
+        ]
+      },
+      {
+        "id": "HUB-0031",
+        "engine": "Delta 2.7",
+        "used": 675,
+        "reconditioned": 1450,
+        "href": null,
+        "note": "Confirm exact engine code and application with your supplier.",
+        "stage": "planned",
+        "status": "Approved",
+        "sourceIds": [
+          "HUB-0031"
+        ]
+      },
+      {
+        "id": "HUB-0040",
+        "engine": "Epsilon 1.1",
+        "used": 450,
+        "reconditioned": 1000,
+        "href": null,
+        "note": "Confirm exact engine code and application with your supplier.",
+        "stage": "planned",
+        "status": "Approved",
+        "sourceIds": [
+          "HUB-0040"
+        ]
+      },
+      {
+        "id": "HUB-0050",
+        "engine": "R D4HB",
+        "used": 1250,
+        "reconditioned": 2600,
+        "href": null,
+        "note": "Confirm exact engine code and application with your supplier.",
+        "stage": "planned",
+        "status": "Approved",
+        "sourceIds": [
+          "HUB-0050"
+        ]
+      },
+      {
+        "id": "HUB-0051",
+        "engine": "Smartstream 1.6 T-GDi",
+        "used": 1200,
+        "reconditioned": 2125,
+        "href": null,
+        "note": "Confirm exact engine code and application with your supplier.",
+        "stage": "planned",
+        "status": "Approved",
+        "sourceIds": [
+          "HUB-0051"
+        ]
+      },
+      {
+        "id": "HUB-0052",
+        "engine": "Theta II G4KD",
+        "used": 1075,
+        "reconditioned": 1950,
+        "href": null,
+        "note": "Confirm exact engine code and application with your supplier.",
+        "stage": "planned",
+        "status": "Approved",
+        "sourceIds": [
+          "HUB-0052"
+        ]
+      },
+      {
+        "id": "HUB-0054",
+        "engine": "U2 D4FD",
+        "used": 620,
+        "reconditioned": 1700,
+        "href": null,
+        "note": "Confirm exact engine code and application with your supplier.",
+        "stage": "planned",
+        "status": "Approved",
+        "sourceIds": [
+          "HUB-0054"
+        ]
+      },
+      {
+        "id": "HUB-0092",
+        "engine": "Nu G4NC 2.0 GDI",
+        "used": 1075,
+        "reconditioned": 1950,
+        "href": null,
+        "note": "Confirm exact engine code and application with your supplier.",
+        "stage": "planned",
+        "status": "Approved",
+        "sourceIds": [
+          "HUB-0092"
+        ]
+      },
+      {
+        "id": "HUB-0118",
+        "engine": "Smartstream 1.5",
+        "used": 1350,
+        "reconditioned": 2300,
+        "href": null,
+        "note": "Confirm exact engine code and application with your supplier.",
+        "stage": "planned",
+        "status": "Approved",
+        "sourceIds": [
+          "HUB-0118"
+        ]
+      },
+      {
+        "id": "HOLD-hyundai-01",
+        "engine": "G4FA",
+        "used": null,
+        "reconditioned": null,
+        "href": null,
+        "note": "Request a supplier quote for your exact engine specification.",
+        "stage": "review",
+        "status": "Quote only",
+        "sourceIds": []
+      },
+      {
+        "id": "HOLD-hyundai-02",
+        "engine": "G4NB",
+        "used": null,
+        "reconditioned": null,
+        "href": null,
+        "note": "Request a supplier quote for your exact engine specification.",
+        "stage": "review",
+        "status": "Quote only",
+        "sourceIds": []
+      },
+      {
+        "id": "HOLD-hyundai-03",
+        "engine": "D4FC",
+        "used": null,
+        "reconditioned": null,
+        "href": null,
+        "note": "Request a supplier quote for your exact engine specification.",
+        "stage": "review",
+        "status": "Quote only",
+        "sourceIds": []
+      },
+      {
+        "id": "HOLD-hyundai-04",
+        "engine": "D4FE",
+        "used": null,
+        "reconditioned": null,
+        "href": null,
+        "note": "Request a supplier quote for your exact engine specification.",
+        "stage": "review",
+        "status": "Quote only",
+        "sourceIds": []
+      }
+    ]
+  },
+  "beforeYouOrder": {
+    "label": "Before you order",
+    "sections": [
+      {
+        "heading": "How Much Does a Replacement Hyundai Engine Cost?",
+        "paragraphs": [
+          "Prices vary by engine code, specification, condition and supplier. The table below compares five selected engine families. Check the total price and what is included in your supplier’s quote before buying."
+        ],
+        "after": [
+          "For more Hyundai engine families, see the full engine price guide above. Enter your registration or provide your engine code to request quotes."
+        ]
+      },
+      {
+        "heading": "What Components Come With a Replacement Hyundai Engine?",
+        "paragraphs": [
+          "A replacement Hyundai engine is typically supplied as a long block, with the cylinder block and cylinder head assembled. Used engines are removed from donor vehicles, often vehicles that were running before dismantling. This does not mean the engine has been independently tested. Donor mileage, service history and testing records may be incomplete or unavailable. Reconditioned engine preparation and testing also vary by supplier."
+        ],
+        "listLabel": "Not normally included in a long-block engine price:",
+        "items": [
+          "Turbocharger, where applicable",
+          "Fuel injectors and high-pressure fuel pump, where applicable",
+          "Ancillaries such as the alternator, starter motor and air-conditioning compressor",
+          "Fitting or installation labour"
+        ],
+        "after": [
+          "Your garage may be able to transfer suitable components from your original engine. Ask the supplier to confirm the exact components, condition, any available history and testing evidence, and the price of any additional parts before you buy."
+        ]
+      },
+      {
+        "heading": "Can I Have My Hyundai Engine Delivered to My Garage?",
+        "paragraphs": [
+          "Yes. You can request delivery directly to your garage or workshop, or another suitable UK address. Arrange delivery directly with your chosen supplier and confirm availability for your postcode.",
+          "Engines are usually transported on a pallet. Check that your garage or delivery address has suitable access and unloading arrangements. Agree delivery charges, timescales and unloading requirements with the supplier before you order."
+        ]
+      },
+      {
+        "heading": "Do I Need to Return My Old Hyundai Engine?",
+        "paragraphs": [
+          "Not necessarily. For a non-exchange engine purchase, you can normally keep your old engine. Some suppliers offer replacement engines on an exchange basis, which may require the old unit to be returned or an additional surcharge to be paid.",
+          "If you arrange fitting separately with a supplier or garage, confirm who will keep, return or dispose of your old engine. Check any collection charges, return requirements and refundable deposits before ordering.",
+          "Do not send your old engine to ENGINED; arrange any return or collection directly with your supplier."
+        ]
+      }
+    ],
+    "closingNote": "ENGINED connects buyers with independent UK engine suppliers. Purchases, warranty, delivery, returns and other terms are agreed directly with your chosen supplier, subject to applicable law.",
+    "displayTitle": "Buying a Hyundai engine – what to know before you enquire",
+    "intro": "Check guide pricing, included components, delivery arrangements and old-engine return terms before choosing a supplier.",
+    "summaryGuide": {
+      "rows": [
+        {
+          "id": "HUB-0053",
+          "label": "D4FB 1.6 CRDi"
+        },
+        {
+          "id": "HUB-0049",
+          "label": "D4HA 2.0 CRDi"
+        },
+        {
+          "id": "HUB-0046",
+          "label": "G4FD 1.6 GDi"
+        },
+        {
+          "id": "HUB-0048",
+          "label": "Kappa 1.0 T-GDi"
+        },
+        {
+          "id": "HUB-0047",
+          "label": "G4FJ 1.6 T-GDi"
+        }
+      ],
+      "footnote": "These are indicative engine-only starting prices for the selected families, not averages or confirmed offers. Final prices and included components depend on the supplier, specification, condition and availability."
+    }
+  },
+  "additionalFaqs": [
+    {
+      "question": "Does it cost anything to request Hyundai engine quotes?",
+      "answer": "No. Requesting engine quotes through ENGINED is free for buyers and there is no obligation to buy."
+    },
+    {
+      "question": "Can I request a Hyundai engine if it is not listed on this page?",
+      "answer": "Yes. Enter your vehicle registration or provide the model, year and engine details in your enquiry. Suitable suppliers can confirm whether they can source the engine and provide a quote. Availability is not guaranteed."
+    }
+  ],
+  "heldRecords": [
+    {
+      "reason": "i20 N G4FJ and general G4FJ overlap; do not duplicate the same code."
+    },
+    {
+      "reason": "G4KD and G4NC broad source applications are not proof of interchangeability."
+    },
+    {
+      "engine": "G4FA",
+      "reason": "Confirm exact engine-specific price before publishing."
+    },
+    {
+      "engine": "G4NB",
+      "reason": "Confirm exact engine-specific price before publishing."
+    },
+    {
+      "engine": "D4FC",
+      "reason": "Confirm exact engine-specific price before publishing."
+    },
+    {
+      "engine": "D4FE",
+      "reason": "Confirm exact engine-specific price before publishing."
+    }
+  ],
+  "version": "2.0",
+  "releaseNote": "Staging candidate: reconcile full guide with production compatibility and existing hub routes before replacement. The compact summary uses five approved workbook rows. Existing FAQ text/schema untouched; optional FAQs require separate approval."
+}

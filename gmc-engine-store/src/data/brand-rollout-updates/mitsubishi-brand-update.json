@@ -1,0 +1,355 @@
+{
+  "brand": "Mitsubishi",
+  "brandUrl": "/mitsubishi-engines",
+  "priceGuide": {
+    "heading": "Mitsubishi Replacement Engine Price Guide",
+    "intro": "Explore indicative engine-only starting prices for Mitsubishi engine families. Select an engine code to view its applications, or request quotes for your exact vehicle.",
+    "columns": [
+      "Engine family",
+      "Used from",
+      "Reconditioned from",
+      "Application note"
+    ],
+    "updated": "December 2026",
+    "footnote": "Engine-only guide prices updated December 2026. These are indicative starting prices, not confirmed offers. Prices vary by exact specification, condition, included components and availability. Delivery, fitting and any exchange charges are confirmed by your chosen supplier. Request a quote where no approved price is shown. Model examples do not establish fitment.",
+    "rows": [
+      {
+        "id": "HUB-0223",
+        "engine": "4N15 diesel",
+        "used": 1550,
+        "reconditioned": 2700,
+        "href": null,
+        "note": "Confirm exact engine code and application with your supplier.",
+        "stage": "planned",
+        "status": "Approved",
+        "sourceIds": [
+          "HUB-0223"
+        ]
+      },
+      {
+        "id": "HUB-0222",
+        "engine": "4N14 diesel",
+        "used": 1550,
+        "reconditioned": 2700,
+        "href": null,
+        "note": "Confirm exact engine code and application with your supplier.",
+        "stage": "planned",
+        "status": "Approved",
+        "sourceIds": [
+          "HUB-0222"
+        ]
+      },
+      {
+        "id": "HUB-0220",
+        "engine": "4D56 diesel",
+        "used": 1350,
+        "reconditioned": 2425,
+        "href": null,
+        "note": "Confirm exact engine code and application with your supplier.",
+        "stage": "planned",
+        "status": "Approved",
+        "sourceIds": [
+          "HUB-0220"
+        ]
+      },
+      {
+        "id": "HUB-0217",
+        "engine": "4B11 petrol",
+        "used": 1100,
+        "reconditioned": 2125,
+        "href": null,
+        "note": "Confirm exact engine code and application with your supplier.",
+        "stage": "planned",
+        "status": "Approved",
+        "sourceIds": [
+          "HUB-0217"
+        ]
+      },
+      {
+        "id": "HUB-0218",
+        "engine": "4B12 petrol",
+        "used": 1100,
+        "reconditioned": 2125,
+        "href": null,
+        "note": "Confirm exact engine code and application with your supplier.",
+        "stage": "planned",
+        "status": "Approved",
+        "sourceIds": [
+          "HUB-0218"
+        ]
+      },
+      {
+        "id": "HUB-0003",
+        "engine": "3A90",
+        "used": 652,
+        "reconditioned": 1350,
+        "href": null,
+        "note": "Confirm exact engine code and application with your supplier.",
+        "stage": "planned",
+        "status": "Approved",
+        "sourceIds": [
+          "HUB-0003"
+        ]
+      },
+      {
+        "id": "HUB-0004",
+        "engine": "3A92",
+        "used": 584,
+        "reconditioned": 1300,
+        "href": null,
+        "note": "Confirm exact engine code and application with your supplier.",
+        "stage": "planned",
+        "status": "Approved",
+        "sourceIds": [
+          "HUB-0004"
+        ]
+      },
+      {
+        "id": "HUB-0005",
+        "engine": "4A90",
+        "used": 469,
+        "reconditioned": 1200,
+        "href": null,
+        "note": "Confirm exact engine code and application with your supplier.",
+        "stage": "planned",
+        "status": "Approved",
+        "sourceIds": [
+          "HUB-0005"
+        ]
+      },
+      {
+        "id": "HUB-0006",
+        "engine": "4A91",
+        "used": 499,
+        "reconditioned": 1250,
+        "href": null,
+        "note": "Confirm exact engine code and application with your supplier.",
+        "stage": "planned",
+        "status": "Approved",
+        "sourceIds": [
+          "HUB-0006"
+        ]
+      },
+      {
+        "id": "HUB-0007",
+        "engine": "4G13",
+        "used": null,
+        "reconditioned": null,
+        "href": null,
+        "note": "Specialist enquiry; no approved numerical guide.",
+        "stage": "planned",
+        "status": "(Estimated)",
+        "sourceIds": [
+          "HUB-0007"
+        ]
+      },
+      {
+        "id": "HUB-0008",
+        "engine": "4G18",
+        "used": null,
+        "reconditioned": null,
+        "href": null,
+        "note": "Specialist enquiry; no approved numerical guide.",
+        "stage": "planned",
+        "status": "(Estimated)",
+        "sourceIds": [
+          "HUB-0008"
+        ]
+      },
+      {
+        "id": "HUB-0009",
+        "engine": "4G93",
+        "used": null,
+        "reconditioned": null,
+        "href": null,
+        "note": "Specialist enquiry; no approved numerical guide.",
+        "stage": "planned",
+        "status": "(Estimated)",
+        "sourceIds": [
+          "HUB-0009"
+        ]
+      },
+      {
+        "id": "HUB-0010",
+        "engine": "4N13",
+        "used": 1550,
+        "reconditioned": 2700,
+        "href": null,
+        "note": "Confirm exact engine code and application with your supplier.",
+        "stage": "planned",
+        "status": "Approved",
+        "sourceIds": [
+          "HUB-0010"
+        ]
+      },
+      {
+        "id": "HUB-0011",
+        "engine": "6G72",
+        "used": null,
+        "reconditioned": null,
+        "href": null,
+        "note": "Specialist enquiry; no approved numerical guide.",
+        "stage": "planned",
+        "status": "(Estimated)",
+        "sourceIds": [
+          "HUB-0011"
+        ]
+      },
+      {
+        "id": "HUB-0012",
+        "engine": "6G75",
+        "used": null,
+        "reconditioned": null,
+        "href": null,
+        "note": "Specialist enquiry; no approved numerical guide.",
+        "stage": "planned",
+        "status": "(Estimated)",
+        "sourceIds": [
+          "HUB-0012"
+        ]
+      },
+      {
+        "id": "HUB-0093",
+        "engine": "OM639",
+        "used": null,
+        "reconditioned": null,
+        "href": null,
+        "note": "Specialist enquiry; no approved numerical guide.",
+        "stage": "planned",
+        "status": "(Estimated)",
+        "sourceIds": [
+          "HUB-0093"
+        ]
+      },
+      {
+        "id": "HUB-0216",
+        "engine": "4A92",
+        "used": 625,
+        "reconditioned": 1300,
+        "href": null,
+        "note": "Confirm exact engine code and application with your supplier.",
+        "stage": "planned",
+        "status": "Approved",
+        "sourceIds": [
+          "HUB-0216"
+        ]
+      },
+      {
+        "id": "HUB-0219",
+        "engine": "4B40",
+        "used": 1100,
+        "reconditioned": 2125,
+        "href": null,
+        "note": "Confirm exact engine code and application with your supplier.",
+        "stage": "planned",
+        "status": "Approved",
+        "sourceIds": [
+          "HUB-0219"
+        ]
+      },
+      {
+        "id": "HUB-0221",
+        "engine": "4M41",
+        "used": 1700,
+        "reconditioned": 2950,
+        "href": null,
+        "note": "Confirm exact engine code and application with your supplier.",
+        "stage": "planned",
+        "status": "Approved",
+        "sourceIds": [
+          "HUB-0221"
+        ]
+      }
+    ]
+  },
+  "beforeYouOrder": {
+    "label": "Before you order",
+    "sections": [
+      {
+        "heading": "How Much Does a Replacement Mitsubishi Engine Cost?",
+        "paragraphs": [
+          "Prices vary by engine code, specification, condition and supplier. The table below compares five selected engine families. Check the total price and what is included in your supplier’s quote before buying."
+        ],
+        "after": [
+          "For more Mitsubishi engine families, see the full engine price guide above. Enter your registration or provide your engine code to request quotes."
+        ]
+      },
+      {
+        "heading": "What Components Come With a Replacement Mitsubishi Engine?",
+        "paragraphs": [
+          "A replacement Mitsubishi engine is typically supplied as a long block, with the cylinder block and cylinder head assembled. Used engines are removed from donor vehicles, often vehicles that were running before dismantling. This does not mean the engine has been independently tested. Donor mileage, service history and testing records may be incomplete or unavailable. Reconditioned engine preparation and testing also vary by supplier."
+        ],
+        "listLabel": "Not normally included in a long-block engine price:",
+        "items": [
+          "Turbocharger, where applicable",
+          "Fuel injectors and high-pressure fuel pump, where applicable",
+          "Ancillaries such as the alternator, starter motor and air-conditioning compressor",
+          "Fitting or installation labour"
+        ],
+        "after": [
+          "Your garage may be able to transfer suitable components from your original engine. Ask the supplier to confirm the exact components, condition, any available history and testing evidence, and the price of any additional parts before you buy."
+        ]
+      },
+      {
+        "heading": "Can I Have My Mitsubishi Engine Delivered to My Garage?",
+        "paragraphs": [
+          "Yes. You can request delivery directly to your garage or workshop, or another suitable UK address. Arrange delivery directly with your chosen supplier and confirm availability for your postcode.",
+          "Engines are usually transported on a pallet. Check that your garage or delivery address has suitable access and unloading arrangements. Agree delivery charges, timescales and unloading requirements with the supplier before you order."
+        ]
+      },
+      {
+        "heading": "Do I Need to Return My Old Mitsubishi Engine?",
+        "paragraphs": [
+          "Not necessarily. For a non-exchange engine purchase, you can normally keep your old engine. Some suppliers offer replacement engines on an exchange basis, which may require the old unit to be returned or an additional surcharge to be paid.",
+          "If you arrange fitting separately with a supplier or garage, confirm who will keep, return or dispose of your old engine. Check any collection charges, return requirements and refundable deposits before ordering.",
+          "Do not send your old engine to ENGINED; arrange any return or collection directly with your supplier."
+        ]
+      }
+    ],
+    "closingNote": "ENGINED connects buyers with independent UK engine suppliers. Purchases, warranty, delivery, returns and other terms are agreed directly with your chosen supplier, subject to applicable law.",
+    "displayTitle": "Buying a Mitsubishi engine – what to know before you enquire",
+    "intro": "Check guide pricing, included components, delivery arrangements and old-engine return terms before choosing a supplier.",
+    "summaryGuide": {
+      "rows": [
+        {
+          "id": "HUB-0223",
+          "label": "4N15 diesel"
+        },
+        {
+          "id": "HUB-0222",
+          "label": "4N14 diesel"
+        },
+        {
+          "id": "HUB-0220",
+          "label": "4D56 diesel"
+        },
+        {
+          "id": "HUB-0217",
+          "label": "4B11 petrol"
+        },
+        {
+          "id": "HUB-0218",
+          "label": "4B12 petrol"
+        }
+      ],
+      "footnote": "These are indicative engine-only starting prices for the selected families, not averages or confirmed offers. Final prices and included components depend on the supplier, specification, condition and availability."
+    }
+  },
+  "additionalFaqs": [
+    {
+      "question": "Does it cost anything to request Mitsubishi engine quotes?",
+      "answer": "No. Requesting engine quotes through ENGINED is free for buyers and there is no obligation to buy."
+    },
+    {
+      "question": "Can I request a Mitsubishi engine if it is not listed on this page?",
+      "answer": "Yes. Enter your vehicle registration or provide the model, year and engine details in your enquiry. Suitable suppliers can confirm whether they can source the engine and provide a quote. Availability is not guaranteed."
+    }
+  ],
+  "heldRecords": [
+    {
+      "reason": "4N13, 4N14 and 4N15 have grouped source applications; exact codes remain distinct; supplier confirms match."
+    }
+  ],
+  "version": "2.0",
+  "releaseNote": "Staging candidate: reconcile full guide with production compatibility and existing hub routes before replacement. The compact summary uses five approved workbook rows. Existing FAQ text/schema untouched; optional FAQs require separate approval."
+}

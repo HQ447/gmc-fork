@@ -107,17 +107,23 @@ export default function ModelHero({ data, trustBadges }: { data: Data; trustBadg
           </div>
         </div>
 
-        <div className="mt-8 lg:mt-2">
-          <div className="grid grid-cols-1 gap-2 sm:grid-cols-2 lg:grid-cols-4">
-            {trustBadges.map((badge) => (
-              <div key={badge.title} className="model-hero-badge flex min-h-[54px] items-center gap-3 px-4 py-2">
-                <Icon name={badge.icon} className="h-6 w-6 shrink-0 text-primary-300" />
-                <div>
-                  <p className="text-[13px] font-bold leading-tight text-white">{badge.title}</p>
-                  <p className="mt-1 text-[11px] leading-snug text-white/60">{badge.subtitle}</p>
+        <div className="relative z-0 mt-3 sm:mt-10 lg:mt-6">
+          <div className="grid grid-cols-4 gap-1 sm:grid-cols-2 sm:gap-2 lg:grid-cols-4">
+            {trustBadges.map((badge) => {
+              const mobileTitle = badge.title === "UK Nationwide Delivery" ? "UK Delivery" : badge.title;
+              return (
+                <div key={badge.title} className="model-hero-badge flex min-h-[34px] min-w-0 flex-row items-center justify-center gap-1.5 px-1 py-0.5 text-left max-[359px]:gap-0.5 max-[359px]:px-0.5 sm:min-h-[54px] sm:justify-start sm:gap-3 sm:px-4 sm:py-2">
+                  <Icon name={badge.icon} className="h-3 w-3 shrink-0 text-primary-300 max-[359px]:h-2.5 max-[359px]:w-2.5 sm:h-6 sm:w-6" />
+                  <div className="min-w-0 max-w-[44px] max-[359px]:max-w-[52px] sm:max-w-none">
+                    <p className="text-[9px] font-bold leading-[1.05] text-white max-[359px]:text-[8px] sm:text-[13px] sm:leading-tight">
+                      <span className="sm:hidden">{mobileTitle}</span>
+                      <span className="hidden sm:inline">{badge.title}</span>
+                    </p>
+                    <p className="sr-only mt-0.5 break-words text-[8px] leading-[1.1] text-white/60 sm:not-sr-only sm:mt-1 sm:text-[11px] sm:leading-snug">{badge.subtitle}</p>
+                  </div>
                 </div>
-              </div>
-            ))}
+              );
+            })}
           </div>
         </div>
       </div>

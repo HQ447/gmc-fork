@@ -1,0 +1,691 @@
+{
+  "brand": "BMW",
+  "version": "2.0",
+  "priceGuide": {
+    "heading": "BMW Replacement Engine Price Guide",
+    "intro": "Explore indicative engine-only starting prices for BMW engine families. Select an engine code to view its applications, or request quotes for your exact vehicle.",
+    "columns": [
+      "Engine family",
+      "Used from",
+      "Reconditioned from",
+      "Application note"
+    ],
+    "updated": "December 2026",
+    "footnote": "Engine-only guide prices updated December 2026. These are indicative starting prices, not confirmed offers. Prices vary by exact specification, condition, included components and availability. Delivery, fitting and any exchange charges are confirmed by your chosen supplier. Request a quote where no approved price is shown. Model examples do not establish fitment.",
+    "rows": [
+      {
+        "id": "EH096",
+        "engine": "N47",
+        "group": "Diesel",
+        "used": 1095,
+        "reconditioned": 1950,
+        "href": "/engines/n47",
+        "note": "Diesel",
+        "stage": "live",
+        "status": "Approved",
+        "sourceIds": [
+          "EH096"
+        ]
+      },
+      {
+        "id": "EH028",
+        "engine": "B47",
+        "group": "Diesel",
+        "used": 1695,
+        "reconditioned": 2495,
+        "href": "/engines/b47",
+        "note": "Diesel",
+        "stage": "live",
+        "status": "Approved",
+        "sourceIds": [
+          "EH028"
+        ]
+      },
+      {
+        "id": "EH084",
+        "engine": "M57",
+        "group": "Diesel",
+        "used": 1695,
+        "reconditioned": 2850,
+        "href": "/engines/m57",
+        "note": "Diesel",
+        "stage": "live",
+        "status": "Approved",
+        "sourceIds": [
+          "EH084"
+        ]
+      },
+      {
+        "id": "EH100",
+        "engine": "N57",
+        "group": "Diesel",
+        "used": 2695,
+        "reconditioned": 3495,
+        "href": "/engines/n57",
+        "note": "Diesel",
+        "stage": "live",
+        "status": "Approved",
+        "sourceIds": [
+          "EH100"
+        ]
+      },
+      {
+        "id": "EH082",
+        "engine": "M47",
+        "group": "Diesel",
+        "used": 695,
+        "reconditioned": 1350,
+        "href": "/engines/m47",
+        "note": "Diesel",
+        "stage": "live",
+        "status": "Approved",
+        "sourceIds": [
+          "EH082"
+        ]
+      },
+      {
+        "id": "EH026",
+        "engine": "B37",
+        "group": "Diesel",
+        "used": 1530,
+        "reconditioned": 2250,
+        "href": "/engines/b37",
+        "note": "Diesel",
+        "stage": "live",
+        "status": "Approved",
+        "sourceIds": [
+          "EH026"
+        ]
+      },
+      {
+        "id": "EH032",
+        "engine": "B57",
+        "group": "Diesel",
+        "used": 2795,
+        "reconditioned": 3495,
+        "href": "/engines/b57",
+        "note": "Diesel",
+        "stage": "live",
+        "status": "Approved",
+        "sourceIds": [
+          "EH032"
+        ]
+      },
+      {
+        "id": "EH080",
+        "engine": "M40d / M50d",
+        "group": "Diesel",
+        "used": 3295,
+        "reconditioned": 4995,
+        "href": "/engines/m40d-m50d",
+        "note": "M40d / M50d applications; confirm exact engine code",
+        "stage": "live",
+        "status": "Approved",
+        "sourceIds": [
+          "EH080"
+        ]
+      },
+      {
+        "id": "HUB-0020",
+        "engine": "M51",
+        "group": "Diesel",
+        "used": 950,
+        "reconditioned": 1950,
+        "href": null,
+        "note": "2.5 diesel; selected 325tds / 525tds",
+        "stage": "planned",
+        "status": "Approved",
+        "sourceIds": [
+          "HUB-0020",
+          "GAP-H073",
+          "GAP-H196",
+          "GAP-H221"
+        ]
+      },
+      {
+        "id": "EH030",
+        "engine": "B48",
+        "group": "Petrol",
+        "used": 2200,
+        "reconditioned": 2600,
+        "href": "/engines/b48",
+        "note": "Petrol",
+        "stage": "live",
+        "status": "Approved",
+        "sourceIds": [
+          "EH030"
+        ]
+      },
+      {
+        "id": "EH027",
+        "engine": "B38",
+        "group": "Petrol",
+        "used": 1705,
+        "reconditioned": 2340,
+        "href": "/engines/b38",
+        "note": "Petrol",
+        "stage": "live",
+        "status": "Approved",
+        "sourceIds": [
+          "EH027"
+        ]
+      },
+      {
+        "id": "EH033",
+        "engine": "B58",
+        "group": "Petrol",
+        "used": 5500,
+        "reconditioned": 6500,
+        "href": "/engines/b58",
+        "note": "BMW-specific B58 guide; not Supra pricing",
+        "stage": "live",
+        "status": "Approved",
+        "sourceIds": [
+          "EH033"
+        ]
+      },
+      {
+        "id": "EH091",
+        "engine": "N20",
+        "group": "Petrol",
+        "used": 1595,
+        "reconditioned": 2195,
+        "href": "/engines/n20",
+        "note": "Petrol",
+        "stage": "live",
+        "status": "Approved",
+        "sourceIds": [
+          "EH091"
+        ]
+      },
+      {
+        "id": "EH099",
+        "engine": "N55",
+        "group": "Petrol",
+        "used": 2795,
+        "reconditioned": 4000,
+        "href": "/engines/n55",
+        "note": "Petrol",
+        "stage": "live",
+        "status": "Approved",
+        "sourceIds": [
+          "EH099"
+        ]
+      },
+      {
+        "id": "EH090",
+        "engine": "N13",
+        "group": "Petrol",
+        "used": 1495,
+        "reconditioned": 2495,
+        "href": "/engines/n13",
+        "note": "Petrol",
+        "stage": "live",
+        "status": "Approved",
+        "sourceIds": [
+          "EH090"
+        ]
+      },
+      {
+        "id": "EH092",
+        "engine": "N26",
+        "group": "Petrol",
+        "used": null,
+        "reconditioned": null,
+        "href": "/engines/n26",
+        "note": "Exact N26 application and price by enquiry",
+        "stage": "live",
+        "status": "Approved",
+        "sourceIds": [
+          "EH092"
+        ]
+      },
+      {
+        "id": "EH093",
+        "engine": "N43",
+        "group": "Petrol",
+        "used": 1195,
+        "reconditioned": 1895,
+        "href": "/engines/n43",
+        "note": "Petrol",
+        "stage": "live",
+        "status": "Approved",
+        "sourceIds": [
+          "EH093"
+        ]
+      },
+      {
+        "id": "EH094",
+        "engine": "N45",
+        "group": "Petrol",
+        "used": 650,
+        "reconditioned": 1350,
+        "href": "/engines/n45",
+        "note": "Petrol",
+        "stage": "live",
+        "status": "Approved",
+        "sourceIds": [
+          "EH094"
+        ]
+      },
+      {
+        "id": "EH095",
+        "engine": "N46",
+        "group": "Petrol",
+        "used": 795,
+        "reconditioned": 1795,
+        "href": "/engines/n46",
+        "note": "Petrol",
+        "stage": "live",
+        "status": "Approved",
+        "sourceIds": [
+          "EH095"
+        ]
+      },
+      {
+        "id": "EH098",
+        "engine": "N52",
+        "group": "Petrol",
+        "used": 1395,
+        "reconditioned": 1895,
+        "href": "/engines/n52",
+        "note": "Petrol",
+        "stage": "live",
+        "status": "Approved",
+        "sourceIds": [
+          "EH098"
+        ]
+      },
+      {
+        "id": "EH081",
+        "engine": "M43",
+        "group": "Petrol",
+        "used": 245,
+        "reconditioned": 850,
+        "href": "/engines/m43",
+        "note": "Petrol",
+        "stage": "live",
+        "status": "Approved",
+        "sourceIds": [
+          "EH081"
+        ]
+      },
+      {
+        "id": "EH085",
+        "engine": "M62",
+        "group": "Petrol",
+        "used": 1800,
+        "reconditioned": 3200,
+        "href": "/engines/m62",
+        "note": "Petrol",
+        "stage": "live",
+        "status": "Approved",
+        "sourceIds": [
+          "EH085"
+        ]
+      },
+      {
+        "id": "EH101",
+        "engine": "N62",
+        "group": "Petrol",
+        "used": 1800,
+        "reconditioned": 2800,
+        "href": "/engines/n62",
+        "note": "Petrol",
+        "stage": "live",
+        "status": "Approved",
+        "sourceIds": [
+          "EH101"
+        ]
+      },
+      {
+        "id": "EH102",
+        "engine": "N73",
+        "group": "Petrol",
+        "used": 3500,
+        "reconditioned": 6000,
+        "href": "/engines/n73",
+        "note": "Petrol",
+        "stage": "live",
+        "status": "Approved",
+        "sourceIds": [
+          "EH102"
+        ]
+      },
+      {
+        "id": "EH103",
+        "engine": "N74",
+        "group": "Petrol",
+        "used": 11995,
+        "reconditioned": 14500,
+        "href": "/engines/n74",
+        "note": "Petrol",
+        "stage": "live",
+        "status": "Approved",
+        "sourceIds": [
+          "EH103"
+        ]
+      },
+      {
+        "id": "GAP-H074",
+        "engine": "M52",
+        "group": "Petrol",
+        "used": 825,
+        "reconditioned": 1800,
+        "href": null,
+        "note": "2.0–2.8 petrol; selected 3 Series, 5 Series and Z3",
+        "stage": "planned",
+        "status": "Approved",
+        "sourceIds": [
+          "GAP-H074"
+        ]
+      },
+      {
+        "id": "HUB-0021",
+        "engine": "M54",
+        "group": "Petrol",
+        "used": 1175,
+        "reconditioned": 2400,
+        "href": null,
+        "note": "2.2–3.0 petrol; selected 3 Series, 5 Series, X3, X5, Z3, Z4",
+        "stage": "planned",
+        "status": "Approved",
+        "sourceIds": [
+          "HUB-0021",
+          "GAP-H075"
+        ]
+      },
+      {
+        "id": "HUB-0023",
+        "engine": "N42",
+        "group": "Petrol",
+        "used": 800,
+        "reconditioned": 1700,
+        "href": null,
+        "note": "Selected E46 316i / 318i",
+        "stage": "planned",
+        "status": "Approved",
+        "sourceIds": [
+          "HUB-0023",
+          "GAP-H077"
+        ]
+      },
+      {
+        "id": "HUB-0024",
+        "engine": "N54",
+        "group": "Petrol",
+        "used": 2350,
+        "reconditioned": 3900,
+        "href": null,
+        "note": "Selected 135i, 335i, 535i and Z4 35i",
+        "stage": "planned",
+        "status": "Approved",
+        "sourceIds": [
+          "HUB-0024",
+          "GAP-H078"
+        ]
+      },
+      {
+        "id": "GAP-H079",
+        "engine": "N63",
+        "group": "Petrol",
+        "used": 4650,
+        "reconditioned": 7000,
+        "href": null,
+        "note": "4.4 twin-turbo V8; selected BMW applications",
+        "stage": "planned",
+        "status": "Approved",
+        "sourceIds": [
+          "GAP-H079",
+          "GAP-H070",
+          "GAP-H071"
+        ]
+      },
+      {
+        "id": "EH118",
+        "engine": "S55",
+        "group": "M performance",
+        "used": 5995,
+        "reconditioned": 7995,
+        "href": "/engines/s55",
+        "note": "M performance",
+        "stage": "live",
+        "status": "Approved",
+        "sourceIds": [
+          "EH118"
+        ]
+      },
+      {
+        "id": "EH119",
+        "engine": "S58",
+        "group": "M performance",
+        "used": 6800,
+        "reconditioned": 8800,
+        "href": "/engines/s58",
+        "note": "M performance",
+        "stage": "live",
+        "status": "Approved",
+        "sourceIds": [
+          "EH119"
+        ]
+      },
+      {
+        "id": "EH117",
+        "engine": "S54",
+        "group": "M performance",
+        "used": 4845,
+        "reconditioned": 7000,
+        "href": "/engines/s54",
+        "note": "M performance",
+        "stage": "live",
+        "status": "Approved",
+        "sourceIds": [
+          "EH117"
+        ]
+      },
+      {
+        "id": "EH120",
+        "engine": "S62",
+        "group": "M performance",
+        "used": 5500,
+        "reconditioned": 7000,
+        "href": "/engines/s62",
+        "note": "M performance",
+        "stage": "live",
+        "status": "Approved",
+        "sourceIds": [
+          "EH120"
+        ]
+      },
+      {
+        "id": "EH121",
+        "engine": "S63",
+        "group": "M performance",
+        "used": 5800,
+        "reconditioned": 9060,
+        "href": "/engines/s63",
+        "note": "M performance",
+        "stage": "live",
+        "status": "Approved",
+        "sourceIds": [
+          "EH121"
+        ]
+      },
+      {
+        "id": "EH122",
+        "engine": "S65",
+        "group": "M performance",
+        "used": 3200,
+        "reconditioned": 5500,
+        "href": "/engines/s65",
+        "note": "M performance",
+        "stage": "live",
+        "status": "Approved",
+        "sourceIds": [
+          "EH122"
+        ]
+      },
+      {
+        "id": "EH123",
+        "engine": "S68",
+        "group": "M performance",
+        "used": null,
+        "reconditioned": 14500,
+        "href": "/engines/s68",
+        "note": "Reconditioned guide only; used price by enquiry",
+        "stage": "live",
+        "status": "Approved",
+        "sourceIds": [
+          "EH123"
+        ]
+      },
+      {
+        "id": "EH124",
+        "engine": "S85",
+        "group": "M performance",
+        "used": 7500,
+        "reconditioned": 9500,
+        "href": "/engines/s85",
+        "note": "M performance",
+        "stage": "live",
+        "status": "Approved",
+        "sourceIds": [
+          "EH124"
+        ]
+      },
+      {
+        "id": "HUB-0027",
+        "engine": "S50",
+        "group": "M performance",
+        "used": 3650,
+        "reconditioned": 5650,
+        "href": null,
+        "note": "E36 M3; European S50B30 / S50B32",
+        "stage": "planned",
+        "status": "Approved",
+        "sourceIds": [
+          "HUB-0027",
+          "GAP-H082"
+        ]
+      },
+      {
+        "id": "HUB-0022",
+        "engine": "M88",
+        "group": "Classic / specialist",
+        "used": null,
+        "reconditioned": null,
+        "href": null,
+        "note": "Specialist enquiry; no approved guide price",
+        "stage": "planned",
+        "status": "(Estimated)",
+        "sourceIds": [
+          "HUB-0022",
+          "GAP-H076"
+        ]
+      },
+      {
+        "id": "HUB-0025",
+        "engine": "S14",
+        "group": "Classic / specialist",
+        "used": null,
+        "reconditioned": null,
+        "href": null,
+        "note": "Specialist enquiry; no approved guide price",
+        "stage": "planned",
+        "status": "(Estimated)",
+        "sourceIds": [
+          "HUB-0025",
+          "GAP-H080"
+        ]
+      },
+      {
+        "id": "HUB-0026",
+        "engine": "S38",
+        "group": "Classic / specialist",
+        "used": null,
+        "reconditioned": null,
+        "href": null,
+        "note": "Specialist enquiry; no approved guide price",
+        "stage": "planned",
+        "status": "(Estimated)",
+        "sourceIds": [
+          "HUB-0026",
+          "GAP-H081"
+        ]
+      }
+    ]
+  },
+  "beforeYouOrder": {
+    "label": "Before you order",
+    "sections": [
+      {
+        "heading": "How Much Does a Replacement BMW Engine Cost?",
+        "paragraphs": [
+          "Prices vary by engine code, specification, condition and supplier. The table below compares two diesel engines, two petrol engines and one M performance engine. Check the total price and what is included in your supplier’s quote before buying."
+        ],
+        "after": [
+          "For more BMW engine families, see the full engine price guide above. Enter your registration or provide your engine code to request quotes."
+        ]
+      },
+      {
+        "heading": "What Components Come With a Replacement BMW Engine?",
+        "paragraphs": [
+          "A replacement BMW engine is typically supplied as a long block, with the cylinder block and cylinder head assembled. Used engines are removed from donor vehicles, often vehicles that were running before dismantling. This does not mean the engine has been independently tested. Donor mileage, service history and testing records may be incomplete or unavailable. Reconditioned engine preparation and testing also vary by supplier."
+        ],
+        "listLabel": "Not normally included in a long-block engine price:",
+        "items": [
+          "Turbocharger, where applicable",
+          "Fuel injectors and high-pressure fuel pump, where applicable",
+          "Ancillaries such as the alternator, starter motor and air-conditioning compressor",
+          "Fitting or installation labour"
+        ],
+        "after": [
+          "Your garage may be able to transfer suitable components from your original engine. Ask the supplier to confirm the exact components, condition, any available history and testing evidence, and the price of any additional parts before you buy."
+        ]
+      },
+      {
+        "heading": "Can I Have My BMW Engine Delivered to My Garage?",
+        "paragraphs": [
+          "Yes. You can request delivery directly to your garage or workshop, or another suitable UK address. Arrange delivery directly with your chosen supplier and confirm availability for your postcode.",
+          "Engines are usually transported on a pallet. Check that your garage or delivery address has suitable access and unloading arrangements. Agree delivery charges, timescales and unloading requirements with the supplier before you order."
+        ]
+      },
+      {
+        "heading": "Do I Need to Return My Old BMW Engine?",
+        "paragraphs": [
+          "Not necessarily. For a non-exchange engine purchase, you can normally keep your old engine. Some suppliers offer replacement engines on an exchange basis, which may require the old unit to be returned or an additional surcharge to be paid.",
+          "If you arrange fitting separately with a supplier or garage, confirm who will keep, return or dispose of your old engine. Check any collection charges, return requirements and refundable deposits before ordering.",
+          "Do not send your old engine to ENGINED; arrange any return or collection directly with your supplier."
+        ]
+      }
+    ],
+    "closingNote": "ENGINED connects buyers with independent UK engine suppliers. Purchases, warranty, delivery, returns and other terms are agreed directly with your chosen supplier, subject to applicable law.",
+    "displayTitle": "Buying a BMW engine – what to know before you enquire",
+    "intro": "Check guide pricing, included components, delivery arrangements and old-engine return terms before choosing a supplier.",
+    "summaryGuide": {
+      "rows": [
+        {
+          "id": "EH096",
+          "label": "N47 2.0 diesel"
+        },
+        {
+          "id": "EH084",
+          "label": "M57 3.0 diesel"
+        },
+        {
+          "id": "EH091",
+          "label": "N20 2.0 petrol turbo"
+        },
+        {
+          "id": "EH099",
+          "label": "N55 3.0 petrol turbo"
+        },
+        {
+          "id": "EH118",
+          "label": "S55 3.0 twin-turbo (M performance)"
+        }
+      ],
+      "footnote": "These are indicative engine-only starting prices for the selected families, not averages or confirmed offers. Final prices and included components depend on the supplier, specification, condition and availability."
+    }
+  }
+}

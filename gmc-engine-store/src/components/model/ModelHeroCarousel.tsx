@@ -21,11 +21,8 @@ export function EngineCard({
     <button type="button" onClick={onActivate} aria-label={`${card.code} engine${isCenter ? ", Popular Engine" : ""}`} className="group relative block w-full text-center outline-none focus-visible:ring-2 focus-visible:ring-primary-300 focus-visible:ring-offset-2 focus-visible:ring-offset-[#050913]">
       <span className={`model-engine-card-glow pointer-events-none absolute inset-0 rounded-2xl transition-opacity duration-500 ${isCenter ? "model-engine-card-glow-active" : ""}`} />
       {isCenter && (
-        <span className="model-engine-popular model-engine-popular-position model-engine-popular-mobile-position model-engine-popular-active pointer-events-none absolute left-[62%] z-20 whitespace-nowrap sm:left-[66%] lg:left-[112%]" aria-hidden="true">
-          <span className="block -rotate-[9deg]">Popular Engine</span>
-          <svg aria-hidden="true" viewBox="0 0 160 32" className="model-engine-popular-arrow model-engine-popular-arrow-mobile sm:hidden" fill="none">
-            <path d="M158 2C138 7 119 13 96 18C70 24 38 24 12 24M12 24Q16 20 20 16M12 24Q18 24 24 27" stroke="currentColor" strokeLinecap="round" strokeLinejoin="round" strokeWidth="1.8" />
-          </svg>
+        <span className="model-engine-popular model-engine-popular-position model-engine-popular-active pointer-events-none absolute left-[66%] z-20 hidden whitespace-nowrap sm:block lg:left-[112%]" aria-hidden="true">
+          <span className="block -rotate-[9deg]">Popular Engines</span>
           <svg aria-hidden="true" viewBox="0 0 64 42" className="model-engine-popular-arrow model-engine-popular-arrow-wide hidden sm:block" fill="none">
             <path d="M59 5C42 5 28 12 24 27c-1 3-1 6 0 9m0 0-6-6m6 6 7-5" stroke="currentColor" strokeLinecap="round" strokeLinejoin="round" strokeWidth="1.8" />
           </svg>
@@ -33,7 +30,7 @@ export function EngineCard({
       )}
       <span className={`model-engine-card-face relative block min-h-[205px] overflow-hidden rounded-2xl border p-2.5 sm:min-h-[250px] sm:p-3 lg:min-h-[230px] ${isCenter ? "model-engine-card-face-active" : ""}`} style={{ borderColor: isCenter ? "rgba(126,190,255,0.82)" : "rgba(142,184,231,0.36)", background: isCenter ? "linear-gradient(148deg, rgba(26,73,139,0.62) 0%, rgba(8,25,53,0.76) 54%, rgba(4,10,22,0.84) 100%)" : "linear-gradient(148deg, rgba(20,49,91,0.48) 0%, rgba(7,19,40,0.66) 56%, rgba(3,8,18,0.78) 100%)", backdropFilter: "saturate(135%) blur(16px)", WebkitBackdropFilter: "saturate(135%) blur(16px)" }}>
         <span className="model-engine-card-highlight pointer-events-none absolute inset-0 rounded-2xl" />
-        <span className="relative block text-[23px] font-extrabold leading-none tracking-tight text-white sm:text-[31px] [text-shadow:0_2px_4px_rgba(0,0,0,0.55)]">{card.code}</span>
+        <span className="relative block text-[12px] font-extrabold leading-none tracking-tight text-white sm:text-[18px] lg:text-[22px] [text-shadow:0_2px_4px_rgba(0,0,0,0.55)]">{card.code}</span>
         <span className="relative mt-1 block truncate text-[10px] font-medium text-white/80 sm:text-[13px]">{card.spec}</span>
         <span className="relative mt-2 flex h-[108px] items-center justify-center sm:mt-3 sm:h-[132px] lg:h-[112px]">
           {/* eslint-disable-next-line @next/next/no-img-element */}
@@ -123,13 +120,21 @@ export default function ModelHeroCarousel({ cards, desktop = false }: { cards: C
     <div className={desktop ? "absolute inset-x-0 top-0 z-[60]" : "relative lg:hidden"}>
       <div
         ref={railRef}
-        className={`relative mx-auto w-full ${desktop ? "h-[220px] max-w-[900px] overflow-visible" : "h-[288px] overflow-hidden sm:overflow-visible"} select-none`}
+        className={`relative mx-auto w-full ${desktop ? "h-[220px] max-w-[900px] overflow-visible" : "h-[264px] overflow-hidden sm:h-[288px] sm:overflow-visible"} select-none`}
         style={{ touchAction: "pan-y" }}
         onPointerDown={onDown}
         onPointerMove={onMove}
         onPointerUp={onUp}
         onPointerLeave={onUp}
       >
+        {!desktop && total > 0 && (
+          <span className="model-engine-popular model-engine-popular-active model-engine-popular-phone pointer-events-none absolute z-[75] whitespace-nowrap sm:hidden" aria-hidden="true">
+            <span className="block -rotate-[9deg]">Popular Engines</span>
+            <svg aria-hidden="true" viewBox="0 0 120 44" className="model-engine-popular-phone-arrow" fill="none">
+              <path d="M115 5C83 0 43 7 12 37M12 37L16 27M12 37L22 34" stroke="currentColor" strokeLinecap="round" strokeLinejoin="round" strokeWidth="2.2" />
+            </svg>
+          </span>
+        )}
         {total > 1 && (
           <>
             <button
@@ -207,7 +212,7 @@ export default function ModelHeroCarousel({ cards, desktop = false }: { cards: C
       </div>
 
       {!desktop && (
-        <div className="mt-1.5 flex items-center justify-center gap-2">
+        <div className="-mt-4 flex items-center justify-center gap-2 sm:mt-1.5">
           {cards.map((_, i) => (
             <button
               key={i}

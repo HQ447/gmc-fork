@@ -1,0 +1,360 @@
+{
+  "brand": "Vauxhall",
+  "brandUrl": "/vauxhall-engines",
+  "priceGuide": {
+    "heading": "Vauxhall Replacement Engine Price Guide",
+    "intro": "Explore indicative engine-only starting prices for Vauxhall engine families. Select an engine code to view its applications, or request quotes for your exact vehicle.",
+    "columns": [
+      "Engine family",
+      "Used from",
+      "Reconditioned from",
+      "Application note"
+    ],
+    "updated": "December 2026",
+    "footnote": "Engine-only guide prices updated December 2026. These are indicative starting prices, not confirmed offers. Prices vary by exact specification, condition, included components and availability. Delivery, fitting and any exchange charges are confirmed by your chosen supplier. Request a quote where no approved price is shown. Model examples do not establish fitment.",
+    "rows": [
+      {
+        "id": "EH003",
+        "engine": "1.3 CDTi",
+        "used": 995,
+        "reconditioned": 1495,
+        "href": "/engines/1-3-cdti-multijet",
+        "note": "Confirm exact engine code and application with your supplier.",
+        "stage": "live",
+        "status": "Approved",
+        "sourceIds": [
+          "EH003"
+        ]
+      },
+      {
+        "id": "EH025",
+        "engine": "B20DTH 2.0 CDTi",
+        "used": 1495,
+        "reconditioned": 2495,
+        "href": "/engines/b20dth",
+        "note": "Confirm exact engine code and application with your supplier.",
+        "stage": "live",
+        "status": "Approved",
+        "sourceIds": [
+          "EH025"
+        ]
+      },
+      {
+        "id": "EH016",
+        "engine": "A14NET petrol",
+        "used": 1595,
+        "reconditioned": 2150,
+        "href": "/engines/a14net",
+        "note": "Confirm exact engine code and application with your supplier.",
+        "stage": "live",
+        "status": "Approved",
+        "sourceIds": [
+          "EH016"
+        ]
+      },
+      {
+        "id": "EH052",
+        "engine": "Ecotec Family 0 petrol",
+        "used": 895,
+        "reconditioned": 1495,
+        "href": "/engines/ecotec-family-0",
+        "note": "Confirm exact engine code and application with your supplier.",
+        "stage": "live",
+        "status": "Approved",
+        "sourceIds": [
+          "EH052"
+        ]
+      },
+      {
+        "id": "HUB-0178",
+        "engine": "A16LER 1.6 turbo petrol",
+        "used": 700,
+        "reconditioned": 1475,
+        "href": null,
+        "note": "Confirm exact engine code and application with your supplier.",
+        "stage": "planned",
+        "status": "Approved",
+        "sourceIds": [
+          "HUB-0178"
+        ]
+      },
+      {
+        "id": "EH040",
+        "engine": "DV5",
+        "used": 1695,
+        "reconditioned": 2395,
+        "href": "/engines/dv5",
+        "note": "Confirm exact engine code and application with your supplier.",
+        "stage": "live",
+        "status": "Approved",
+        "sourceIds": [
+          "EH040"
+        ]
+      },
+      {
+        "id": "HUB-0107",
+        "engine": "F9Q",
+        "used": 675,
+        "reconditioned": 1500,
+        "href": null,
+        "note": "Confirm exact engine code and application with your supplier.",
+        "stage": "planned",
+        "status": "Approved",
+        "sourceIds": [
+          "HUB-0107"
+        ]
+      },
+      {
+        "id": "HUB-0108",
+        "engine": "G9U",
+        "used": 1100,
+        "reconditioned": 2100,
+        "href": null,
+        "note": "Confirm exact engine code and application with your supplier.",
+        "stage": "planned",
+        "status": "Approved",
+        "sourceIds": [
+          "HUB-0108"
+        ]
+      },
+      {
+        "id": "HUB-0179",
+        "engine": "A16XER",
+        "used": 700,
+        "reconditioned": 1475,
+        "href": null,
+        "note": "Confirm exact engine code and application with your supplier.",
+        "stage": "planned",
+        "status": "Approved",
+        "sourceIds": [
+          "HUB-0179"
+        ]
+      },
+      {
+        "id": "HUB-0180",
+        "engine": "A17DTR",
+        "used": 650,
+        "reconditioned": 1425,
+        "href": null,
+        "note": "Confirm exact engine code and application with your supplier.",
+        "stage": "planned",
+        "status": "Approved",
+        "sourceIds": [
+          "HUB-0180"
+        ]
+      },
+      {
+        "id": "HUB-0181",
+        "engine": "A17DTS",
+        "used": 650,
+        "reconditioned": 1425,
+        "href": null,
+        "note": "Confirm exact engine code and application with your supplier.",
+        "stage": "planned",
+        "status": "Approved",
+        "sourceIds": [
+          "HUB-0181"
+        ]
+      },
+      {
+        "id": "HUB-0182",
+        "engine": "A20DTH",
+        "used": 850,
+        "reconditioned": 1475,
+        "href": null,
+        "note": "Confirm exact engine code and application with your supplier.",
+        "stage": "planned",
+        "status": "Approved",
+        "sourceIds": [
+          "HUB-0182"
+        ]
+      },
+      {
+        "id": "HUB-0183",
+        "engine": "B10XFT",
+        "used": 950,
+        "reconditioned": 1750,
+        "href": null,
+        "note": "Confirm exact engine code and application with your supplier.",
+        "stage": "planned",
+        "status": "Approved",
+        "sourceIds": [
+          "HUB-0183"
+        ]
+      },
+      {
+        "id": "HUB-0184",
+        "engine": "B15XFT",
+        "used": 950,
+        "reconditioned": 1750,
+        "href": null,
+        "note": "Confirm exact engine code and application with your supplier.",
+        "stage": "planned",
+        "status": "Approved",
+        "sourceIds": [
+          "HUB-0184"
+        ]
+      },
+      {
+        "id": "HUB-0185",
+        "engine": "B16DTH",
+        "used": 700,
+        "reconditioned": 1448,
+        "href": null,
+        "note": "Confirm exact engine code and application with your supplier.",
+        "stage": "planned",
+        "status": "Approved",
+        "sourceIds": [
+          "HUB-0185"
+        ]
+      },
+      {
+        "id": "HUB-0186",
+        "engine": "B20NFT",
+        "used": 1550,
+        "reconditioned": 2650,
+        "href": null,
+        "note": "Confirm exact engine code and application with your supplier.",
+        "stage": "planned",
+        "status": "Approved",
+        "sourceIds": [
+          "HUB-0186"
+        ]
+      },
+      {
+        "id": "HUB-0187",
+        "engine": "F20DVH",
+        "used": 1550,
+        "reconditioned": 2650,
+        "href": null,
+        "note": "Confirm exact engine code and application with your supplier.",
+        "stage": "planned",
+        "status": "Approved",
+        "sourceIds": [
+          "HUB-0187"
+        ]
+      },
+      {
+        "id": "HUB-0188",
+        "engine": "Z17DTH",
+        "used": 650,
+        "reconditioned": 1425,
+        "href": null,
+        "note": "Confirm exact engine code and application with your supplier.",
+        "stage": "planned",
+        "status": "Approved",
+        "sourceIds": [
+          "HUB-0188"
+        ]
+      },
+      {
+        "id": "HOLD-vauxhall-01",
+        "engine": "PureTech EB2",
+        "used": null,
+        "reconditioned": null,
+        "href": null,
+        "note": "Request a supplier quote for your exact engine specification.",
+        "stage": "review",
+        "status": "Quote only",
+        "sourceIds": []
+      }
+    ]
+  },
+  "beforeYouOrder": {
+    "label": "Before you order",
+    "sections": [
+      {
+        "heading": "How Much Does a Replacement Vauxhall Engine Cost?",
+        "paragraphs": [
+          "Prices vary by engine code, specification, condition and supplier. The table below compares five selected engine families. Check the total price and what is included in your supplier’s quote before buying."
+        ],
+        "after": [
+          "For more Vauxhall engine families, see the full engine price guide above. Enter your registration or provide your engine code to request quotes."
+        ]
+      },
+      {
+        "heading": "What Components Come With a Replacement Vauxhall Engine?",
+        "paragraphs": [
+          "A replacement Vauxhall engine is typically supplied as a long block, with the cylinder block and cylinder head assembled. Used engines are removed from donor vehicles, often vehicles that were running before dismantling. This does not mean the engine has been independently tested. Donor mileage, service history and testing records may be incomplete or unavailable. Reconditioned engine preparation and testing also vary by supplier."
+        ],
+        "listLabel": "Not normally included in a long-block engine price:",
+        "items": [
+          "Turbocharger, where applicable",
+          "Fuel injectors and high-pressure fuel pump, where applicable",
+          "Ancillaries such as the alternator, starter motor and air-conditioning compressor",
+          "Fitting or installation labour"
+        ],
+        "after": [
+          "Your garage may be able to transfer suitable components from your original engine. Ask the supplier to confirm the exact components, condition, any available history and testing evidence, and the price of any additional parts before you buy."
+        ]
+      },
+      {
+        "heading": "Can I Have My Vauxhall Engine Delivered to My Garage?",
+        "paragraphs": [
+          "Yes. You can request delivery directly to your garage or workshop, or another suitable UK address. Arrange delivery directly with your chosen supplier and confirm availability for your postcode.",
+          "Engines are usually transported on a pallet. Check that your garage or delivery address has suitable access and unloading arrangements. Agree delivery charges, timescales and unloading requirements with the supplier before you order."
+        ]
+      },
+      {
+        "heading": "Do I Need to Return My Old Vauxhall Engine?",
+        "paragraphs": [
+          "Not necessarily. For a non-exchange engine purchase, you can normally keep your old engine. Some suppliers offer replacement engines on an exchange basis, which may require the old unit to be returned or an additional surcharge to be paid.",
+          "If you arrange fitting separately with a supplier or garage, confirm who will keep, return or dispose of your old engine. Check any collection charges, return requirements and refundable deposits before ordering.",
+          "Do not send your old engine to ENGINED; arrange any return or collection directly with your supplier."
+        ]
+      }
+    ],
+    "closingNote": "ENGINED connects buyers with independent UK engine suppliers. Purchases, warranty, delivery, returns and other terms are agreed directly with your chosen supplier, subject to applicable law.",
+    "displayTitle": "Buying a Vauxhall engine – what to know before you enquire",
+    "intro": "Check guide pricing, included components, delivery arrangements and old-engine return terms before choosing a supplier.",
+    "summaryGuide": {
+      "rows": [
+        {
+          "id": "EH003",
+          "label": "1.3 CDTi"
+        },
+        {
+          "id": "EH025",
+          "label": "B20DTH 2.0 CDTi"
+        },
+        {
+          "id": "EH016",
+          "label": "A14NET petrol"
+        },
+        {
+          "id": "EH052",
+          "label": "Ecotec Family 0 petrol"
+        },
+        {
+          "id": "HUB-0178",
+          "label": "A16LER 1.6 turbo petrol"
+        }
+      ],
+      "footnote": "These are indicative engine-only starting prices for the selected families, not averages or confirmed offers. Final prices and included components depend on the supplier, specification, condition and availability."
+    }
+  },
+  "additionalFaqs": [
+    {
+      "question": "Does it cost anything to request Vauxhall engine quotes?",
+      "answer": "No. Requesting engine quotes through ENGINED is free for buyers and there is no obligation to buy."
+    },
+    {
+      "question": "Can I request a Vauxhall engine if it is not listed on this page?",
+      "answer": "Yes. Enter your vehicle registration or provide the model, year and engine details in your enquiry. Suitable suppliers can confirm whether they can source the engine and provide a quote. Availability is not guaranteed."
+    }
+  ],
+  "heldRecords": [
+    {
+      "reason": "EH051 / EH115: conflicting EB2 prices; quote only until exact scope approved."
+    },
+    {
+      "reason": "EH003 1.3 CDTi/MultiJet retained at core hub guide; A13DTE application-specific GAP-H047 has a different scope."
+    },
+    {
+      "engine": "PureTech EB2",
+      "reason": "Two existing workbook EB2 hub records have differing guides; verify exact Vauxhall scope before publishing a numeric price."
+    }
+  ],
+  "version": "2.0",
+  "releaseNote": "Staging candidate: reconcile full guide with production compatibility and existing hub routes before replacement. The compact summary uses five approved workbook rows. Existing FAQ text/schema untouched; optional FAQs require separate approval."
+}
