@@ -169,7 +169,7 @@ export default function BrandBuyingSections({
             <Copy section={cost} includeAfter={false} />
             <div className={styles.tableRegion} role="region" aria-label={`${subject} selected engine starting prices`} tabIndex={0}>
               <table className={styles.table}>
-                <thead><tr><th scope="col">Engine</th><th scope="col">Used from</th><th scope="col">Reconditioned from</th></tr></thead>
+                <thead><tr><th scope="col">Engine</th><th scope="col">Used from</th><th scope="col" className={styles.reconditionedHeader}>Reconditioned from</th></tr></thead>
                 <tbody>{rows.map((row) => <tr key={row.id}>
                   <th scope="row">{row.stage === "live" && row.href ? <Link href={row.href}>{row.label}</Link> : row.label}</th>
                   <td>{gbp.format(row.used)}</td>
