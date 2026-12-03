@@ -111,7 +111,7 @@ export default function EngineFamilyQuoteForm({ opts, onClose }: { opts: QuoteOp
 
       <div className="mt-4">
         <Label icon="chat" htmlFor={id("description")}>Anything Else? <span className="font-normal text-ink-600">(Optional)</span></Label>
-        <textarea id={id("description")} name="description" rows={3} placeholder="Vehicle model, year or details about what you need" className={`${FIELD} resize-y`} />
+        <textarea id={id("description")} name="description" rows={3} defaultValue={opts.note || ""} placeholder="Vehicle model, year or details about what you need" className={`${FIELD} resize-y`} />
       </div>
 
       <fieldset className="mt-5">

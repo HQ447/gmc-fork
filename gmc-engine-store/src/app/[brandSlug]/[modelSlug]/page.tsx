@@ -6,6 +6,9 @@ import ModelFeatured from "@/components/model/ModelFeatured";
 import ModelEngineTable from "@/components/model/ModelEngineTable";
 import ModelCompatibleListings from "@/components/model/ModelCompatibleListings";
 import ModelPriceGuide from "@/components/model/ModelPriceGuide";
+import Bmw1SeriesEngineCompatibility from "@/components/model/Bmw1SeriesEngineCompatibility";
+import Bmw1SeriesPriceGuide from "@/components/model/Bmw1SeriesPriceGuide";
+import Bmw1SeriesBeforeYouBuy from "@/components/model/Bmw1SeriesBeforeYouBuy";
 import ModelUsedGenerations from "@/components/model/ModelUsedGenerations";
 import ModelFaqs from "@/components/model/ModelFaqs";
 import ModelRelated from "@/components/model/ModelRelated";
@@ -13,6 +16,7 @@ import ModelCta from "@/components/model/ModelCta";
 import PageJsonLd from "@/components/PageJsonLd";
 import { getModelData, modelSlugs } from "@/lib/model";
 import { getListingsForModel, withModelEngineRowLinks } from "@/lib/listingRelationships";
+import { applyBmw1SeriesFaqPatches, buildBmw1SeriesSchema, bmw1SeriesModelUpdate } from "@/lib/bmw1SeriesModelUpdate";
 
 type Params = { brandSlug: string; modelSlug: string };
 
@@ -37,12 +41,17 @@ export function generateMetadata({ params }: { params: Params }): Metadata {
 export default function ModelPage({ params }: { params: Params }) {
   const data = getModelData(params.modelSlug);
   if (!data || data.brandSlug !== params.brandSlug) notFound();
+  const isBmw1Series = params.brandSlug === "bmw-engines" && params.modelSlug === "1-series";
   const compatibleListings = getListingsForModel(params.brandSlug, params.modelSlug);
   const engineTable = {
     ...data.engineTable,
     rows: withModelEngineRowLinks(data.engineTable.rows, compatibleListings),
   };
-  const schema = (data as typeof data & { schema?: string | Record<string, unknown> }).schema;
+  const sourceSchema = (data as typeof data & { schema?: string | Record<string, unknown> }).schema;
+  const faqs = isBmw1Series ? applyBmw1SeriesFaqPatches(data.faqs) : data.faqs;
+  const schema = isBmw1Series && sourceSchema
+    ? buildBmw1SeriesSchema(sourceSchema, faqs.items)
+    : sourceSchema;
 
   return (
     <>
@@ -51,13 +60,34 @@ export default function ModelPage({ params }: { params: Params }) {
         <main id="main-content">
           <ModelHero data={data.hero} trustBadges={data.hero.trustBadges} />
           <ModelFeatured data={data.featured} />
-          <ModelEngineTable data={engineTable} />
+          {isBmw1Series
+            ? <Bmw1SeriesEngineCompatibility data={bmw1SeriesModelUpdate.compatibility} />
+            : <ModelEngineTable data={engineTable} />}
           <ModelCompatibleListings brand={data.hero.brand} model={data.hero.model} listings={compatibleListings} />
-          <ModelPriceGuide data={data.priceGuide} />
+          {isBmw1Series
+            ? <Bmw1SeriesPriceGuide data={bmw1SeriesModelUpdate.priceGuide} compatibility={bmw1SeriesModelUpdate.compatibility} />
+            : <ModelPriceGuide data={data.priceGuide} />}
           <ModelUsedGenerations usedVsRecon={data.usedVsRecon} generations={data.generations} />
-          <ModelFaqs data={data.faqs} />
+          {isBmw1Series && (
+            <Bmw1SeriesBeforeYouBuy
+              data={bmw1SeriesModelUpdate.beforeYouOrder}
+              priceGuide={bmw1SeriesModelUpdate.priceGuide}
+              subject={bmw1SeriesModelUpdate.subject}
+            />
+          )}
+          <ModelFaqs data={faqs} />
           <ModelRelated data={data.related} image={data.hero.carImage} imageLight={data.hero.carImageLight} />
-          <ModelCta data={data.cta} />
+          <ModelCta
+            data={data.cta}
+            id={isBmw1Series ? "supplier-quote" : undefined}
+            quoteOptions={isBmw1Series ? {
+              brand: "BMW",
+              heading: "Get supplier quotes for your BMW 1 Series engine",
+              note: "BMW 1 Series replacement engine enquiry. Confirm the generation, full engine code, exact specification and included components with your chosen supplier.",
+              requestService: true,
+              returnFocusId: "bmw1-series-model-quote",
+            } : undefined}
+          />
         </main>
       </ModelThemeShell>
     </>
