@@ -8,6 +8,7 @@ import { useRegCheck } from "../quote/QuoteModal";
 import type { HubPageData } from "@/lib/hub";
 import AccentHeading from "@/components/hero/AccentHeading";
 import HeroBulletList from "@/components/hero/HeroBulletList";
+import { capitalizeTitleWords, formatMercedesClassName } from "@/lib/presentation";
 
 type Hero = HubPageData["hero"] & { heading?: string; bullets?: string[] };
 type Spec = Hero["specCards"][number];
@@ -22,14 +23,13 @@ const SHIFT = [7, -3, -9, -3, 7];
 /**
  * The artwork renders LARGER than its stage box, bleeding past every edge, so it
  * gains height and width without the stage growing (which would break the
- * viewport fit). The bleed is deliberately asymmetric — more to the left and
- * bottom, least to the right — so the engine grows into the empty space beside
- * the copy instead of crowding the spec rail.
+ * viewport fit). On mobile the image shifts right and slightly above its stage
+ * so it sits behind the floating spec rail instead of being hidden beneath it.
  */
 const OVERSIZE =
   "pointer-events-none absolute " +
-  // mobile: bleeds left/bottom into the empty side of the stage
-  "top-[-14%] bottom-[-24%] left-[-26%] right-[-6%] " +
+  // mobile: shift right and up behind the floating card rail
+  "top-[-20%] bottom-[-24%] left-[-10%] right-[-14%] " +
   // desktop: near-even side bleed keeps the engine CENTRED in its stage. The
   // horizontal position is set by the gaps around the stage (wide on the left,
   // none on the right), not by shoving the artwork sideways — doing that pushed
@@ -60,9 +60,9 @@ function SpecCard({ s, i }: { s: Spec; i: number }) {
         <span className="shrink-0 text-primary-600 dark:text-primary-400">
           <Icon name={s.icon} className="h-[18px] w-[18px] sm:h-5 sm:w-5 lg:h-[22px] lg:w-[22px]" />
         </span>
-        <span className="min-w-0 truncate text-[12px] sm:text-[14px] lg:text-[15.5px] font-bold leading-tight text-ink-900 dark:text-white">{s.value}</span>
+        <span className="min-w-0 truncate text-[12px] sm:text-[14px] lg:text-[15.5px] font-bold leading-tight text-ink-900 dark:text-white">{formatMercedesClassName(capitalizeTitleWords(s.value))}</span>
       </div>
-      <p className="relative mt-0.5 truncate pl-[26px] text-[10px] sm:pl-[30px] sm:text-[11.5px] lg:pl-[32px] lg:text-[12.5px] leading-none text-ink-500 dark:text-white/55">{s.label}</p>
+      <p className="relative mt-0.5 truncate pl-[26px] text-[10px] sm:pl-[30px] sm:text-[11.5px] lg:pl-[32px] lg:text-[12.5px] leading-none text-ink-500 dark:text-white/55">{capitalizeTitleWords(s.label)}</p>
     </div>
   );
 }
@@ -83,8 +83,10 @@ function ExpandableAfterBullets({ text }: { text: string }) {
       const lineHeight = Number.parseFloat(style.lineHeight) || 24;
       const full = measure.getBoundingClientRect().height;
       const collapsed = lineHeight * 3;
-      setHeights({ full, collapsed });
-      setCanExpand(full > collapsed + 1);
+      setHeights((current) => Math.abs(current.full - full) < 1 && Math.abs(current.collapsed - collapsed) < 1
+        ? current
+        : { full, collapsed });
+      setCanExpand((current) => current === (full > collapsed + 1) ? current : full > collapsed + 1);
     };
 
     update();
@@ -93,13 +95,33 @@ function ExpandableAfterBullets({ text }: { text: string }) {
     return () => observer.disconnect();
   }, [text]);
 
+  useEffect(() => {
+    if (!expanded) return;
+
+    const startY = window.scrollY;
+    let frame = 0;
+    const collapseOnScrollDown = () => {
+      if (frame) return;
+      frame = window.requestAnimationFrame(() => {
+        frame = 0;
+        if (window.scrollY - startY >= 32) setExpanded(false);
+      });
+    };
+
+    window.addEventListener("scroll", collapseOnScrollDown, { passive: true });
+    return () => {
+      window.removeEventListener("scroll", collapseOnScrollDown);
+      if (frame) window.cancelAnimationFrame(frame);
+    };
+  }, [expanded]);
+
   const copyClassName = "text-[13.5px] leading-[1.65] text-ink-700 dark:text-white/80 sm:text-[15px]";
 
   return (
     <div className="relative mt-2 max-w-full">
       <p
         id={paragraphId}
-        className={`${copyClassName} overflow-hidden transition-[max-height] duration-300 ease-out ${canExpand && !expanded ? "hub-hero-after-bullets-clamped pr-8" : ""}`}
+        className={`${copyClassName} pr-8 overflow-hidden transition-[max-height] duration-300 ease-out ${canExpand && !expanded ? "whitespace-nowrap text-ellipsis" : "whitespace-normal break-words"}`}
         style={canExpand ? { maxHeight: `${expanded ? heights.full : heights.collapsed}px` } : undefined}
       >
         {text}
@@ -114,12 +136,9 @@ function ExpandableAfterBullets({ text }: { text: string }) {
           aria-expanded={expanded}
           aria-controls={paragraphId}
           onClick={() => setExpanded((value) => !value)}
-          className={expanded
-            ? "ml-auto mt-1.5 flex h-6 w-7 items-center justify-center rounded-md text-primary-600 transition-colors hover:bg-ink-100 focus-visible:outline focus-visible:outline-2 focus-visible:outline-primary-500 dark:text-primary-300 dark:hover:bg-white/10"
-            : "absolute bottom-0 right-0 inline-flex h-[1.65em] w-7 items-center justify-end rounded-md bg-gradient-to-l from-white via-white/95 to-transparent pl-1 text-primary-600 focus-visible:outline focus-visible:outline-2 focus-visible:outline-primary-500 dark:from-black dark:via-black/95 dark:text-primary-300"
-          }
+          className="absolute right-0 top-0 inline-flex h-[1.65em] w-6 items-center justify-center rounded text-primary-600 transition-colors hover:bg-ink-100 focus-visible:outline focus-visible:outline-2 focus-visible:outline-primary-500 dark:text-primary-300 dark:hover:bg-white/10"
         >
-          <Icon name="chevron-down" className={`h-3.5 w-3.5 transition-transform duration-200 ${expanded ? "rotate-180" : ""}`} />
+          <Icon name="chevron-down" className={`h-3.5 w-3.5 transition-transform duration-200 ${expanded ? "rotate-180" : "animate-chevron-nudge"}`} />
         </button>
       )}
     </div>
@@ -175,7 +194,7 @@ export default function HubHero({ data }: { data: HubPageData & { hero: Hero } }
               <div className="hidden items-center gap-3 lg:flex">
                 {/* eslint-disable-next-line @next/next/no-img-element */}
                 <img src={h.brandLogo} alt="" aria-hidden className="h-9 w-9 shrink-0 object-contain" />
-                <span className="text-[19px] font-semibold tracking-tight text-ink-900 dark:text-white">{h.brand}</span>
+                <span className="text-[19px] font-semibold tracking-tight text-ink-900 dark:text-white">{capitalizeTitleWords(h.brand)}</span>
               </div>
 
               {/* Fluid on mobile: at a fixed 30px "Mercedes OM651 Engine -" is
@@ -189,7 +208,7 @@ export default function HubHero({ data }: { data: HubPageData & { hero: Hero } }
               {hasApprovedHeroCopy ? (
                 <div className="mt-3 max-w-[520px]">
                   <p className="text-[13.5px] sm:text-[15px] leading-[1.65] text-ink-700 dark:text-white/80">{h.description}</p>
-                  <HeroBulletList items={h.bullets} label="Compatible vehicle applications and guide prices" className="mt-2" textClassName="text-[13.5px] leading-[1.65] text-ink-700 dark:text-white/80 sm:text-[15px]" labelLinks={h.bulletLabelLinks} />
+                  <HeroBulletList items={h.bullets} label="Compatible vehicle applications and guide prices" className="mt-2" textClassName="text-[13.5px] leading-[1.65] text-ink-700 dark:text-white/80 sm:text-[15px]" labelLinks={h.bulletLabelLinks} labelHighlights={h.bulletLabelHighlights} />
                   {h.descriptionAfterBullets && <ExpandableAfterBullets text={h.descriptionAfterBullets} />}
                 </div>
               ) : (
@@ -207,8 +226,8 @@ export default function HubHero({ data }: { data: HubPageData & { hero: Hero } }
                       <Icon name={s.icon} className="h-6 w-6 sm:h-7 sm:w-7" />
                     </span>
                     <div className="min-w-0">
-                      <p className="text-[13px] sm:text-[15px] font-bold leading-tight text-ink-900 dark:text-white">{s.value}</p>
-                      <p className="break-words text-[10px] leading-tight sm:text-[12px] text-ink-500 dark:text-white/55">{s.label}</p>
+                      <p className="text-[13px] sm:text-[15px] font-bold leading-tight text-ink-900 dark:text-white">{capitalizeTitleWords(s.value)}</p>
+                      <p className="break-words text-[10px] leading-tight sm:text-[12px] text-ink-500 dark:text-white/55">{capitalizeTitleWords(s.label)}</p>
                     </div>
                   </div>
                 ))}
@@ -217,32 +236,31 @@ export default function HubHero({ data }: { data: HubPageData & { hero: Hero } }
               {!hasApprovedHeroCopy && <p className="mt-4 max-w-[520px] text-[13.5px] sm:text-[15px] leading-[1.65] text-ink-700 dark:text-white/80 lg:mt-5">{h.description}</p>}
 
               {/* reg lookup — solid white pill, as in both references */}
-              <form id="reg-check" onSubmit={rc.onSubmit} className="mt-4 flex max-w-[560px] items-stretch overflow-hidden rounded-xl border border-line bg-white p-1 shadow-[0_18px_40px_-18px_rgba(8,16,32,0.45)] dark:border-white/12 lg:mt-5">
-                <span className="flex shrink-0 items-center gap-1.5 rounded-lg border border-line px-2.5 dark:border-white/12">
-                  <UkFlag className="h-4 w-6 rounded-sm" />
-                  <span className="text-[12px] font-bold text-ink-700">{h.regCheck.countryFlag}</span>
-                  <Icon name="chevron-down" className="h-3.5 w-3.5 text-ink-500" />
+              <form id="reg-check" onSubmit={rc.onSubmit} className="mt-4 flex max-w-[560px] items-stretch overflow-hidden rounded-xl border border-line bg-white p-1 shadow-[0_18px_40px_-18px_rgba(8,16,32,0.45)] dark:min-h-[68px] dark:rounded-[10px] dark:border-[3px] dark:border-black dark:bg-[#ffcc00] dark:p-0 dark:shadow-none lg:mt-5">
+                <span className="flex shrink-0 items-center gap-1.5 rounded-lg border border-line px-2.5 dark:w-[58px] dark:flex-col dark:justify-center dark:gap-1 dark:self-stretch dark:rounded-none dark:border-0 dark:bg-[#0751a0] dark:px-1">
+                  <UkFlag className="h-4 w-6 rounded-sm dark:h-5 dark:w-7" />
+                  <span className="text-[12px] font-bold text-ink-700 dark:text-[16px] dark:leading-none dark:text-[#ffcc00]">{h.regCheck.countryFlag === "GB" ? "UK" : h.regCheck.countryFlag}</span>
+                  <Icon name="chevron-down" className="h-3.5 w-3.5 text-ink-500 dark:hidden" />
                 </span>
                 <input
                   type="text"
-                  placeholder={h.regCheck.placeholder}
+                  placeholder="REG HERE"
                   value={rc.reg} onChange={rc.onChange} name="reg" autoComplete="off" aria-label="Vehicle registration"
                   // 16px on mobile: anything smaller makes iOS Safari zoom the
                   // viewport on focus, which reads as a broken layout
-                  className="min-w-0 flex-1 bg-transparent px-3 text-base sm:text-[14px] font-semibold tracking-wide text-ink-900 outline-none placeholder:text-ink-400"
+                  className="min-w-0 flex-1 bg-transparent px-3 text-base font-semibold tracking-wide text-ink-900 outline-none placeholder:text-ink-400 dark:bg-[#ffcc00] dark:px-4 dark:text-[17px] dark:font-extrabold dark:text-black dark:placeholder:text-black/55 sm:text-[14px] lg:text-center lg:text-[24px]"
                 />
-                <button type="submit" className="inline-flex shrink-0 items-center gap-2 rounded-lg bg-primary-600 px-4 py-2.5 text-[14px] font-bold text-white transition-colors hover:bg-primary-500 sm:px-5">
+                <button type="submit" className="inline-flex shrink-0 items-center gap-2 rounded-lg bg-primary-600 px-4 py-2.5 text-[14px] font-bold text-white transition-colors hover:bg-primary-500 dark:rounded-none dark:bg-[#0751a0] dark:px-3 dark:text-white dark:hover:bg-[#0b63c0] sm:px-5">
                   {h.regCheck.buttonText}
                   <Icon name="arrow-right" className="h-4 w-4" />
                 </button>
               </form>
 
-              <div className="mt-3 flex flex-wrap items-center gap-x-2 gap-y-1.5 text-[11.5px] sm:text-[13px] text-ink-500 dark:text-white/60">
-                {h.microTrust.map((t, i) => (
-                  <span key={t} className="inline-flex items-center gap-1.5">
-                    {i > 0 && <span className="mr-1 opacity-50">·</span>}
-                    <Icon name="shield-check" className="h-4 w-4 text-primary-600 dark:text-primary-400" />
-                    {t}
+              <div className="mt-3 flex flex-nowrap items-center gap-1 text-[10px] text-ink-500 dark:text-white/60 sm:flex-wrap sm:gap-x-2 sm:gap-y-1.5 sm:text-[13px]">
+                {h.microTrust.map((t) => (
+                  <span key={t} className="inline-flex min-w-0 flex-1 items-center justify-center gap-1 text-center sm:flex-initial sm:justify-start sm:gap-1.5 sm:text-left">
+                    <Icon name="shield-check" className="h-3.5 w-3.5 shrink-0 text-primary-600 dark:text-primary-400 sm:h-4 sm:w-4" />
+                    <span className="min-w-0 leading-tight">{capitalizeTitleWords(t)}</span>
                   </span>
                 ))}
               </div>
@@ -288,7 +306,7 @@ export default function HubHero({ data }: { data: HubPageData & { hero: Hero } }
             {/* gaps are a touch wider than a static rail would need: a ±5deg tilt
                 lifts a card's corner ~7px, and without the clearance the tilted
                 neighbours touch */}
-            <div className="flex w-[126px] shrink-0 flex-col justify-center gap-2.5 sm:w-[150px] sm:gap-3 lg:w-[186px] lg:gap-3.5">
+            <div className="relative z-10 -translate-y-1 flex w-[126px] shrink-0 flex-col justify-center gap-2.5 sm:w-[150px] sm:gap-3 lg:w-[186px] lg:gap-3.5">
               {h.specCards.map((s, i) => (
                 <SpecCard key={s.label} s={s} i={i} />
               ))}
@@ -305,7 +323,7 @@ export default function HubHero({ data }: { data: HubPageData & { hero: Hero } }
                   <Icon name={b.icon} className="h-5 w-5 sm:h-7 sm:w-7" />
                 </span>
                 <div className="min-w-0">
-                  <p className="break-words text-[12px] sm:text-[14px] font-bold leading-tight text-ink-900 dark:text-white">{b.title}</p>
+                  <p className="break-words text-[12px] sm:text-[14px] font-bold leading-tight text-ink-900 dark:text-white">{capitalizeTitleWords(b.title)}</p>
                   <p className="mt-0.5 break-words text-[10.5px] sm:text-[12px] leading-snug text-ink-500 dark:text-white/55">{b.subtitle}</p>
                 </div>
               </div>

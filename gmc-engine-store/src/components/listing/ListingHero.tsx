@@ -6,6 +6,7 @@ import Icon from "../Icon";
 import UkFlag from "../UkFlag";
 import { useQuoteModal, useRegCheck } from "../quote/QuoteModal";
 import type { ListingPageData } from "@/lib/listing";
+import { capitalizeTitleWords, formatEngineConditionText } from "@/lib/presentation";
 
 type Data = ListingPageData;
 type Spec = Data["hero"]["specCards"][number];
@@ -51,7 +52,7 @@ export default function ListingHero({ data }: { data: Data }) {
   const h = data.hero;
   const { open: openQuote } = useQuoteModal();
   const quoteNote = `Enquiry about: ${h.title} (${h.sku})`;
-  const rc = useRegCheck({ heading: "Check this engine fits your car", note: quoteNote });
+  const rc = useRegCheck({ heading: "Check This Engine Fits Your Car", note: quoteNote });
   const [option, setOption] = useState(h.options.find((o) => o.default)?.id ?? h.options[0].id);
   const [active, setActive] = useState(0);
   const selected = h.options.find((o) => o.id === option) ?? h.options[0];
@@ -270,7 +271,7 @@ export default function ListingHero({ data }: { data: Data }) {
                       <span className={`grid h-[18px] w-[18px] shrink-0 place-items-center rounded-full border-2 ${on ? "border-primary-600" : "border-ink-400 dark:border-white/35"}`}>
                         {on && <span className="h-2 w-2 rounded-full bg-primary-600" />}
                       </span>
-                      <span className="text-[12.5px] sm:text-[14.5px] font-semibold leading-tight text-ink-900 dark:text-white">{o.label}</span>
+                      <span className="text-[12.5px] sm:text-[14.5px] font-semibold leading-tight text-ink-900 dark:text-white">{formatEngineConditionText(capitalizeTitleWords(o.label))}</span>
                     </span>
                     <span className="mt-0.5 block pl-[28px] text-[11px] sm:text-[12.5px] text-ink-500 dark:text-white/55">{o.note}</span>
                   </button>
@@ -290,12 +291,12 @@ export default function ListingHero({ data }: { data: Data }) {
             <p className="mt-1.5 lg:mt-2 text-[25px] sm:text-[30px] lg:text-[33px] [@media(max-height:840px)]:lg:text-[28px] [@media(max-height:740px)]:lg:text-[25px] font-extrabold leading-none text-ink-900 dark:text-white">{selected.price}</p>
             <p className="mt-1 text-[12.5px] font-semibold text-green-600 dark:text-green-400">{h.stockLabel}</p>
 
-            <button type="button" onClick={() => openQuote({ heading: "Order this engine", note: `${quoteNote} - ${selected.label}` })} className="mt-2 lg:mt-2.5 inline-flex h-[42px] sm:h-[46px] [@media(max-height:840px)]:lg:h-[42px] w-full items-center justify-center gap-2.5 rounded-xl bg-primary-600 text-[15px] font-bold text-white transition-colors hover:bg-primary-500">
+            <button type="button" onClick={() => openQuote({ heading: "Order This Engine", note: `${quoteNote} - ${selected.label}` })} className="mt-2 lg:mt-2.5 inline-flex h-[42px] sm:h-[46px] [@media(max-height:840px)]:lg:h-[42px] w-full items-center justify-center gap-2.5 rounded-xl bg-primary-600 text-[15px] font-bold text-white transition-colors hover:bg-primary-500">
               <Icon name="shopping-cart" className="h-5 w-5" />
               {h.addToBasketText}
             </button>
 
-            <button type="button" onClick={() => openQuote({ heading: "Check this engine fits your car", note: quoteNote })} className="mt-2 inline-flex h-[42px] sm:h-[46px] [@media(max-height:840px)]:lg:h-[42px] w-full items-center justify-center gap-2.5 rounded-xl border border-line dark:border-white/15 bg-white dark:bg-white/[0.03] text-[15px] font-semibold text-ink-900 dark:text-white transition-colors hover:border-primary-300">
+            <button type="button" onClick={() => openQuote({ heading: "Check This Engine Fits Your Car", note: quoteNote })} className="mt-2 inline-flex h-[42px] sm:h-[46px] [@media(max-height:840px)]:lg:h-[42px] w-full items-center justify-center gap-2.5 rounded-xl border border-line dark:border-white/15 bg-white dark:bg-white/[0.03] text-[15px] font-semibold text-ink-900 dark:text-white transition-colors hover:border-primary-300">
               <Icon name="compat" className="h-5 w-5" />
               {h.checkCompatibilityText}
             </button>
@@ -338,7 +339,7 @@ export default function ListingHero({ data }: { data: Data }) {
                   <Icon name={b.icon} className="h-6 w-6" />
                 </span>
                 <div className="min-w-0">
-                  <p className="text-[13px] font-bold leading-tight text-ink-900 dark:text-white">{b.title}</p>
+                  <p className="text-[13px] font-bold leading-tight text-ink-900 dark:text-white">{capitalizeTitleWords(b.title)}</p>
                   <p className="mt-0.5 text-[11.5px] leading-snug text-ink-500 dark:text-white/55">{b.subtitle}</p>
                 </div>
               </div>

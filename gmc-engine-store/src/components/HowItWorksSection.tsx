@@ -64,7 +64,7 @@ export default function HowItWorksSection() {
         <div className="mt-7 flex flex-col gap-4 sm:flex-row sm:items-center sm:gap-6">
           <button
             type="button"
-            onClick={() => open({ heading: "Find replacement engine suppliers for your vehicle", part: "Engine", requestService: true, note: "I would like to request replacement engine quotes." })}
+            onClick={() => open({ heading: "Find Replacement Engine Suppliers For Your Vehicle", part: "Engine", requestService: true, note: "I would like to request replacement engine quotes." })}
             className="inline-flex min-h-[44px] items-center justify-center gap-2 rounded-xl bg-primary-600 px-5 text-[14px] font-extrabold text-white shadow-cta transition hover:bg-primary-500 focus-visible:outline-none focus-visible:ring-4 focus-visible:ring-primary-200"
           >
             Request replacement engine quotes

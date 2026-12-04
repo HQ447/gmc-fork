@@ -39,15 +39,15 @@
   ],
   "aboutFallbackImage": "/images/listings/listing_about.png",
   "included": {
-    "title": "What's included",
-    "includedTitle": "Included with this engine:",
-    "excludedTitle": "Not included:"
+    "title": "What's Included",
+    "includedTitle": "Included With This Engine:",
+    "excludedTitle": "Not Included:"
   },
   "compatible": {
-    "title": "Fits these vehicles"
+    "title": "Fits These Vehicles"
   },
   "warranty": {
-    "title": "Warranty, returns & delivery",
+    "title": "Warranty, Returns & Delivery",
     "paragraphs": [
       "Every engine is supplied with a 12-month warranty as standard, as stated on this listing.",
       "If the vehicle turns out not to be compatible, return the engine uninstalled within 14 days for a full refund including original delivery cost.",
@@ -55,9 +55,9 @@
     ]
   },
   "whyBuy": {
-    "title": "Why buy from GMC?",
+    "title": "Why Buy From GMC?",
     "items": [
-      "Specialists in used & reconditioned engines",
+      "Specialists in Used & Reconditioned engines",
       "20,000+ engines supplied",
       "Verified fitment by registration",
       "Fixed prices - No hidden fees",
@@ -71,13 +71,13 @@
   },
   "buyButton": "Buy it now",
   "about": {
-    "title": "About this unit",
+    "title": "About This Unit",
     "intro": "This is the {brand} {code} engine in its {vehicle} configuration, carrying part number {sku}. If your vehicle is a different model or year, the correct unit for it is on its own application page - see the other applications below.",
-    "used": "This used unit is removed from a donor vehicle, tested, and supplied with recorded mileage; a fully reconditioned option with new wear parts is available where it is shown as a selectable tab above. Every unit we supply is inspected and checked as standard before dispatch.",
-    "recon": "This reconditioned unit is rebuilt with new wear parts, compression and leak-down tested, and supplied with the warranty shown above. Every unit we supply is inspected and checked as standard before dispatch."
+    "used": "This Used unit is removed from a donor vehicle, tested, and supplied with recorded mileage; a fully Reconditioned option with new wear parts is available where it is shown as a selectable tab above. Every unit we supply is inspected and checked as standard before dispatch.",
+    "recon": "This Reconditioned unit is rebuilt with new wear parts, compression and leak-down tested, and supplied with the warranty shown above. Every unit we supply is inspected and checked as standard before dispatch."
   },
   "faqs": {
-    "title": "{code} engine FAQs",
+    "title": "{Code} Engine FAQs",
     "fit": {
       "q": "Q: Will this {code} engine fit my {vehicle}?",
       "a": "A: This unit is listed for: {fits}. Enter your registration in the checker on this page to confirm your exact specification before ordering."
@@ -87,12 +87,12 @@
       "a": "A: If your vehicle turns out not to be compatible, return the engine uninstalled within 14 days of delivery for a full refund including original delivery cost. The registration checker exists to prevent this happening in the first place."
     },
     "historyUsed": {
-      "q": "Q: What mileage and history does this used engine have?",
-      "a": "A: Recorded mileage and donor-vehicle history are shown on this listing before you buy, and every used unit is compression and leak-down tested prior to dispatch. If you'd prefer a fully rebuilt unit with new wear parts instead, the reconditioned option is shown as a selectable tab above where available, at its own listed price."
+      "q": "Q: What mileage and history does this Used engine have?",
+      "a": "A: Recorded mileage and donor-vehicle history are shown on this listing before you buy, and every Used unit is compression and leak-down tested prior to dispatch. If you'd prefer a fully rebuilt unit with new wear parts instead, the Reconditioned option is shown as a selectable tab above where available, at its own listed price."
     },
     "historyRecon": {
-      "q": "Q: What does reconditioned mean on this engine?",
-      "a": "A: A reconditioned unit is rebuilt with new wear parts, then compression and leak-down tested and supplied with the warranty shown on this listing. If you'd prefer a lower-cost used unit, it is shown as a selectable tab above where available, at its own listed price."
+      "q": "Q: What does Reconditioned mean on this engine?",
+      "a": "A: A Reconditioned unit is rebuilt with new wear parts, then compression and leak-down tested and supplied with the warranty shown on this listing. If you'd prefer a lower-cost Used unit, it is shown as a selectable tab above where available, at its own listed price."
     }
   }
 }

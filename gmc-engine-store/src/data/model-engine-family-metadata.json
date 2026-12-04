@@ -64,13 +64,13 @@
     },
     "EA837": {
       "litres": [
-        3.0
+        3
       ],
       "fuel": "Petrol"
     },
     "EA897": {
       "litres": [
-        3.0
+        3
       ],
       "fuel": "Diesel"
     },
@@ -94,13 +94,13 @@
     },
     "EA837": {
       "litres": [
-        3.0
+        3
       ],
       "fuel": "Petrol"
     },
     "EA897": {
       "litres": [
-        3.0
+        3
       ],
       "fuel": "Diesel"
     }
@@ -124,13 +124,13 @@
     },
     "EA837": {
       "litres": [
-        3.0
+        3
       ],
       "fuel": "Petrol"
     },
     "EA897": {
       "litres": [
-        3.0
+        3
       ],
       "fuel": "Diesel"
     },
@@ -142,19 +142,19 @@
   "audi-engines/a7": {
     "EA837": {
       "litres": [
-        3.0
+        3
       ],
       "fuel": "Petrol"
     },
     "EA897": {
       "litres": [
-        3.0
+        3
       ],
       "fuel": "Diesel"
     },
     "EA839": {
       "litres": [
-        3.0
+        3
       ],
       "fuel": "Petrol",
       "href": "/engines/ea839"
@@ -163,19 +163,19 @@
   "audi-engines/a8": {
     "EA837": {
       "litres": [
-        3.0
+        3
       ],
       "fuel": "Petrol"
     },
     "EA897": {
       "litres": [
-        3.0
+        3
       ],
       "fuel": "Diesel"
     },
     "EA839": {
       "litres": [
-        3.0
+        3
       ],
       "fuel": "Petrol",
       "href": "/engines/ea839"
@@ -226,13 +226,13 @@
     },
     "EA837": {
       "litres": [
-        3.0
+        3
       ],
       "fuel": "Petrol"
     },
     "EA897": {
       "litres": [
-        3.0
+        3
       ],
       "fuel": "Diesel"
     }
@@ -240,19 +240,19 @@
   "audi-engines/q7": {
     "EA837": {
       "litres": [
-        3.0
+        3
       ],
       "fuel": "Petrol"
     },
     "EA897": {
       "litres": [
-        3.0
+        3
       ],
       "fuel": "Diesel"
     },
     "EA839": {
       "litres": [
-        3.0
+        3
       ],
       "fuel": "Petrol",
       "href": "/engines/ea839"
@@ -284,35 +284,35 @@
     },
     "B47": {
       "litres": [
-        2.0
+        2
       ],
       "fuel": "Diesel",
       "href": "/engines/b47"
     },
     "B48": {
       "litres": [
-        2.0
+        2
       ],
       "fuel": "Petrol",
       "href": "/engines/b48"
     },
     "N20": {
       "litres": [
-        2.0
+        2
       ],
       "fuel": "Petrol",
       "href": "/engines/n20"
     },
     "N55": {
       "litres": [
-        3.0
+        3
       ],
       "fuel": "Petrol",
       "href": "/engines/n55"
     },
     "B58": {
       "litres": [
-        3.0
+        3
       ],
       "fuel": "Petrol",
       "href": "/engines/b58"
@@ -329,7 +329,7 @@
     },
     "M47": {
       "litres": [
-        2.0
+        2
       ],
       "fuel": "Diesel",
       "href": "/engines/m47"
@@ -348,7 +348,7 @@
     },
     "M57": {
       "litres": [
-        3.0
+        3
       ],
       "fuel": "Diesel",
       "href": "/engines/m57"
@@ -373,55 +373,55 @@
     },
     "N54": {
       "litres": [
-        3.0
+        3
       ],
       "fuel": "Petrol"
     },
     "N55": {
       "litres": [
-        3.0
+        3
       ],
       "fuel": "Petrol",
       "href": "/engines/n55"
     },
     "N57": {
       "litres": [
-        3.0
+        3
       ],
       "fuel": "Diesel",
       "href": "/engines/n57"
     },
     "N20": {
       "litres": [
-        2.0
+        2
       ],
       "fuel": "Petrol",
       "href": "/engines/n20"
     },
     "B47": {
       "litres": [
-        2.0
+        2
       ],
       "fuel": "Diesel",
       "href": "/engines/b47"
     },
     "B48": {
       "litres": [
-        2.0
+        2
       ],
       "fuel": "Petrol",
       "href": "/engines/b48"
     },
     "B57": {
       "litres": [
-        3.0
+        3
       ],
       "fuel": "Diesel",
       "href": "/engines/b57"
     },
     "B58": {
       "litres": [
-        3.0
+        3
       ],
       "fuel": "Petrol",
       "href": "/engines/b58"
@@ -438,49 +438,49 @@
   "bmw-engines/4-series": {
     "B47": {
       "litres": [
-        2.0
+        2
       ],
       "fuel": "Diesel",
       "href": "/engines/b47"
     },
     "B48": {
       "litres": [
-        2.0
+        2
       ],
       "fuel": "Petrol",
       "href": "/engines/b48"
     },
     "B57": {
       "litres": [
-        3.0
+        3
       ],
       "fuel": "Diesel",
       "href": "/engines/b57"
     },
     "B58": {
       "litres": [
-        3.0
+        3
       ],
       "fuel": "Petrol",
       "href": "/engines/b58"
     },
     "N20": {
       "litres": [
-        2.0
+        2
       ],
       "fuel": "Petrol",
       "href": "/engines/n20"
     },
     "N55": {
       "litres": [
-        3.0
+        3
       ],
       "fuel": "Petrol",
       "href": "/engines/n55"
     },
     "N57": {
       "litres": [
-        3.0
+        3
       ],
       "fuel": "Diesel",
       "href": "/engines/n57"
@@ -489,7 +489,7 @@
   "bmw-engines/5-series": {
     "M47": {
       "litres": [
-        2.0
+        2
       ],
       "fuel": "Diesel",
       "href": "/engines/m47"
@@ -508,7 +508,7 @@
     },
     "M57": {
       "litres": [
-        3.0
+        3
       ],
       "fuel": "Diesel",
       "href": "/engines/m57"
@@ -527,27 +527,27 @@
     },
     "N20": {
       "litres": [
-        2.0
+        2
       ],
       "fuel": "Petrol",
       "href": "/engines/n20"
     },
     "N54": {
       "litres": [
-        3.0
+        3
       ],
       "fuel": "Petrol"
     },
     "N55": {
       "litres": [
-        3.0
+        3
       ],
       "fuel": "Petrol",
       "href": "/engines/n55"
     },
     "N57": {
       "litres": [
-        3.0
+        3
       ],
       "fuel": "Diesel",
       "href": "/engines/n57"
@@ -564,28 +564,28 @@
     },
     "B47": {
       "litres": [
-        2.0
+        2
       ],
       "fuel": "Diesel",
       "href": "/engines/b47"
     },
     "B48": {
       "litres": [
-        2.0
+        2
       ],
       "fuel": "Petrol",
       "href": "/engines/b48"
     },
     "B57": {
       "litres": [
-        3.0
+        3
       ],
       "fuel": "Diesel",
       "href": "/engines/b57"
     },
     "B58": {
       "litres": [
-        3.0
+        3
       ],
       "fuel": "Petrol",
       "href": "/engines/b58"
@@ -594,14 +594,14 @@
   "bmw-engines/6-series": {
     "M57": {
       "litres": [
-        3.0
+        3
       ],
       "fuel": "Diesel",
       "href": "/engines/m57"
     },
     "N57": {
       "litres": [
-        3.0
+        3
       ],
       "fuel": "Diesel",
       "href": "/engines/n57"
@@ -618,21 +618,21 @@
     },
     "B47": {
       "litres": [
-        2.0
+        2
       ],
       "fuel": "Diesel",
       "href": "/engines/b47"
     },
     "B58": {
       "litres": [
-        3.0
+        3
       ],
       "fuel": "Petrol",
       "href": "/engines/b58"
     },
     "N55": {
       "litres": [
-        3.0
+        3
       ],
       "fuel": "Petrol",
       "href": "/engines/n55"
@@ -644,7 +644,7 @@
     },
     "M57": {
       "litres": [
-        3.0
+        3
       ],
       "fuel": "Diesel",
       "href": "/engines/m57"
@@ -655,7 +655,7 @@
     },
     "N57": {
       "litres": [
-        3.0
+        3
       ],
       "fuel": "Diesel",
       "href": "/engines/n57"
@@ -679,35 +679,35 @@
     },
     "B47": {
       "litres": [
-        2.0
+        2
       ],
       "fuel": "Diesel",
       "href": "/engines/b47"
     },
     "B48": {
       "litres": [
-        2.0
+        2
       ],
       "fuel": "Petrol",
       "href": "/engines/b48"
     },
     "B57": {
       "litres": [
-        3.0
+        3
       ],
       "fuel": "Diesel",
       "href": "/engines/b57"
     },
     "B58": {
       "litres": [
-        3.0
+        3
       ],
       "fuel": "Petrol",
       "href": "/engines/b58"
     },
     "N73": {
       "litres": [
-        6.0
+        6
       ],
       "fuel": "Petrol",
       "href": "/engines/n73"
@@ -716,14 +716,14 @@
   "bmw-engines/8-series": {
     "B57": {
       "litres": [
-        3.0
+        3
       ],
       "fuel": "Diesel",
       "href": "/engines/b57"
     },
     "B58": {
       "litres": [
-        3.0
+        3
       ],
       "fuel": "Petrol",
       "href": "/engines/b58"
@@ -732,21 +732,21 @@
   "bmw-engines/m2": {
     "N55": {
       "litres": [
-        3.0
+        3
       ],
       "fuel": "Petrol",
       "href": "/engines/n55"
     },
     "S55": {
       "litres": [
-        3.0
+        3
       ],
       "fuel": "Petrol",
       "href": "/engines/s55"
     },
     "S58": {
       "litres": [
-        3.0
+        3
       ],
       "fuel": "Petrol",
       "href": "/engines/s58"
@@ -765,21 +765,21 @@
     },
     "S65": {
       "litres": [
-        4.0
+        4
       ],
       "fuel": "Petrol",
       "href": "/engines/s65"
     },
     "S55": {
       "litres": [
-        3.0
+        3
       ],
       "fuel": "Petrol",
       "href": "/engines/s55"
     },
     "S58": {
       "litres": [
-        3.0
+        3
       ],
       "fuel": "Petrol",
       "href": "/engines/s58"
@@ -788,14 +788,14 @@
   "bmw-engines/m4": {
     "S55": {
       "litres": [
-        3.0
+        3
       ],
       "fuel": "Petrol",
       "href": "/engines/s55"
     },
     "S58": {
       "litres": [
-        3.0
+        3
       ],
       "fuel": "Petrol",
       "href": "/engines/s58"
@@ -804,14 +804,14 @@
   "bmw-engines/m5": {
     "S62": {
       "litres": [
-        5.0
+        5
       ],
       "fuel": "Petrol",
       "href": "/engines/s62"
     },
     "S85": {
       "litres": [
-        5.0
+        5
       ],
       "fuel": "Petrol",
       "href": "/engines/s85"
@@ -834,7 +834,7 @@
   "bmw-engines/m6": {
     "S85": {
       "litres": [
-        5.0
+        5
       ],
       "fuel": "Petrol",
       "href": "/engines/s85"
@@ -866,21 +866,21 @@
     },
     "B47": {
       "litres": [
-        2.0
+        2
       ],
       "fuel": "Diesel",
       "href": "/engines/b47"
     },
     "B48": {
       "litres": [
-        2.0
+        2
       ],
       "fuel": "Petrol",
       "href": "/engines/b48"
     },
     "N20": {
       "litres": [
-        2.0
+        2
       ],
       "fuel": "Petrol",
       "href": "/engines/n20"
@@ -897,14 +897,14 @@
   "bmw-engines/x2": {
     "B47": {
       "litres": [
-        2.0
+        2
       ],
       "fuel": "Diesel",
       "href": "/engines/b47"
     },
     "B48": {
       "litres": [
-        2.0
+        2
       ],
       "fuel": "Petrol",
       "href": "/engines/b48"
@@ -917,7 +917,7 @@
   "bmw-engines/x3": {
     "M47": {
       "litres": [
-        2.0
+        2
       ],
       "fuel": "Diesel",
       "href": "/engines/m47"
@@ -927,7 +927,7 @@
     },
     "M57": {
       "litres": [
-        3.0
+        3
       ],
       "fuel": "Diesel",
       "href": "/engines/m57"
@@ -942,42 +942,42 @@
     },
     "N20": {
       "litres": [
-        2.0
+        2
       ],
       "fuel": "Petrol",
       "href": "/engines/n20"
     },
     "N55": {
       "litres": [
-        3.0
+        3
       ],
       "fuel": "Petrol",
       "href": "/engines/n55"
     },
     "N57": {
       "litres": [
-        3.0
+        3
       ],
       "fuel": "Diesel",
       "href": "/engines/n57"
     },
     "B47": {
       "litres": [
-        2.0
+        2
       ],
       "fuel": "Diesel",
       "href": "/engines/b47"
     },
     "B48": {
       "litres": [
-        2.0
+        2
       ],
       "fuel": "Petrol",
       "href": "/engines/b48"
     },
     "B58": {
       "litres": [
-        3.0
+        3
       ],
       "fuel": "Petrol",
       "href": "/engines/b58"
@@ -986,35 +986,35 @@
   "bmw-engines/x4": {
     "N55": {
       "litres": [
-        3.0
+        3
       ],
       "fuel": "Petrol",
       "href": "/engines/n55"
     },
     "N57": {
       "litres": [
-        3.0
+        3
       ],
       "fuel": "Diesel",
       "href": "/engines/n57"
     },
     "B47": {
       "litres": [
-        2.0
+        2
       ],
       "fuel": "Diesel",
       "href": "/engines/b47"
     },
     "B48": {
       "litres": [
-        2.0
+        2
       ],
       "fuel": "Petrol",
       "href": "/engines/b48"
     },
     "B58": {
       "litres": [
-        3.0
+        3
       ],
       "fuel": "Petrol",
       "href": "/engines/b58"
@@ -1026,7 +1026,7 @@
     },
     "M57": {
       "litres": [
-        3.0
+        3
       ],
       "fuel": "Diesel",
       "href": "/engines/m57"
@@ -1037,14 +1037,14 @@
     },
     "N55": {
       "litres": [
-        3.0
+        3
       ],
       "fuel": "Petrol",
       "href": "/engines/n55"
     },
     "N57": {
       "litres": [
-        3.0
+        3
       ],
       "fuel": "Diesel",
       "href": "/engines/n57"
@@ -1061,21 +1061,21 @@
     },
     "B47": {
       "litres": [
-        2.0
+        2
       ],
       "fuel": "Diesel",
       "href": "/engines/b47"
     },
     "B57": {
       "litres": [
-        3.0
+        3
       ],
       "fuel": "Diesel",
       "href": "/engines/b57"
     },
     "B58": {
       "litres": [
-        3.0
+        3
       ],
       "fuel": "Petrol",
       "href": "/engines/b58"
@@ -1098,21 +1098,21 @@
   "bmw-engines/x6": {
     "M57": {
       "litres": [
-        3.0
+        3
       ],
       "fuel": "Diesel",
       "href": "/engines/m57"
     },
     "N55": {
       "litres": [
-        3.0
+        3
       ],
       "fuel": "Petrol",
       "href": "/engines/n55"
     },
     "N57": {
       "litres": [
-        3.0
+        3
       ],
       "fuel": "Diesel",
       "href": "/engines/n57"
@@ -1125,21 +1125,21 @@
     },
     "B47": {
       "litres": [
-        2.0
+        2
       ],
       "fuel": "Diesel",
       "href": "/engines/b47"
     },
     "B57": {
       "litres": [
-        3.0
+        3
       ],
       "fuel": "Diesel",
       "href": "/engines/b57"
     },
     "B58": {
       "litres": [
-        3.0
+        3
       ],
       "fuel": "Petrol",
       "href": "/engines/b58"
@@ -1162,14 +1162,14 @@
   "bmw-engines/x7": {
     "B57": {
       "litres": [
-        3.0
+        3
       ],
       "fuel": "Diesel",
       "href": "/engines/b57"
     },
     "B58": {
       "litres": [
-        3.0
+        3
       ],
       "fuel": "Petrol",
       "href": "/engines/b58"
@@ -1214,34 +1214,34 @@
     },
     "N54": {
       "litres": [
-        3.0
+        3
       ],
       "fuel": "Petrol"
     },
     "N20": {
       "litres": [
-        2.0
+        2
       ],
       "fuel": "Petrol",
       "href": "/engines/n20"
     },
     "N55": {
       "litres": [
-        3.0
+        3
       ],
       "fuel": "Petrol",
       "href": "/engines/n55"
     },
     "B48": {
       "litres": [
-        2.0
+        2
       ],
       "fuel": "Petrol",
       "href": "/engines/b48"
     },
     "B58": {
       "litres": [
-        3.0
+        3
       ],
       "fuel": "Petrol",
       "href": "/engines/b58"
@@ -1295,7 +1295,7 @@
   "citroen-engines/c1": {
     "1KR-FE": {
       "litres": [
-        1.0
+        1
       ],
       "fuel": "Petrol"
     },
@@ -1407,7 +1407,7 @@
     },
     "EW10": {
       "litres": [
-        2.0
+        2
       ],
       "fuel": "Petrol"
     },
@@ -1434,7 +1434,7 @@
     },
     "DW10": {
       "litres": [
-        2.0
+        2
       ],
       "fuel": "Diesel",
       "href": "/engines/dw10"
@@ -1494,7 +1494,7 @@
     },
     "DW10": {
       "litres": [
-        2.0
+        2
       ],
       "fuel": "Diesel",
       "href": "/engines/dw10"
@@ -1569,7 +1569,7 @@
     },
     "G4NC": {
       "litres": [
-        2.0
+        2
       ],
       "fuel": "Petrol"
     }
@@ -1577,13 +1577,13 @@
   "hyundai-engines/ix35": {
     "D4HA": {
       "litres": [
-        2.0
+        2
       ],
       "fuel": "Diesel"
     },
     "G4KD": {
       "litres": [
-        2.0
+        2
       ],
       "fuel": "Petrol"
     },
@@ -1626,7 +1626,7 @@
   "hyundai-engines/santa-fe": {
     "D4HA": {
       "litres": [
-        2.0
+        2
       ],
       "fuel": "Diesel"
     },
@@ -1640,7 +1640,7 @@
   "hyundai-engines/tucson": {
     "D4HA": {
       "litres": [
-        2.0
+        2
       ],
       "fuel": "Diesel"
     },
@@ -1658,7 +1658,7 @@
     },
     "G4NC": {
       "litres": [
-        2.0
+        2
       ],
       "fuel": "Petrol"
     },
@@ -1678,14 +1678,14 @@
   "jaguar-engines/e-pace": {
     "204DTD": {
       "litres": [
-        2.0
+        2
       ],
       "fuel": "Diesel",
       "href": "/engines/204dtd"
     },
     "AJ200P": {
       "litres": [
-        2.0
+        2
       ],
       "fuel": "Petrol"
     },
@@ -1699,47 +1699,47 @@
   "jaguar-engines/f-pace": {
     "204DTD": {
       "litres": [
-        2.0
+        2
       ],
       "fuel": "Diesel",
       "href": "/engines/204dtd"
     },
     "306DT": {
       "litres": [
-        3.0
+        3
       ],
       "fuel": "Diesel",
       "href": "/engines/306dt"
     },
     "AJ126": {
       "litres": [
-        3.0
+        3
       ],
       "fuel": "Petrol",
       "href": "/engines/aj126"
     },
     "AJ133": {
       "litres": [
-        5.0
+        5
       ],
       "fuel": "Petrol",
       "href": "/engines/aj133"
     },
     "AJ200P": {
       "litres": [
-        2.0
+        2
       ],
       "fuel": "Petrol"
     },
     "AJ300": {
       "litres": [
-        3.0
+        3
       ],
       "href": "/engines/aj300"
     },
     "AJD200": {
       "litres": [
-        2.0
+        2
       ],
       "fuel": "Diesel",
       "href": "/engines/ajd200"
@@ -1748,21 +1748,21 @@
   "jaguar-engines/f-type": {
     "AJ126": {
       "litres": [
-        3.0
+        3
       ],
       "fuel": "Petrol",
       "href": "/engines/aj126"
     },
     "AJ133": {
       "litres": [
-        5.0
+        5
       ],
       "fuel": "Petrol",
       "href": "/engines/aj133"
     },
     "AJ200P": {
       "litres": [
-        2.0
+        2
       ],
       "fuel": "Petrol"
     }
@@ -1791,7 +1791,7 @@
     },
     "2.0 TDCi": {
       "litres": [
-        2.0
+        2
       ],
       "fuel": "Diesel"
     },
@@ -1805,21 +1805,21 @@
   "jaguar-engines/xe": {
     "AJ126": {
       "litres": [
-        3.0
+        3
       ],
       "fuel": "Petrol",
       "href": "/engines/aj126"
     },
     "204DTD": {
       "litres": [
-        2.0
+        2
       ],
       "fuel": "Diesel",
       "href": "/engines/204dtd"
     },
     "AJ200P": {
       "litres": [
-        2.0
+        2
       ],
       "fuel": "Petrol"
     }
@@ -1838,35 +1838,35 @@
     },
     "306DT": {
       "litres": [
-        3.0
+        3
       ],
       "fuel": "Diesel",
       "href": "/engines/306dt"
     },
     "AJ126": {
       "litres": [
-        3.0
+        3
       ],
       "fuel": "Petrol",
       "href": "/engines/aj126"
     },
     "AJ133": {
       "litres": [
-        5.0
+        5
       ],
       "fuel": "Petrol",
       "href": "/engines/aj133"
     },
     "204DTD": {
       "litres": [
-        2.0
+        2
       ],
       "fuel": "Diesel",
       "href": "/engines/204dtd"
     },
     "AJ200P": {
       "litres": [
-        2.0
+        2
       ],
       "fuel": "Petrol"
     },
@@ -1887,21 +1887,21 @@
     },
     "306DT": {
       "litres": [
-        3.0
+        3
       ],
       "fuel": "Diesel",
       "href": "/engines/306dt"
     },
     "AJ126": {
       "litres": [
-        3.0
+        3
       ],
       "fuel": "Petrol",
       "href": "/engines/aj126"
     },
     "AJ133": {
       "litres": [
-        5.0
+        5
       ],
       "fuel": "Petrol",
       "href": "/engines/aj133"
@@ -1918,7 +1918,7 @@
     },
     "AJ133": {
       "litres": [
-        5.0
+        5
       ],
       "fuel": "Petrol",
       "href": "/engines/aj133"
@@ -1961,20 +1961,20 @@
     },
     "204DTD": {
       "litres": [
-        2.0
+        2
       ],
       "fuel": "Diesel",
       "href": "/engines/204dtd"
     },
     "AJ300": {
       "litres": [
-        3.0
+        3
       ],
       "href": "/engines/aj300"
     },
     "508PS": {
       "litres": [
-        5.0
+        5
       ],
       "fuel": "Petrol",
       "href": "/engines/508ps"
@@ -2018,41 +2018,41 @@
     },
     "406PN": {
       "litres": [
-        4.0
+        4
       ],
       "fuel": "Petrol",
       "href": "/engines/406pn"
     },
     "306DT": {
       "litres": [
-        3.0
+        3
       ],
       "fuel": "Diesel",
       "href": "/engines/306dt"
     },
     "204DTD": {
       "litres": [
-        2.0
+        2
       ],
       "fuel": "Diesel",
       "href": "/engines/204dtd"
     },
     "AJD200": {
       "litres": [
-        2.0
+        2
       ],
       "fuel": "Diesel",
       "href": "/engines/ajd200"
     },
     "AJ300": {
       "litres": [
-        3.0
+        3
       ],
       "href": "/engines/aj300"
     },
     "508PS": {
       "litres": [
-        5.0
+        5
       ],
       "fuel": "Petrol",
       "href": "/engines/508ps"
@@ -2067,14 +2067,14 @@
     },
     "204DTD": {
       "litres": [
-        2.0
+        2
       ],
       "fuel": "Diesel",
       "href": "/engines/204dtd"
     },
     "AJ200P": {
       "litres": [
-        2.0
+        2
       ],
       "fuel": "Petrol"
     },
@@ -2094,7 +2094,7 @@
     },
     "Rover-L": {
       "litres": [
-        2.0
+        2
       ],
       "fuel": "Diesel"
     },
@@ -2111,7 +2111,7 @@
     },
     "Si4": {
       "litres": [
-        2.0
+        2
       ],
       "fuel": "Petrol"
     },
@@ -2132,7 +2132,7 @@
     },
     "M57": {
       "litres": [
-        3.0
+        3
       ],
       "fuel": "Diesel",
       "href": "/engines/m57"
@@ -2150,7 +2150,7 @@
     },
     "508PS": {
       "litres": [
-        5.0
+        5
       ],
       "fuel": "Petrol",
       "href": "/engines/508ps"
@@ -2164,21 +2164,21 @@
     },
     "306DT": {
       "litres": [
-        3.0
+        3
       ],
       "fuel": "Diesel",
       "href": "/engines/306dt"
     },
     "AJD200": {
       "litres": [
-        2.0
+        2
       ],
       "fuel": "Diesel",
       "href": "/engines/ajd200"
     },
     "AJ300": {
       "litres": [
-        3.0
+        3
       ],
       "href": "/engines/aj300"
     },
@@ -2191,7 +2191,7 @@
     },
     "306PS": {
       "litres": [
-        3.0
+        3
       ],
       "fuel": "Petrol",
       "href": "/engines/306ps"
@@ -2206,14 +2206,14 @@
     },
     "204DTD": {
       "litres": [
-        2.0
+        2
       ],
       "fuel": "Diesel",
       "href": "/engines/204dtd"
     },
     "AJ200P": {
       "litres": [
-        2.0
+        2
       ],
       "fuel": "Petrol"
     },
@@ -2225,7 +2225,7 @@
     },
     "Si4": {
       "litres": [
-        2.0
+        2
       ],
       "fuel": "Petrol"
     }
@@ -2240,14 +2240,14 @@
     },
     "508PS": {
       "litres": [
-        5.0
+        5
       ],
       "fuel": "Petrol",
       "href": "/engines/508ps"
     },
     "306DT": {
       "litres": [
-        3.0
+        3
       ],
       "fuel": "Diesel",
       "href": "/engines/306dt"
@@ -2268,28 +2268,28 @@
     },
     "306PS": {
       "litres": [
-        3.0
+        3
       ],
       "fuel": "Petrol",
       "href": "/engines/306ps"
     },
     "204DTD": {
       "litres": [
-        2.0
+        2
       ],
       "fuel": "Diesel",
       "href": "/engines/204dtd"
     },
     "AJD200": {
       "litres": [
-        2.0
+        2
       ],
       "fuel": "Diesel",
       "href": "/engines/ajd200"
     },
     "AJ300": {
       "litres": [
-        3.0
+        3
       ],
       "href": "/engines/aj300"
     },
@@ -2304,47 +2304,47 @@
   "land-rover-engines/range-rover-velar": {
     "204DTD": {
       "litres": [
-        2.0
+        2
       ],
       "fuel": "Diesel",
       "href": "/engines/204dtd"
     },
     "306DT": {
       "litres": [
-        3.0
+        3
       ],
       "fuel": "Diesel",
       "href": "/engines/306dt"
     },
     "306PS": {
       "litres": [
-        3.0
+        3
       ],
       "fuel": "Petrol",
       "href": "/engines/306ps"
     },
     "AJ200P": {
       "litres": [
-        2.0
+        2
       ],
       "fuel": "Petrol"
     },
     "AJD200": {
       "litres": [
-        2.0
+        2
       ],
       "fuel": "Diesel",
       "href": "/engines/ajd200"
     },
     "AJ300": {
       "litres": [
-        3.0
+        3
       ],
       "href": "/engines/aj300"
     },
     "508PS": {
       "litres": [
-        5.0
+        5
       ],
       "fuel": "Petrol",
       "href": "/engines/508ps"
@@ -2364,7 +2364,7 @@
     },
     "OM640": {
       "litres": [
-        2.0
+        2
       ],
       "fuel": "Diesel"
     },
@@ -2382,21 +2382,21 @@
     },
     "M133": {
       "litres": [
-        2.0
+        2
       ],
       "fuel": "Petrol",
       "href": "/engines/m133"
     },
     "M139": {
       "litres": [
-        2.0
+        2
       ],
       "fuel": "Petrol",
       "href": "/engines/m139"
     },
     "M260": {
       "litres": [
-        2.0
+        2
       ],
       "fuel": "Petrol",
       "href": "/engines/m260"
@@ -2414,7 +2414,7 @@
     },
     "OM654": {
       "litres": [
-        2.0
+        2
       ],
       "fuel": "Diesel",
       "href": "/engines/om654"
@@ -2423,20 +2423,20 @@
   "mercedes-benz-engines/amg-gt": {
     "M178": {
       "litres": [
-        4.0
+        4
       ],
       "fuel": "Petrol"
     },
     "M177": {
       "litres": [
-        4.0
+        4
       ],
       "fuel": "Petrol",
       "href": "/engines/m177"
     },
     "M139": {
       "litres": [
-        2.0
+        2
       ],
       "fuel": "Petrol",
       "href": "/engines/m139"
@@ -2448,7 +2448,7 @@
     },
     "OM640": {
       "litres": [
-        2.0
+        2
       ],
       "fuel": "Diesel"
     },
@@ -2463,7 +2463,7 @@
     },
     "M260": {
       "litres": [
-        2.0
+        2
       ],
       "fuel": "Petrol",
       "href": "/engines/m260"
@@ -2481,7 +2481,7 @@
     },
     "OM654": {
       "litres": [
-        2.0
+        2
       ],
       "fuel": "Diesel",
       "href": "/engines/om654"
@@ -2506,7 +2506,7 @@
     },
     "M264": {
       "litres": [
-        2.0
+        2
       ],
       "fuel": "Petrol",
       "href": "/engines/m264"
@@ -2524,21 +2524,21 @@
     },
     "M177": {
       "litres": [
-        4.0
+        4
       ],
       "fuel": "Petrol",
       "href": "/engines/m177"
     },
     "M139": {
       "litres": [
-        2.0
+        2
       ],
       "fuel": "Petrol",
       "href": "/engines/m139"
     },
     "M254": {
       "litres": [
-        2.0
+        2
       ],
       "fuel": "Petrol"
     },
@@ -2552,7 +2552,7 @@
     },
     "OM642": {
       "litres": [
-        3.0
+        3
       ],
       "fuel": "Diesel",
       "href": "/engines/om642"
@@ -2563,7 +2563,7 @@
     },
     "OM654": {
       "litres": [
-        2.0
+        2
       ],
       "fuel": "Diesel",
       "href": "/engines/om654"
@@ -2597,7 +2597,7 @@
     },
     "M113": {
       "litres": [
-        5.0
+        5
       ],
       "fuel": "Petrol"
     },
@@ -2623,21 +2623,21 @@
     },
     "M133": {
       "litres": [
-        2.0
+        2
       ],
       "fuel": "Petrol",
       "href": "/engines/m133"
     },
     "M139": {
       "litres": [
-        2.0
+        2
       ],
       "fuel": "Petrol",
       "href": "/engines/m139"
     },
     "M260": {
       "litres": [
-        2.0
+        2
       ],
       "fuel": "Petrol",
       "href": "/engines/m260"
@@ -2661,7 +2661,7 @@
     },
     "OM654": {
       "litres": [
-        2.0
+        2
       ],
       "fuel": "Diesel",
       "href": "/engines/om654"
@@ -2674,7 +2674,7 @@
     },
     "M113": {
       "litres": [
-        5.0
+        5
       ],
       "fuel": "Petrol"
     },
@@ -2703,7 +2703,7 @@
     },
     "OM642": {
       "litres": [
-        3.0
+        3
       ],
       "fuel": "Diesel",
       "href": "/engines/om642"
@@ -2745,14 +2745,14 @@
     },
     "M256": {
       "litres": [
-        3.0
+        3
       ],
       "fuel": "Petrol",
       "href": "/engines/m256"
     },
     "OM642": {
       "litres": [
-        3.0
+        3
       ],
       "fuel": "Diesel",
       "href": "/engines/om642"
@@ -2763,7 +2763,7 @@
     },
     "OM656": {
       "litres": [
-        3.0
+        3
       ],
       "fuel": "Diesel",
       "href": "/engines/om656"
@@ -2776,7 +2776,7 @@
     },
     "M113": {
       "litres": [
-        5.0
+        5
       ],
       "fuel": "Petrol"
     },
@@ -2798,7 +2798,7 @@
     },
     "M264": {
       "litres": [
-        2.0
+        2
       ],
       "fuel": "Petrol",
       "href": "/engines/m264"
@@ -2830,21 +2830,21 @@
     },
     "M177": {
       "litres": [
-        4.0
+        4
       ],
       "fuel": "Petrol",
       "href": "/engines/m177"
     },
     "M256": {
       "litres": [
-        3.0
+        3
       ],
       "fuel": "Petrol",
       "href": "/engines/m256"
     },
     "M254": {
       "litres": [
-        2.0
+        2
       ],
       "fuel": "Petrol"
     },
@@ -2872,7 +2872,7 @@
     },
     "OM642": {
       "litres": [
-        3.0
+        3
       ],
       "fuel": "Diesel",
       "href": "/engines/om642"
@@ -2883,14 +2883,14 @@
     },
     "OM654": {
       "litres": [
-        2.0
+        2
       ],
       "fuel": "Diesel",
       "href": "/engines/om654"
     },
     "OM656": {
       "litres": [
-        3.0
+        3
       ],
       "fuel": "Diesel",
       "href": "/engines/om656"
@@ -2899,7 +2899,7 @@
   "mercedes-benz-engines/g-class": {
     "M113": {
       "litres": [
-        5.0
+        5
       ],
       "fuel": "Petrol"
     },
@@ -2909,7 +2909,7 @@
     },
     "M176": {
       "litres": [
-        4.0
+        4
       ],
       "fuel": "Petrol",
       "href": "/engines/m176"
@@ -2923,7 +2923,7 @@
     },
     "M177": {
       "litres": [
-        4.0
+        4
       ],
       "fuel": "Petrol",
       "href": "/engines/m177"
@@ -2937,14 +2937,14 @@
     },
     "OM642": {
       "litres": [
-        3.0
+        3
       ],
       "fuel": "Diesel",
       "href": "/engines/om642"
     },
     "OM656": {
       "litres": [
-        3.0
+        3
       ],
       "fuel": "Diesel",
       "href": "/engines/om656"
@@ -2956,21 +2956,21 @@
     },
     "M133": {
       "litres": [
-        2.0
+        2
       ],
       "fuel": "Petrol",
       "href": "/engines/m133"
     },
     "M139": {
       "litres": [
-        2.0
+        2
       ],
       "fuel": "Petrol",
       "href": "/engines/m139"
     },
     "M260": {
       "litres": [
-        2.0
+        2
       ],
       "fuel": "Petrol",
       "href": "/engines/m260"
@@ -2994,7 +2994,7 @@
     },
     "OM654": {
       "litres": [
-        2.0
+        2
       ],
       "fuel": "Diesel",
       "href": "/engines/om654"
@@ -3003,7 +3003,7 @@
   "mercedes-benz-engines/glb": {
     "M260": {
       "litres": [
-        2.0
+        2
       ],
       "fuel": "Petrol",
       "href": "/engines/m260"
@@ -3017,7 +3017,7 @@
     },
     "OM654": {
       "litres": [
-        2.0
+        2
       ],
       "fuel": "Diesel",
       "href": "/engines/om654"
@@ -3030,14 +3030,14 @@
     },
     "M264": {
       "litres": [
-        2.0
+        2
       ],
       "fuel": "Petrol",
       "href": "/engines/m264"
     },
     "M254": {
       "litres": [
-        2.0
+        2
       ],
       "fuel": "Petrol"
     },
@@ -3047,7 +3047,7 @@
     },
     "M177": {
       "litres": [
-        4.0
+        4
       ],
       "fuel": "Petrol",
       "href": "/engines/m177"
@@ -3058,14 +3058,14 @@
     },
     "OM654": {
       "litres": [
-        2.0
+        2
       ],
       "fuel": "Diesel",
       "href": "/engines/om654"
     },
     "OM642": {
       "litres": [
-        3.0
+        3
       ],
       "fuel": "Diesel",
       "href": "/engines/om642"
@@ -3092,28 +3092,28 @@
     },
     "M256": {
       "litres": [
-        3.0
+        3
       ],
       "fuel": "Petrol",
       "href": "/engines/m256"
     },
     "M176": {
       "litres": [
-        4.0
+        4
       ],
       "fuel": "Petrol",
       "href": "/engines/m176"
     },
     "M177": {
       "litres": [
-        4.0
+        4
       ],
       "fuel": "Petrol",
       "href": "/engines/m177"
     },
     "OM642": {
       "litres": [
-        3.0
+        3
       ],
       "fuel": "Diesel",
       "href": "/engines/om642"
@@ -3124,14 +3124,14 @@
     },
     "OM656": {
       "litres": [
-        3.0
+        3
       ],
       "fuel": "Diesel",
       "href": "/engines/om656"
     },
     "OM654": {
       "litres": [
-        2.0
+        2
       ],
       "fuel": "Diesel",
       "href": "/engines/om654"
@@ -3152,7 +3152,7 @@
     },
     "OM642": {
       "litres": [
-        3.0
+        3
       ],
       "fuel": "Diesel",
       "href": "/engines/om642"
@@ -3175,35 +3175,35 @@
     },
     "M176": {
       "litres": [
-        4.0
+        4
       ],
       "fuel": "Petrol",
       "href": "/engines/m176"
     },
     "M177": {
       "litres": [
-        4.0
+        4
       ],
       "fuel": "Petrol",
       "href": "/engines/m177"
     },
     "M256": {
       "litres": [
-        3.0
+        3
       ],
       "fuel": "Petrol",
       "href": "/engines/m256"
     },
     "OM642": {
       "litres": [
-        3.0
+        3
       ],
       "fuel": "Diesel",
       "href": "/engines/om642"
     },
     "OM656": {
       "litres": [
-        3.0
+        3
       ],
       "fuel": "Diesel",
       "href": "/engines/om656"
@@ -3220,7 +3220,7 @@
     },
     "OM642": {
       "litres": [
-        3.0
+        3
       ],
       "fuel": "Diesel",
       "href": "/engines/om642"
@@ -3233,7 +3233,7 @@
     },
     "M113": {
       "litres": [
-        5.0
+        5
       ],
       "fuel": "Petrol"
     },
@@ -3258,14 +3258,14 @@
     },
     "M176": {
       "litres": [
-        4.0
+        4
       ],
       "fuel": "Petrol",
       "href": "/engines/m176"
     },
     "M177": {
       "litres": [
-        4.0
+        4
       ],
       "fuel": "Petrol",
       "href": "/engines/m177"
@@ -3279,7 +3279,7 @@
     },
     "M256": {
       "litres": [
-        3.0
+        3
       ],
       "fuel": "Petrol",
       "href": "/engines/m256"
@@ -3293,14 +3293,14 @@
     },
     "OM642": {
       "litres": [
-        3.0
+        3
       ],
       "fuel": "Diesel",
       "href": "/engines/om642"
     },
     "OM656": {
       "litres": [
-        3.0
+        3
       ],
       "fuel": "Diesel",
       "href": "/engines/om656"
@@ -3313,7 +3313,7 @@
     },
     "M113": {
       "litres": [
-        5.0
+        5
       ],
       "fuel": "Petrol"
     },
@@ -3356,14 +3356,14 @@
     },
     "M177": {
       "litres": [
-        4.0
+        4
       ],
       "fuel": "Petrol",
       "href": "/engines/m177"
     },
     "M139": {
       "litres": [
-        2.0
+        2
       ],
       "fuel": "Petrol",
       "href": "/engines/m139"
@@ -3408,7 +3408,7 @@
     },
     "OM642": {
       "litres": [
-        3.0
+        3
       ],
       "fuel": "Diesel",
       "href": "/engines/om642"
@@ -3419,7 +3419,7 @@
     },
     "OM654": {
       "litres": [
-        2.0
+        2
       ],
       "fuel": "Diesel",
       "href": "/engines/om654"
@@ -3440,7 +3440,7 @@
     },
     "OM642": {
       "litres": [
-        3.0
+        3
       ],
       "fuel": "Diesel",
       "href": "/engines/om642"
@@ -3450,7 +3450,7 @@
     },
     "OM654": {
       "litres": [
-        2.0
+        2
       ],
       "fuel": "Diesel",
       "href": "/engines/om654"
@@ -3482,7 +3482,7 @@
     },
     "OM642": {
       "litres": [
-        3.0
+        3
       ],
       "fuel": "Diesel",
       "href": "/engines/om642"
@@ -3492,7 +3492,7 @@
     },
     "OM654": {
       "litres": [
-        2.0
+        2
       ],
       "fuel": "Diesel",
       "href": "/engines/om654"
@@ -3509,7 +3509,7 @@
   "mercedes-benz-engines/x-class": {
     "OM642": {
       "litres": [
-        3.0
+        3
       ],
       "fuel": "Diesel",
       "href": "/engines/om642"
@@ -3539,14 +3539,14 @@
     },
     "B47": {
       "litres": [
-        2.0
+        2
       ],
       "fuel": "Diesel",
       "href": "/engines/b47"
     },
     "B48": {
       "litres": [
-        2.0
+        2
       ],
       "fuel": "Petrol",
       "href": "/engines/b48"
@@ -3574,7 +3574,7 @@
     },
     "B48": {
       "litres": [
-        2.0
+        2
       ],
       "fuel": "Petrol",
       "href": "/engines/b48"
@@ -3598,14 +3598,14 @@
     },
     "B47": {
       "litres": [
-        2.0
+        2
       ],
       "fuel": "Diesel",
       "href": "/engines/b47"
     },
     "B48": {
       "litres": [
-        2.0
+        2
       ],
       "fuel": "Petrol",
       "href": "/engines/b48"
@@ -3651,14 +3651,14 @@
     },
     "B47": {
       "litres": [
-        2.0
+        2
       ],
       "fuel": "Diesel",
       "href": "/engines/b47"
     },
     "B48": {
       "litres": [
-        2.0
+        2
       ],
       "fuel": "Petrol",
       "href": "/engines/b48"
@@ -3709,7 +3709,7 @@
     },
     "HR10DDT": {
       "litres": [
-        1.0
+        1
       ],
       "fuel": "Petrol"
     },
@@ -3756,7 +3756,7 @@
     },
     "HR10DDT": {
       "litres": [
-        1.0
+        1
       ],
       "fuel": "Petrol"
     }
@@ -3771,7 +3771,7 @@
     },
     "V9X": {
       "litres": [
-        3.0
+        3
       ],
       "fuel": "Diesel"
     },
@@ -3850,20 +3850,20 @@
     },
     "MR20DD": {
       "litres": [
-        2.0
+        2
       ],
       "fuel": "Petrol",
       "href": "/engines/mr20dd"
     },
     "MR20DE": {
       "litres": [
-        2.0
+        2
       ],
       "fuel": "Petrol"
     },
     "R9N": {
       "litres": [
-        2.0
+        2
       ],
       "fuel": "Diesel"
     },
@@ -3891,13 +3891,13 @@
   "nissan-engines/x-trail": {
     "YD22": {
       "litres": [
-        2.0
+        2
       ],
       "fuel": "Diesel"
     },
     "M9R": {
       "litres": [
-        2.0
+        2
       ],
       "fuel": "Diesel",
       "href": "/engines/m9r"
@@ -3911,14 +3911,14 @@
     },
     "MR20DD": {
       "litres": [
-        2.0
+        2
       ],
       "fuel": "Petrol",
       "href": "/engines/mr20dd"
     },
     "R9N": {
       "litres": [
-        2.0
+        2
       ],
       "fuel": "Diesel"
     },
@@ -3939,7 +3939,7 @@
     },
     "1KR-FE": {
       "litres": [
-        1.0
+        1
       ],
       "fuel": "Petrol"
     }
@@ -4011,7 +4011,7 @@
     },
     "DW10": {
       "litres": [
-        2.0
+        2
       ],
       "fuel": "Diesel",
       "href": "/engines/dw10"
@@ -4026,7 +4026,7 @@
     },
     "DW10": {
       "litres": [
-        2.0
+        2
       ],
       "fuel": "Diesel",
       "href": "/engines/dw10"
@@ -4107,7 +4107,7 @@
     },
     "DW10": {
       "litres": [
-        2.0
+        2
       ],
       "fuel": "Diesel",
       "href": "/engines/dw10"
@@ -4144,7 +4144,7 @@
     },
     "DW10": {
       "litres": [
-        2.0
+        2
       ],
       "fuel": "Diesel",
       "href": "/engines/dw10"
@@ -4153,7 +4153,7 @@
   "peugeot-engines/boxer": {
     "DW10": {
       "litres": [
-        2.0
+        2
       ],
       "fuel": "Diesel",
       "href": "/engines/dw10"
@@ -4182,7 +4182,7 @@
     },
     "DW10": {
       "litres": [
-        2.0
+        2
       ],
       "fuel": "Diesel",
       "href": "/engines/dw10"
@@ -4233,7 +4233,7 @@
     },
     "DW10": {
       "litres": [
-        2.0
+        2
       ],
       "fuel": "Diesel",
       "href": "/engines/dw10"
@@ -4255,7 +4255,7 @@
     },
     "H4D": {
       "litres": [
-        1.0
+        1
       ],
       "fuel": "Petrol"
     },
@@ -4305,7 +4305,7 @@
     },
     "H4D": {
       "litres": [
-        1.0
+        1
       ],
       "fuel": "Petrol"
     },
@@ -4346,7 +4346,7 @@
     },
     "R9N": {
       "litres": [
-        2.0
+        2
       ],
       "fuel": "Diesel"
     }
@@ -4385,7 +4385,7 @@
     },
     "M4R": {
       "litres": [
-        2.0
+        2
       ],
       "fuel": "Petrol"
     },
@@ -4432,7 +4432,7 @@
     },
     "M4R": {
       "litres": [
-        2.0
+        2
       ],
       "fuel": "Petrol"
     },
@@ -4469,7 +4469,7 @@
     },
     "M9R": {
       "litres": [
-        2.0
+        2
       ],
       "fuel": "Diesel",
       "href": "/engines/m9r"
@@ -4561,7 +4561,7 @@
     },
     "1.0-MPI": {
       "litres": [
-        1.0
+        1
       ],
       "fuel": "Petrol",
       "href": "/engines/1-0-mpi"
@@ -4616,7 +4616,7 @@
   "suzuki-engines/celerio": {
     "K10B": {
       "litres": [
-        1.0
+        1
       ],
       "fuel": "Petrol"
     }
@@ -4736,7 +4736,7 @@
     },
     "K10B": {
       "litres": [
-        1.0
+        1
       ],
       "fuel": "Petrol"
     },
@@ -4825,7 +4825,7 @@
     },
     "1AD-FTV": {
       "litres": [
-        2.0
+        2
       ],
       "fuel": "Diesel"
     },
@@ -4869,13 +4869,13 @@
     },
     "1AD-FTV": {
       "litres": [
-        2.0
+        2
       ],
       "fuel": "Diesel"
     },
     "1CD-FTV": {
       "litres": [
-        2.0
+        2
       ],
       "fuel": "Diesel"
     },
@@ -4887,7 +4887,7 @@
     },
     "2WW": {
       "litres": [
-        2.0
+        2
       ],
       "fuel": "Diesel"
     }
@@ -4895,7 +4895,7 @@
   "toyota-engines/aygo": {
     "1KR-FE": {
       "litres": [
-        1.0
+        1
       ],
       "fuel": "Petrol"
     },
@@ -4915,7 +4915,7 @@
     },
     "M20A-FXS": {
       "litres": [
-        2.0
+        2
       ],
       "fuel": "Petrol hybrid"
     },
@@ -4965,7 +4965,7 @@
     },
     "1AD-FTV": {
       "litres": [
-        2.0
+        2
       ],
       "fuel": "Diesel"
     },
@@ -4977,7 +4977,7 @@
     },
     "M20A-FXS": {
       "litres": [
-        2.0
+        2
       ],
       "fuel": "Petrol hybrid"
     }
@@ -4985,7 +4985,7 @@
   "toyota-engines/gt86": {
     "FA20": {
       "litres": [
-        2.0
+        2
       ],
       "fuel": "Petrol"
     }
@@ -4993,13 +4993,13 @@
   "toyota-engines/land-cruiser": {
     "1KZ-TE": {
       "litres": [
-        3.0
+        3
       ],
       "fuel": "Diesel"
     },
     "1KD-FTV": {
       "litres": [
-        3.0
+        3
       ],
       "fuel": "Diesel"
     },
@@ -5025,7 +5025,7 @@
     },
     "M20A-FXS": {
       "litres": [
-        2.0
+        2
       ],
       "fuel": "Petrol hybrid"
     }
@@ -5040,7 +5040,7 @@
     },
     "DW10": {
       "litres": [
-        2.0
+        2
       ],
       "fuel": "Diesel",
       "href": "/engines/dw10"
@@ -5056,7 +5056,7 @@
   "toyota-engines/rav4": {
     "1AZ-FE": {
       "litres": [
-        2.0
+        2
       ],
       "fuel": "Petrol"
     },
@@ -5068,7 +5068,7 @@
     },
     "3ZR-FAE": {
       "litres": [
-        2.0
+        2
       ],
       "fuel": "Petrol"
     },
@@ -5092,13 +5092,13 @@
     },
     "M20A-FKS": {
       "litres": [
-        2.0
+        2
       ],
       "fuel": "Petrol"
     },
     "1AD-FTV": {
       "litres": [
-        2.0
+        2
       ],
       "fuel": "Diesel"
     }
@@ -5106,14 +5106,14 @@
   "toyota-engines/supra": {
     "B58": {
       "litres": [
-        3.0
+        3
       ],
       "fuel": "Petrol",
       "href": "/engines/b58-toyota-supra"
     },
     "B48": {
       "litres": [
-        2.0
+        2
       ],
       "fuel": "Petrol",
       "href": "/engines/b48"
@@ -5134,7 +5134,7 @@
     },
     "1AD-FTV": {
       "litres": [
-        2.0
+        2
       ],
       "fuel": "Diesel"
     },
@@ -5154,13 +5154,13 @@
   "toyota-engines/yaris": {
     "1KR-FE": {
       "litres": [
-        1.0
+        1
       ],
       "fuel": "Petrol"
     },
     "1SZ": {
       "litres": [
-        1.0
+        1
       ],
       "fuel": "Petrol"
     },
@@ -5199,7 +5199,7 @@
     },
     "B20DTH": {
       "litres": [
-        2.0
+        2
       ],
       "fuel": "Diesel",
       "href": "/engines/b20dth"
@@ -5243,7 +5243,7 @@
     },
     "A20DTH": {
       "litres": [
-        2.0
+        2
       ],
       "fuel": "Diesel"
     },
@@ -5345,14 +5345,14 @@
   "vauxhall-engines/insignia": {
     "B20DTH": {
       "litres": [
-        2.0
+        2
       ],
       "fuel": "Diesel",
       "href": "/engines/b20dth"
     },
     "A20DTH": {
       "litres": [
-        2.0
+        2
       ],
       "fuel": "Diesel"
     },
@@ -5361,7 +5361,7 @@
     },
     "B20NFT": {
       "litres": [
-        2.0
+        2
       ],
       "fuel": "Petrol"
     },
@@ -5439,14 +5439,14 @@
     },
     "M9R": {
       "litres": [
-        2.0
+        2
       ],
       "fuel": "Diesel",
       "href": "/engines/m9r"
     },
     "DW10": {
       "litres": [
-        2.0
+        2
       ],
       "fuel": "Diesel",
       "href": "/engines/dw10"
@@ -5527,7 +5527,7 @@
     },
     "W8": {
       "litres": [
-        4.0
+        4
       ],
       "fuel": "Petrol",
       "href": "/engines/w8"
@@ -5558,7 +5558,7 @@
     },
     "1.0-MPI": {
       "litres": [
-        1.0
+        1
       ],
       "fuel": "Petrol",
       "href": "/engines/1-0-mpi"
@@ -5625,19 +5625,19 @@
     },
     "EA837": {
       "litres": [
-        3.0
+        3
       ],
       "fuel": "Petrol"
     },
     "EA897": {
       "litres": [
-        3.0
+        3
       ],
       "fuel": "Diesel"
     },
     "EA839": {
       "litres": [
-        3.0
+        3
       ],
       "fuel": "Petrol",
       "href": "/engines/ea839"
@@ -5664,7 +5664,7 @@
   "volkswagen-engines/up": {
     "1.0-MPI": {
       "litres": [
-        1.0
+        1
       ],
       "fuel": "Petrol",
       "href": "/engines/1-0-mpi"
@@ -5697,20 +5697,20 @@
     },
     "D5204T": {
       "litres": [
-        2.0
+        2
       ],
       "fuel": "Diesel"
     },
     "Drive-E-diesel": {
       "litres": [
-        2.0
+        2
       ],
       "fuel": "Diesel",
       "href": "/engines/drive-e-diesel"
     },
     "Drive-E-petrol": {
       "litres": [
-        2.0
+        2
       ],
       "fuel": "Petrol",
       "href": "/engines/drive-e-petrol"
@@ -5719,14 +5719,14 @@
   "volvo-engines/s90": {
     "Drive-E-diesel": {
       "litres": [
-        2.0
+        2
       ],
       "fuel": "Diesel",
       "href": "/engines/drive-e-diesel"
     },
     "Drive-E-petrol": {
       "litres": [
-        2.0
+        2
       ],
       "fuel": "Petrol",
       "href": "/engines/drive-e-petrol"
@@ -5752,20 +5752,20 @@
     },
     "D5204T": {
       "litres": [
-        2.0
+        2
       ],
       "fuel": "Diesel"
     },
     "Drive-E-diesel": {
       "litres": [
-        2.0
+        2
       ],
       "fuel": "Diesel",
       "href": "/engines/drive-e-diesel"
     },
     "Drive-E-petrol": {
       "litres": [
-        2.0
+        2
       ],
       "fuel": "Petrol",
       "href": "/engines/drive-e-petrol"
@@ -5787,20 +5787,20 @@
     },
     "D5204T": {
       "litres": [
-        2.0
+        2
       ],
       "fuel": "Diesel"
     },
     "Drive-E-diesel": {
       "litres": [
-        2.0
+        2
       ],
       "fuel": "Diesel",
       "href": "/engines/drive-e-diesel"
     },
     "Drive-E-petrol": {
       "litres": [
-        2.0
+        2
       ],
       "fuel": "Petrol",
       "href": "/engines/drive-e-petrol"
@@ -5816,14 +5816,14 @@
   "volvo-engines/v90": {
     "Drive-E-diesel": {
       "litres": [
-        2.0
+        2
       ],
       "fuel": "Diesel",
       "href": "/engines/drive-e-diesel"
     },
     "Drive-E-petrol": {
       "litres": [
-        2.0
+        2
       ],
       "fuel": "Petrol",
       "href": "/engines/drive-e-petrol"
@@ -5839,7 +5839,7 @@
     },
     "D5204T": {
       "litres": [
-        2.0
+        2
       ],
       "fuel": "Diesel"
     },
@@ -5848,14 +5848,14 @@
     },
     "Drive-E-diesel": {
       "litres": [
-        2.0
+        2
       ],
       "fuel": "Diesel",
       "href": "/engines/drive-e-diesel"
     },
     "Drive-E-petrol": {
       "litres": [
-        2.0
+        2
       ],
       "fuel": "Petrol",
       "href": "/engines/drive-e-petrol"
@@ -5884,14 +5884,14 @@
     },
     "Drive-E-diesel": {
       "litres": [
-        2.0
+        2
       ],
       "fuel": "Diesel",
       "href": "/engines/drive-e-diesel"
     },
     "Drive-E-petrol": {
       "litres": [
-        2.0
+        2
       ],
       "fuel": "Petrol",
       "href": "/engines/drive-e-petrol"

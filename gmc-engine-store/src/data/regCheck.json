@@ -1,11 +1,17 @@
 {
-  "title": "Find replacement engines by registration",
+  "title": "Find Replacement Engines By Registration",
   "description": "Enter your registration and postcode to help us match your engine requirements with suitable suppliers.",
   "placeholder": "Enter Reg Number",
   "buttonText": "Find My Replacement Engine",
   "securityBadges": [
-    { "icon": "check", "text": "No order placed" },
-    { "icon": "config", "text": "Supplier quotes" }
+    {
+      "icon": "check",
+      "text": "No order placed"
+    },
+    {
+      "icon": "config",
+      "text": "Supplier quotes"
+    }
   ],
   "countryFlag": "GB"
 }

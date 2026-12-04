@@ -4,7 +4,7 @@ import index from "@/lib/navigation/search-index.json";
 import { searchCatalogue } from "@/lib/navigation/search";
 
 export const metadata: Metadata = {
-  title: "Search engines and models | ENGINED",
+  title: "Search Engines And Models | ENGINED",
   robots: { index: false, follow: true },
 };
 

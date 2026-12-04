@@ -20,7 +20,7 @@ export default function ListingCta({ data }: { data: Data }) {
               {data.crossLink}
             </Link>
           </div>
-          <button type="button" onClick={() => open({ heading: "Order this engine", note: `Enquiry about: ${document.title}` })} className="inline-flex h-[46px] shrink-0 items-center justify-center gap-2.5 rounded-xl bg-primary-600 px-6 text-[15px] font-bold text-white transition-colors hover:bg-primary-500">
+          <button type="button" onClick={() => open({ heading: "Order This Engine", note: `Enquiry about: ${document.title}` })} className="inline-flex h-[46px] shrink-0 items-center justify-center gap-2.5 rounded-xl bg-primary-600 px-6 text-[15px] font-bold text-white transition-colors hover:bg-primary-500">
             <Icon name="shopping-cart" className="h-5 w-5" />
             {data.buyButton}
           </button>

@@ -34,6 +34,20 @@ a {
   text-decoration: none;
 }
 
+/* Keep visible page and section titles in title case across the site. */
+h1,
+h2,
+h3,
+h4,
+h5,
+h6 {
+  text-transform: capitalize;
+}
+
+summary {
+  text-transform: capitalize;
+}
+
 ::-webkit-scrollbar {
   width: 10px;
   height: 10px;
@@ -129,7 +143,8 @@ a {
 }
 @media (prefers-reduced-motion: reduce) {
   .hero-float,
-  .brand-marquee { animation: none; }
+  .brand-marquee,
+  .animate-chevron-nudge { animation: none; }
 }
 
 /* hide scrollbars on carousels */
@@ -299,9 +314,8 @@ a {
 }
 
 .hub-hero-after-bullets-clamped {
-  display: -webkit-box;
-  -webkit-box-orient: vertical;
-  -webkit-line-clamp: 3;
+  white-space: nowrap;
+  text-overflow: ellipsis;
 }
 
 .hub-hero-after-bullets-measure {
@@ -312,6 +326,15 @@ a {
   overflow: visible;
   pointer-events: none;
   visibility: hidden;
+}
+
+@keyframes chevronNudge {
+  0%, 100% { transform: translateY(0); }
+  50% { transform: translateY(2px); }
+}
+
+.animate-chevron-nudge {
+  animation: chevronNudge 1.8s ease-in-out infinite;
 }
 
 @keyframes modelBulletReveal {

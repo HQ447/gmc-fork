@@ -14,10 +14,10 @@ export default function SitemapPage() {
   return (
     <main id="main-content" className="en-page en-sitemap-page">
       <p className="en-page-eyebrow">ENGINED · Page directory</p>
-      <h1>ENGINED page directory</h1>
+      <h1>ENGINED Page Directory</h1>
       <p><Link href="/brands">Browse all brands</Link> · <Link href="/engines">Browse all engine hubs</Link> · <Link href="/blog">Buying guides</Link></p>
       <section>
-        <h2>Brands and models</h2>
+        <h2>Brands And Models</h2>
         {catalogue.brands.map((brand) => (
           <section key={brand.href}>
             <h3><Link href={brand.href}>{brand.label}</Link></h3>
@@ -28,7 +28,7 @@ export default function SitemapPage() {
         ))}
       </section>
       <section>
-        <h2>Engine hubs</h2>
+        <h2>Engine Hubs</h2>
         {catalogue.engineGroups.map((group) => (
           <section key={group.id}>
             <h3>{group.label}</h3>
@@ -37,7 +37,7 @@ export default function SitemapPage() {
         ))}
       </section>
       <section>
-        <h2>Help, company and policies</h2>
+        <h2>Help, Company And Policies</h2>
         <ul>{essentialPages.map((page) => <li key={page.href}><Link href={page.href}>{page.label}</Link></li>)}</ul>
       </section>
     </main>

@@ -5,7 +5,7 @@
   "subject": "BMW 1 Series",
   "modelUrl": "/bmw-engines/1-series",
   "compatibility": {
-    "heading": "Every Engine Fitted to the BMW 1 Series",
+    "heading": "Every Engine Fitted To The BMW 1 Series",
     "intro": "Browse all 15 engine families, with key details, model years and output figures.",
     "notes": "Years refer to BMW 1 Series applications, not worldwide engine production. Output is combustion-engine power in PS, not combined hybrid system output. Ranges summarise covered configurations, not every intermediate rating. Selected historic European-market applications are included where recorded; confirm your exact vehicle, engine suffix, layout and included components with your supplier. A family link is not a fitment or availability guarantee.",
     "generations": [
@@ -41,7 +41,7 @@
             "start": 2004,
             "end": 2007,
             "litres": [
-              2.0
+              2
             ],
             "psMin": 122,
             "psMax": 163,
@@ -83,7 +83,7 @@
             "start": 2004,
             "end": 2007,
             "litres": [
-              2.0
+              2
             ],
             "psMin": 129,
             "psMax": 150,
@@ -105,7 +105,7 @@
             "end": 2013,
             "litres": [
               1.6,
-              2.0
+              2
             ],
             "psMin": 122,
             "psMax": 170,
@@ -126,7 +126,7 @@
             "start": 2007,
             "end": 2013,
             "litres": [
-              2.0
+              2
             ],
             "psMin": 116,
             "psMax": 204,
@@ -141,7 +141,7 @@
             "end": 2015,
             "litres": [
               1.6,
-              2.0
+              2
             ],
             "psMin": 95,
             "psMax": 218,
@@ -162,7 +162,7 @@
             "start": 2005,
             "end": 2013,
             "litres": [
-              3.0
+              3
             ],
             "psMin": 218,
             "psMax": 265,
@@ -183,7 +183,7 @@
             "start": 2007,
             "end": 2012,
             "litres": [
-              3.0
+              3
             ],
             "psMin": 306,
             "psMax": 340,
@@ -204,7 +204,7 @@
             "start": 2010,
             "end": 2013,
             "litres": [
-              3.0
+              3
             ],
             "psMin": 306,
             "psMax": 306,
@@ -218,7 +218,7 @@
             "start": 2012,
             "end": 2016,
             "litres": [
-              3.0
+              3
             ],
             "psMin": 320,
             "psMax": 326,
@@ -260,7 +260,7 @@
             "start": 2012,
             "end": 2016,
             "litres": [
-              2.0
+              2
             ],
             "psMin": 218,
             "psMax": 218,
@@ -365,7 +365,7 @@
             "start": 2015,
             "end": 2019,
             "litres": [
-              2.0
+              2
             ],
             "psMin": 150,
             "psMax": 224,
@@ -379,7 +379,7 @@
             "start": 2019,
             "end": 2024,
             "litres": [
-              2.0
+              2
             ],
             "psMin": 150,
             "psMax": 190,
@@ -400,7 +400,7 @@
             "start": 2016,
             "end": 2019,
             "litres": [
-              2.0
+              2
             ],
             "psMin": 184,
             "psMax": 224,
@@ -414,7 +414,7 @@
             "start": 2019,
             "end": 2024,
             "litres": [
-              2.0
+              2
             ],
             "psMin": 178,
             "psMax": 306,
@@ -428,7 +428,7 @@
             "start": 2024,
             "end": null,
             "litres": [
-              2.0
+              2
             ],
             "psMin": 204,
             "psMax": 204,
@@ -442,7 +442,7 @@
             "start": 2024,
             "end": null,
             "litres": [
-              2.0
+              2
             ],
             "psMin": 300,
             "psMax": 300,
@@ -463,7 +463,7 @@
             "start": 2016,
             "end": 2019,
             "litres": [
-              3.0
+              3
             ],
             "psMin": 340,
             "psMax": 340,
@@ -728,7 +728,7 @@
     "label": "Before you order",
     "sections": [
       {
-        "heading": "How Much Does a Replacement BMW 1 Series Engine Cost?",
+        "heading": "How Much Does A Replacement BMW 1 Series Engine Cost?",
         "paragraphs": [
           "Prices vary by engine code, specification, condition and supplier. The five examples cover three diesel and two petrol engine families. Check the total price and what is included in your supplier’s quote before buying."
         ],
@@ -737,7 +737,7 @@
         ]
       },
       {
-        "heading": "What Components Come With a Replacement BMW 1 Series Engine?",
+        "heading": "What Components Come With A Replacement BMW 1 Series Engine?",
         "paragraphs": [
           "A replacement BMW 1 Series engine is typically supplied as a long block, with the cylinder block and cylinder head assembled. Used engines are removed from donor vehicles, often vehicles that were running before dismantling. This does not mean the engine has been independently tested. Donor mileage, service history and testing records may be incomplete or unavailable. Reconditioned engine preparation and testing also vary by supplier."
         ],
@@ -753,14 +753,14 @@
         ]
       },
       {
-        "heading": "Can I Have My BMW 1 Series Engine Delivered to My Garage?",
+        "heading": "Can I Have My BMW 1 Series Engine Delivered To My Garage?",
         "paragraphs": [
           "Yes. You can request delivery directly to your garage or workshop, or another suitable UK address. Arrange delivery directly with your chosen supplier and confirm availability for your postcode.",
           "Engines are usually transported on a pallet. Check that your garage or delivery address has suitable access and unloading arrangements. Agree delivery charges, timescales and unloading requirements with the supplier before you order."
         ]
       },
       {
-        "heading": "Do I Need to Return My Old BMW 1 Series Engine?",
+        "heading": "Do I Need To Return My Old BMW 1 Series Engine?",
         "paragraphs": [
           "Not necessarily. For a non-exchange engine purchase, you can normally keep your old engine. Some suppliers offer replacement engines on an exchange basis, which may require the old unit to be returned or an additional surcharge to be paid.",
           "If you arrange fitting separately with a supplier or garage, confirm who will keep, return or dispose of your old engine. Check any collection charges, return requirements and refundable deposits before ordering.",
@@ -769,7 +769,7 @@
       }
     ],
     "closingNote": "ENGINED connects buyers with independent UK engine suppliers. Purchases, warranty, delivery, returns and other terms are agreed directly with your chosen supplier, subject to applicable law.",
-    "displayTitle": "Buying a BMW 1 Series engine – what to know before you enquire",
+    "displayTitle": "Buying A BMW 1 Series Engine – What To Know Before You Enquire",
     "intro": "Check guide pricing, included components, delivery arrangements and old-engine return terms before choosing a supplier.",
     "summaryGuide": {
       "rows": [

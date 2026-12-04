@@ -5,13 +5,13 @@
   "viewAllHref": "/guides",
   "guides": [
     {
-      "title": "What's included when you buy an engine",
+      "title": "What's Included When You Buy An Engine",
       "description": "What every listing covers as standard, and what's supplied separately - turbo, injectors, ancillaries and fitting.",
       "icon": "package",
       "href": "/guides/whats-included"
     },
     {
-      "title": "Core exchange, explained",
+      "title": "Core Exchange, Explained",
       "description": "How returning your old unit works, what a core charge is, and how to avoid one where it applies.",
       "icon": "repeat",
       "href": "/guides/core-exchange"

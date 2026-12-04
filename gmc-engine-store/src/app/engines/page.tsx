@@ -4,7 +4,7 @@ import hubPage from "@/data/hubPage.json";
 
 export const metadata: Metadata = {
   title: "All Engine Families | GMC Engine Store",
-  description: "Browse GMC engine hubs by engine code and find compatible used or reconditioned units.",
+  description: "Browse GMC engine hubs by engine code and find compatible Used or Reconditioned units.",
   alternates: { canonical: "/engines" },
 };
 

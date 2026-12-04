@@ -111,14 +111,15 @@ export default function ModelEngineCompatibility({ data, brand, model, subject, 
     <section id="engine-compatibility" className="bg-[#edf4fd] py-5 dark:bg-[#070d19] sm:py-7">
       <div className="mx-auto max-w-content px-4 sm:px-6 lg:px-8">
         <div className="overflow-hidden rounded-2xl border border-[#d2e0f0] bg-white shadow-[0_12px_32px_rgba(30,58,95,0.08)] dark:border-blue-200/10 dark:bg-[#0b1528] dark:shadow-[0_18px_42px_rgba(0,0,0,0.28)] sm:rounded-3xl">
-          <header className="relative isolate overflow-hidden border-b border-blue-100/80 bg-[#eaf3fd] dark:border-white/10">
+          <header className="relative isolate overflow-hidden border-b border-blue-100/80 bg-[#eaf3fd] dark:border-white/10 dark:bg-[#091729]">
             <Image
               src={artwork.background}
               alt=""
               fill
               sizes="100vw"
-              className="pointer-events-none object-cover object-center"
+              className="pointer-events-none object-cover object-center opacity-75 dark:opacity-25"
             />
+            <div aria-hidden="true" className="pointer-events-none absolute inset-0 z-[1] bg-gradient-to-r from-[#eaf3fd]/95 via-[#eaf3fd]/85 to-[#d9e9f8]/35 dark:from-[#091729]/95 dark:via-[#091729]/85 dark:to-[#132a43]/55" />
             <div className="relative z-10 px-4 py-2 sm:px-6 sm:py-3 lg:px-7 lg:py-3">
               <div className="grid grid-cols-1 items-center gap-x-5 gap-y-1 lg:grid-cols-[minmax(0,1fr)_minmax(400px,42%)] lg:gap-x-6">
                 <div className="relative min-w-0">
@@ -132,8 +133,8 @@ export default function ModelEngineCompatibility({ data, brand, model, subject, 
                     />
                   </div>
                   <div className="relative z-10">
-                    <h2 className="text-[26px] font-extrabold leading-[1.08] tracking-[-0.04em] text-ink-900 sm:text-[30px] lg:text-[34px]">{data.heading}</h2>
-                    <p className="mt-1.5 text-[13px] leading-relaxed text-ink-600 sm:text-[15px]">{data.intro}</p>
+                    <h2 className="text-[26px] font-extrabold leading-[1.08] tracking-[-0.04em] text-ink-900 dark:text-white sm:text-[30px] lg:text-[34px]">{data.heading}</h2>
+                    <p className="mt-1.5 text-[13px] leading-relaxed text-ink-600 dark:text-white/75 sm:text-[15px]">{data.intro}</p>
                   </div>
                 </div>
 
@@ -147,7 +148,7 @@ export default function ModelEngineCompatibility({ data, brand, model, subject, 
                       alt=""
                       fill
                       sizes="(min-width: 1024px) 330px, 58vw"
-                      className="pointer-events-none z-10 object-contain object-bottom"
+                      className="pointer-events-none z-10 object-contain object-bottom drop-shadow-[0_6px_16px_rgba(0,0,0,0.22)]"
                     />
                   </div>
                   <div className="relative z-10 flex shrink-0 justify-end">

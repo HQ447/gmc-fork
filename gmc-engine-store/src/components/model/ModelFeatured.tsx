@@ -4,17 +4,18 @@ import { useCallback, useEffect, useRef, useState } from "react";
 import Link from "next/link";
 import Icon from "../Icon";
 import type { ModelPageData } from "@/lib/model";
+import { formatEngineConditionText } from "@/lib/presentation";
 
 type Data = ModelPageData["featured"];
 type Engine = Data["engines"][number];
 
 function EngineCard({ engine, saved, onToggle, buyButtonText }: { engine: Engine; saved: boolean; onToggle: () => void; buyButtonText: string }) {
-  const recon = engine.condition === "Reconditioned";
+  const recon = /^reconditioned$/i.test(engine.condition);
 
   return (
     <article className="group flex h-full flex-col overflow-hidden rounded-xl border border-line bg-white shadow-[0_14px_34px_-24px_rgba(15,23,42,0.42)] transition duration-200 hover:-translate-y-0.5 hover:border-primary-200 hover:shadow-card">
       <div className="relative flex h-[180px] items-center justify-center bg-[#f5f8fc] p-3 sm:h-[200px]">
-        <span className={`absolute left-3 top-3 rounded-md px-2 py-1 text-[9px] font-extrabold uppercase tracking-wide ${recon ? "bg-primary-100 text-primary-800" : "bg-[#eef1f6] text-ink-700"}`}>{engine.condition}</span>
+        <span className={`absolute left-3 top-3 rounded-md px-2 py-1 text-[9px] font-extrabold uppercase tracking-wide ${recon ? "bg-primary-100 text-primary-800" : "bg-[#eef1f6] text-ink-700"}`}>{formatEngineConditionText(engine.condition)}</span>
         <button type="button" onClick={onToggle} aria-label="Save" className="absolute right-3 top-3 z-10 text-ink-400 transition hover:text-primary-600">
           <Icon name="heart" className={`h-4 w-4 ${saved ? "fill-red-500 text-red-500" : ""}`} />
         </button>

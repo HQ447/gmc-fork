@@ -2,6 +2,7 @@
 
 import Link from "next/link";
 import Icon from "../Icon";
+import { capitalizeTitleWords, formatEngineConditionText, formatMercedesModelName } from "@/lib/presentation";
 
 type LabelLink = string | { href: string; text?: string };
 
@@ -12,6 +13,8 @@ type Props = {
   textClassName: string;
   expandParentheticals?: boolean;
   labelLinks?: Record<string, LabelLink>;
+  labelHighlights?: Record<string, string>;
+  labelLinkClassName?: string;
 };
 
 function splitBullet(text: string): { label?: string; detail: string } {
@@ -31,31 +34,36 @@ function splitParenthetical(text: string): { main: string; extra?: string } {
   return { main: text.slice(0, start).trimEnd(), extra: text.slice(start) };
 }
 
-export default function HeroBulletList({ items, label, className = "", textClassName, expandParentheticals = false, labelLinks }: Props) {
+export default function HeroBulletList({ items, label, className = "", textClassName, expandParentheticals = false, labelLinks, labelHighlights, labelLinkClassName = "text-primary-600 dark:text-primary-400 hover:text-primary-700 dark:hover:text-primary-300" }: Props) {
   if (!items?.length) return null;
 
   return (
     <ul aria-label={label} className={`space-y-1 ${className}`}>
       {items.map((text, index) => {
         const bullet = splitBullet(text);
-        const detail = expandParentheticals ? splitParenthetical(bullet.detail) : { main: bullet.detail };
+        const formattedDetail = formatEngineConditionText(bullet.detail);
+        const detail = expandParentheticals ? splitParenthetical(formattedDetail) : { main: formattedDetail };
         const labelLink = bullet.label ? labelLinks?.[bullet.label] : undefined;
         const labelHref = typeof labelLink === "string" ? labelLink : labelLink?.href;
         const linkedText = typeof labelLink === "string" ? bullet.label : labelLink?.text ?? bullet.label;
+        const highlightText = bullet.label ? labelHighlights?.[bullet.label] ?? (typeof labelLink === "object" ? labelLink?.text : undefined) : undefined;
+        const displayLabel = bullet.label ? formatMercedesModelName(capitalizeTitleWords(bullet.label)) : undefined;
         const copy = (value: string) => (
           <>
             {bullet.label && (
               <strong className="font-bold">
                 {labelHref && linkedText && bullet.label.startsWith(linkedText) ? (
                   <>
-                    <Link href={labelHref} className="text-inherit no-underline hover:text-inherit hover:no-underline focus-visible:underline focus-visible:outline-none">{linkedText}</Link>
-                    {bullet.label.slice(linkedText.length)}
+                    <Link href={labelHref} className={`no-underline hover:no-underline focus-visible:underline focus-visible:outline-none ${labelLinkClassName}`}>{formatMercedesModelName(linkedText)}</Link>
+                    {formatMercedesModelName(bullet.label.slice(linkedText.length))}
                   </>
-                ) : bullet.label}
+                ) : highlightText && bullet.label.toLowerCase().startsWith(highlightText.toLowerCase()) ? (
+                  <><span className="text-primary-600 dark:text-primary-400">{formatMercedesModelName(highlightText)}</span>{formatMercedesModelName(bullet.label.slice(highlightText.length))}</>
+                ) : displayLabel}
                 :
               </strong>
             )}
-            {bullet.label ? ` ${value}` : value}
+            {bullet.label ? ` ${formatEngineConditionText(value)}` : formatEngineConditionText(value)}
           </>
         );
 

@@ -90,8 +90,8 @@ export function CookiePreferencesProvider({ children }: { children: ReactNode })
       >
         <div className="en-cookie-dialog-inner">
           <p className="en-cookie-eyebrow">ENGINED privacy choices</p>
-          <h2 id="en-cookie-dialog-title">Cookie settings</h2>
-          <p>Choose whether optional analytics may be used. Necessary storage stays active so the site can remember essential settings.</p>
+          <h2 id="en-cookie-dialog-title">Cookie Settings</h2>
+          <p>Choose whether optional analytics may be Used. Necessary storage stays active so the site can remember essential settings.</p>
           <div className="en-cookie-choice">
             <div>
               <strong>Necessary</strong>

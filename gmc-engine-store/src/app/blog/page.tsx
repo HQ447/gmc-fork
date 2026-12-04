@@ -8,17 +8,17 @@ export const metadata: Metadata = {
 };
 
 const guides = [
-  { href: "/engine-types", title: "Used, reconditioned and rebuilt engines explained" },
-  { href: "/compare-engine-quotes", title: "Compare engine quotes" },
-  { href: "/engine-compatibility", title: "Check engine compatibility" },
-  { href: "/warranty", title: "Understand supplier warranties" },
+  { href: "/engine-types", title: "Used, Reconditioned And Rebuilt Engines Explained" },
+  { href: "/compare-engine-quotes", title: "Compare Engine Quotes" },
+  { href: "/engine-compatibility", title: "Check Engine Compatibility" },
+  { href: "/warranty", title: "Understand Supplier Warranties" },
 ];
 
 export default function BlogPage() {
   return (
     <main id="main-content" className="en-page">
       <p className="en-page-eyebrow">ENGINED · Advice</p>
-      <h1>Engine buying guides</h1>
+      <h1>Engine Buying Guides</h1>
       <p>Practical information to help you understand engine offers and ask suppliers the right questions.</p>
       <ul className="en-results-list">
         {guides.map((guide) => <li key={guide.href}><Link href={guide.href}>{guide.title}</Link></li>)}

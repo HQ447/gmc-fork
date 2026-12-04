@@ -6,12 +6,12 @@
  "engineCode": "B58",
  "condition": "used",
  "seo": {
-  "title": "Used BMW B58 Engine — Z4 G29 sDrive40i 2019+ | Engined",
+  "title": "Used BMW B58 Engine — Z4 G29 SDrive40i 2019+ | Engined",
   "description": "BMW B58 · Used · Fits Z4 G29 sDrive40i, 1 Series M140i, 2 Series M240i, 3 Series M340i — £6,325. 12-month warranty, UK delivery. Recon option available.",
   "canonical": "https://engined.co.uk/engines/b58/bmw-z4-g29-sdrive40i-convertible-2019/"
  },
  "hero": {
-  "title": "Used BMW B58 Engine — Z4 G29 (sDrive40i) Convertible 2019-present",
+  "title": "Used BMW B58 Engine — Z4 G29 (SDrive40i) Convertible 2019-Present",
   "subtitle": "Used B58 engine for Z4 G29 sDrive40i, 1 Series M140i, 2 Series M240i and more — fixed price, tested before dispatch, UK delivery.",
   "sku": "SKU: B58-USED-G29-SDRIVE40I",
   "options": [
@@ -24,7 +24,7 @@
    }
   ],
   "stockLabel": "In stock — ready to ship",
-  "imgAlt": "BMW B58 engine for Z4 G29 sDrive40i Convertible — used 3.0-litre M Performance unit",
+  "imgAlt": "BMW B58 engine for Z4 G29 sDrive40i Convertible — Used 3.0-litre M Performance unit",
   "specCards": [
    {
     "icon": "cog",
@@ -63,7 +63,7 @@
   ]
  },
  "fits": {
-  "intro": "This used BMW B58 engine is confirmed to fit the applications listed below. Use our registration checker to confirm compatibility with your specific vehicle.",
+  "intro": "This Used BMW B58 engine is confirmed to fit the applications listed below. Use our registration checker to confirm compatibility with your specific vehicle.",
   "list": [
    "Z4 Convertible (G29) 2019-present — sDrive40i (340 hp)",
    "1 Series M140i",

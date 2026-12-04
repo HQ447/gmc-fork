@@ -11,7 +11,7 @@
 .en-header{position:sticky;top:0;background:rgba(5,9,19,.97);color:#f8fafc;border-color:rgba(255,255,255,.1);backdrop-filter:blur(14px)}
 .en-header-inner{max-width:1440px;min-height:68px;padding-top:10px;padding-bottom:10px}
 .en-header .en-logo{flex-direction:row;align-items:center;gap:10px;color:#fff}
-.en-header .en-logo img,.en-footer .en-logo img{width:42px;height:42px;object-fit:contain;flex:none}
+.en-header .en-logo img,.en-footer .en-logo img{width:48px;height:33px;object-fit:contain;flex:none}
 .en-logo-copy{display:flex;flex-direction:column;line-height:1}
 .en-logo-copy strong{font-size:18px;letter-spacing:.025em;color:#fff}
 .en-logo-copy span{font-size:8px;letter-spacing:.14em;color:#94a3b8;margin-top:5px}
@@ -59,7 +59,7 @@
 .en-cookie-primary{background:#2563eb;border:1px solid #2563eb;color:#fff}
 .en-cookie-close{margin-top:12px;background:none;border:0;color:#94a3b8;padding-left:0}
 .en-cookie-dialog :focus-visible{outline:3px solid #60a5fa;outline-offset:3px}
-@media(max-width:599px){.en-header-inner{gap:8px}.en-logo-copy strong{font-size:16px}.en-logo-copy span{display:none}.en-header .en-logo img{width:36px;height:36px}.en-header-actions{gap:6px}.en-search{width:min(160px,calc(100vw - 185px))}.en-search input{padding:9px 7px}.en-search button{padding:0 8px}.en-theme-toggle{width:36px;height:36px}}
+@media(max-width:599px){.en-header-inner{gap:8px}.en-logo-copy strong{font-size:16px}.en-logo-copy span{display:none}.en-header .en-logo img{width:42px;height:29px}.en-header-actions{gap:6px}.en-search{width:min(160px,calc(100vw - 185px))}.en-search input{padding:9px 7px}.en-search button{padding:0 8px}.en-theme-toggle{width:36px;height:36px}}
 @media(max-width:599px){.en-cookie-dialog-inner{padding:20px}.en-cookie-actions button{flex:1 1 42%}}
 
 /* Keep the global navigation above page heroes and give its controls clear icons. */
@@ -91,7 +91,7 @@
   .en-header-inner{padding:10px 12px 8px;gap:7px 10px}
   .en-logo-copy strong{font-size:16px}
   .en-logo-copy span{display:none}
-  .en-header .en-logo img{width:34px;height:34px}
+  .en-header .en-logo img{width:42px;height:29px}
   .en-header-actions{gap:6px}
   .en-search{width:min(152px,calc(100vw - 178px))}
   .en-search input{padding:8px 7px;font-size:11px}

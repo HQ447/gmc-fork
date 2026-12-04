@@ -4,6 +4,7 @@ import Image from "next/image";
 import Link from "next/link";
 import styles from "./BrandBuyingSections.module.css";
 import type { BrandBeforeYouOrder, BrandRolloutPriceGuide } from "@/lib/brandRollout";
+import { capitalizeTitleWords, formatEngineConditionText, formatMercedesModelName } from "@/lib/presentation";
 
 type PriceGuide = BrandRolloutPriceGuide;
 type BuyingData = BrandBeforeYouOrder;
@@ -103,7 +104,7 @@ function PriceAnswer({ rows, subject, summaryText, hubMode, quoteLink }: {
 }) {
   if (summaryText) return <p className={styles.answer}><LinkedCopy text={summaryText} /></p>;
   if (!rows.length) return hubMode
-    ? <p className={styles.answer}>Request a quote for a replacement {subject} engine for your exact vehicle: {quoteLink ?? "Request a quote"}.</p>
+    ? <p className={styles.answer}>{formatEngineConditionText(`Request a quote for a replacement ${subject} engine for your exact vehicle:`)} {quoteLink ?? "Request a quote"}.</p>
     : null;
 
   const used = rows.map((row) => row.used).filter(validPrice);
@@ -119,13 +120,13 @@ function PriceAnswer({ rows, subject, summaryText, hubMode, quoteLink }: {
       used.length ? `${formatRange(used)} for used engines` : null,
       reconditioned.length ? `${formatRange(reconditioned)} for reconditioned engines` : null,
     ].filter(Boolean);
-    if (!parts.length) return <p className={styles.answer}>Request a quote for a replacement {subject} engine for your exact vehicle: {quoteLink ?? "Request a quote"}.</p>;
-    return <p className={styles.answer}>Indicative starting prices for a replacement {subject} engine are {parts.join(" and ")} across the priced vehicle applications below.</p>;
+    if (!parts.length) return <p className={styles.answer}>{formatEngineConditionText(`Request a quote for a replacement ${subject} engine for your exact vehicle:`)} {quoteLink ?? "Request a quote"}.</p>;
+    return <p className={styles.answer}>{formatEngineConditionText(`Indicative starting prices for a replacement ${subject} engine are ${parts.join(" and ")} across the priced vehicle applications below.`)}</p>;
   }
 
   return (
     <p className={styles.answer}>
-      The indicative starting prices for the {rows.length} {subject} engine families below range from {formatRange(used)} for used engines and {formatRange(reconditioned)} for reconditioned engines.
+      {formatEngineConditionText(`The indicative starting prices for the ${rows.length} ${subject} engine families below range from ${formatRange(used)} for used engines and ${formatRange(reconditioned)} for reconditioned engines.`)}
     </p>
   );
 }
@@ -203,13 +204,13 @@ function LinkedCopy({ text, quoteHref = "#supplier-quote" }: { text: string; quo
   })}</>;
 }
 
-function Copy({ section, includeAfter = true, quoteHref }: { section: SectionCopy; includeAfter?: boolean; quoteHref?: string }) {
+function Copy({ section, includeAfter = true, quoteHref, paragraphClassName }: { section: SectionCopy; includeAfter?: boolean; quoteHref?: string; paragraphClassName?: string }) {
   return (
     <>
-      {section.paragraphs.map((paragraph, index) => <p key={`paragraph-${index}`}><LinkedCopy text={paragraph} quoteHref={quoteHref} /></p>)}
-      {section.listLabel && <p><strong>{section.listLabel}</strong></p>}
-      {section.items && <ul>{section.items.map((item) => <li key={item}>{item}</li>)}</ul>}
-      {includeAfter && section.after?.map((paragraph, index) => <p key={`after-${index}`}><LinkedCopy text={paragraph} quoteHref={quoteHref} /></p>)}
+      {section.paragraphs.map((paragraph, index) => <p className={paragraphClassName} key={`paragraph-${index}`}><LinkedCopy text={paragraph} quoteHref={quoteHref} /></p>)}
+      {section.listLabel && <p><strong>{formatEngineConditionText(section.listLabel)}</strong></p>}
+      {section.items && <ul>{section.items.map((item) => <li key={item}>{formatEngineConditionText(item)}</li>)}</ul>}
+      {includeAfter && section.after?.map((paragraph, index) => <p className={paragraphClassName} key={`after-${index}`}><LinkedCopy text={paragraph} quoteHref={quoteHref} /></p>)}
     </>
   );
 }
@@ -249,7 +250,7 @@ export default function BrandBuyingSections(props: BuyingSectionsProps) {
     : resolveSummary(brandData!, props.priceGuide!, "allowCandidatePrices" in props ? props.allowCandidatePrices ?? false : false);
   const [cost, ...rightSections] = data.sections;
   const headingPrefix = `buying-${useId().replace(/:/g, "")}`;
-  const displayTitle = data.displayTitle.replace(/^Buying a (?=(?:Audi|MG)\b)/i, "Buying an ");
+  const displayTitle = capitalizeTitleWords(data.displayTitle.replace(/^Buying a (?=(?:Audi|MG)\b)/i, "Buying an "));
   const sideArtwork: Array<ThemeArtwork | undefined> = [artwork.components, artwork.delivery, artwork.returns];
   const fallbackTypes = ["engine", "garage", "returns"] as const;
   const summaryText = brandData?.summaryGuide.summaryText;
@@ -272,12 +273,13 @@ export default function BrandBuyingSections(props: BuyingSectionsProps) {
       id="before-you-order"
       className={styles.section}
       data-buying-theme={theme}
+      data-buying-scope={hubData ? "hub" : linkHubRows ? "model" : "brand"}
       aria-label={displayTitle}
     >
       <div className={styles.container}>
         <header className={`${styles.header} ${artwork.engine ? styles.headerHasEngine : ""} ${hubData ? styles.headerHubEngine : ""}`}>
           <div className={styles.headerCopy}>
-            <p className={styles.label}>{data.label}</p>
+            <p className={styles.label}>{capitalizeTitleWords(data.label)}</p>
             <p className={styles.title}><DisplayTitle title={displayTitle} /></p>
             <p className={styles.intro}>{data.intro}</p>
           </div>
@@ -294,13 +296,13 @@ export default function BrandBuyingSections(props: BuyingSectionsProps) {
           <section className={`${styles.card} ${styles.cost}`} aria-labelledby={`${headingPrefix}-1`}>
             <div className={styles.cardHeading}>
               <span className={styles.costIcon} aria-hidden="true">£</span>
-              <h2 id={`${headingPrefix}-1`}>{cost.heading}</h2>
+              <h2 id={`${headingPrefix}-1`}>{formatEngineConditionText(capitalizeTitleWords(cost.heading))}</h2>
             </div>
             <PriceAnswer rows={rows} subject={subject} summaryText={summaryText} hubMode={isHub} quoteLink={quoteLink} />
             <Copy section={cost} includeAfter={false} quoteHref={quoteHref} />
             {rows.length > 0 && <div className={styles.tableRegion} role="region" aria-label={`${subject} ${isHub ? "vehicle application guide prices" : "selected engine starting prices"}`} tabIndex={0}>
               <table className={`${styles.table} ${isHub ? styles.hubTable : ""}`}>
-                <thead><tr><th scope="col">{isHub ? "Vehicle application" : "Engine"}</th><th scope="col">Used from</th><th scope="col" className={styles.reconditionedHeader}>Reconditioned from</th></tr></thead>
+                <thead><tr><th scope="col">{isHub ? "Vehicle application" : "Engine"}</th><th scope="col" aria-label="Used From"><span className="hidden sm:inline">Used From</span><span className="sm:hidden">Used<br />From</span></th><th scope="col" aria-label="Reconditioned From" className={styles.reconditionedHeader}><span className="hidden sm:inline">Reconditioned From</span><span className="sm:hidden">Reconditioned<br />From</span></th></tr></thead>
                 <tbody>{rows.map((row) => {
                   const logo = isHub && row.make ? props.brandLogo?.(row.make) : null;
                   const modelHref = isHub && row.make && row.model ? props.modelHref?.(row.make, row.model) : undefined;
@@ -308,9 +310,10 @@ export default function BrandBuyingSections(props: BuyingSectionsProps) {
                     (row.status === "Approved" && row.stage === "live") ||
                     linkHubRows
                   ) ? row.href : undefined;
+                  const displayModel = formatMercedesModelName(capitalizeTitleWords(row.model ?? row.label), row.make);
                   return <tr key={row.id}>
                     <th scope="row">{isHub
-                      ? <span className={styles.vehicleCell}>{logo && <span className={styles.vehicleLogo}>{logo}</span>}<span>{modelHref ? <Link href={modelHref}>{row.model ?? row.label}</Link> : row.model ?? row.label}{row.chassis && <small className={styles.chassis}>{row.chassis}</small>}</span></span>
+                      ? <span className={styles.vehicleCell}>{logo && <span className={styles.vehicleLogo}>{logo}</span>}<span>{modelHref ? <Link href={modelHref}>{displayModel}</Link> : displayModel}{row.chassis && <small className={styles.chassis}>{row.chassis}</small>}</span></span>
                       : engineHref ? <Link href={engineHref}>{row.label}</Link> : row.label}</th>
                     <td>{renderPrice(row, "used")}</td>
                     <td>{renderPrice(row, "reconditioned")}</td>
@@ -319,7 +322,7 @@ export default function BrandBuyingSections(props: BuyingSectionsProps) {
               </table>
             </div>}
             {rows.length > 0 && <p className={styles.note}>{guideNote}</p>}
-            <Copy section={{ ...cost, paragraphs: [], listLabel: undefined, items: undefined }} quoteHref={quoteHref} />
+            <Copy section={{ ...cost, paragraphs: [], listLabel: undefined, items: undefined }} paragraphClassName={isHub ? styles.afterTableCopy : undefined} quoteHref={quoteHref} />
           </section>
 
           <div className={styles.stack}>
@@ -329,7 +332,7 @@ export default function BrandBuyingSections(props: BuyingSectionsProps) {
                   ? <ThemeArtworkImage source={sideArtwork[index]!} className={styles.sideArt} sizes="96px" />
                   : <span className={`${styles.sideArt} ${styles.fallbackArt}`} aria-hidden="true"><FallbackArtwork type={fallbackTypes[index]} /></span>}
                 <div className={styles.sideCopy}>
-                  <h2 id={`${headingPrefix}-${index + 2}`}>{section.heading}</h2>
+                  <h2 id={`${headingPrefix}-${index + 2}`}>{formatEngineConditionText(capitalizeTitleWords(section.heading))}</h2>
                   <Copy section={section} quoteHref={quoteHref} />
                 </div>
               </section>

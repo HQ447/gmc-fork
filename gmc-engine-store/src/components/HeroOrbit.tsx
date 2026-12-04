@@ -4,6 +4,7 @@ import React, { useCallback, useEffect, useRef, useState } from "react";
 import { useRouter } from "next/navigation";
 import Icon from "./Icon";
 import hero from "@/data/hero.json";
+import { formatEngineConditionText } from "@/lib/presentation";
 
 /* =========================================================
    Hero orbit
@@ -325,7 +326,7 @@ function put(c: Parts, key: string, v: string, apply: (v: string) => unknown): b
 }
 
 function OrbitCard({ card, index }: { card: Card; index: number }) {
-  const reconditioned = card.condition === "Reconditioned";
+  const reconditioned = /reconditioned/i.test(card.condition);
   return (
     <div className="relative rounded-2xl" style={{ width: CARD_W }}>
       {/* outer bloom: blue LED ambience all the way round; its strength follows depth (set per frame) */}
@@ -384,7 +385,7 @@ function OrbitCard({ card, index }: { card: Card; index: number }) {
 
         <div className="relative mt-3 px-6">
           <span className={`inline-block rounded-md px-3 py-1 text-[12px] font-bold uppercase tracking-wide ${reconditioned ? "bg-primary-600 text-white" : "bg-white/20 text-white"}`}>
-            {card.condition}
+            {formatEngineConditionText(card.condition)}
           </span>
         </div>
 
@@ -719,7 +720,7 @@ export default function HeroOrbit({ cardHrefs }: { cardHrefs: Record<string, str
         data-ui
         onClick={() => setSel(null)}
         aria-label="Resume orbit"
-        title="Resume orbit"
+        title="Resume Orbit"
         className={`absolute bottom-1 left-1/2 z-[300] grid h-11 w-11 -translate-x-1/2 place-items-center rounded-full border border-white/25 bg-white/10 text-white shadow-[0_0_18px_-4px_rgba(90,160,255,0.8)] backdrop-blur transition-opacity duration-300 hover:bg-white/20 ${sel === null ? "pointer-events-none opacity-0" : "opacity-100"}`}
       >
         {/* circular arrow: send the engine back into orbit */}

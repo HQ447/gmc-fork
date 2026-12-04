@@ -69,7 +69,7 @@ export default function ModelHero({ data, trustBadges }: { data: Data; trustBadg
               <path d="M3 14C47 7 100 2 157 5" stroke="url(#model-title-accent-gradient)" strokeLinecap="round" strokeWidth="4.5" />
             </svg>
             <p className="mt-3 max-w-md text-[13px] leading-relaxed text-white/75 sm:text-[14px]">{data.description}</p>
-            <HeroBulletList items={data.bullets} label="Engine family guide prices" className="model-hero-bullets mt-2 max-w-[560px]" textClassName="text-[13px] leading-relaxed text-white/85 sm:text-[14px]" expandParentheticals labelLinks={engineBulletLinks} />
+            <HeroBulletList items={data.bullets} label="Engine family guide prices" className="model-hero-bullets mt-2 max-w-[560px]" textClassName="text-[13px] leading-relaxed text-white/85 sm:text-[14px]" expandParentheticals labelLinks={engineBulletLinks} labelLinkClassName="text-primary-400 hover:text-primary-300" />
             {data.longDescription && <p className="mt-2 max-w-lg text-[12px] leading-relaxed text-white/55">{data.longDescription}</p>}
 
             <form id="reg-check" className="relative mt-5 h-[54px] w-full max-w-[580px] overflow-hidden rounded-lg border border-primary-500/30 bg-white shadow-[0_18px_40px_-18px_rgba(0,0,0,0.65),0_0_30px_-14px_rgba(96,165,250,0.55)] lg:mt-6 lg:h-[60px]">

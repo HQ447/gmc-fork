@@ -8,7 +8,7 @@
       "legalName": "PRESTIGE AUTO ENGINEERING LTD",
       "url": "https://www.engined.co.uk/",
       "slogan": "GENUINE MOTOR CONNECTION",
-      "description": "Connecting buyers with independent UK suppliers of used and reconditioned engines.",
+      "description": "Connecting buyers with independent UK suppliers of Used and Reconditioned engines.",
       "identifier": {
         "@type": "PropertyValue",
         "propertyID": "Companies House company number",
@@ -60,7 +60,7 @@
       "@id": "https://www.engined.co.uk/our-service#webpage",
       "url": "https://www.engined.co.uk/our-service",
       "name": "Our engine supplier connection service",
-      "description": "Understand ENGINED’s role: free introductions to used and reconditioned engine suppliers, with purchases and terms agreed directly.",
+      "description": "Understand ENGINED’s role: free introductions to Used and Reconditioned engine suppliers, with purchases and terms agreed directly.",
       "isPartOf": {
         "@id": "https://www.engined.co.uk/#website"
       },
@@ -98,7 +98,7 @@
       "@id": "https://www.engined.co.uk/our-service#service",
       "name": "ENGINED engine supplier introductions",
       "serviceType": "Engine supplier introduction service",
-      "description": "Free for buyers to request introductions to independent UK suppliers of used and reconditioned engines.",
+      "description": "Free for buyers to request introductions to independent UK suppliers of Used and Reconditioned engines.",
       "provider": {
         "@id": "https://www.engined.co.uk/#organization"
       },

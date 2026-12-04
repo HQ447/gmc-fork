@@ -97,7 +97,7 @@ export default function ModelPage({ params }: { params: Params }) {
             id={isBmw1Series || modelBeforeYouOrder ? "supplier-quote" : undefined}
             quoteOptions={isBmw1Series ? {
               brand: "BMW",
-              heading: "Get supplier quotes for your BMW 1 Series engine",
+              heading: "Get Supplier Quotes For Your BMW 1 Series Engine",
               note: "BMW 1 Series replacement engine enquiry. Confirm the generation, full engine code, exact specification and included components with your chosen supplier.",
               requestService: true,
               returnFocusId: "bmw1-series-model-quote",

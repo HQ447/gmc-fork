@@ -48,7 +48,7 @@ export default function GuidePage({ params }: { params: Params }) {
           <article className="max-w-3xl rounded-2xl border border-line bg-white p-6 shadow-card sm:p-8">
             <p className="text-[16px] leading-relaxed text-ink-700">{guide.description}</p>
             <div className="mt-8 rounded-xl border border-primary-100 bg-primary-50 p-5">
-              <h2 className="text-[17px] font-extrabold text-ink-900">Need help with a specific engine?</h2>
+              <h2 className="text-[17px] font-extrabold text-ink-900">Need Help With A Specific Engine?</h2>
               <p className="mt-2 text-[13px] leading-relaxed text-ink-600">Send us your registration or engine code and our team can confirm the right route for your vehicle.</p>
               <Link href="/contact" className="mt-4 inline-flex rounded-lg bg-primary-600 px-4 py-2.5 text-[13px] font-bold text-white hover:bg-primary-500">Contact GMC</Link>
             </div>

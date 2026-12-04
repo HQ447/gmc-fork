@@ -27,10 +27,10 @@ function EngineCard({ card, isCenter, onActivate }: { card: Card; isCenter: bool
 
 function TrustStrip({ badges: _badges }: { badges: HeroData["trustBadges"] }) {
   const items = [
-    { icon: "shield-check", title: "Verified UK businesses", subtitle: "Companies House registration and address checked." },
-    { icon: "cog", title: "Engine-specific matching", subtitle: "Your supplier confirms the exact engine specification." },
-    { icon: "pin", title: "Local & nationwide suppliers", subtitle: "Nearby suppliers prioritised where suitable." },
-    { icon: "wrench", title: "Choose your service", subtitle: "Supply only, supply and fit, or rebuild your engine." },
+    { icon: "shield-check", title: "Verified UK Businesses", subtitle: "Companies House registration and address checked." },
+    { icon: "cog", title: "Engine-Specific Matching", subtitle: "Your supplier confirms the exact engine specification." },
+    { icon: "pin", title: "Local & Nationwide Suppliers", subtitle: "Nearby suppliers prioritised where suitable." },
+    { icon: "wrench", title: "Choose Your Service", subtitle: "Supply only, supply and fit, or rebuild your engine." },
   ];
   return <div className="mt-8 border-t border-white/15 pt-5 lg:mt-2 lg:pt-6"><div className="grid grid-cols-1 gap-4 sm:grid-cols-2 lg:grid-cols-4 lg:divide-x lg:divide-white/15">{items.map((item) => <div key={item.title} className="flex items-start gap-3 lg:px-5 first:lg:pl-0"><Icon name={item.icon} className="mt-0.5 h-7 w-7 shrink-0 text-primary-400" /><div><p className="text-[13px] font-bold leading-tight text-white">{item.title}</p><p className="mt-1 text-[11px] leading-snug text-white/60">{item.subtitle}</p></div></div>)}</div></div>;
 }

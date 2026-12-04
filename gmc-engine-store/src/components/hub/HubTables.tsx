@@ -1,6 +1,7 @@
 import Link from "next/link";
 import Icon from "../Icon";
 import type { HubPageData, HubCompatibilityRow } from "@/lib/hub";
+import { capitalizeTitleWords, formatEngineConditionText, formatMercedesClassName, formatMercedesModelName } from "@/lib/presentation";
 
 type Compat = Omit<HubPageData["compatibility"], "rows"> & { rows: HubCompatibilityRow[] };
 type Prices = HubPageData["prices"];
@@ -20,7 +21,7 @@ export default function HubTables({ compatibility, prices }: { compatibility: Co
       <div className="mx-auto grid w-full max-w-[1440px] grid-cols-1 gap-5 px-4 sm:px-6 lg:grid-cols-[1.62fr_1fr] lg:gap-6 lg:px-10 xl:px-14">
         {/* ================= COMPATIBILITY ================= */}
         <div className={PANEL}>
-          <h2 className="text-[21px] font-bold tracking-tight text-ink-900 dark:text-white sm:text-[24px]">{compatibility.title}</h2>
+          <h2 className="text-[21px] font-bold tracking-tight text-ink-900 dark:text-white sm:text-[24px]">{capitalizeTitleWords(compatibility.title)}</h2>
           <p className="mt-2 text-[13px] leading-[1.65] text-ink-600 dark:text-white/65">{compatibility.intro}</p>
 
           {/* Scroll container is required: six columns are wider than a phone, and
@@ -30,7 +31,7 @@ export default function HubTables({ compatibility, prices }: { compatibility: Co
               <thead>
                 <tr className="bg-[#eef2f8] dark:bg-white/[0.06]">
                   {compatibility.columns.map((c) => (
-                    <th key={c} className={TH}>{c}</th>
+                    <th key={c} className={TH}>{capitalizeTitleWords(c)}</th>
                   ))}
                 </tr>
               </thead>
@@ -41,9 +42,9 @@ export default function HubTables({ compatibility, prices }: { compatibility: Co
                       {r.modelLinks.length ? r.modelLinks.map((model, modelIndex) => (
                         <span key={model.href}>
                           {modelIndex > 0 && <span className="px-1 text-ink-400 dark:text-white/35">/</span>}
-                          <Link href={model.href} className="hover:text-primary-600 hover:underline dark:hover:text-primary-400">{model.name}</Link>
+                          <Link href={model.href} className="rounded-sm hover:text-primary-600 hover:underline focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-primary-500 dark:hover:text-primary-400">{formatMercedesModelName(capitalizeTitleWords(model.name), model.brandName)}</Link>
                         </span>
-                      )) : r.model}
+                      )) : formatMercedesClassName(r.model)}
                     </td>
                     <td className={TD}>{r.chassisHref ? <Link href={r.chassisHref} className="font-semibold text-primary-600 hover:underline dark:text-primary-400">{r.chassis}</Link> : r.chassis}</td>
                     <td className={TD}>{r.variants}</td>
@@ -70,7 +71,7 @@ export default function HubTables({ compatibility, prices }: { compatibility: Co
 
         {/* ================= PRICES ================= */}
         <div className={PANEL}>
-          <h2 className="text-[21px] font-bold tracking-tight text-ink-900 dark:text-white sm:text-[24px]">{prices.title}</h2>
+          <h2 className="text-[21px] font-bold tracking-tight text-ink-900 dark:text-white sm:text-[24px]">{capitalizeTitleWords(prices.title)}</h2>
           <p className="mt-2 text-[13px] leading-[1.65] text-ink-600 dark:text-white/65">{prices.intro}</p>
 
           <div className="mt-4 overflow-x-auto overflow-y-hidden rounded-xl border border-line dark:border-white/10">
@@ -78,7 +79,7 @@ export default function HubTables({ compatibility, prices }: { compatibility: Co
               <thead>
                 <tr className="bg-[#eef2f8] dark:bg-white/[0.06]">
                   {prices.columns.map((c) => (
-                    <th key={c} className={TH}>{c}</th>
+                    <th key={c} className={TH}>{formatEngineConditionText(capitalizeTitleWords(c))}</th>
                   ))}
                 </tr>
               </thead>

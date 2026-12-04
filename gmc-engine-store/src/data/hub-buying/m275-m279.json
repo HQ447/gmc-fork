@@ -4,12 +4,12 @@
   "hubUrl": "/engines/m275-m279",
   "subject": "Mercedes-Benz M275 / M279",
   "label": "Before you order",
-  "displayTitle": "Buying a Mercedes-Benz M275 / M279 engine – what to know before you enquire",
+  "displayTitle": "Buying A Mercedes-Benz M275 / M279 Engine – What To Know Before You Enquire",
   "intro": "Check guide pricing for your vehicle, included components, delivery arrangements and old-engine return terms before choosing a supplier.",
   "updated": "December 2026",
   "sections": [
     {
-      "heading": "How Much Does a Replacement Mercedes-Benz M275 / M279 Engine Cost?",
+      "heading": "How Much Does A Replacement Mercedes-Benz M275 / M279 Engine Cost?",
       "paragraphs": [
         "The exact price depends on your vehicle, generation, engine suffix, condition and supplier. Even vehicles using the same engine family may require different engine assemblies. Compare the guide prices below and request a quote for your exact vehicle."
       ],
@@ -18,7 +18,7 @@
       ]
     },
     {
-      "heading": "What Components Come With a Replacement Mercedes-Benz M275 / M279 Engine?",
+      "heading": "What Components Come With A Replacement Mercedes-Benz M275 / M279 Engine?",
       "paragraphs": [
         "A replacement Mercedes-Benz M275 / M279 engine is typically supplied as a long block, with the cylinder block and cylinder head assembled. Used engines are removed from donor vehicles, often vehicles that were running before dismantling. This does not mean the engine has been independently tested. Donor mileage, service history and testing records may be incomplete or unavailable. Reconditioned engine preparation and testing also vary by supplier."
       ],
@@ -34,14 +34,14 @@
       ]
     },
     {
-      "heading": "Can I Have My Mercedes-Benz M275 / M279 Engine Delivered to My Garage?",
+      "heading": "Can I Have My Mercedes-Benz M275 / M279 Engine Delivered To My Garage?",
       "paragraphs": [
         "Yes. You can request delivery directly to your garage or workshop, or another suitable UK address. Arrange delivery directly with your chosen supplier and confirm availability for your postcode.",
         "Engines are usually transported on a pallet. Check that your garage or delivery address has suitable access and unloading arrangements. Agree delivery charges, timescales and unloading requirements with the supplier before you order."
       ]
     },
     {
-      "heading": "Do I Need to Return My Old Mercedes-Benz M275 / M279 Engine?",
+      "heading": "Do I Need To Return My Old Mercedes-Benz M275 / M279 Engine?",
       "paragraphs": [
         "Not necessarily. For a non-exchange engine purchase, you can normally keep your old engine. Some suppliers offer replacement engines on an exchange basis, which may require the old unit to be returned or an additional surcharge to be paid.",
         "If you arrange fitting separately with a supplier or garage, confirm who will keep, return or dispose of your old engine. Check any collection charges, return requirements and refundable deposits before ordering.",
@@ -58,7 +58,7 @@
       "used": null,
       "reconditioned": 11500,
       "status": "Approved",
-      "scope": "10/02-09/06; European catalogue; UK VIN/specification to match; Longitudinal; 367 (500); Catalogue date window is not a complete production/VIN interval. An open end means open at catalogue compilation, not confirmed manufacture in 2026. Full original code, emissions, gearbox and assembly must match supplier unit. AJ-authorised application guide from H107. Preserve the original base scope: SL R230/R231 V12 reconditioned listing. Adjustment £0.",
+      "scope": "10/02-09/06; European catalogue; UK VIN/specification to match; Longitudinal; 367 (500); Catalogue date window is not a complete production/VIN interval. An open end means open at catalogue compilation, not confirmed manufacture in 2026. Full original code, emissions, gearbox and assembly must match supplier unit. AJ-authorised application guide from H107. Preserve the original base scope: SL R230/R231 V12 Reconditioned listing. Adjustment £0.",
       "sourceId": "H107",
       "modelUrl": "https://www.engined.co.uk/mercedes-benz-engines/cl",
       "applicationCode": "M 275.950",
@@ -76,7 +76,7 @@
       "used": null,
       "reconditioned": 11500,
       "status": "Approved",
-      "scope": "06/12 on (catalogue open end); European catalogue; UK VIN/specification to match; Longitudinal; 450 (612); Catalogue date window is not a complete production/VIN interval. An open end means open at catalogue compilation, not confirmed manufacture in 2026. Full original code, emissions, gearbox and assembly must match supplier unit. AJ-authorised application guide from H107. Preserve the original base scope: SL R230/R231 V12 reconditioned listing. Adjustment £0.",
+      "scope": "06/12 on (catalogue open end); European catalogue; UK VIN/specification to match; Longitudinal; 450 (612); Catalogue date window is not a complete production/VIN interval. An open end means open at catalogue compilation, not confirmed manufacture in 2026. Full original code, emissions, gearbox and assembly must match supplier unit. AJ-authorised application guide from H107. Preserve the original base scope: SL R230/R231 V12 Reconditioned listing. Adjustment £0.",
       "sourceId": "H107",
       "modelUrl": "https://www.engined.co.uk/mercedes-benz-engines/g-class",
       "applicationCode": "M 279.982",
@@ -94,7 +94,7 @@
       "used": null,
       "reconditioned": 11500,
       "status": "Approved",
-      "scope": "07/17 on (catalogue open end); European catalogue; UK VIN/specification to match; Longitudinal; 463 (629); Catalogue date window is not a complete production/VIN interval. An open end means open at catalogue compilation, not confirmed manufacture in 2026. Full original code, emissions, gearbox and assembly must match supplier unit. AJ-authorised application guide from H107. Preserve the original base scope: SL R230/R231 V12 reconditioned listing. Adjustment £0.",
+      "scope": "07/17 on (catalogue open end); European catalogue; UK VIN/specification to match; Longitudinal; 463 (629); Catalogue date window is not a complete production/VIN interval. An open end means open at catalogue compilation, not confirmed manufacture in 2026. Full original code, emissions, gearbox and assembly must match supplier unit. AJ-authorised application guide from H107. Preserve the original base scope: SL R230/R231 V12 Reconditioned listing. Adjustment £0.",
       "sourceId": "H107",
       "modelUrl": null,
       "applicationCode": "M 279.980",
@@ -112,7 +112,7 @@
       "used": null,
       "reconditioned": 11500,
       "status": "Approved",
-      "scope": "10/02-10/05; European catalogue; UK VIN/specification to match; Longitudinal; 367 (500); Catalogue date window is not a complete production/VIN interval. An open end means open at catalogue compilation, not confirmed manufacture in 2026. Full original code, emissions, gearbox and assembly must match supplier unit. AJ-authorised application guide from H107. Preserve the original base scope: SL R230/R231 V12 reconditioned listing. Adjustment £0.",
+      "scope": "10/02-10/05; European catalogue; UK VIN/specification to match; Longitudinal; 367 (500); Catalogue date window is not a complete production/VIN interval. An open end means open at catalogue compilation, not confirmed manufacture in 2026. Full original code, emissions, gearbox and assembly must match supplier unit. AJ-authorised application guide from H107. Preserve the original base scope: SL R230/R231 V12 Reconditioned listing. Adjustment £0.",
       "sourceId": "H107",
       "modelUrl": "https://www.engined.co.uk/mercedes-benz-engines/s-class",
       "applicationCode": "M 275.950",
@@ -130,7 +130,7 @@
       "used": null,
       "reconditioned": 11500,
       "status": "Approved",
-      "scope": "02/03-02/06; European catalogue; UK VIN/specification to match; Longitudinal; 368 (500); Catalogue date window is not a complete production/VIN interval. An open end means open at catalogue compilation, not confirmed manufacture in 2026. Full original code, emissions, gearbox and assembly must match supplier unit. AJ-authorised application guide from H107. Preserve the original base scope: SL R230/R231 V12 reconditioned listing. Adjustment £0.",
+      "scope": "02/03-02/06; European catalogue; UK VIN/specification to match; Longitudinal; 368 (500); Catalogue date window is not a complete production/VIN interval. An open end means open at catalogue compilation, not confirmed manufacture in 2026. Full original code, emissions, gearbox and assembly must match supplier unit. AJ-authorised application guide from H107. Preserve the original base scope: SL R230/R231 V12 Reconditioned listing. Adjustment £0.",
       "sourceId": "H107",
       "modelUrl": "https://www.engined.co.uk/mercedes-benz-engines/sl",
       "applicationCode": "M 275.951",
