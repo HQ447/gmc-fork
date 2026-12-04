@@ -248,7 +248,7 @@ export default function HubHero({ data }: { data: HubPageData & { hero: Hero } }
                   value={rc.reg} onChange={rc.onChange} name="reg" autoComplete="off" aria-label="Vehicle registration"
                   // 16px on mobile: anything smaller makes iOS Safari zoom the
                   // viewport on focus, which reads as a broken layout
-                  className="min-w-0 flex-1 bg-transparent px-3 text-base font-semibold tracking-wide text-ink-900 outline-none placeholder:text-ink-400 dark:bg-[#ffcc00] dark:px-4 dark:text-[17px] dark:font-extrabold dark:text-black dark:placeholder:text-black/55 sm:text-[14px] lg:text-center lg:text-[24px]"
+                  className="min-w-0 flex-1 bg-transparent px-3 text-base font-semibold tracking-wide text-ink-900 outline-none placeholder:text-ink-400 dark:bg-[#ffcc00] dark:px-4 dark:text-[17px] dark:font-extrabold dark:text-black dark:placeholder:text-black/55 sm:text-[14px] lg:text-center lg:text-[24px] lg:placeholder:text-[24px] dark:lg:text-[24px] dark:lg:placeholder:text-[24px]"
                 />
                 <button type="submit" className="inline-flex shrink-0 items-center gap-2 rounded-lg bg-primary-600 px-4 py-2.5 text-[14px] font-bold text-white transition-colors hover:bg-primary-500 dark:rounded-none dark:bg-[#0751a0] dark:px-3 dark:text-white dark:hover:bg-[#0b63c0] sm:px-5">
                   {h.regCheck.buttonText}

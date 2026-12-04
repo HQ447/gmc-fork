@@ -449,11 +449,11 @@
   .costIcon { width: 40px; height: 40px; flex-basis: 40px; font-size: 25px; }
   .table { min-width: 500px; font-size: 12px; }
   .section:not([data-buying-scope="hub"]) .table:not(.hubTable) { width: 100%; min-width: 0; table-layout: fixed; }
-  .section:not([data-buying-scope="hub"]) .table:not(.hubTable) th:first-child { width: 22%; }
+  .section:not([data-buying-scope="hub"]) .table:not(.hubTable) th:first-child { width: 33.333%; }
   .section:not([data-buying-scope="hub"]) .table:not(.hubTable) thead th:nth-child(2),
-  .section:not([data-buying-scope="hub"]) .table:not(.hubTable) tbody td:nth-child(2) { width: 39%; min-width: 7ch; }
+  .section:not([data-buying-scope="hub"]) .table:not(.hubTable) tbody td:nth-child(2) { width: 33.333%; min-width: 0; }
   .section:not([data-buying-scope="hub"]) .table:not(.hubTable) thead th:nth-child(3),
-  .section:not([data-buying-scope="hub"]) .table:not(.hubTable) tbody td:nth-child(3) { width: 39%; min-width: 13ch; }
+  .section:not([data-buying-scope="hub"]) .table:not(.hubTable) tbody td:nth-child(3) { width: 33.333%; min-width: 0; }
   .hubTable { width: 48.35ch; min-width: 48.35ch; table-layout: fixed; }
   .table th,
   .table td { padding: 4px 2px; }

@@ -1,5 +1,6 @@
 import Link from "next/link";
 import Icon from "../Icon";
+import UkFlag from "../UkFlag";
 import type { ModelPageData } from "@/lib/model";
 import { resolveHref } from "@/lib/links";
 import { brandSlugFor } from "@/lib/slugs";
@@ -72,16 +73,26 @@ export default function ModelHero({ data, trustBadges }: { data: Data; trustBadg
             <HeroBulletList items={data.bullets} label="Engine family guide prices" className="model-hero-bullets mt-2 max-w-[560px]" textClassName="text-[13px] leading-relaxed text-white/85 sm:text-[14px]" expandParentheticals labelLinks={engineBulletLinks} labelLinkClassName="text-primary-400 hover:text-primary-300" />
             {data.longDescription && <p className="mt-2 max-w-lg text-[12px] leading-relaxed text-white/55">{data.longDescription}</p>}
 
-            <form id="reg-check" className="relative mt-5 h-[54px] w-full max-w-[580px] overflow-hidden rounded-lg border border-primary-500/30 bg-white shadow-[0_18px_40px_-18px_rgba(0,0,0,0.65),0_0_30px_-14px_rgba(96,165,250,0.55)] lg:mt-6 lg:h-[60px]">
-              <div className="relative flex h-full items-stretch">
-                <span className="flex w-[46px] shrink-0 items-center justify-center bg-[#174bb6] text-[12px] font-extrabold tracking-wide text-white sm:w-[58px] sm:text-[13px]">{data.regCheck.countryFlag}</span>
-                <label htmlFor="model-hero-reg" className="sr-only">Vehicle registration</label>
-                <input id="model-hero-reg" type="text" placeholder={data.regCheck.placeholder} className="min-w-0 flex-1 bg-white px-2.5 text-[12px] font-semibold tracking-wide text-ink-700 outline-none placeholder:text-ink-500 sm:px-4 sm:text-[13px]" />
-                <button type="submit" className="inline-flex shrink-0 items-center justify-center gap-1.5 whitespace-nowrap bg-[#174bb6] px-3 text-[11px] font-extrabold text-white transition-all duration-200 ease-out hover:bg-[#2058c7] hover:shadow-cta sm:gap-2 sm:px-6 sm:text-[14px]">
-                  {data.regCheck.buttonText}
-                  <Icon name="arrow-right" className="h-3.5 w-3.5 sm:h-4 sm:w-4" />
-                </button>
-              </div>
+            <form id="reg-check" className="mt-4 flex max-w-[560px] items-stretch overflow-hidden rounded-xl border border-line bg-white p-1 shadow-[0_18px_40px_-18px_rgba(8,16,32,0.45)] dark:min-h-[68px] dark:rounded-[10px] dark:border-[3px] dark:border-black dark:bg-[#ffcc00] dark:p-0 dark:shadow-none lg:mt-5">
+              <span className="flex shrink-0 items-center gap-1.5 rounded-lg border border-line px-2.5 dark:w-[58px] dark:flex-col dark:justify-center dark:gap-1 dark:self-stretch dark:rounded-none dark:border-0 dark:bg-[#0751a0] dark:px-1">
+                <UkFlag className="h-4 w-6 rounded-sm dark:h-5 dark:w-7" />
+                <span className="text-[12px] font-bold text-ink-700 dark:text-[16px] dark:leading-none dark:text-[#ffcc00]">{data.regCheck.countryFlag === "GB" ? "UK" : data.regCheck.countryFlag}</span>
+                <Icon name="chevron-down" className="h-3.5 w-3.5 text-ink-500 dark:hidden" />
+              </span>
+              <label htmlFor="model-hero-reg" className="sr-only">Vehicle registration</label>
+              <input
+                id="model-hero-reg"
+                type="text"
+                placeholder="REG HERE"
+                name="reg"
+                autoComplete="off"
+                aria-label="Vehicle registration"
+                className="min-w-0 flex-1 bg-transparent px-3 text-base font-semibold tracking-wide text-ink-900 outline-none placeholder:text-ink-400 dark:bg-[#ffcc00] dark:px-4 dark:text-[17px] dark:font-extrabold dark:text-black dark:placeholder:text-black/55 sm:text-[14px] lg:text-center lg:text-[24px] lg:placeholder:text-[24px] dark:lg:text-[24px] dark:lg:placeholder:text-[24px]"
+              />
+              <button type="submit" className="inline-flex shrink-0 items-center gap-2 rounded-lg bg-primary-600 px-4 py-2.5 text-[14px] font-bold text-white transition-colors hover:bg-primary-500 dark:rounded-none dark:bg-[#0751a0] dark:px-3 dark:text-white dark:hover:bg-[#0b63c0] sm:px-5">
+                {data.regCheck.buttonText}
+                <Icon name="arrow-right" className="h-4 w-4" />
+              </button>
             </form>
           </div>
 
