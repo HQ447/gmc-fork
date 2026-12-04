@@ -236,7 +236,7 @@ export default function BrandBuyingSections(props: BuyingSectionsProps) {
   const brandData = "data" in props ? props.data : undefined;
   const isHub = Boolean(hubData);
   const data = hubData ?? brandData!;
-  const subject = hubData?.subject ?? ("subject" in props ? props.subject : "");
+  const subject = hubData?.subject ?? ("subject" in props ? props.subject : undefined) ?? "";
   const artwork = props.artwork ?? {};
   const theme = props.theme;
   const linkHubRows = !isHub && props.linkHubRows === true;
