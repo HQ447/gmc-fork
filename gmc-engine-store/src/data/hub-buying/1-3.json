@@ -1,0 +1,153 @@
+{
+  "version": "1.0-rollout",
+  "hubId": "EH002",
+  "hubUrl": "/engines/1-3",
+  "subject": "Vauxhall 1.3 CDTI Multijet",
+  "label": "Before you order",
+  "displayTitle": "Buying a Vauxhall 1.3 CDTI Multijet engine – what to know before you enquire",
+  "intro": "Check guide pricing for your vehicle, included components, delivery arrangements and old-engine return terms before choosing a supplier.",
+  "updated": "December 2026",
+  "sections": [
+    {
+      "heading": "How Much Does a Replacement Vauxhall 1.3 CDTI Multijet Engine Cost?",
+      "paragraphs": [
+        "The exact price depends on your vehicle, generation, engine suffix, condition and supplier. Even vehicles using the same engine family may require different engine assemblies. Compare the guide prices below and request a quote for your exact vehicle."
+      ],
+      "after": [
+        "Enter your registration or provide your exact engine code to request quotes. Confirm fitment, total price and included components with the supplier before buying."
+      ]
+    },
+    {
+      "heading": "What Components Come With a Replacement Vauxhall 1.3 CDTI Multijet Engine?",
+      "paragraphs": [
+        "A replacement Vauxhall 1.3 CDTI Multijet engine is typically supplied as a long block, with the cylinder block and cylinder head assembled. Used engines are removed from donor vehicles, often vehicles that were running before dismantling. This does not mean the engine has been independently tested. Donor mileage, service history and testing records may be incomplete or unavailable. Reconditioned engine preparation and testing also vary by supplier."
+      ],
+      "listLabel": "Not normally included in a long-block engine price:",
+      "items": [
+        "Turbocharger, where applicable",
+        "Fuel injectors and high-pressure fuel pump, where applicable",
+        "Ancillaries such as the alternator, starter motor and air-conditioning compressor",
+        "Fitting or installation labour"
+      ],
+      "after": [
+        "Your garage may be able to transfer suitable components from your original engine. Ask the supplier to confirm the exact components, condition, any available history and testing evidence, and the price of any additional parts before you buy."
+      ]
+    },
+    {
+      "heading": "Can I Have My Vauxhall 1.3 CDTI Multijet Engine Delivered to My Garage?",
+      "paragraphs": [
+        "Yes. You can request delivery directly to your garage or workshop, or another suitable UK address. Arrange delivery directly with your chosen supplier and confirm availability for your postcode.",
+        "Engines are usually transported on a pallet. Check that your garage or delivery address has suitable access and unloading arrangements. Agree delivery charges, timescales and unloading requirements with the supplier before you order."
+      ]
+    },
+    {
+      "heading": "Do I Need to Return My Old Vauxhall 1.3 CDTI Multijet Engine?",
+      "paragraphs": [
+        "Not necessarily. For a non-exchange engine purchase, you can normally keep your old engine. Some suppliers offer replacement engines on an exchange basis, which may require the old unit to be returned or an additional surcharge to be paid.",
+        "If you arrange fitting separately with a supplier or garage, confirm who will keep, return or dispose of your old engine. Check any collection charges, return requirements and refundable deposits before ordering.",
+        "Do not send your old engine to ENGINED; arrange any return or collection directly with your supplier."
+      ]
+    }
+  ],
+  "rows": [
+    {
+      "id": "EH002-APP0078",
+      "make": "Suzuki",
+      "model": "Suzuki Ignis",
+      "chassis": "Ignis II · 1.3 DDiS · Z13DT",
+      "used": 995,
+      "reconditioned": 1495,
+      "status": "Approved",
+      "scope": "12/03 on (catalogue open end); European catalogue; UK VIN/specification to match; Transverse; 51 (70); Catalogue date window is not a complete production/VIN interval. An open end means open at catalogue compilation, not confirmed manufacture in 2026. Full original code, emissions, gearbox and assembly must match supplier unit. AJ-authorised application guide from A166. Preserve the original base scope: Passenger Car — Corsa / Astra / Meriva (2006–2019). Adjustment £0.",
+      "sourceId": "A166",
+      "modelUrl": "https://www.engined.co.uk/suzuki-engines/ignis",
+      "applicationCode": "Z13DT",
+      "applicationDates": "12/03 on (catalogue open end)",
+      "market": "European catalogue; UK VIN/specification to match",
+      "evidence": "https://www.mann-filter.com/content/dam/mann-filter/communication-media/brochures-catalogs/mann-filter-catalog-cars-transporters-2024-26-interactive.pdf#page=421",
+      "priceBasis": "Application guide from 2 Dec workbook; same-family reuse where applicable, not a confirmed supplier offer",
+      "sourceApproval": "AJ, 2 December 2026: existing guides accepted; same-family application reuse permitted; maximum adjustment £100. This row uses £0 adjustment."
+    },
+    {
+      "id": "EH002-APP0080",
+      "make": "Suzuki",
+      "model": "Suzuki Swift",
+      "chassis": "AZG/AZH · 1.3 DDis (AZG) · D13A",
+      "used": 995,
+      "reconditioned": 1495,
+      "status": "Approved",
+      "scope": "09/10 on (catalogue open end); European catalogue; UK VIN/specification to match; Transverse; 55 (75); Catalogue date window is not a complete production/VIN interval. An open end means open at catalogue compilation, not confirmed manufacture in 2026. Full original code, emissions, gearbox and assembly must match supplier unit. AJ-authorised application guide from A166. Preserve the original base scope: Passenger Car — Corsa / Astra / Meriva (2006–2019). Adjustment £0.",
+      "sourceId": "A166",
+      "modelUrl": "https://www.engined.co.uk/suzuki-engines/swift",
+      "applicationCode": "D13A",
+      "applicationDates": "09/10 on (catalogue open end)",
+      "market": "European catalogue; UK VIN/specification to match",
+      "evidence": "https://www.mann-filter.com/content/dam/mann-filter/communication-media/brochures-catalogs/mann-filter-catalog-cars-transporters-2024-26-interactive.pdf#page=422",
+      "priceBasis": "Application guide from 2 Dec workbook; same-family reuse where applicable, not a confirmed supplier offer",
+      "sourceApproval": "AJ, 2 December 2026: existing guides accepted; same-family application reuse permitted; maximum adjustment £100. This row uses £0 adjustment."
+    },
+    {
+      "id": "EH002-APP0085",
+      "make": "Vauxhall",
+      "model": "Vauxhall Astra",
+      "chassis": "Astra Mk V · 1.3 CDTI · Z13DTH",
+      "used": 995,
+      "reconditioned": 1495,
+      "status": "Approved",
+      "scope": "04/05-11/10; European catalogue; UK VIN/specification to match; Transverse; 66 (90); Catalogue date window is not a complete production/VIN interval. An open end means open at catalogue compilation, not confirmed manufacture in 2026. Full original code, emissions, gearbox and assembly must match supplier unit. AJ-authorised application guide from H045. Preserve the original base scope: Vauxhall Corsa/Astra/Meriva passenger group. Adjustment £0.",
+      "sourceId": "H045",
+      "modelUrl": "https://www.engined.co.uk/vauxhall-engines/astra",
+      "applicationCode": "Z13DTH",
+      "applicationDates": "04/05-11/10",
+      "market": "European catalogue; UK VIN/specification to match",
+      "evidence": "https://www.mann-filter.com/content/dam/mann-filter/communication-media/brochures-catalogs/mann-filter-catalog-cars-transporters-2024-26-interactive.pdf#page=442",
+      "priceBasis": "Application guide from 2 Dec workbook; same-family reuse where applicable, not a confirmed supplier offer",
+      "sourceApproval": "AJ, 2 December 2026: existing guides accepted; same-family application reuse permitted; maximum adjustment £100. This row uses £0 adjustment."
+    },
+    {
+      "id": "EH002-APP0094",
+      "make": "Vauxhall",
+      "model": "Vauxhall Corsa",
+      "chassis": "X15 · 1.3 CDTI (X15) · B13DTE",
+      "used": 995,
+      "reconditioned": 1495,
+      "status": "Approved",
+      "scope": "09/14 on (catalogue open end); European catalogue; UK VIN/specification to match; Transverse; 70 (95); Source groups code variants under one model/date row; serial/VIN determines the original revision. Catalogue date window is not a complete production/VIN interval. An open end means open at catalogue compilation, not confirmed manufacture in 2026. Full original code, emissions, gearbox and assembly must match supplier unit. AJ-authorised application guide from H045. Preserve the original base scope: Vauxhall Corsa/Astra/Meriva passenger group. Adjustment £0.",
+      "sourceId": "H045",
+      "modelUrl": "https://www.engined.co.uk/vauxhall-engines/corsa",
+      "applicationCode": "B13DTE",
+      "applicationDates": "09/14 on (catalogue open end)",
+      "market": "European catalogue; UK VIN/specification to match",
+      "evidence": "https://www.mann-filter.com/content/dam/mann-filter/communication-media/brochures-catalogs/mann-filter-catalog-cars-transporters-2024-26-interactive.pdf#page=445",
+      "priceBasis": "Application guide from 2 Dec workbook; same-family reuse where applicable, not a confirmed supplier offer",
+      "sourceApproval": "AJ, 2 December 2026: existing guides accepted; same-family application reuse permitted; maximum adjustment £100. This row uses £0 adjustment."
+    },
+    {
+      "id": "EH002-APP0105",
+      "make": "Vauxhall",
+      "model": "Vauxhall Combo",
+      "chassis": "X12 · 1.3 CDTi (X12) · A13FD",
+      "used": 1095,
+      "reconditioned": 1595,
+      "status": "Approved",
+      "scope": "02/12 on (catalogue open end); European catalogue; UK VIN/specification to match; Transverse; 59 (80); Catalogue date window is not a complete production/VIN interval. An open end means open at catalogue compilation, not confirmed manufacture in 2026. Full original code, emissions, gearbox and assembly must match supplier unit. AJ-authorised application guide from A167. Preserve the original base scope: Light Commercial — Combo / Corsavan (2006–2018). Adjustment £0.",
+      "sourceId": "A167",
+      "modelUrl": "https://www.engined.co.uk/vauxhall-engines/combo",
+      "applicationCode": "A13FD",
+      "applicationDates": "02/12 on (catalogue open end)",
+      "market": "European catalogue; UK VIN/specification to match",
+      "evidence": "https://www.mann-filter.com/content/dam/mann-filter/communication-media/brochures-catalogs/mann-filter-catalog-cars-transporters-2024-26-interactive.pdf#page=452",
+      "priceBasis": "Application guide from 2 Dec workbook; same-family reuse where applicable, not a confirmed supplier offer",
+      "sourceApproval": "AJ, 2 December 2026: existing guides accepted; same-family application reuse permitted; maximum adjustment £100. This row uses £0 adjustment."
+    }
+  ],
+  "summaryIds": [
+    "EH002-APP0078",
+    "EH002-APP0080",
+    "EH002-APP0085",
+    "EH002-APP0094",
+    "EH002-APP0105"
+  ],
+  "footnote": "December 2026 engine-only guide prices for selected applications. These are starting prices, not averages or confirmed offers. Delivery, fitting and any exchange charges are confirmed by your supplier. Where no approved application price is available, request a quote. A shared engine family does not establish interchangeability; some guides use authorised same-family price reuse. Catalogue applications require UK vehicle specification checks.",
+  "closingNote": "ENGINED connects buyers with independent UK engine suppliers. Purchases, warranty, delivery, returns and other terms are agreed directly with your chosen supplier, subject to applicable law."
+}

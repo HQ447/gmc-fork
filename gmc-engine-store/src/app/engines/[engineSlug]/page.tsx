@@ -8,8 +8,8 @@ import HubApplications from "@/components/hub/HubApplications";
 import HubTables from "@/components/hub/HubTables";
 import HubWhatYouGet from "@/components/hub/HubWhatYouGet";
 import HubFaqs from "@/components/hub/HubFaqs";
-import BrandBuyingSections, { type HubBeforeYouOrderData } from "@/components/brand/BrandBuyingSections";
-import om651BuyingData from "@/data/hub-buying/om651.json";
+import BrandBuyingSections from "@/components/brand/BrandBuyingSections";
+import hubBuyingDataBySlug from "@/data/hub-buying";
 import PageJsonLd from "@/components/PageJsonLd";
 import { getHubData, hubSlugs } from "@/lib/hub";
 import { getListingsForEngine, modelLinksForCompatibility } from "@/lib/listingRelationships";
@@ -51,8 +51,11 @@ export default function EngineHubPage({ params }: { params: Params }) {
   const data = getHubData(params.engineSlug);
   if (!data) notFound();
   const schema = (data as typeof data & { schema?: string | Record<string, unknown> }).schema;
-  const isOm651Preview = params.engineSlug === "om651";
-  const om651Artwork = "/images/engines/Mercedes/mercedes-om651-engine-hub-cropped.webp";
+  const hubBuyingData = hubBuyingDataBySlug[params.engineSlug];
+  if (!hubBuyingData) throw new Error(`Missing Before You Order content for hub ${params.engineSlug}`);
+  const engineArtwork = params.engineSlug === "om651"
+    ? "/images/engines/Mercedes/mercedes-om651-engine-hub-cropped.webp"
+    : data.hero.heroImage;
 
   return (
     <>
@@ -63,10 +66,10 @@ export default function EngineHubPage({ params }: { params: Params }) {
           <HubApplications data={data.applications} listings={getListingsForEngine(params.engineSlug)} />
           <HubTables compatibility={data.compatibility} prices={data.prices} />
           <HubWhatYouGet data={data.whatYouGet} />
-          {isOm651Preview && <BrandBuyingSections
-            hubData={om651BuyingData as HubBeforeYouOrderData}
+          <BrandBuyingSections
+            hubData={hubBuyingData}
             artwork={{
-              engine: { light: om651Artwork, dark: om651Artwork },
+              engine: { light: engineArtwork, dark: engineArtwork },
               ...sharedBeforeYouOrderArtwork,
             }}
             quoteHref={data.cta.buttonHref}
@@ -81,7 +84,7 @@ export default function EngineHubPage({ params }: { params: Params }) {
               const logo = brandLogoForName(make);
               return logo ? <Image src={logo} alt="" width={28} height={28} /> : null;
             }}
-          />}
+          />
           <HubFaqs faqs={data.faqs} cta={data.cta} />
         </main>
       </ModelThemeShell>

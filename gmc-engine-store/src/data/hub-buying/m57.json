@@ -1,0 +1,153 @@
+{
+  "version": "1.0-rollout",
+  "hubId": "EH084",
+  "hubUrl": "/engines/m57",
+  "subject": "BMW M57",
+  "label": "Before you order",
+  "displayTitle": "Buying a BMW M57 engine – what to know before you enquire",
+  "intro": "Check guide pricing for your vehicle, included components, delivery arrangements and old-engine return terms before choosing a supplier.",
+  "updated": "December 2026",
+  "sections": [
+    {
+      "heading": "How Much Does a Replacement BMW M57 Engine Cost?",
+      "paragraphs": [
+        "The exact price depends on your vehicle, generation, engine suffix, condition and supplier. Even vehicles using the same engine family may require different engine assemblies. Compare the guide prices below and request a quote for your exact vehicle."
+      ],
+      "after": [
+        "Enter your registration or provide your exact engine code to request quotes. Confirm fitment, total price and included components with the supplier before buying."
+      ]
+    },
+    {
+      "heading": "What Components Come With a Replacement BMW M57 Engine?",
+      "paragraphs": [
+        "A replacement BMW M57 engine is typically supplied as a long block, with the cylinder block and cylinder head assembled. Used engines are removed from donor vehicles, often vehicles that were running before dismantling. This does not mean the engine has been independently tested. Donor mileage, service history and testing records may be incomplete or unavailable. Reconditioned engine preparation and testing also vary by supplier."
+      ],
+      "listLabel": "Not normally included in a long-block engine price:",
+      "items": [
+        "Turbocharger, where applicable",
+        "Fuel injectors and high-pressure fuel pump, where applicable",
+        "Ancillaries such as the alternator, starter motor and air-conditioning compressor",
+        "Fitting or installation labour"
+      ],
+      "after": [
+        "Your garage may be able to transfer suitable components from your original engine. Ask the supplier to confirm the exact components, condition, any available history and testing evidence, and the price of any additional parts before you buy."
+      ]
+    },
+    {
+      "heading": "Can I Have My BMW M57 Engine Delivered to My Garage?",
+      "paragraphs": [
+        "Yes. You can request delivery directly to your garage or workshop, or another suitable UK address. Arrange delivery directly with your chosen supplier and confirm availability for your postcode.",
+        "Engines are usually transported on a pallet. Check that your garage or delivery address has suitable access and unloading arrangements. Agree delivery charges, timescales and unloading requirements with the supplier before you order."
+      ]
+    },
+    {
+      "heading": "Do I Need to Return My Old BMW M57 Engine?",
+      "paragraphs": [
+        "Not necessarily. For a non-exchange engine purchase, you can normally keep your old engine. Some suppliers offer replacement engines on an exchange basis, which may require the old unit to be returned or an additional surcharge to be paid.",
+        "If you arrange fitting separately with a supplier or garage, confirm who will keep, return or dispose of your old engine. Check any collection charges, return requirements and refundable deposits before ordering.",
+        "Do not send your old engine to ENGINED; arrange any return or collection directly with your supplier."
+      ]
+    }
+  ],
+  "rows": [
+    {
+      "id": "EH084-APP0018",
+      "make": "BMW",
+      "model": "BMW 5 Series",
+      "chassis": "E39 · 525 d (E39) · M 57 D 25",
+      "used": 1695,
+      "reconditioned": 2850,
+      "status": "Approved",
+      "scope": "02/00-07/04; European catalogue; UK VIN/specification to match; Longitudinal; 120 (163); Catalogue date window is not a complete production/VIN interval. An open end means open at catalogue compilation, not confirmed manufacture in 2026. Full original code, emissions, gearbox and assembly must match supplier unit. AJ-authorised application guide from A035. Preserve the original base scope: M57 Early Saloon (E46/E39). Adjustment £0.",
+      "sourceId": "A035",
+      "modelUrl": "https://www.engined.co.uk/bmw-engines/5-series",
+      "applicationCode": "M 57 D 25",
+      "applicationDates": "02/00-07/04",
+      "market": "European catalogue; UK VIN/specification to match",
+      "evidence": "https://www.mann-filter.com/content/dam/mann-filter/communication-media/brochures-catalogs/mann-filter-catalog-cars-transporters-2024-26-interactive.pdf#page=93",
+      "priceBasis": "Application guide from 2 Dec workbook; same-family reuse where applicable, not a confirmed supplier offer",
+      "sourceApproval": "AJ, 2 December 2026: existing guides accepted; same-family application reuse permitted; maximum adjustment £100. This row uses £0 adjustment."
+    },
+    {
+      "id": "EH084-APP0030",
+      "make": "BMW",
+      "model": "BMW X3",
+      "chassis": "E83 · 3.0 d (E83) · M 57 D 30",
+      "used": 1795,
+      "reconditioned": 2850,
+      "status": "Approved",
+      "scope": "12/03-10/05; European catalogue; UK VIN/specification to match; Longitudinal; 150 (204); Catalogue date window is not a complete production/VIN interval. An open end means open at catalogue compilation, not confirmed manufacture in 2026. Full original code, emissions, gearbox and assembly must match supplier unit. AJ-authorised application guide from A038. Preserve the original base scope: M57 Early SUV (E53/E83). Adjustment £0.",
+      "sourceId": "A038",
+      "modelUrl": "https://www.engined.co.uk/bmw-engines/x3",
+      "applicationCode": "M 57 D 30",
+      "applicationDates": "12/03-10/05",
+      "market": "European catalogue; UK VIN/specification to match",
+      "evidence": "https://www.mann-filter.com/content/dam/mann-filter/communication-media/brochures-catalogs/mann-filter-catalog-cars-transporters-2024-26-interactive.pdf#page=105",
+      "priceBasis": "Application guide from 2 Dec workbook; same-family reuse where applicable, not a confirmed supplier offer",
+      "sourceApproval": "AJ, 2 December 2026: existing guides accepted; same-family application reuse permitted; maximum adjustment £100. This row uses £0 adjustment."
+    },
+    {
+      "id": "EH084-APP0027",
+      "make": "BMW",
+      "model": "BMW 7 Series",
+      "chassis": "E65 · 730 d (E65) · M 57 D 30",
+      "used": 1895,
+      "reconditioned": 2950,
+      "status": "Approved",
+      "scope": "09/02-04/05; European catalogue; UK VIN/specification to match; Longitudinal; 160 (218); Catalogue date window is not a complete production/VIN interval. An open end means open at catalogue compilation, not confirmed manufacture in 2026. Full original code, emissions, gearbox and assembly must match supplier unit. AJ-authorised application guide from A037. Preserve the original base scope: M57 7 Series (E38/E65). Adjustment £0.",
+      "sourceId": "A037",
+      "modelUrl": "https://www.engined.co.uk/bmw-engines/7-series",
+      "applicationCode": "M 57 D 30",
+      "applicationDates": "09/02-04/05",
+      "market": "European catalogue; UK VIN/specification to match",
+      "evidence": "https://www.mann-filter.com/content/dam/mann-filter/communication-media/brochures-catalogs/mann-filter-catalog-cars-transporters-2024-26-interactive.pdf#page=100",
+      "priceBasis": "Application guide from 2 Dec workbook; same-family reuse where applicable, not a confirmed supplier offer",
+      "sourceApproval": "AJ, 2 December 2026: existing guides accepted; same-family application reuse permitted; maximum adjustment £100. This row uses £0 adjustment."
+    },
+    {
+      "id": "EH084-APP0020",
+      "make": "BMW",
+      "model": "BMW 5 Series",
+      "chassis": "E60 · 525 d (E60/61) · M 57 D 25",
+      "used": 1995,
+      "reconditioned": 3150,
+      "status": "Approved",
+      "scope": "03/04-02/07; European catalogue; UK VIN/specification to match; Longitudinal; 130 (177); Catalogue date window is not a complete production/VIN interval. An open end means open at catalogue compilation, not confirmed manufacture in 2026. Full original code, emissions, gearbox and assembly must match supplier unit. AJ-authorised application guide from A036. Preserve the original base scope: M57 E6x Chassis (E60/E63). Adjustment £0.",
+      "sourceId": "A036",
+      "modelUrl": "https://www.engined.co.uk/bmw-engines/5-series",
+      "applicationCode": "M 57 D 25",
+      "applicationDates": "03/04-02/07",
+      "market": "European catalogue; UK VIN/specification to match",
+      "evidence": "https://www.mann-filter.com/content/dam/mann-filter/communication-media/brochures-catalogs/mann-filter-catalog-cars-transporters-2024-26-interactive.pdf#page=94",
+      "priceBasis": "Application guide from 2 Dec workbook; same-family reuse where applicable, not a confirmed supplier offer",
+      "sourceApproval": "AJ, 2 December 2026: existing guides accepted; same-family application reuse permitted; maximum adjustment £100. This row uses £0 adjustment."
+    },
+    {
+      "id": "EH084-APP0040",
+      "make": "BMW",
+      "model": "BMW X6",
+      "chassis": "E71 · 30dX (E71) · M57 D30",
+      "used": 2395,
+      "reconditioned": 3650,
+      "status": "Approved",
+      "scope": "04/08-03/10; European catalogue; UK VIN/specification to match; Longitudinal; 173 (235); Catalogue date window is not a complete production/VIN interval. An open end means open at catalogue compilation, not confirmed manufacture in 2026. Full original code, emissions, gearbox and assembly must match supplier unit. AJ-authorised application guide from A039. Preserve the original base scope: M57TU2 Late SUV (E70/E71). Adjustment £0.",
+      "sourceId": "A039",
+      "modelUrl": "https://www.engined.co.uk/bmw-engines/x6",
+      "applicationCode": "M57 D30",
+      "applicationDates": "04/08-03/10",
+      "market": "European catalogue; UK VIN/specification to match",
+      "evidence": "https://www.mann-filter.com/content/dam/mann-filter/communication-media/brochures-catalogs/mann-filter-catalog-cars-transporters-2024-26-interactive.pdf#page=109",
+      "priceBasis": "Application guide from 2 Dec workbook; same-family reuse where applicable, not a confirmed supplier offer",
+      "sourceApproval": "AJ, 2 December 2026: existing guides accepted; same-family application reuse permitted; maximum adjustment £100. This row uses £0 adjustment."
+    }
+  ],
+  "summaryIds": [
+    "EH084-APP0018",
+    "EH084-APP0030",
+    "EH084-APP0027",
+    "EH084-APP0020",
+    "EH084-APP0040"
+  ],
+  "footnote": "December 2026 engine-only guide prices for selected applications. These are starting prices, not averages or confirmed offers. Delivery, fitting and any exchange charges are confirmed by your supplier. Where no approved application price is available, request a quote. A shared engine family does not establish interchangeability; some guides use authorised same-family price reuse. Catalogue applications require UK vehicle specification checks.",
+  "closingNote": "ENGINED connects buyers with independent UK engine suppliers. Purchases, warranty, delivery, returns and other terms are agreed directly with your chosen supplier, subject to applicable law."
+}

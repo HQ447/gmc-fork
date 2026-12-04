@@ -1,0 +1,153 @@
+{
+  "version": "1.0-rollout",
+  "hubId": "EH091",
+  "hubUrl": "/engines/n20",
+  "subject": "BMW N20",
+  "label": "Before you order",
+  "displayTitle": "Buying a BMW N20 engine – what to know before you enquire",
+  "intro": "Check guide pricing for your vehicle, included components, delivery arrangements and old-engine return terms before choosing a supplier.",
+  "updated": "December 2026",
+  "sections": [
+    {
+      "heading": "How Much Does a Replacement BMW N20 Engine Cost?",
+      "paragraphs": [
+        "The exact price depends on your vehicle, generation, engine suffix, condition and supplier. Even vehicles using the same engine family may require different engine assemblies. Compare the guide prices below and request a quote for your exact vehicle."
+      ],
+      "after": [
+        "Enter your registration or provide your exact engine code to request quotes. Confirm fitment, total price and included components with the supplier before buying."
+      ]
+    },
+    {
+      "heading": "What Components Come With a Replacement BMW N20 Engine?",
+      "paragraphs": [
+        "A replacement BMW N20 engine is typically supplied as a long block, with the cylinder block and cylinder head assembled. Used engines are removed from donor vehicles, often vehicles that were running before dismantling. This does not mean the engine has been independently tested. Donor mileage, service history and testing records may be incomplete or unavailable. Reconditioned engine preparation and testing also vary by supplier."
+      ],
+      "listLabel": "Not normally included in a long-block engine price:",
+      "items": [
+        "Turbocharger, where applicable",
+        "Fuel injectors and high-pressure fuel pump, where applicable",
+        "Ancillaries such as the alternator, starter motor and air-conditioning compressor",
+        "Fitting or installation labour"
+      ],
+      "after": [
+        "Your garage may be able to transfer suitable components from your original engine. Ask the supplier to confirm the exact components, condition, any available history and testing evidence, and the price of any additional parts before you buy."
+      ]
+    },
+    {
+      "heading": "Can I Have My BMW N20 Engine Delivered to My Garage?",
+      "paragraphs": [
+        "Yes. You can request delivery directly to your garage or workshop, or another suitable UK address. Arrange delivery directly with your chosen supplier and confirm availability for your postcode.",
+        "Engines are usually transported on a pallet. Check that your garage or delivery address has suitable access and unloading arrangements. Agree delivery charges, timescales and unloading requirements with the supplier before you order."
+      ]
+    },
+    {
+      "heading": "Do I Need to Return My Old BMW N20 Engine?",
+      "paragraphs": [
+        "Not necessarily. For a non-exchange engine purchase, you can normally keep your old engine. Some suppliers offer replacement engines on an exchange basis, which may require the old unit to be returned or an additional surcharge to be paid.",
+        "If you arrange fitting separately with a supplier or garage, confirm who will keep, return or dispose of your old engine. Check any collection charges, return requirements and refundable deposits before ordering.",
+        "Do not send your old engine to ENGINED; arrange any return or collection directly with your supplier."
+      ]
+    }
+  ],
+  "rows": [
+    {
+      "id": "EH091-APP0046",
+      "make": "BMW",
+      "model": "BMW X1",
+      "chassis": "E84 · 16 i (E84) · N20B16A",
+      "used": 1495,
+      "reconditioned": 1995,
+      "status": "Approved",
+      "scope": "03/13-06/15; European catalogue; UK VIN/specification to match; Longitudinal; 105 (143); Catalogue date window is not a complete production/VIN interval. An open end means open at catalogue compilation, not confirmed manufacture in 2026. Full original code, emissions, gearbox and assembly must match supplier unit. AJ-authorised application guide from A011. Preserve the original base scope: X1 (E84) N20. Adjustment £0.",
+      "sourceId": "A011",
+      "modelUrl": "https://www.engined.co.uk/bmw-engines/x1",
+      "applicationCode": "N20B16A",
+      "applicationDates": "03/13-06/15",
+      "market": "European catalogue; UK VIN/specification to match",
+      "evidence": "https://www.mann-filter.com/content/dam/mann-filter/communication-media/brochures-catalogs/mann-filter-catalog-cars-transporters-2024-26-interactive.pdf#page=102",
+      "priceBasis": "Application guide from 2 Dec workbook; same-family reuse where applicable, not a confirmed supplier offer",
+      "sourceApproval": "AJ, 2 December 2026: existing guides accepted; same-family application reuse permitted; maximum adjustment £100. This row uses £0 adjustment."
+    },
+    {
+      "id": "EH091-APP0001",
+      "make": "BMW",
+      "model": "BMW 1 Series",
+      "chassis": "F20 · 125i (F20/F21) · N20B20A",
+      "used": 1595,
+      "reconditioned": 2195,
+      "status": "Approved",
+      "scope": "03/12-12/19; European catalogue; UK VIN/specification to match; Longitudinal; 160 (218); Catalogue date window is not a complete production/VIN interval. An open end means open at catalogue compilation, not confirmed manufacture in 2026. Full original code, emissions, gearbox and assembly must match supplier unit. AJ-authorised application guide from A006. Preserve the original base scope: 1 Series (F20/F21) N20. Adjustment £0.",
+      "sourceId": "A006",
+      "modelUrl": "https://www.engined.co.uk/bmw-engines/1-series",
+      "applicationCode": "N20B20A",
+      "applicationDates": "03/12-12/19",
+      "market": "European catalogue; UK VIN/specification to match",
+      "evidence": "https://www.mann-filter.com/content/dam/mann-filter/communication-media/brochures-catalogs/mann-filter-catalog-cars-transporters-2024-26-interactive.pdf#page=86",
+      "priceBasis": "Application guide from 2 Dec workbook; same-family reuse where applicable, not a confirmed supplier offer",
+      "sourceApproval": "AJ, 2 December 2026: existing guides accepted; same-family application reuse permitted; maximum adjustment £100. This row uses £0 adjustment."
+    },
+    {
+      "id": "EH091-APP0003",
+      "make": "BMW",
+      "model": "BMW 2 Series",
+      "chassis": "F22 · 220i (F22, F23) · N20B20A",
+      "used": 1695,
+      "reconditioned": 2295,
+      "status": "Approved",
+      "scope": "02/14-07/16; European catalogue; UK VIN/specification to match; Longitudinal; 135 (184); Catalogue date window is not a complete production/VIN interval. An open end means open at catalogue compilation, not confirmed manufacture in 2026. Full original code, emissions, gearbox and assembly must match supplier unit. AJ-authorised application guide from A007. Preserve the original base scope: 2 Series (F22/F23) N20. Adjustment £0.",
+      "sourceId": "A007",
+      "modelUrl": "https://www.engined.co.uk/bmw-engines/2-series",
+      "applicationCode": "N20B20A",
+      "applicationDates": "02/14-07/16",
+      "market": "European catalogue; UK VIN/specification to match",
+      "evidence": "https://www.mann-filter.com/content/dam/mann-filter/communication-media/brochures-catalogs/mann-filter-catalog-cars-transporters-2024-26-interactive.pdf#page=87",
+      "priceBasis": "Application guide from 2 Dec workbook; same-family reuse where applicable, not a confirmed supplier offer",
+      "sourceApproval": "AJ, 2 December 2026: existing guides accepted; same-family application reuse permitted; maximum adjustment £100. This row uses £0 adjustment."
+    },
+    {
+      "id": "EH091-APP0019",
+      "make": "BMW",
+      "model": "BMW 4 Series",
+      "chassis": "F32 · 420i (F32/F33/F36) · N20B20A",
+      "used": 1795,
+      "reconditioned": 2395,
+      "status": "Approved",
+      "scope": "10/13-02/17; European catalogue; UK VIN/specification to match; Longitudinal; 135 (184); Source groups code variants under one model/date row; serial/VIN determines the original revision. Catalogue date window is not a complete production/VIN interval. An open end means open at catalogue compilation, not confirmed manufacture in 2026. Full original code, emissions, gearbox and assembly must match supplier unit. AJ-authorised application guide from A009. Preserve the original base scope: 4 Series (F32/F33/F36) N20. Adjustment £0.",
+      "sourceId": "A009",
+      "modelUrl": "https://www.engined.co.uk/bmw-engines/4-series",
+      "applicationCode": "N20B20A",
+      "applicationDates": "10/13-02/17",
+      "market": "European catalogue; UK VIN/specification to match",
+      "evidence": "https://www.mann-filter.com/content/dam/mann-filter/communication-media/brochures-catalogs/mann-filter-catalog-cars-transporters-2024-26-interactive.pdf#page=92",
+      "priceBasis": "Application guide from 2 Dec workbook; same-family reuse where applicable, not a confirmed supplier offer",
+      "sourceApproval": "AJ, 2 December 2026: existing guides accepted; same-family application reuse permitted; maximum adjustment £100. This row uses £0 adjustment."
+    },
+    {
+      "id": "EH091-APP0034",
+      "make": "BMW",
+      "model": "BMW 5 Series",
+      "chassis": "F07GT · 528i (F07GT) · N20 B20A",
+      "used": 1895,
+      "reconditioned": 2495,
+      "status": "Approved",
+      "scope": "07/13-02/17; European catalogue; UK VIN/specification to match; Longitudinal; 180 (245); Catalogue date window is not a complete production/VIN interval. An open end means open at catalogue compilation, not confirmed manufacture in 2026. Full original code, emissions, gearbox and assembly must match supplier unit. AJ-authorised application guide from A010. Preserve the original base scope: 5 Series (F10/F11) N20. Adjustment £0.",
+      "sourceId": "A010",
+      "modelUrl": "https://www.engined.co.uk/bmw-engines/5-series",
+      "applicationCode": "N20 B20A",
+      "applicationDates": "07/13-02/17",
+      "market": "European catalogue; UK VIN/specification to match",
+      "evidence": "https://www.mann-filter.com/content/dam/mann-filter/communication-media/brochures-catalogs/mann-filter-catalog-cars-transporters-2024-26-interactive.pdf#page=95",
+      "priceBasis": "Application guide from 2 Dec workbook; same-family reuse where applicable, not a confirmed supplier offer",
+      "sourceApproval": "AJ, 2 December 2026: existing guides accepted; same-family application reuse permitted; maximum adjustment £100. This row uses £0 adjustment."
+    }
+  ],
+  "summaryIds": [
+    "EH091-APP0046",
+    "EH091-APP0001",
+    "EH091-APP0003",
+    "EH091-APP0019",
+    "EH091-APP0034"
+  ],
+  "footnote": "December 2026 engine-only guide prices for selected applications. These are starting prices, not averages or confirmed offers. Delivery, fitting and any exchange charges are confirmed by your supplier. Where no approved application price is available, request a quote. A shared engine family does not establish interchangeability; some guides use authorised same-family price reuse. Catalogue applications require UK vehicle specification checks.",
+  "closingNote": "ENGINED connects buyers with independent UK engine suppliers. Purchases, warranty, delivery, returns and other terms are agreed directly with your chosen supplier, subject to applicable law."
+}

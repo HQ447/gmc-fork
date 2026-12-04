@@ -1,0 +1,153 @@
+{
+  "version": "1.0-rollout",
+  "hubId": "EH086",
+  "hubUrl": "/engines/m9r",
+  "subject": "Renault & Nissan M9R",
+  "label": "Before you order",
+  "displayTitle": "Buying a Renault & Nissan M9R engine – what to know before you enquire",
+  "intro": "Check guide pricing for your vehicle, included components, delivery arrangements and old-engine return terms before choosing a supplier.",
+  "updated": "December 2026",
+  "sections": [
+    {
+      "heading": "How Much Does a Replacement Renault & Nissan M9R Engine Cost?",
+      "paragraphs": [
+        "The exact price depends on your vehicle, generation, engine suffix, condition and supplier. Even vehicles using the same engine family may require different engine assemblies. Compare the guide prices below and request a quote for your exact vehicle."
+      ],
+      "after": [
+        "Enter your registration or provide your exact engine code to request quotes. Confirm fitment, total price and included components with the supplier before buying."
+      ]
+    },
+    {
+      "heading": "What Components Come With a Replacement Renault & Nissan M9R Engine?",
+      "paragraphs": [
+        "A replacement Renault & Nissan M9R engine is typically supplied as a long block, with the cylinder block and cylinder head assembled. Used engines are removed from donor vehicles, often vehicles that were running before dismantling. This does not mean the engine has been independently tested. Donor mileage, service history and testing records may be incomplete or unavailable. Reconditioned engine preparation and testing also vary by supplier."
+      ],
+      "listLabel": "Not normally included in a long-block engine price:",
+      "items": [
+        "Turbocharger, where applicable",
+        "Fuel injectors and high-pressure fuel pump, where applicable",
+        "Ancillaries such as the alternator, starter motor and air-conditioning compressor",
+        "Fitting or installation labour"
+      ],
+      "after": [
+        "Your garage may be able to transfer suitable components from your original engine. Ask the supplier to confirm the exact components, condition, any available history and testing evidence, and the price of any additional parts before you buy."
+      ]
+    },
+    {
+      "heading": "Can I Have My Renault & Nissan M9R Engine Delivered to My Garage?",
+      "paragraphs": [
+        "Yes. You can request delivery directly to your garage or workshop, or another suitable UK address. Arrange delivery directly with your chosen supplier and confirm availability for your postcode.",
+        "Engines are usually transported on a pallet. Check that your garage or delivery address has suitable access and unloading arrangements. Agree delivery charges, timescales and unloading requirements with the supplier before you order."
+      ]
+    },
+    {
+      "heading": "Do I Need to Return My Old Renault & Nissan M9R Engine?",
+      "paragraphs": [
+        "Not necessarily. For a non-exchange engine purchase, you can normally keep your old engine. Some suppliers offer replacement engines on an exchange basis, which may require the old unit to be returned or an additional surcharge to be paid.",
+        "If you arrange fitting separately with a supplier or garage, confirm who will keep, return or dispose of your old engine. Check any collection charges, return requirements and refundable deposits before ordering.",
+        "Do not send your old engine to ENGINED; arrange any return or collection directly with your supplier."
+      ]
+    }
+  ],
+  "rows": [
+    {
+      "id": "EH086-APP0013",
+      "make": "Nissan",
+      "model": "Nissan Qashqai",
+      "chassis": "Qashqai · 2.0 dCi (J10E, JJ10E) · M9R",
+      "used": 1695,
+      "reconditioned": 2495,
+      "status": "Approved",
+      "scope": "05/07-12/13; European catalogue; UK VIN/specification to match; Transverse; 110 (150); Source groups code variants under one model/date row; serial/VIN determines the original revision. Catalogue date window is not a complete production/VIN interval. An open end means open at catalogue compilation, not confirmed manufacture in 2026. Full original code, emissions, gearbox and assembly must match supplier unit. AJ-authorised application guide from A234. Preserve the original base scope: X-Trail T31. Adjustment £0.",
+      "sourceId": "A234",
+      "modelUrl": "https://www.engined.co.uk/nissan-engines/qashqai",
+      "applicationCode": "M9R",
+      "applicationDates": "05/07-12/13",
+      "market": "European catalogue; UK VIN/specification to match",
+      "evidence": "https://www.mann-filter.com/content/dam/mann-filter/communication-media/brochures-catalogs/mann-filter-catalog-cars-transporters-2024-26-interactive.pdf#page=322",
+      "priceBasis": "Application guide from 2 Dec workbook; same-family reuse where applicable, not a confirmed supplier offer",
+      "sourceApproval": "AJ, 2 December 2026: existing guides accepted; same-family application reuse permitted; maximum adjustment £100. This row uses £0 adjustment."
+    },
+    {
+      "id": "EH086-APP0014",
+      "make": "Nissan",
+      "model": "Nissan X-Trail",
+      "chassis": "T31 · 2.0 dCi (T31) · M9R",
+      "used": 1695,
+      "reconditioned": 2495,
+      "status": "Approved",
+      "scope": "07/07-12/13; European catalogue; UK VIN/specification to match; Transverse; 110 (150); Catalogue date window is not a complete production/VIN interval. An open end means open at catalogue compilation, not confirmed manufacture in 2026. Full original code, emissions, gearbox and assembly must match supplier unit. AJ-authorised application guide from A234. Preserve the original base scope: X-Trail T31. Adjustment £0.",
+      "sourceId": "A234",
+      "modelUrl": "https://www.engined.co.uk/nissan-engines/x-trail",
+      "applicationCode": "M9R",
+      "applicationDates": "07/07-12/13",
+      "market": "European catalogue; UK VIN/specification to match",
+      "evidence": "https://www.mann-filter.com/content/dam/mann-filter/communication-media/brochures-catalogs/mann-filter-catalog-cars-transporters-2024-26-interactive.pdf#page=324",
+      "priceBasis": "Application guide from 2 Dec workbook; same-family reuse where applicable, not a confirmed supplier offer",
+      "sourceApproval": "AJ, 2 December 2026: existing guides accepted; same-family application reuse permitted; maximum adjustment £100. This row uses £0 adjustment."
+    },
+    {
+      "id": "EH086-APP0017",
+      "make": "Opel",
+      "model": "Opel Vivaro",
+      "chassis": "Vivaro A · 2.0 CDTI 115 · M9R-692",
+      "used": 1695,
+      "reconditioned": 2495,
+      "status": "Approved",
+      "scope": "09/06 on (catalogue open end); European catalogue; UK VIN/specification to match; Transverse; 84 (114); Source groups code variants under one model/date row; serial/VIN determines the original revision. Catalogue date window is not a complete production/VIN interval. An open end means open at catalogue compilation, not confirmed manufacture in 2026. Full original code, emissions, gearbox and assembly must match supplier unit. AJ-authorised application guide from A234. Preserve the original base scope: X-Trail T31. Adjustment £0.",
+      "sourceId": "A234",
+      "modelUrl": null,
+      "applicationCode": "M9R-692",
+      "applicationDates": "09/06 on (catalogue open end)",
+      "market": "European catalogue; UK VIN/specification to match",
+      "evidence": "https://www.mann-filter.com/content/dam/mann-filter/communication-media/brochures-catalogs/mann-filter-catalog-cars-transporters-2024-26-interactive.pdf#page=336",
+      "priceBasis": "Application guide from 2 Dec workbook; same-family reuse where applicable, not a confirmed supplier offer",
+      "sourceApproval": "AJ, 2 December 2026: existing guides accepted; same-family application reuse permitted; maximum adjustment £100. This row uses £0 adjustment."
+    },
+    {
+      "id": "EH086-APP0057",
+      "make": "Renault",
+      "model": "Renault Trafic",
+      "chassis": "Trafic III · 2.0 dCi 110 · M9R",
+      "used": 1695,
+      "reconditioned": 2495,
+      "status": "Approved",
+      "scope": "05/21 on (catalogue open end); European catalogue; UK VIN/specification to match; Transverse; 81 (110); Catalogue date window is not a complete production/VIN interval. An open end means open at catalogue compilation, not confirmed manufacture in 2026. Full original code, emissions, gearbox and assembly must match supplier unit. AJ-authorised application guide from A234. Preserve the original base scope: X-Trail T31. Adjustment £0.",
+      "sourceId": "A234",
+      "modelUrl": "https://www.engined.co.uk/renault-engines/trafic",
+      "applicationCode": "M9R",
+      "applicationDates": "05/21 on (catalogue open end)",
+      "market": "European catalogue; UK VIN/specification to match",
+      "evidence": "https://www.mann-filter.com/content/dam/mann-filter/communication-media/brochures-catalogs/mann-filter-catalog-cars-transporters-2024-26-interactive.pdf#page=383",
+      "priceBasis": "Application guide from 2 Dec workbook; same-family reuse where applicable, not a confirmed supplier offer",
+      "sourceApproval": "AJ, 2 December 2026: existing guides accepted; same-family application reuse permitted; maximum adjustment £100. This row uses £0 adjustment."
+    },
+    {
+      "id": "EH086-APP0067",
+      "make": "Vauxhall",
+      "model": "Vauxhall Vivaro",
+      "chassis": "Vivaro A · 2.0 CDTI 90 · M9R-630",
+      "used": 1695,
+      "reconditioned": 2495,
+      "status": "Approved",
+      "scope": "09/06-07/14; European catalogue; UK VIN/specification to match; Transverse; 66 (90); Source groups code variants under one model/date row; serial/VIN determines the original revision. Catalogue date window is not a complete production/VIN interval. An open end means open at catalogue compilation, not confirmed manufacture in 2026. Full original code, emissions, gearbox and assembly must match supplier unit. AJ-authorised application guide from A234. Preserve the original base scope: X-Trail T31. Adjustment £0.",
+      "sourceId": "A234",
+      "modelUrl": "https://www.engined.co.uk/vauxhall-engines/vivaro",
+      "applicationCode": "M9R-630",
+      "applicationDates": "09/06-07/14",
+      "market": "European catalogue; UK VIN/specification to match",
+      "evidence": "https://www.mann-filter.com/content/dam/mann-filter/communication-media/brochures-catalogs/mann-filter-catalog-cars-transporters-2024-26-interactive.pdf#page=454",
+      "priceBasis": "Application guide from 2 Dec workbook; same-family reuse where applicable, not a confirmed supplier offer",
+      "sourceApproval": "AJ, 2 December 2026: existing guides accepted; same-family application reuse permitted; maximum adjustment £100. This row uses £0 adjustment."
+    }
+  ],
+  "summaryIds": [
+    "EH086-APP0013",
+    "EH086-APP0014",
+    "EH086-APP0017",
+    "EH086-APP0057",
+    "EH086-APP0067"
+  ],
+  "footnote": "December 2026 engine-only guide prices for selected applications. These are starting prices, not averages or confirmed offers. Delivery, fitting and any exchange charges are confirmed by your supplier. Where no approved application price is available, request a quote. A shared engine family does not establish interchangeability; some guides use authorised same-family price reuse. Catalogue applications require UK vehicle specification checks.",
+  "closingNote": "ENGINED connects buyers with independent UK engine suppliers. Purchases, warranty, delivery, returns and other terms are agreed directly with your chosen supplier, subject to applicable law."
+}

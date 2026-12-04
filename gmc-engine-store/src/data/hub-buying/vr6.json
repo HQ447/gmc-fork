@@ -1,0 +1,153 @@
+{
+  "version": "1.0-rollout",
+  "hubId": "EH131",
+  "hubUrl": "/engines/vr6",
+  "subject": "Audi, VW, SEAT & Škoda VR6",
+  "label": "Before you order",
+  "displayTitle": "Buying a Audi, VW, SEAT & Škoda VR6 engine – what to know before you enquire",
+  "intro": "Check guide pricing for your vehicle, included components, delivery arrangements and old-engine return terms before choosing a supplier.",
+  "updated": "December 2026",
+  "sections": [
+    {
+      "heading": "How Much Does a Replacement Audi, VW, SEAT & Škoda VR6 Engine Cost?",
+      "paragraphs": [
+        "The exact price depends on your vehicle, generation, engine suffix, condition and supplier. Even vehicles using the same engine family may require different engine assemblies. Compare the guide prices below and request a quote for your exact vehicle."
+      ],
+      "after": [
+        "Enter your registration or provide your exact engine code to request quotes. Confirm fitment, total price and included components with the supplier before buying."
+      ]
+    },
+    {
+      "heading": "What Components Come With a Replacement Audi, VW, SEAT & Škoda VR6 Engine?",
+      "paragraphs": [
+        "A replacement Audi, VW, SEAT & Škoda VR6 engine is typically supplied as a long block, with the cylinder block and cylinder head assembled. Used engines are removed from donor vehicles, often vehicles that were running before dismantling. This does not mean the engine has been independently tested. Donor mileage, service history and testing records may be incomplete or unavailable. Reconditioned engine preparation and testing also vary by supplier."
+      ],
+      "listLabel": "Not normally included in a long-block engine price:",
+      "items": [
+        "Turbocharger, where applicable",
+        "Fuel injectors and high-pressure fuel pump, where applicable",
+        "Ancillaries such as the alternator, starter motor and air-conditioning compressor",
+        "Fitting or installation labour"
+      ],
+      "after": [
+        "Your garage may be able to transfer suitable components from your original engine. Ask the supplier to confirm the exact components, condition, any available history and testing evidence, and the price of any additional parts before you buy."
+      ]
+    },
+    {
+      "heading": "Can I Have My Audi, VW, SEAT & Škoda VR6 Engine Delivered to My Garage?",
+      "paragraphs": [
+        "Yes. You can request delivery directly to your garage or workshop, or another suitable UK address. Arrange delivery directly with your chosen supplier and confirm availability for your postcode.",
+        "Engines are usually transported on a pallet. Check that your garage or delivery address has suitable access and unloading arrangements. Agree delivery charges, timescales and unloading requirements with the supplier before you order."
+      ]
+    },
+    {
+      "heading": "Do I Need to Return My Old Audi, VW, SEAT & Škoda VR6 Engine?",
+      "paragraphs": [
+        "Not necessarily. For a non-exchange engine purchase, you can normally keep your old engine. Some suppliers offer replacement engines on an exchange basis, which may require the old unit to be returned or an additional surcharge to be paid.",
+        "If you arrange fitting separately with a supplier or garage, confirm who will keep, return or dispose of your old engine. Check any collection charges, return requirements and refundable deposits before ordering.",
+        "Do not send your old engine to ENGINED; arrange any return or collection directly with your supplier."
+      ]
+    }
+  ],
+  "rows": [
+    {
+      "id": "EH131-APP0005",
+      "make": "SEAT",
+      "model": "SEAT Alhambra",
+      "chassis": "7V · 2.8 V6 · AYL",
+      "used": 995,
+      "reconditioned": 2200,
+      "status": "Approved",
+      "scope": "07/00-08/10; European catalogue; UK VIN/specification to match; Transverse; 150 (204); Catalogue date window is not a complete production/VIN interval. An open end means open at catalogue compilation, not confirmed manufacture in 2026. Full original code, emissions, gearbox and assembly must match supplier unit. AJ-authorised application guide from A098. Preserve the original base scope: VR6 12v (2.8/2.9) — Golf Mk3 / Corrado / Passat B3/B4 / Sharan / T4 (1991–1997). Adjustment £0.",
+      "sourceId": "A098",
+      "modelUrl": "https://www.engined.co.uk/seat-engines/alhambra",
+      "applicationCode": "AYL",
+      "applicationDates": "07/00-08/10",
+      "market": "European catalogue; UK VIN/specification to match",
+      "evidence": "https://www.mann-filter.com/content/dam/mann-filter/communication-media/brochures-catalogs/mann-filter-catalog-cars-transporters-2024-26-interactive.pdf#page=388",
+      "priceBasis": "Application guide from 2 Dec workbook; same-family reuse where applicable, not a confirmed supplier offer",
+      "sourceApproval": "AJ, 2 December 2026: existing guides accepted; same-family application reuse permitted; maximum adjustment £100. This row uses £0 adjustment."
+    },
+    {
+      "id": "EH131-APP0006",
+      "make": "SEAT",
+      "model": "SEAT Leon",
+      "chassis": "Leon I · 2.8 VR6 Cubra 4 (1M1) · AUE",
+      "used": 995,
+      "reconditioned": 2200,
+      "status": "Approved",
+      "scope": "02/01-10/05; European catalogue; UK VIN/specification to match; Transverse; 150 (204); Source groups code variants under one model/date row; serial/VIN determines the original revision. Catalogue date window is not a complete production/VIN interval. An open end means open at catalogue compilation, not confirmed manufacture in 2026. Full original code, emissions, gearbox and assembly must match supplier unit. AJ-authorised application guide from A098. Preserve the original base scope: VR6 12v (2.8/2.9) — Golf Mk3 / Corrado / Passat B3/B4 / Sharan / T4 (1991–1997). Adjustment £0.",
+      "sourceId": "A098",
+      "modelUrl": "https://www.engined.co.uk/seat-engines/leon",
+      "applicationCode": "AUE",
+      "applicationDates": "02/01-10/05",
+      "market": "European catalogue; UK VIN/specification to match",
+      "evidence": "https://www.mann-filter.com/content/dam/mann-filter/communication-media/brochures-catalogs/mann-filter-catalog-cars-transporters-2024-26-interactive.pdf#page=397",
+      "priceBasis": "Application guide from 2 Dec workbook; same-family reuse where applicable, not a confirmed supplier offer",
+      "sourceApproval": "AJ, 2 December 2026: existing guides accepted; same-family application reuse permitted; maximum adjustment £100. This row uses £0 adjustment."
+    },
+    {
+      "id": "EH131-APP0026",
+      "make": "Volkswagen",
+      "model": "Volkswagen Golf",
+      "chassis": "1H · 2.8 VR6 · AAA",
+      "used": 995,
+      "reconditioned": 2200,
+      "status": "Approved",
+      "scope": "1991-1997; UK/ECE documented example; Transverse; 128 kW / 174 PS; INA manufacturer valvetrain catalogue; specific model rows must be read, rather than treating every VR6 generation as direct fit. Catalogue date window is not a complete production/VIN interval. An open end means open at catalogue compilation, not confirmed manufacture in 2026. Full original code, emissions, gearbox and assembly must match supplier unit. AJ-authorised application guide from A098. Preserve the original base scope: VR6 12v (2.8/2.9) — Golf Mk3 / Corrado / Passat B3/B4 / Sharan / T4 (1991–1997). Adjustment £0.",
+      "sourceId": "A098",
+      "modelUrl": "https://www.engined.co.uk/volkswagen-engines/golf",
+      "applicationCode": "AAA",
+      "applicationDates": "1991-1997",
+      "market": "UK/ECE documented example",
+      "evidence": "https://www.schaeffler.com/remotemedien/media/_shared_media/08_media_library/01_publications/automotiveaftermarket/catalogs/download_5/schaeffler-aftermarket-catalog-ina-pc-valve-train-2012-2013.pdf#page=156",
+      "priceBasis": "Application guide from 2 Dec workbook; same-family reuse where applicable, not a confirmed supplier offer",
+      "sourceApproval": "AJ, 2 December 2026: existing guides accepted; same-family application reuse permitted; maximum adjustment £100. This row uses £0 adjustment."
+    },
+    {
+      "id": "EH131-APP0009",
+      "make": "Volkswagen",
+      "model": "Volkswagen Bora",
+      "chassis": "1J2,1J6 · 2.8 V6 24V (1J2,1J6) · AQP/AUE",
+      "used": 1695,
+      "reconditioned": 2600,
+      "status": "Approved",
+      "scope": "04/99-05/05; European catalogue; UK VIN/specification to match; Transverse; 150 (204); Catalogue date window is not a complete production/VIN interval. An open end means open at catalogue compilation, not confirmed manufacture in 2026. Full original code, emissions, gearbox and assembly must match supplier unit. AJ-authorised application guide from H154. Preserve the original base scope: 24-valve 2.8/3.2 VR6 group: Golf R32/Bora V6/Passat V6/New Beetle RSi. Adjustment £0.",
+      "sourceId": "H154",
+      "modelUrl": null,
+      "applicationCode": "AQP/AUE",
+      "applicationDates": "04/99-05/05",
+      "market": "European catalogue; UK VIN/specification to match",
+      "evidence": "https://www.mann-filter.com/content/dam/mann-filter/communication-media/brochures-catalogs/mann-filter-catalog-cars-transporters-2024-26-interactive.pdf#page=472",
+      "priceBasis": "Application guide from 2 Dec workbook; same-family reuse where applicable, not a confirmed supplier offer",
+      "sourceApproval": "AJ, 2 December 2026: existing guides accepted; same-family application reuse permitted; maximum adjustment £100. This row uses £0 adjustment."
+    },
+    {
+      "id": "EH131-APP0023",
+      "make": "Volkswagen",
+      "model": "Volkswagen Touareg",
+      "chassis": "7P · 3.6 FSI (7P) · CMTA",
+      "used": 2795,
+      "reconditioned": 3400,
+      "status": "Approved",
+      "scope": "06/10-03/18; European catalogue; UK VIN/specification to match; Longitudinal; 183 (249); Catalogue date window is not a complete production/VIN interval. An open end means open at catalogue compilation, not confirmed manufacture in 2026. Full original code, emissions, gearbox and assembly must match supplier unit. AJ-authorised application guide from A100. Preserve the original base scope: VR6 3.6 FSI — Passat R36 / Passat CC / Touareg / Phaeton (2005–2016). Adjustment £0.",
+      "sourceId": "A100",
+      "modelUrl": "https://www.engined.co.uk/volkswagen-engines/touareg",
+      "applicationCode": "CMTA",
+      "applicationDates": "06/10-03/18",
+      "market": "European catalogue; UK VIN/specification to match",
+      "evidence": "https://www.mann-filter.com/content/dam/mann-filter/communication-media/brochures-catalogs/mann-filter-catalog-cars-transporters-2024-26-interactive.pdf#page=504",
+      "priceBasis": "Application guide from 2 Dec workbook; same-family reuse where applicable, not a confirmed supplier offer",
+      "sourceApproval": "AJ, 2 December 2026: existing guides accepted; same-family application reuse permitted; maximum adjustment £100. This row uses £0 adjustment."
+    }
+  ],
+  "summaryIds": [
+    "EH131-APP0005",
+    "EH131-APP0006",
+    "EH131-APP0026",
+    "EH131-APP0009",
+    "EH131-APP0023"
+  ],
+  "footnote": "December 2026 engine-only guide prices for selected applications. These are starting prices, not averages or confirmed offers. Delivery, fitting and any exchange charges are confirmed by your supplier. Where no approved application price is available, request a quote. A shared engine family does not establish interchangeability; some guides use authorised same-family price reuse. Catalogue applications require UK vehicle specification checks.",
+  "closingNote": "ENGINED connects buyers with independent UK engine suppliers. Purchases, warranty, delivery, returns and other terms are agreed directly with your chosen supplier, subject to applicable law."
+}

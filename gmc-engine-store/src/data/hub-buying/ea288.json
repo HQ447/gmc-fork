@@ -1,0 +1,153 @@
+{
+  "version": "1.0-rollout",
+  "hubId": "EH047",
+  "hubUrl": "/engines/ea288",
+  "subject": "Audi, VW, SEAT & Škoda EA288",
+  "label": "Before you order",
+  "displayTitle": "Buying a Audi, VW, SEAT & Škoda EA288 engine – what to know before you enquire",
+  "intro": "Check guide pricing for your vehicle, included components, delivery arrangements and old-engine return terms before choosing a supplier.",
+  "updated": "December 2026",
+  "sections": [
+    {
+      "heading": "How Much Does a Replacement Audi, VW, SEAT & Škoda EA288 Engine Cost?",
+      "paragraphs": [
+        "The exact price depends on your vehicle, generation, engine suffix, condition and supplier. Even vehicles using the same engine family may require different engine assemblies. Compare the guide prices below and request a quote for your exact vehicle."
+      ],
+      "after": [
+        "Enter your registration or provide your exact engine code to request quotes. Confirm fitment, total price and included components with the supplier before buying."
+      ]
+    },
+    {
+      "heading": "What Components Come With a Replacement Audi, VW, SEAT & Škoda EA288 Engine?",
+      "paragraphs": [
+        "A replacement Audi, VW, SEAT & Škoda EA288 engine is typically supplied as a long block, with the cylinder block and cylinder head assembled. Used engines are removed from donor vehicles, often vehicles that were running before dismantling. This does not mean the engine has been independently tested. Donor mileage, service history and testing records may be incomplete or unavailable. Reconditioned engine preparation and testing also vary by supplier."
+      ],
+      "listLabel": "Not normally included in a long-block engine price:",
+      "items": [
+        "Turbocharger, where applicable",
+        "Fuel injectors and high-pressure fuel pump, where applicable",
+        "Ancillaries such as the alternator, starter motor and air-conditioning compressor",
+        "Fitting or installation labour"
+      ],
+      "after": [
+        "Your garage may be able to transfer suitable components from your original engine. Ask the supplier to confirm the exact components, condition, any available history and testing evidence, and the price of any additional parts before you buy."
+      ]
+    },
+    {
+      "heading": "Can I Have My Audi, VW, SEAT & Škoda EA288 Engine Delivered to My Garage?",
+      "paragraphs": [
+        "Yes. You can request delivery directly to your garage or workshop, or another suitable UK address. Arrange delivery directly with your chosen supplier and confirm availability for your postcode.",
+        "Engines are usually transported on a pallet. Check that your garage or delivery address has suitable access and unloading arrangements. Agree delivery charges, timescales and unloading requirements with the supplier before you order."
+      ]
+    },
+    {
+      "heading": "Do I Need to Return My Old Audi, VW, SEAT & Škoda EA288 Engine?",
+      "paragraphs": [
+        "Not necessarily. For a non-exchange engine purchase, you can normally keep your old engine. Some suppliers offer replacement engines on an exchange basis, which may require the old unit to be returned or an additional surcharge to be paid.",
+        "If you arrange fitting separately with a supplier or garage, confirm who will keep, return or dispose of your old engine. Check any collection charges, return requirements and refundable deposits before ordering.",
+        "Do not send your old engine to ENGINED; arrange any return or collection directly with your supplier."
+      ]
+    }
+  ],
+  "rows": [
+    {
+      "id": "EH047-APP0149",
+      "make": "Volkswagen",
+      "model": "Volkswagen Arteon",
+      "chassis": "3H · 2.0 TDI · DTSA",
+      "used": 1595,
+      "reconditioned": 2495,
+      "status": "Approved",
+      "scope": "09/20 on (catalogue open end); European catalogue; UK VIN/specification to match; Transverse; 110 (150); Source groups code variants under one model/date row; serial/VIN determines the original revision. Catalogue date window is not a complete production/VIN interval. An open end means open at catalogue compilation, not confirmed manufacture in 2026. Full original code, emissions, gearbox and assembly must match supplier unit. AJ-authorised application guide from A085. Preserve the original base scope: Volkswagen Transverse (Golf, Passat, Tiguan, Arteon, Touran, T-Roc, Sharan). Adjustment £0.",
+      "sourceId": "A085",
+      "modelUrl": "https://www.engined.co.uk/volkswagen-engines/arteon",
+      "applicationCode": "DTSA",
+      "applicationDates": "09/20 on (catalogue open end)",
+      "market": "European catalogue; UK VIN/specification to match",
+      "evidence": "https://www.mann-filter.com/content/dam/mann-filter/communication-media/brochures-catalogs/mann-filter-catalog-cars-transporters-2024-26-interactive.pdf#page=471",
+      "priceBasis": "Application guide from 2 Dec workbook; same-family reuse where applicable, not a confirmed supplier offer",
+      "sourceApproval": "AJ, 2 December 2026: existing guides accepted; same-family application reuse permitted; maximum adjustment £100. This row uses £0 adjustment."
+    },
+    {
+      "id": "EH047-APP0001",
+      "make": "Audi",
+      "model": "Audi A1",
+      "chassis": "8X · 1.4 TDI (8X) · CUSB",
+      "used": 1695,
+      "reconditioned": 2595,
+      "status": "Approved",
+      "scope": "11/14-10/18; European catalogue; UK VIN/specification to match; Transverse; 66 (90); Catalogue date window is not a complete production/VIN interval. An open end means open at catalogue compilation, not confirmed manufacture in 2026. Full original code, emissions, gearbox and assembly must match supplier unit. AJ-authorised application guide from A086. Preserve the original base scope: VAG Transverse (Audi A3/Q3, SEAT Leon/Ateca, Škoda Octavia/Superb). Adjustment £0.",
+      "sourceId": "A086",
+      "modelUrl": "https://www.engined.co.uk/audi-engines/a1",
+      "applicationCode": "CUSB",
+      "applicationDates": "11/14-10/18",
+      "market": "European catalogue; UK VIN/specification to match",
+      "evidence": "https://www.mann-filter.com/content/dam/mann-filter/communication-media/brochures-catalogs/mann-filter-catalog-cars-transporters-2024-26-interactive.pdf#page=61",
+      "priceBasis": "Application guide from 2 Dec workbook; same-family reuse where applicable, not a confirmed supplier offer",
+      "sourceApproval": "AJ, 2 December 2026: existing guides accepted; same-family application reuse permitted; maximum adjustment £100. This row uses £0 adjustment."
+    },
+    {
+      "id": "EH047-APP0003",
+      "make": "Audi",
+      "model": "Audi A3",
+      "chassis": "8YA, 8YS · 30 TDI (8YA) · DTRB",
+      "used": 1695,
+      "reconditioned": 2595,
+      "status": "Approved",
+      "scope": "11/19 on (catalogue open end); European catalogue; UK VIN/specification to match; Transverse; 85 (116); Source groups code variants under one model/date row; serial/VIN determines the original revision. Catalogue date window is not a complete production/VIN interval. An open end means open at catalogue compilation, not confirmed manufacture in 2026. Full original code, emissions, gearbox and assembly must match supplier unit. AJ-authorised application guide from A086. Preserve the original base scope: VAG Transverse (Audi A3/Q3, SEAT Leon/Ateca, Škoda Octavia/Superb). Adjustment £0.",
+      "sourceId": "A086",
+      "modelUrl": "https://www.engined.co.uk/audi-engines/a3",
+      "applicationCode": "DTRB",
+      "applicationDates": "11/19 on (catalogue open end)",
+      "market": "European catalogue; UK VIN/specification to match",
+      "evidence": "https://www.mann-filter.com/content/dam/mann-filter/communication-media/brochures-catalogs/mann-filter-catalog-cars-transporters-2024-26-interactive.pdf#page=62",
+      "priceBasis": "Application guide from 2 Dec workbook; same-family reuse where applicable, not a confirmed supplier offer",
+      "sourceApproval": "AJ, 2 December 2026: existing guides accepted; same-family application reuse permitted; maximum adjustment £100. This row uses £0 adjustment."
+    },
+    {
+      "id": "EH047-APP0063",
+      "make": "SEAT",
+      "model": "SEAT Alhambra",
+      "chassis": "71 · 2.0 TDI (71) · CUWA",
+      "used": 1695,
+      "reconditioned": 2595,
+      "status": "Approved",
+      "scope": "05/15 on (catalogue open end); European catalogue; UK VIN/specification to match; Transverse; 135 (184); Source groups code variants under one model/date row; serial/VIN determines the original revision. Catalogue date window is not a complete production/VIN interval. An open end means open at catalogue compilation, not confirmed manufacture in 2026. Full original code, emissions, gearbox and assembly must match supplier unit. AJ-authorised application guide from A086. Preserve the original base scope: VAG Transverse (Audi A3/Q3, SEAT Leon/Ateca, Škoda Octavia/Superb). Adjustment £0.",
+      "sourceId": "A086",
+      "modelUrl": "https://www.engined.co.uk/seat-engines/alhambra",
+      "applicationCode": "CUWA",
+      "applicationDates": "05/15 on (catalogue open end)",
+      "market": "European catalogue; UK VIN/specification to match",
+      "evidence": "https://www.mann-filter.com/content/dam/mann-filter/communication-media/brochures-catalogs/mann-filter-catalog-cars-transporters-2024-26-interactive.pdf#page=388",
+      "priceBasis": "Application guide from 2 Dec workbook; same-family reuse where applicable, not a confirmed supplier offer",
+      "sourceApproval": "AJ, 2 December 2026: existing guides accepted; same-family application reuse permitted; maximum adjustment £100. This row uses £0 adjustment."
+    },
+    {
+      "id": "EH047-APP0023",
+      "make": "Audi",
+      "model": "Audi A4",
+      "chassis": "8W · 2.0 TDI · DEUC",
+      "used": 1995,
+      "reconditioned": 2895,
+      "status": "Approved",
+      "scope": "04/16-11/19; European catalogue; UK VIN/specification to match; Longitudinal; 90 (122); Catalogue date window is not a complete production/VIN interval. An open end means open at catalogue compilation, not confirmed manufacture in 2026. Full original code, emissions, gearbox and assembly must match supplier unit. AJ-authorised application guide from A087. Preserve the original base scope: Audi Longitudinal (A4, A5, A6, Q5). Adjustment £0.",
+      "sourceId": "A087",
+      "modelUrl": "https://www.engined.co.uk/audi-engines/a4",
+      "applicationCode": "DEUC",
+      "applicationDates": "04/16-11/19",
+      "market": "European catalogue; UK VIN/specification to match",
+      "evidence": "https://www.mann-filter.com/content/dam/mann-filter/communication-media/brochures-catalogs/mann-filter-catalog-cars-transporters-2024-26-interactive.pdf#page=67",
+      "priceBasis": "Application guide from 2 Dec workbook; same-family reuse where applicable, not a confirmed supplier offer",
+      "sourceApproval": "AJ, 2 December 2026: existing guides accepted; same-family application reuse permitted; maximum adjustment £100. This row uses £0 adjustment."
+    }
+  ],
+  "summaryIds": [
+    "EH047-APP0149",
+    "EH047-APP0001",
+    "EH047-APP0003",
+    "EH047-APP0063",
+    "EH047-APP0023"
+  ],
+  "footnote": "December 2026 engine-only guide prices for selected applications. These are starting prices, not averages or confirmed offers. Delivery, fitting and any exchange charges are confirmed by your supplier. Where no approved application price is available, request a quote. A shared engine family does not establish interchangeability; some guides use authorised same-family price reuse. Catalogue applications require UK vehicle specification checks.",
+  "closingNote": "ENGINED connects buyers with independent UK engine suppliers. Purchases, warranty, delivery, returns and other terms are agreed directly with your chosen supplier, subject to applicable law."
+}

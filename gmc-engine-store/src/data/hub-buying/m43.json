@@ -1,0 +1,134 @@
+{
+  "version": "1.0-rollout",
+  "hubId": "EH081",
+  "hubUrl": "/engines/m43",
+  "subject": "BMW M43",
+  "label": "Before you order",
+  "displayTitle": "Buying a BMW M43 engine – what to know before you enquire",
+  "intro": "Check guide pricing for your vehicle, included components, delivery arrangements and old-engine return terms before choosing a supplier.",
+  "updated": "December 2026",
+  "sections": [
+    {
+      "heading": "How Much Does a Replacement BMW M43 Engine Cost?",
+      "paragraphs": [
+        "The exact price depends on your vehicle, generation, engine suffix, condition and supplier. Even vehicles using the same engine family may require different engine assemblies. Compare the guide prices below and request a quote for your exact vehicle."
+      ],
+      "after": [
+        "Enter your registration or provide your exact engine code to request quotes. Confirm fitment, total price and included components with the supplier before buying."
+      ]
+    },
+    {
+      "heading": "What Components Come With a Replacement BMW M43 Engine?",
+      "paragraphs": [
+        "A replacement BMW M43 engine is typically supplied as a long block, with the cylinder block and cylinder head assembled. Used engines are removed from donor vehicles, often vehicles that were running before dismantling. This does not mean the engine has been independently tested. Donor mileage, service history and testing records may be incomplete or unavailable. Reconditioned engine preparation and testing also vary by supplier."
+      ],
+      "listLabel": "Not normally included in a long-block engine price:",
+      "items": [
+        "Turbocharger, where applicable",
+        "Fuel injectors and high-pressure fuel pump, where applicable",
+        "Ancillaries such as the alternator, starter motor and air-conditioning compressor",
+        "Fitting or installation labour"
+      ],
+      "after": [
+        "Your garage may be able to transfer suitable components from your original engine. Ask the supplier to confirm the exact components, condition, any available history and testing evidence, and the price of any additional parts before you buy."
+      ]
+    },
+    {
+      "heading": "Can I Have My BMW M43 Engine Delivered to My Garage?",
+      "paragraphs": [
+        "Yes. You can request delivery directly to your garage or workshop, or another suitable UK address. Arrange delivery directly with your chosen supplier and confirm availability for your postcode.",
+        "Engines are usually transported on a pallet. Check that your garage or delivery address has suitable access and unloading arrangements. Agree delivery charges, timescales and unloading requirements with the supplier before you order."
+      ]
+    },
+    {
+      "heading": "Do I Need to Return My Old BMW M43 Engine?",
+      "paragraphs": [
+        "Not necessarily. For a non-exchange engine purchase, you can normally keep your old engine. Some suppliers offer replacement engines on an exchange basis, which may require the old unit to be returned or an additional surcharge to be paid.",
+        "If you arrange fitting separately with a supplier or garage, confirm who will keep, return or dispose of your old engine. Check any collection charges, return requirements and refundable deposits before ordering.",
+        "Do not send your old engine to ENGINED; arrange any return or collection directly with your supplier."
+      ]
+    }
+  ],
+  "rows": [
+    {
+      "id": "EH081-APP0001",
+      "make": "BMW",
+      "model": "BMW 3 Series",
+      "chassis": "E36 · 316i · M43B16",
+      "used": 245,
+      "reconditioned": 850,
+      "status": "Approved",
+      "scope": "1993-1999; UK/ECE documented example; Longitudinal; 75 kW / 102 PS; NPR catalogue p.25 cross-checked against BMW genuine oil-filter-cover application table. NPR aggregates dates and has a conflicting E46 B16 label; retain the 1.9 TU identification and VIN boundary. Catalogue date window is not a complete production/VIN interval. An open end means open at catalogue compilation, not confirmed manufacture in 2026. Full original code, emissions, gearbox and assembly must match supplier unit. AJ-authorised application guide from A231. Preserve the original base scope: E36 3 Series (316i/318i/Compact) 1992-2000. Adjustment £0.",
+      "sourceId": "A231",
+      "modelUrl": "https://www.engined.co.uk/bmw-engines/3-series",
+      "applicationCode": "M43B16",
+      "applicationDates": "1993-1999",
+      "market": "UK/ECE documented example",
+      "evidence": "https://www.npr-europe.com/wp-content/uploads/2024/08/V3-Katalog.pdf#page=25",
+      "priceBasis": "Application guide from 2 Dec workbook; same-family reuse where applicable, not a confirmed supplier offer",
+      "sourceApproval": "AJ, 2 December 2026: existing guides accepted; same-family application reuse permitted; maximum adjustment £100. This row uses £0 adjustment."
+    },
+    {
+      "id": "EH081-APP0006",
+      "make": "BMW",
+      "model": "BMW 5 Series",
+      "chassis": "E34 · 518i · M43B18",
+      "used": 245,
+      "reconditioned": 850,
+      "status": "Approved",
+      "scope": "1994-1996; UK/ECE documented example; Longitudinal; 85 kW / 115 PS; NPR catalogue p.25 cross-checked against BMW genuine oil-filter-cover application table. NPR aggregates dates and has a conflicting E46 B16 label; retain the 1.9 TU identification and VIN boundary. Catalogue date window is not a complete production/VIN interval. An open end means open at catalogue compilation, not confirmed manufacture in 2026. Full original code, emissions, gearbox and assembly must match supplier unit. AJ-authorised application guide from A231. Preserve the original base scope: E36 3 Series (316i/318i/Compact) 1992-2000. Adjustment £0.",
+      "sourceId": "A231",
+      "modelUrl": "https://www.engined.co.uk/bmw-engines/5-series",
+      "applicationCode": "M43B18",
+      "applicationDates": "1994-1996",
+      "market": "UK/ECE documented example",
+      "evidence": "https://www.npr-europe.com/wp-content/uploads/2024/08/V3-Katalog.pdf#page=25",
+      "priceBasis": "Application guide from 2 Dec workbook; same-family reuse where applicable, not a confirmed supplier offer",
+      "sourceApproval": "AJ, 2 December 2026: existing guides accepted; same-family application reuse permitted; maximum adjustment £100. This row uses £0 adjustment."
+    },
+    {
+      "id": "EH081-APP0007",
+      "make": "BMW",
+      "model": "BMW Z3",
+      "chassis": "E36/7 · 1.8 · M43B18",
+      "used": 245,
+      "reconditioned": 850,
+      "status": "Approved",
+      "scope": "1995-1998; UK/ECE documented example; Longitudinal; 85 kW / 115 PS; NPR catalogue p.25 cross-checked against BMW genuine oil-filter-cover application table. NPR aggregates dates and has a conflicting E46 B16 label; retain the 1.9 TU identification and VIN boundary. Catalogue date window is not a complete production/VIN interval. An open end means open at catalogue compilation, not confirmed manufacture in 2026. Full original code, emissions, gearbox and assembly must match supplier unit. AJ-authorised application guide from A231. Preserve the original base scope: E36 3 Series (316i/318i/Compact) 1992-2000. Adjustment £0.",
+      "sourceId": "A231",
+      "modelUrl": null,
+      "applicationCode": "M43B18",
+      "applicationDates": "1995-1998",
+      "market": "UK/ECE documented example",
+      "evidence": "https://www.npr-europe.com/wp-content/uploads/2024/08/V3-Katalog.pdf#page=25",
+      "priceBasis": "Application guide from 2 Dec workbook; same-family reuse where applicable, not a confirmed supplier offer",
+      "sourceApproval": "AJ, 2 December 2026: existing guides accepted; same-family application reuse permitted; maximum adjustment £100. This row uses £0 adjustment."
+    },
+    {
+      "id": "EH081-APP0004",
+      "make": "BMW",
+      "model": "BMW 3 Series",
+      "chassis": "E46 · 316i 1.9 · M43TUB19",
+      "used": 345,
+      "reconditioned": 895,
+      "status": "Approved",
+      "scope": "1998-2001; UK/ECE documented example; Longitudinal; 77 kW / 105 PS; NPR catalogue p.25 cross-checked against BMW genuine oil-filter-cover application table. NPR aggregates dates and has a conflicting E46 B16 label; retain the 1.9 TU identification and VIN boundary. Catalogue date window is not a complete production/VIN interval. An open end means open at catalogue compilation, not confirmed manufacture in 2026. Full original code, emissions, gearbox and assembly must match supplier unit. AJ-authorised application guide from A232. Preserve the original base scope: E46 3 Series (early 316i/318i) 1998-2001. Adjustment £0.",
+      "sourceId": "A232",
+      "modelUrl": "https://www.engined.co.uk/bmw-engines/3-series",
+      "applicationCode": "M43TUB19",
+      "applicationDates": "1998-2001",
+      "market": "UK/ECE documented example",
+      "evidence": "https://www.npr-europe.com/wp-content/uploads/2024/08/V3-Katalog.pdf#page=25",
+      "priceBasis": "Application guide from 2 Dec workbook; same-family reuse where applicable, not a confirmed supplier offer",
+      "sourceApproval": "AJ, 2 December 2026: existing guides accepted; same-family application reuse permitted; maximum adjustment £100. This row uses £0 adjustment."
+    }
+  ],
+  "summaryIds": [
+    "EH081-APP0001",
+    "EH081-APP0006",
+    "EH081-APP0007",
+    "EH081-APP0004"
+  ],
+  "footnote": "December 2026 engine-only guide prices for selected applications. These are starting prices, not averages or confirmed offers. Delivery, fitting and any exchange charges are confirmed by your supplier. Where no approved application price is available, request a quote. A shared engine family does not establish interchangeability; some guides use authorised same-family price reuse. Catalogue applications require UK vehicle specification checks.",
+  "closingNote": "ENGINED connects buyers with independent UK engine suppliers. Purchases, warranty, delivery, returns and other terms are agreed directly with your chosen supplier, subject to applicable law."
+}

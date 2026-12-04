@@ -1,0 +1,153 @@
+{
+  "version": "1.0-rollout",
+  "hubId": "EH123",
+  "hubUrl": "/engines/s68",
+  "subject": "BMW S68",
+  "label": "Before you order",
+  "displayTitle": "Buying a BMW S68 engine – what to know before you enquire",
+  "intro": "Check guide pricing for your vehicle, included components, delivery arrangements and old-engine return terms before choosing a supplier.",
+  "updated": "December 2026",
+  "sections": [
+    {
+      "heading": "How Much Does a Replacement BMW S68 Engine Cost?",
+      "paragraphs": [
+        "The exact price depends on your vehicle, generation, engine suffix, condition and supplier. Even vehicles using the same engine family may require different engine assemblies. Compare the guide prices below and request a quote for your exact vehicle."
+      ],
+      "after": [
+        "Enter your registration or provide your exact engine code to request quotes. Confirm fitment, total price and included components with the supplier before buying."
+      ]
+    },
+    {
+      "heading": "What Components Come With a Replacement BMW S68 Engine?",
+      "paragraphs": [
+        "A replacement BMW S68 engine is typically supplied as a long block, with the cylinder block and cylinder head assembled. Used engines are removed from donor vehicles, often vehicles that were running before dismantling. This does not mean the engine has been independently tested. Donor mileage, service history and testing records may be incomplete or unavailable. Reconditioned engine preparation and testing also vary by supplier."
+      ],
+      "listLabel": "Not normally included in a long-block engine price:",
+      "items": [
+        "Turbocharger, where applicable",
+        "Fuel injectors and high-pressure fuel pump, where applicable",
+        "Ancillaries such as the alternator, starter motor and air-conditioning compressor",
+        "Fitting or installation labour"
+      ],
+      "after": [
+        "Your garage may be able to transfer suitable components from your original engine. Ask the supplier to confirm the exact components, condition, any available history and testing evidence, and the price of any additional parts before you buy."
+      ]
+    },
+    {
+      "heading": "Can I Have My BMW S68 Engine Delivered to My Garage?",
+      "paragraphs": [
+        "Yes. You can request delivery directly to your garage or workshop, or another suitable UK address. Arrange delivery directly with your chosen supplier and confirm availability for your postcode.",
+        "Engines are usually transported on a pallet. Check that your garage or delivery address has suitable access and unloading arrangements. Agree delivery charges, timescales and unloading requirements with the supplier before you order."
+      ]
+    },
+    {
+      "heading": "Do I Need to Return My Old BMW S68 Engine?",
+      "paragraphs": [
+        "Not necessarily. For a non-exchange engine purchase, you can normally keep your old engine. Some suppliers offer replacement engines on an exchange basis, which may require the old unit to be returned or an additional surcharge to be paid.",
+        "If you arrange fitting separately with a supplier or garage, confirm who will keep, return or dispose of your old engine. Check any collection charges, return requirements and refundable deposits before ordering.",
+        "Do not send your old engine to ENGINED; arrange any return or collection directly with your supplier."
+      ]
+    }
+  ],
+  "rows": [
+    {
+      "id": "EH123-APP0010",
+      "make": "BMW",
+      "model": "BMW M5",
+      "chassis": "G90 · M5 Saloon PHEV · S68B44T0",
+      "used": null,
+      "reconditioned": 14500,
+      "status": "Approved",
+      "scope": "2024-on; UK/ECE documented example; Longitudinal; 430 kW / 585 PS ICE; 535 kW / 727 PS system; ICE guide excludes hybrid battery, e-motor and transmission. Touring body/UK launch corroboration required before VIN-level assembly matching. Catalogue date window is not a complete production/VIN interval. An open end means open at catalogue compilation, not confirmed manufacture in 2026. Full original code, emissions, gearbox and assembly must match supplier unit. AJ-authorised application guide from H146. Preserve the original base scope: S68 2022+ guide. Adjustment £0.",
+      "sourceId": "H146",
+      "modelUrl": "https://www.engined.co.uk/bmw-engines/m5",
+      "applicationCode": "S68B44T0",
+      "applicationDates": "2024-on",
+      "market": "UK/ECE documented example",
+      "evidence": "https://www.press.bmwgroup.com/usa/article/detail/T0443395EN_US/the-all-new-2025-bmw-m5",
+      "priceBasis": "Application guide from 2 Dec workbook; same-family reuse where applicable, not a confirmed supplier offer",
+      "sourceApproval": "AJ, 2 December 2026: existing guides accepted; same-family application reuse permitted; maximum adjustment £100. This row uses £0 adjustment."
+    },
+    {
+      "id": "EH123-APP0014",
+      "make": "BMW",
+      "model": "BMW X5",
+      "chassis": "F95 · X5 M Competition LCI · S68B44",
+      "used": null,
+      "reconditioned": 14500,
+      "status": "Approved",
+      "scope": "04/2023-on; UK/ECE documented example; Longitudinal; 460 kW / 625 PS; Catalogue date window is not a complete production/VIN interval. An open end means open at catalogue compilation, not confirmed manufacture in 2026. Full original code, emissions, gearbox and assembly must match supplier unit. AJ-authorised application guide from H146. Preserve the original base scope: S68 2022+ guide. Adjustment £0.",
+      "sourceId": "H146",
+      "modelUrl": "https://www.engined.co.uk/bmw-engines/x5",
+      "applicationCode": "S68B44",
+      "applicationDates": "04/2023-on",
+      "market": "UK/ECE documented example",
+      "evidence": "https://www.press.bmwgroup.com/usa/article/detail/T0409477EN_US/the-2024-bmw-x5-m-competition-and-x6-m-competition",
+      "priceBasis": "Application guide from 2 Dec workbook; same-family reuse where applicable, not a confirmed supplier offer",
+      "sourceApproval": "AJ, 2 December 2026: existing guides accepted; same-family application reuse permitted; maximum adjustment £100. This row uses £0 adjustment."
+    },
+    {
+      "id": "EH123-APP0004",
+      "make": "BMW",
+      "model": "BMW X6",
+      "chassis": "F96 · M Competition (F96) · S68 B44 A",
+      "used": null,
+      "reconditioned": 14500,
+      "status": "Approved",
+      "scope": "04/23 on (catalogue open end); European catalogue; UK VIN/specification to match; Longitudinal; 460 (625); Catalogue date window is not a complete production/VIN interval. An open end means open at catalogue compilation, not confirmed manufacture in 2026. Full original code, emissions, gearbox and assembly must match supplier unit. AJ-authorised application guide from H146. Preserve the original base scope: S68 2022+ guide. Adjustment £0.",
+      "sourceId": "H146",
+      "modelUrl": "https://www.engined.co.uk/bmw-engines/x6",
+      "applicationCode": "S68 B44 A",
+      "applicationDates": "04/23 on (catalogue open end)",
+      "market": "European catalogue; UK VIN/specification to match",
+      "evidence": "https://www.mann-filter.com/content/dam/mann-filter/communication-media/brochures-catalogs/mann-filter-catalog-cars-transporters-2024-26-interactive.pdf#page=110",
+      "priceBasis": "Application guide from 2 Dec workbook; same-family reuse where applicable, not a confirmed supplier offer",
+      "sourceApproval": "AJ, 2 December 2026: existing guides accepted; same-family application reuse permitted; maximum adjustment £100. This row uses £0 adjustment."
+    },
+    {
+      "id": "EH123-APP0007",
+      "make": "BMW",
+      "model": "BMW X7",
+      "chassis": "G07 · M60i Mild-Hybrid (G07) · S68B44A",
+      "used": null,
+      "reconditioned": 14500,
+      "status": "Approved",
+      "scope": "07/22 on (catalogue open end); European catalogue; UK VIN/specification to match; Longitudinal; 390 (530); Catalogue date window is not a complete production/VIN interval. An open end means open at catalogue compilation, not confirmed manufacture in 2026. Full original code, emissions, gearbox and assembly must match supplier unit. AJ-authorised application guide from H146. Preserve the original base scope: S68 2022+ guide. Adjustment £0.",
+      "sourceId": "H146",
+      "modelUrl": "https://www.engined.co.uk/bmw-engines/x7",
+      "applicationCode": "S68B44A",
+      "applicationDates": "07/22 on (catalogue open end)",
+      "market": "European catalogue; UK VIN/specification to match",
+      "evidence": "https://www.mann-filter.com/content/dam/mann-filter/communication-media/brochures-catalogs/mann-filter-catalog-cars-transporters-2024-26-interactive.pdf#page=110",
+      "priceBasis": "Application guide from 2 Dec workbook; same-family reuse where applicable, not a confirmed supplier offer",
+      "sourceApproval": "AJ, 2 December 2026: existing guides accepted; same-family application reuse permitted; maximum adjustment £100. This row uses £0 adjustment."
+    },
+    {
+      "id": "EH123-APP0009",
+      "make": "Land Rover",
+      "model": "Land Rover Range Rover",
+      "chassis": "L460 · P530 MHEV (L460) · S68B44B(NC10)",
+      "used": null,
+      "reconditioned": 14500,
+      "status": "Approved",
+      "scope": "05/23 on (catalogue open end); European catalogue; UK VIN/specification to match; Longitudinal; 390 (530); Catalogue date window is not a complete production/VIN interval. An open end means open at catalogue compilation, not confirmed manufacture in 2026. Full original code, emissions, gearbox and assembly must match supplier unit. AJ-authorised application guide from H146. Preserve the original base scope: S68 2022+ guide. Adjustment £0.",
+      "sourceId": "H146",
+      "modelUrl": "https://www.engined.co.uk/land-rover-engines/range-rover-l460",
+      "applicationCode": "S68B44B(NC10)",
+      "applicationDates": "05/23 on (catalogue open end)",
+      "market": "European catalogue; UK VIN/specification to match",
+      "evidence": "https://www.mann-filter.com/content/dam/mann-filter/communication-media/brochures-catalogs/mann-filter-catalog-cars-transporters-2024-26-interactive.pdf#page=243",
+      "priceBasis": "Application guide from 2 Dec workbook; same-family reuse where applicable, not a confirmed supplier offer",
+      "sourceApproval": "AJ, 2 December 2026: existing guides accepted; same-family application reuse permitted; maximum adjustment £100. This row uses £0 adjustment."
+    }
+  ],
+  "summaryIds": [
+    "EH123-APP0010",
+    "EH123-APP0014",
+    "EH123-APP0004",
+    "EH123-APP0007",
+    "EH123-APP0009"
+  ],
+  "footnote": "December 2026 engine-only guide prices for selected applications. These are starting prices, not averages or confirmed offers. Delivery, fitting and any exchange charges are confirmed by your supplier. Where no approved application price is available, request a quote. A shared engine family does not establish interchangeability; some guides use authorised same-family price reuse. Catalogue applications require UK vehicle specification checks.",
+  "closingNote": "ENGINED connects buyers with independent UK engine suppliers. Purchases, warranty, delivery, returns and other terms are agreed directly with your chosen supplier, subject to applicable law."
+}

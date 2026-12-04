@@ -1,0 +1,153 @@
+{
+  "version": "1.0-rollout",
+  "hubId": "EH129",
+  "hubUrl": "/engines/tu-series",
+  "subject": "Citroën & Peugeot TU-series",
+  "label": "Before you order",
+  "displayTitle": "Buying a Citroën & Peugeot TU-series engine – what to know before you enquire",
+  "intro": "Check guide pricing for your vehicle, included components, delivery arrangements and old-engine return terms before choosing a supplier.",
+  "updated": "December 2026",
+  "sections": [
+    {
+      "heading": "How Much Does a Replacement Citroën & Peugeot TU-series Engine Cost?",
+      "paragraphs": [
+        "The exact price depends on your vehicle, generation, engine suffix, condition and supplier. Even vehicles using the same engine family may require different engine assemblies. Compare the guide prices below and request a quote for your exact vehicle."
+      ],
+      "after": [
+        "Enter your registration or provide your exact engine code to request quotes. Confirm fitment, total price and included components with the supplier before buying."
+      ]
+    },
+    {
+      "heading": "What Components Come With a Replacement Citroën & Peugeot TU-series Engine?",
+      "paragraphs": [
+        "A replacement Citroën & Peugeot TU-series engine is typically supplied as a long block, with the cylinder block and cylinder head assembled. Used engines are removed from donor vehicles, often vehicles that were running before dismantling. This does not mean the engine has been independently tested. Donor mileage, service history and testing records may be incomplete or unavailable. Reconditioned engine preparation and testing also vary by supplier."
+      ],
+      "listLabel": "Not normally included in a long-block engine price:",
+      "items": [
+        "Turbocharger, where applicable",
+        "Fuel injectors and high-pressure fuel pump, where applicable",
+        "Ancillaries such as the alternator, starter motor and air-conditioning compressor",
+        "Fitting or installation labour"
+      ],
+      "after": [
+        "Your garage may be able to transfer suitable components from your original engine. Ask the supplier to confirm the exact components, condition, any available history and testing evidence, and the price of any additional parts before you buy."
+      ]
+    },
+    {
+      "heading": "Can I Have My Citroën & Peugeot TU-series Engine Delivered to My Garage?",
+      "paragraphs": [
+        "Yes. You can request delivery directly to your garage or workshop, or another suitable UK address. Arrange delivery directly with your chosen supplier and confirm availability for your postcode.",
+        "Engines are usually transported on a pallet. Check that your garage or delivery address has suitable access and unloading arrangements. Agree delivery charges, timescales and unloading requirements with the supplier before you order."
+      ]
+    },
+    {
+      "heading": "Do I Need to Return My Old Citroën & Peugeot TU-series Engine?",
+      "paragraphs": [
+        "Not necessarily. For a non-exchange engine purchase, you can normally keep your old engine. Some suppliers offer replacement engines on an exchange basis, which may require the old unit to be returned or an additional surcharge to be paid.",
+        "If you arrange fitting separately with a supplier or garage, confirm who will keep, return or dispose of your old engine. Check any collection charges, return requirements and refundable deposits before ordering.",
+        "Do not send your old engine to ENGINED; arrange any return or collection directly with your supplier."
+      ]
+    }
+  ],
+  "rows": [
+    {
+      "id": "EH129-APP0025",
+      "make": "Citroën",
+      "model": "Citroën Saxo",
+      "chassis": "Saxo · 1.6i · NFT (TU5JP-L4)",
+      "used": 450,
+      "reconditioned": 800,
+      "status": "Approved",
+      "scope": "07/00-03/05; European catalogue; UK VIN/specification to match; Transverse; 74 (101); Catalogue date window is not a complete production/VIN interval. An open end means open at catalogue compilation, not confirmed manufacture in 2026. Full original code, emissions, gearbox and assembly must match supplier unit. AJ-authorised application guide from A097. Preserve the original base scope: Citroën Saxo 1.0, 1.1, 1.4 & 1.6 (TU9/TU1/TU3/TU5) — Pre-2003. Adjustment £0.",
+      "sourceId": "A097",
+      "modelUrl": null,
+      "applicationCode": "NFT (TU5JP-L4)",
+      "applicationDates": "07/00-03/05",
+      "market": "European catalogue; UK VIN/specification to match",
+      "evidence": "https://www.mann-filter.com/content/dam/mann-filter/communication-media/brochures-catalogs/mann-filter-catalog-cars-transporters-2024-26-interactive.pdf#page=139",
+      "priceBasis": "Application guide from 2 Dec workbook; same-family reuse where applicable, not a confirmed supplier offer",
+      "sourceApproval": "AJ, 2 December 2026: existing guides accepted; same-family application reuse permitted; maximum adjustment £100. This row uses £0 adjustment."
+    },
+    {
+      "id": "EH129-APP0054",
+      "make": "Peugeot",
+      "model": "Peugeot 308",
+      "chassis": "308 · 1.6 Bioflex · TU5JP4",
+      "used": 495,
+      "reconditioned": 850,
+      "status": "Approved",
+      "scope": "03/09-10/14; European catalogue; UK VIN/specification to match; Transverse; 82 (112); Catalogue date window is not a complete production/VIN interval. An open end means open at catalogue compilation, not confirmed manufacture in 2026. Full original code, emissions, gearbox and assembly must match supplier unit. AJ-authorised application guide from A094. Preserve the original base scope: Citroën C2 1.1, 1.4 & 1.6 (TU1/TU3/TU5) — 2003–2009. Adjustment £0.",
+      "sourceId": "A094",
+      "modelUrl": "https://www.engined.co.uk/peugeot-engines/308",
+      "applicationCode": "TU5JP4",
+      "applicationDates": "03/09-10/14",
+      "market": "European catalogue; UK VIN/specification to match",
+      "evidence": "https://www.mann-filter.com/content/dam/mann-filter/communication-media/brochures-catalogs/mann-filter-catalog-cars-transporters-2024-26-interactive.pdf#page=343",
+      "priceBasis": "Application guide from 2 Dec workbook; same-family reuse where applicable, not a confirmed supplier offer",
+      "sourceApproval": "AJ, 2 December 2026: existing guides accepted; same-family application reuse permitted; maximum adjustment £100. This row uses £0 adjustment."
+    },
+    {
+      "id": "EH129-APP0058",
+      "make": "Peugeot",
+      "model": "Peugeot Partner",
+      "chassis": "Ranch · 1.4 · TU3A",
+      "used": 495,
+      "reconditioned": 850,
+      "status": "Approved",
+      "scope": "11/02-12/09; European catalogue; UK VIN/specification to match; Transverse; 54 (73); Catalogue date window is not a complete production/VIN interval. An open end means open at catalogue compilation, not confirmed manufacture in 2026. Full original code, emissions, gearbox and assembly must match supplier unit. AJ-authorised application guide from A094. Preserve the original base scope: Citroën C2 1.1, 1.4 & 1.6 (TU1/TU3/TU5) — 2003–2009. Adjustment £0.",
+      "sourceId": "A094",
+      "modelUrl": "https://www.engined.co.uk/peugeot-engines/partner",
+      "applicationCode": "TU3A",
+      "applicationDates": "11/02-12/09",
+      "market": "European catalogue; UK VIN/specification to match",
+      "evidence": "https://www.mann-filter.com/content/dam/mann-filter/communication-media/brochures-catalogs/mann-filter-catalog-cars-transporters-2024-26-interactive.pdf#page=352",
+      "priceBasis": "Application guide from 2 Dec workbook; same-family reuse where applicable, not a confirmed supplier offer",
+      "sourceApproval": "AJ, 2 December 2026: existing guides accepted; same-family application reuse permitted; maximum adjustment £100. This row uses £0 adjustment."
+    },
+    {
+      "id": "EH129-APP0028",
+      "make": "Citroën",
+      "model": "Citroën Xsara",
+      "chassis": "Xsara · 1.4 LPG · KFX",
+      "used": 495,
+      "reconditioned": 1100,
+      "status": "Approved",
+      "scope": "05/98-12/10; European catalogue; UK VIN/specification to match; Transverse; 55 (75); Source groups code variants under one model/date row; serial/VIN determines the original revision. Catalogue date window is not a complete production/VIN interval. An open end means open at catalogue compilation, not confirmed manufacture in 2026. Full original code, emissions, gearbox and assembly must match supplier unit. AJ-authorised application guide from A096. Preserve the original base scope: Citroën Xsara & Xsara Picasso 1.4 & 1.6 (TU3/TU5) — 1997–2010. Adjustment £0.",
+      "sourceId": "A096",
+      "modelUrl": null,
+      "applicationCode": "KFX",
+      "applicationDates": "05/98-12/10",
+      "market": "European catalogue; UK VIN/specification to match",
+      "evidence": "https://www.mann-filter.com/content/dam/mann-filter/communication-media/brochures-catalogs/mann-filter-catalog-cars-transporters-2024-26-interactive.pdf#page=139",
+      "priceBasis": "Application guide from 2 Dec workbook; same-family reuse where applicable, not a confirmed supplier offer",
+      "sourceApproval": "AJ, 2 December 2026: existing guides accepted; same-family application reuse permitted; maximum adjustment £100. This row uses £0 adjustment."
+    },
+    {
+      "id": "EH129-APP0016",
+      "make": "Citroën",
+      "model": "Citroën C3",
+      "chassis": "A51 · 1.1 (A51) · TU1AE5",
+      "used": 550,
+      "reconditioned": 950,
+      "status": "Approved",
+      "scope": "11/09-01/13; European catalogue; UK VIN/specification to match; Transverse; 44 (60); Catalogue date window is not a complete production/VIN interval. An open end means open at catalogue compilation, not confirmed manufacture in 2026. Full original code, emissions, gearbox and assembly must match supplier unit. AJ-authorised application guide from A095. Preserve the original base scope: Citroën C3 1.1, 1.4 & 1.6 (TU1/TU3/TU5) — 2002–2010. Adjustment £0.",
+      "sourceId": "A095",
+      "modelUrl": null,
+      "applicationCode": "TU1AE5",
+      "applicationDates": "11/09-01/13",
+      "market": "European catalogue; UK VIN/specification to match",
+      "evidence": "https://www.mann-filter.com/content/dam/mann-filter/communication-media/brochures-catalogs/mann-filter-catalog-cars-transporters-2024-26-interactive.pdf#page=127",
+      "priceBasis": "Application guide from 2 Dec workbook; same-family reuse where applicable, not a confirmed supplier offer",
+      "sourceApproval": "AJ, 2 December 2026: existing guides accepted; same-family application reuse permitted; maximum adjustment £100. This row uses £0 adjustment."
+    }
+  ],
+  "summaryIds": [
+    "EH129-APP0025",
+    "EH129-APP0054",
+    "EH129-APP0058",
+    "EH129-APP0028",
+    "EH129-APP0016"
+  ],
+  "footnote": "December 2026 engine-only guide prices for selected applications. These are starting prices, not averages or confirmed offers. Delivery, fitting and any exchange charges are confirmed by your supplier. Where no approved application price is available, request a quote. A shared engine family does not establish interchangeability; some guides use authorised same-family price reuse. Catalogue applications require UK vehicle specification checks.",
+  "closingNote": "ENGINED connects buyers with independent UK engine suppliers. Purchases, warranty, delivery, returns and other terms are agreed directly with your chosen supplier, subject to applicable law."
+}

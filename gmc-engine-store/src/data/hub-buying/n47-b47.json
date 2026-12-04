@@ -1,0 +1,153 @@
+{
+  "version": "1.0-rollout",
+  "hubId": "EH097",
+  "hubUrl": "/engines/n47-b47",
+  "subject": "Toyota 1WW / 2WW diesel",
+  "label": "Before you order",
+  "displayTitle": "Buying a Toyota 1WW / 2WW diesel engine – what to know before you enquire",
+  "intro": "Check guide pricing for your vehicle, included components, delivery arrangements and old-engine return terms before choosing a supplier.",
+  "updated": "December 2026",
+  "sections": [
+    {
+      "heading": "How Much Does a Replacement Toyota 1WW / 2WW diesel Engine Cost?",
+      "paragraphs": [
+        "The exact price depends on your vehicle, generation, engine suffix, condition and supplier. Even vehicles using the same engine family may require different engine assemblies. Compare the guide prices below and request a quote for your exact vehicle. This hub covers different engine codes or configurations; these are not interchangeable by default."
+      ],
+      "after": [
+        "Enter your registration or provide your exact engine code to request quotes. Confirm fitment, total price and included components with the supplier before buying."
+      ]
+    },
+    {
+      "heading": "What Components Come With a Replacement Toyota 1WW / 2WW diesel Engine?",
+      "paragraphs": [
+        "A replacement Toyota 1WW / 2WW diesel engine is typically supplied as a long block, with the cylinder block and cylinder head assembled. Used engines are removed from donor vehicles, often vehicles that were running before dismantling. This does not mean the engine has been independently tested. Donor mileage, service history and testing records may be incomplete or unavailable. Reconditioned engine preparation and testing also vary by supplier."
+      ],
+      "listLabel": "Not normally included in a long-block engine price:",
+      "items": [
+        "Turbocharger, where applicable",
+        "Fuel injectors and high-pressure fuel pump, where applicable",
+        "Ancillaries such as the alternator, starter motor and air-conditioning compressor",
+        "Fitting or installation labour"
+      ],
+      "after": [
+        "Your garage may be able to transfer suitable components from your original engine. Ask the supplier to confirm the exact components, condition, any available history and testing evidence, and the price of any additional parts before you buy."
+      ]
+    },
+    {
+      "heading": "Can I Have My Toyota 1WW / 2WW diesel Engine Delivered to My Garage?",
+      "paragraphs": [
+        "Yes. You can request delivery directly to your garage or workshop, or another suitable UK address. Arrange delivery directly with your chosen supplier and confirm availability for your postcode.",
+        "Engines are usually transported on a pallet. Check that your garage or delivery address has suitable access and unloading arrangements. Agree delivery charges, timescales and unloading requirements with the supplier before you order."
+      ]
+    },
+    {
+      "heading": "Do I Need to Return My Old Toyota 1WW / 2WW diesel Engine?",
+      "paragraphs": [
+        "Not necessarily. For a non-exchange engine purchase, you can normally keep your old engine. Some suppliers offer replacement engines on an exchange basis, which may require the old unit to be returned or an additional surcharge to be paid.",
+        "If you arrange fitting separately with a supplier or garage, confirm who will keep, return or dispose of your old engine. Check any collection charges, return requirements and refundable deposits before ordering.",
+        "Do not send your old engine to ENGINED; arrange any return or collection directly with your supplier."
+      ]
+    }
+  ],
+  "rows": [
+    {
+      "id": "EH097-APP0001",
+      "make": "Toyota",
+      "model": "Toyota Auris",
+      "chassis": "E180 · 1.6 D4-D · 1WW",
+      "used": 400,
+      "reconditioned": 1200,
+      "status": "Approved",
+      "scope": "05/15-12/18; European catalogue; UK VIN/specification to match; Transverse; 82 (111); Catalogue date window is not a complete production/VIN interval. An open end means open at catalogue compilation, not confirmed manufacture in 2026. Full original code, emissions, gearbox and assembly must match supplier unit. AJ-authorised application guide from Q051. Preserve the original base scope: 1WW, Toyota Verso AR20 1.6 D-4D 112 PS, 2014-2018; transverse. Adjustment £0.",
+      "sourceId": "Q051",
+      "modelUrl": null,
+      "applicationCode": "1WW",
+      "applicationDates": "05/15-12/18",
+      "market": "European catalogue; UK VIN/specification to match",
+      "evidence": "https://www.mann-filter.com/content/dam/mann-filter/communication-media/brochures-catalogs/mann-filter-catalog-cars-transporters-2024-26-interactive.pdf#page=426",
+      "priceBasis": "Application guide from 2 Dec workbook; same-family reuse where applicable, not a confirmed supplier offer",
+      "sourceApproval": "AJ, 2 December 2026: existing guides accepted; same-family application reuse permitted; maximum adjustment £100. This row uses £0 adjustment."
+    },
+    {
+      "id": "EH097-APP0002",
+      "make": "Toyota",
+      "model": "Toyota Avensis",
+      "chassis": "T27 · 1.6 D-4D (T27) · 1WW",
+      "used": 400,
+      "reconditioned": 1200,
+      "status": "Approved",
+      "scope": "04/15-10/18; European catalogue; UK VIN/specification to match; Transverse; 82 (111); Catalogue date window is not a complete production/VIN interval. An open end means open at catalogue compilation, not confirmed manufacture in 2026. Full original code, emissions, gearbox and assembly must match supplier unit. AJ-authorised application guide from Q051. Preserve the original base scope: 1WW, Toyota Verso AR20 1.6 D-4D 112 PS, 2014-2018; transverse. Adjustment £0.",
+      "sourceId": "Q051",
+      "modelUrl": "https://www.engined.co.uk/toyota-engines/avensis",
+      "applicationCode": "1WW",
+      "applicationDates": "04/15-10/18",
+      "market": "European catalogue; UK VIN/specification to match",
+      "evidence": "https://www.mann-filter.com/content/dam/mann-filter/communication-media/brochures-catalogs/mann-filter-catalog-cars-transporters-2024-26-interactive.pdf#page=426",
+      "priceBasis": "Application guide from 2 Dec workbook; same-family reuse where applicable, not a confirmed supplier offer",
+      "sourceApproval": "AJ, 2 December 2026: existing guides accepted; same-family application reuse permitted; maximum adjustment £100. This row uses £0 adjustment."
+    },
+    {
+      "id": "EH097-APP0005",
+      "make": "Toyota",
+      "model": "Toyota Verso",
+      "chassis": "Verso · 1.6 D-4D · 1WW",
+      "used": 400,
+      "reconditioned": 1200,
+      "status": "Approved",
+      "scope": "02/14-08/18; European catalogue; UK VIN/specification to match; Transverse; 82 (111); Catalogue date window is not a complete production/VIN interval. An open end means open at catalogue compilation, not confirmed manufacture in 2026. Full original code, emissions, gearbox and assembly must match supplier unit. AJ-authorised application guide from Q051. Preserve the original base scope: 1WW, Toyota Verso AR20 1.6 D-4D 112 PS, 2014-2018; transverse. Adjustment £0.",
+      "sourceId": "Q051",
+      "modelUrl": "https://www.engined.co.uk/toyota-engines/verso",
+      "applicationCode": "1WW",
+      "applicationDates": "02/14-08/18",
+      "market": "European catalogue; UK VIN/specification to match",
+      "evidence": "https://www.mann-filter.com/content/dam/mann-filter/communication-media/brochures-catalogs/mann-filter-catalog-cars-transporters-2024-26-interactive.pdf#page=438",
+      "priceBasis": "Application guide from 2 Dec workbook; same-family reuse where applicable, not a confirmed supplier offer",
+      "sourceApproval": "AJ, 2 December 2026: existing guides accepted; same-family application reuse permitted; maximum adjustment £100. This row uses £0 adjustment."
+    },
+    {
+      "id": "EH097-APP0003",
+      "make": "Toyota",
+      "model": "Toyota Avensis",
+      "chassis": "T27 · 2.0 D-4D (T27) · 2WW",
+      "used": null,
+      "reconditioned": 2395,
+      "status": "Approved",
+      "scope": "04/15-10/18; European catalogue; UK VIN/specification to match; Transverse; 105 (143); Catalogue date window is not a complete production/VIN interval. An open end means open at catalogue compilation, not confirmed manufacture in 2026. Full original code, emissions, gearbox and assembly must match supplier unit. AJ-authorised application guide from H244. Preserve the original base scope: Avensis T27 facelift 2.0 2WW (proposed scope). Adjustment £0.",
+      "sourceId": "H244",
+      "modelUrl": "https://www.engined.co.uk/toyota-engines/avensis",
+      "applicationCode": "2WW",
+      "applicationDates": "04/15-10/18",
+      "market": "European catalogue; UK VIN/specification to match",
+      "evidence": "https://www.mann-filter.com/content/dam/mann-filter/communication-media/brochures-catalogs/mann-filter-catalog-cars-transporters-2024-26-interactive.pdf#page=426",
+      "priceBasis": "Application guide from 2 Dec workbook; same-family reuse where applicable, not a confirmed supplier offer",
+      "sourceApproval": "AJ, 2 December 2026: existing guides accepted; same-family application reuse permitted; maximum adjustment £100. This row uses £0 adjustment."
+    },
+    {
+      "id": "EH097-APP0004",
+      "make": "Toyota",
+      "model": "Toyota RAV4",
+      "chassis": "RAV 4 IV · 2.0 D-4D · 2WW",
+      "used": null,
+      "reconditioned": 2395,
+      "status": "Approved",
+      "scope": "10/15-11/18; European catalogue; UK VIN/specification to match; Transverse; 105 (143); Catalogue date window is not a complete production/VIN interval. An open end means open at catalogue compilation, not confirmed manufacture in 2026. Full original code, emissions, gearbox and assembly must match supplier unit. AJ-authorised application guide from H244. Preserve the original base scope: Avensis T27 facelift 2.0 2WW (proposed scope). Adjustment £0.",
+      "sourceId": "H244",
+      "modelUrl": "https://www.engined.co.uk/toyota-engines/rav4",
+      "applicationCode": "2WW",
+      "applicationDates": "10/15-11/18",
+      "market": "European catalogue; UK VIN/specification to match",
+      "evidence": "https://www.mann-filter.com/content/dam/mann-filter/communication-media/brochures-catalogs/mann-filter-catalog-cars-transporters-2024-26-interactive.pdf#page=437",
+      "priceBasis": "Application guide from 2 Dec workbook; same-family reuse where applicable, not a confirmed supplier offer",
+      "sourceApproval": "AJ, 2 December 2026: existing guides accepted; same-family application reuse permitted; maximum adjustment £100. This row uses £0 adjustment."
+    }
+  ],
+  "summaryIds": [
+    "EH097-APP0001",
+    "EH097-APP0002",
+    "EH097-APP0005",
+    "EH097-APP0003",
+    "EH097-APP0004"
+  ],
+  "footnote": "December 2026 engine-only guide prices for selected applications. These are starting prices, not averages or confirmed offers. Delivery, fitting and any exchange charges are confirmed by your supplier. Where no approved application price is available, request a quote. A shared engine family does not establish interchangeability; some guides use authorised same-family price reuse. Catalogue applications require UK vehicle specification checks.",
+  "closingNote": "ENGINED connects buyers with independent UK engine suppliers. Purchases, warranty, delivery, returns and other terms are agreed directly with your chosen supplier, subject to applicable law."
+}

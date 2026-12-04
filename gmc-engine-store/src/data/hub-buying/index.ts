@@ -1,0 +1,270 @@
+import type { HubBeforeYouOrderData } from "@/components/brand/BrandBuyingSections";
+import hubData0 from './1-0-mpi.json';
+import hubData1 from './1-3.json';
+import hubData2 from './1-3-cdti-multijet.json';
+import hubData3 from './200tdi.json';
+import hubData4 from './204dtd.json';
+import hubData5 from './276dt.json';
+import hubData6 from './300tdi.json';
+import hubData7 from './306dt.json';
+import hubData8 from './306ps.json';
+import hubData9 from './368dt.json';
+import hubData10 from './37l.json';
+import hubData11 from './406pn.json';
+import hubData12 from './448dt.json';
+import hubData13 from './448pn.json';
+import hubData14 from './508ps.json';
+import hubData15 from './a14net.json';
+import hubData16 from './aj-v6-duratec.json';
+import hubData17 from './aj-v6-x-type.json';
+import hubData18 from './aj-v8-legacy.json';
+import hubData19 from './aj126.json';
+import hubData20 from './aj133.json';
+import hubData21 from './aj300.json';
+import hubData22 from './ajd-v6-2-7-tdv6.json';
+import hubData23 from './ajd200.json';
+import hubData24 from './b20dth.json';
+import hubData25 from './b37.json';
+import hubData26 from './b38.json';
+import hubData27 from './b47.json';
+import hubData28 from './b47-b48-mini.json';
+import hubData29 from './b48.json';
+import hubData30 from './b5.json';
+import hubData31 from './b57.json';
+import hubData32 from './b58.json';
+import hubData33 from './b58-toyota-supra.json';
+import hubData34 from './boosterjet.json';
+import hubData35 from './d13a.json';
+import hubData36 from './d5244t.json';
+import hubData37 from './drive-e-diesel.json';
+import hubData38 from './drive-e-petrol.json';
+import hubData39 from './dv5.json';
+import hubData40 from './dv6.json';
+import hubData41 from './dw10.json';
+import hubData42 from './ea111.json';
+import hubData43 from './ea113.json';
+import hubData44 from './ea189.json';
+import hubData45 from './ea211.json';
+import hubData46 from './ea288.json';
+import hubData47 from './ea839.json';
+import hubData48 from './ea888.json';
+import hubData49 from './eb2-puretech.json';
+import hubData50 from './ecotec-family-0.json';
+import hubData51 from './energy-tce.json';
+import hubData52 from './ep6.json';
+import hubData53 from './h5ft.json';
+import hubData54 from './hr16de.json';
+import hubData55 from './k12c-dualjet.json';
+import hubData56 from './k12c-shvs.json';
+import hubData57 from './k14b-k15b.json';
+import hubData58 from './k9k.json';
+import hubData59 from './m112.json';
+import hubData60 from './m133.json';
+import hubData61 from './m139.json';
+import hubData62 from './m156.json';
+import hubData63 from './m157.json';
+import hubData64 from './m166.json';
+import hubData65 from './m176.json';
+import hubData66 from './m177.json';
+import hubData67 from './m256.json';
+import hubData68 from './m260.json';
+import hubData69 from './m264.json';
+import hubData70 from './m271.json';
+import hubData71 from './m272.json';
+import hubData72 from './m273.json';
+import hubData73 from './m274.json';
+import hubData74 from './m275-m279.json';
+import hubData75 from './m276.json';
+import hubData76 from './m278.json';
+import hubData77 from './m282.json';
+import hubData78 from './m40d-m50d.json';
+import hubData79 from './m43.json';
+import hubData80 from './m47.json';
+import hubData81 from './m52b28.json';
+import hubData82 from './m57.json';
+import hubData83 from './m62.json';
+import hubData84 from './m9r.json';
+import hubData85 from './m9t.json';
+import hubData86 from './mr16ddt.json';
+import hubData87 from './mr20dd.json';
+import hubData88 from './n13.json';
+import hubData89 from './n20.json';
+import hubData90 from './n26.json';
+import hubData91 from './n43.json';
+import hubData92 from './n45.json';
+import hubData93 from './n46.json';
+import hubData94 from './n47.json';
+import hubData95 from './n47-b47.json';
+import hubData96 from './n52.json';
+import hubData97 from './n55.json';
+import hubData98 from './n57.json';
+import hubData99 from './n62.json';
+import hubData100 from './n73.json';
+import hubData101 from './n74.json';
+import hubData102 from './om611.json';
+import hubData103 from './om612-om647.json';
+import hubData104 from './om613-om648.json';
+import hubData105 from './om642.json';
+import hubData106 from './om646.json';
+import hubData107 from './om651.json';
+import hubData108 from './om654.json';
+import hubData109 from './om656.json';
+import hubData110 from './om668.json';
+import hubData111 from './prince.json';
+import hubData112 from './puma-2-4-tdci.json';
+import hubData113 from './puretech-eb2.json';
+import hubData114 from './r9m.json';
+import hubData115 from './s54.json';
+import hubData116 from './s55.json';
+import hubData117 from './s58.json';
+import hubData118 from './s62.json';
+import hubData119 from './s63.json';
+import hubData120 from './s65.json';
+import hubData121 from './s68.json';
+import hubData122 from './s85.json';
+import hubData123 from './sce.json';
+import hubData124 from './t5-t6-legacy.json';
+import hubData125 from './td5.json';
+import hubData126 from './tritec.json';
+import hubData127 from './tu-series.json';
+import hubData128 from './vq35-37-v6.json';
+import hubData129 from './vr6.json';
+import hubData130 from './w8.json';
+import hubData131 from './yd25ddti.json';
+
+const hubBuyingDataBySlug: Record<string, HubBeforeYouOrderData> = {
+  '1-0-mpi': hubData0 as HubBeforeYouOrderData,
+  '1-3': hubData1 as HubBeforeYouOrderData,
+  '1-3-cdti-multijet': hubData2 as HubBeforeYouOrderData,
+  '200tdi': hubData3 as HubBeforeYouOrderData,
+  '204dtd': hubData4 as HubBeforeYouOrderData,
+  '276dt': hubData5 as HubBeforeYouOrderData,
+  '300tdi': hubData6 as HubBeforeYouOrderData,
+  '306dt': hubData7 as HubBeforeYouOrderData,
+  '306ps': hubData8 as HubBeforeYouOrderData,
+  '368dt': hubData9 as HubBeforeYouOrderData,
+  '37l': hubData10 as HubBeforeYouOrderData,
+  '406pn': hubData11 as HubBeforeYouOrderData,
+  '448dt': hubData12 as HubBeforeYouOrderData,
+  '448pn': hubData13 as HubBeforeYouOrderData,
+  '508ps': hubData14 as HubBeforeYouOrderData,
+  'a14net': hubData15 as HubBeforeYouOrderData,
+  'aj-v6-duratec': hubData16 as HubBeforeYouOrderData,
+  'aj-v6-x-type': hubData17 as HubBeforeYouOrderData,
+  'aj-v8-legacy': hubData18 as HubBeforeYouOrderData,
+  'aj126': hubData19 as HubBeforeYouOrderData,
+  'aj133': hubData20 as HubBeforeYouOrderData,
+  'aj300': hubData21 as HubBeforeYouOrderData,
+  'ajd-v6-2-7-tdv6': hubData22 as HubBeforeYouOrderData,
+  'ajd200': hubData23 as HubBeforeYouOrderData,
+  'b20dth': hubData24 as HubBeforeYouOrderData,
+  'b37': hubData25 as HubBeforeYouOrderData,
+  'b38': hubData26 as HubBeforeYouOrderData,
+  'b47': hubData27 as HubBeforeYouOrderData,
+  'b47-b48-mini': hubData28 as HubBeforeYouOrderData,
+  'b48': hubData29 as HubBeforeYouOrderData,
+  'b5': hubData30 as HubBeforeYouOrderData,
+  'b57': hubData31 as HubBeforeYouOrderData,
+  'b58': hubData32 as HubBeforeYouOrderData,
+  'b58-toyota-supra': hubData33 as HubBeforeYouOrderData,
+  'boosterjet': hubData34 as HubBeforeYouOrderData,
+  'd13a': hubData35 as HubBeforeYouOrderData,
+  'd5244t': hubData36 as HubBeforeYouOrderData,
+  'drive-e-diesel': hubData37 as HubBeforeYouOrderData,
+  'drive-e-petrol': hubData38 as HubBeforeYouOrderData,
+  'dv5': hubData39 as HubBeforeYouOrderData,
+  'dv6': hubData40 as HubBeforeYouOrderData,
+  'dw10': hubData41 as HubBeforeYouOrderData,
+  'ea111': hubData42 as HubBeforeYouOrderData,
+  'ea113': hubData43 as HubBeforeYouOrderData,
+  'ea189': hubData44 as HubBeforeYouOrderData,
+  'ea211': hubData45 as HubBeforeYouOrderData,
+  'ea288': hubData46 as HubBeforeYouOrderData,
+  'ea839': hubData47 as HubBeforeYouOrderData,
+  'ea888': hubData48 as HubBeforeYouOrderData,
+  'eb2-puretech': hubData49 as HubBeforeYouOrderData,
+  'ecotec-family-0': hubData50 as HubBeforeYouOrderData,
+  'energy-tce': hubData51 as HubBeforeYouOrderData,
+  'ep6': hubData52 as HubBeforeYouOrderData,
+  'h5ft': hubData53 as HubBeforeYouOrderData,
+  'hr16de': hubData54 as HubBeforeYouOrderData,
+  'k12c-dualjet': hubData55 as HubBeforeYouOrderData,
+  'k12c-shvs': hubData56 as HubBeforeYouOrderData,
+  'k14b-k15b': hubData57 as HubBeforeYouOrderData,
+  'k9k': hubData58 as HubBeforeYouOrderData,
+  'm112': hubData59 as HubBeforeYouOrderData,
+  'm133': hubData60 as HubBeforeYouOrderData,
+  'm139': hubData61 as HubBeforeYouOrderData,
+  'm156': hubData62 as HubBeforeYouOrderData,
+  'm157': hubData63 as HubBeforeYouOrderData,
+  'm166': hubData64 as HubBeforeYouOrderData,
+  'm176': hubData65 as HubBeforeYouOrderData,
+  'm177': hubData66 as HubBeforeYouOrderData,
+  'm256': hubData67 as HubBeforeYouOrderData,
+  'm260': hubData68 as HubBeforeYouOrderData,
+  'm264': hubData69 as HubBeforeYouOrderData,
+  'm271': hubData70 as HubBeforeYouOrderData,
+  'm272': hubData71 as HubBeforeYouOrderData,
+  'm273': hubData72 as HubBeforeYouOrderData,
+  'm274': hubData73 as HubBeforeYouOrderData,
+  'm275-m279': hubData74 as HubBeforeYouOrderData,
+  'm276': hubData75 as HubBeforeYouOrderData,
+  'm278': hubData76 as HubBeforeYouOrderData,
+  'm282': hubData77 as HubBeforeYouOrderData,
+  'm40d-m50d': hubData78 as HubBeforeYouOrderData,
+  'm43': hubData79 as HubBeforeYouOrderData,
+  'm47': hubData80 as HubBeforeYouOrderData,
+  'm52b28': hubData81 as HubBeforeYouOrderData,
+  'm57': hubData82 as HubBeforeYouOrderData,
+  'm62': hubData83 as HubBeforeYouOrderData,
+  'm9r': hubData84 as HubBeforeYouOrderData,
+  'm9t': hubData85 as HubBeforeYouOrderData,
+  'mr16ddt': hubData86 as HubBeforeYouOrderData,
+  'mr20dd': hubData87 as HubBeforeYouOrderData,
+  'n13': hubData88 as HubBeforeYouOrderData,
+  'n20': hubData89 as HubBeforeYouOrderData,
+  'n26': hubData90 as HubBeforeYouOrderData,
+  'n43': hubData91 as HubBeforeYouOrderData,
+  'n45': hubData92 as HubBeforeYouOrderData,
+  'n46': hubData93 as HubBeforeYouOrderData,
+  'n47': hubData94 as HubBeforeYouOrderData,
+  'n47-b47': hubData95 as HubBeforeYouOrderData,
+  'n52': hubData96 as HubBeforeYouOrderData,
+  'n55': hubData97 as HubBeforeYouOrderData,
+  'n57': hubData98 as HubBeforeYouOrderData,
+  'n62': hubData99 as HubBeforeYouOrderData,
+  'n73': hubData100 as HubBeforeYouOrderData,
+  'n74': hubData101 as HubBeforeYouOrderData,
+  'om611': hubData102 as HubBeforeYouOrderData,
+  'om612-om647': hubData103 as HubBeforeYouOrderData,
+  'om613-om648': hubData104 as HubBeforeYouOrderData,
+  'om642': hubData105 as HubBeforeYouOrderData,
+  'om646': hubData106 as HubBeforeYouOrderData,
+  'om651': hubData107 as HubBeforeYouOrderData,
+  'om654': hubData108 as HubBeforeYouOrderData,
+  'om656': hubData109 as HubBeforeYouOrderData,
+  'om668': hubData110 as HubBeforeYouOrderData,
+  'prince': hubData111 as HubBeforeYouOrderData,
+  'puma-2-4-tdci': hubData112 as HubBeforeYouOrderData,
+  'puretech-eb2': hubData113 as HubBeforeYouOrderData,
+  'r9m': hubData114 as HubBeforeYouOrderData,
+  's54': hubData115 as HubBeforeYouOrderData,
+  's55': hubData116 as HubBeforeYouOrderData,
+  's58': hubData117 as HubBeforeYouOrderData,
+  's62': hubData118 as HubBeforeYouOrderData,
+  's63': hubData119 as HubBeforeYouOrderData,
+  's65': hubData120 as HubBeforeYouOrderData,
+  's68': hubData121 as HubBeforeYouOrderData,
+  's85': hubData122 as HubBeforeYouOrderData,
+  'sce': hubData123 as HubBeforeYouOrderData,
+  't5-t6-legacy': hubData124 as HubBeforeYouOrderData,
+  'td5': hubData125 as HubBeforeYouOrderData,
+  'tritec': hubData126 as HubBeforeYouOrderData,
+  'tu-series': hubData127 as HubBeforeYouOrderData,
+  'vq35-37-v6': hubData128 as HubBeforeYouOrderData,
+  'vr6': hubData129 as HubBeforeYouOrderData,
+  'w8': hubData130 as HubBeforeYouOrderData,
+  'yd25ddti': hubData131 as HubBeforeYouOrderData,
+};
+
+export default hubBuyingDataBySlug;

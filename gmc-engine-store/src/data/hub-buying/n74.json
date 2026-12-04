@@ -1,0 +1,153 @@
+{
+  "version": "1.0-rollout",
+  "hubId": "EH103",
+  "hubUrl": "/engines/n74",
+  "subject": "BMW N74",
+  "label": "Before you order",
+  "displayTitle": "Buying a BMW N74 engine – what to know before you enquire",
+  "intro": "Check guide pricing for your vehicle, included components, delivery arrangements and old-engine return terms before choosing a supplier.",
+  "updated": "December 2026",
+  "sections": [
+    {
+      "heading": "How Much Does a Replacement BMW N74 Engine Cost?",
+      "paragraphs": [
+        "The exact price depends on your vehicle, generation, engine suffix, condition and supplier. Even vehicles using the same engine family may require different engine assemblies. Compare the guide prices below and request a quote for your exact vehicle."
+      ],
+      "after": [
+        "Enter your registration or provide your exact engine code to request quotes. Confirm fitment, total price and included components with the supplier before buying."
+      ]
+    },
+    {
+      "heading": "What Components Come With a Replacement BMW N74 Engine?",
+      "paragraphs": [
+        "A replacement BMW N74 engine is typically supplied as a long block, with the cylinder block and cylinder head assembled. Used engines are removed from donor vehicles, often vehicles that were running before dismantling. This does not mean the engine has been independently tested. Donor mileage, service history and testing records may be incomplete or unavailable. Reconditioned engine preparation and testing also vary by supplier."
+      ],
+      "listLabel": "Not normally included in a long-block engine price:",
+      "items": [
+        "Turbocharger, where applicable",
+        "Fuel injectors and high-pressure fuel pump, where applicable",
+        "Ancillaries such as the alternator, starter motor and air-conditioning compressor",
+        "Fitting or installation labour"
+      ],
+      "after": [
+        "Your garage may be able to transfer suitable components from your original engine. Ask the supplier to confirm the exact components, condition, any available history and testing evidence, and the price of any additional parts before you buy."
+      ]
+    },
+    {
+      "heading": "Can I Have My BMW N74 Engine Delivered to My Garage?",
+      "paragraphs": [
+        "Yes. You can request delivery directly to your garage or workshop, or another suitable UK address. Arrange delivery directly with your chosen supplier and confirm availability for your postcode.",
+        "Engines are usually transported on a pallet. Check that your garage or delivery address has suitable access and unloading arrangements. Agree delivery charges, timescales and unloading requirements with the supplier before you order."
+      ]
+    },
+    {
+      "heading": "Do I Need to Return My Old BMW N74 Engine?",
+      "paragraphs": [
+        "Not necessarily. For a non-exchange engine purchase, you can normally keep your old engine. Some suppliers offer replacement engines on an exchange basis, which may require the old unit to be returned or an additional surcharge to be paid.",
+        "If you arrange fitting separately with a supplier or garage, confirm who will keep, return or dispose of your old engine. Check any collection charges, return requirements and refundable deposits before ordering.",
+        "Do not send your old engine to ENGINED; arrange any return or collection directly with your supplier."
+      ]
+    }
+  ],
+  "rows": [
+    {
+      "id": "EH103-APP0001",
+      "make": "BMW",
+      "model": "BMW 7 Series",
+      "chassis": "F01 · 760i (F01/F02/F03) · N74 B60A",
+      "used": 11995,
+      "reconditioned": 14500,
+      "status": "Approved",
+      "scope": "10/09-12/15; European catalogue; UK VIN/specification to match; Longitudinal; 400 (544); Catalogue date window is not a complete production/VIN interval. An open end means open at catalogue compilation, not confirmed manufacture in 2026. Full original code, emissions, gearbox and assembly must match supplier unit. AJ-authorised application guide from A240. Preserve the original base scope: N74B60 — BMW 7 Series (F01/F02/F03/F04). Adjustment £0.",
+      "sourceId": "A240",
+      "modelUrl": "https://www.engined.co.uk/bmw-engines/7-series",
+      "applicationCode": "N74 B60A",
+      "applicationDates": "10/09-12/15",
+      "market": "European catalogue; UK VIN/specification to match",
+      "evidence": "https://www.mann-filter.com/content/dam/mann-filter/communication-media/brochures-catalogs/mann-filter-catalog-cars-transporters-2024-26-interactive.pdf#page=101",
+      "priceBasis": "Application guide from 2 Dec workbook; same-family reuse where applicable, not a confirmed supplier offer",
+      "sourceApproval": "AJ, 2 December 2026: existing guides accepted; same-family application reuse permitted; maximum adjustment £100. This row uses £0 adjustment."
+    },
+    {
+      "id": "EH103-APP0004",
+      "make": "BMW",
+      "model": "BMW 7 Series",
+      "chassis": "G12 · M 760 Li (G12) · N74B66B",
+      "used": null,
+      "reconditioned": 17500,
+      "status": "Approved",
+      "scope": "07/16-02/19; European catalogue; UK VIN/specification to match; Longitudinal; 448 (609); Catalogue date window is not a complete production/VIN interval. An open end means open at catalogue compilation, not confirmed manufacture in 2026. Full original code, emissions, gearbox and assembly must match supplier unit. AJ-authorised application guide from A241. Preserve the original base scope: N74B66TU — BMW M760Li (G11/G12). Adjustment £0.",
+      "sourceId": "A241",
+      "modelUrl": "https://www.engined.co.uk/bmw-engines/7-series",
+      "applicationCode": "N74B66B",
+      "applicationDates": "07/16-02/19",
+      "market": "European catalogue; UK VIN/specification to match",
+      "evidence": "https://www.mann-filter.com/content/dam/mann-filter/communication-media/brochures-catalogs/mann-filter-catalog-cars-transporters-2024-26-interactive.pdf#page=101",
+      "priceBasis": "Application guide from 2 Dec workbook; same-family reuse where applicable, not a confirmed supplier offer",
+      "sourceApproval": "AJ, 2 December 2026: existing guides accepted; same-family application reuse permitted; maximum adjustment £100. This row uses £0 adjustment."
+    },
+    {
+      "id": "EH103-APP0005",
+      "make": "Rolls-Royce",
+      "model": "Rolls-Royce CULLINAN",
+      "chassis": "CULLINAN · 6.8 V12 · N74 B68 A",
+      "used": null,
+      "reconditioned": null,
+      "status": "Quote only",
+      "scope": "08/18 on (catalogue open end); European catalogue; UK VIN/specification to match; Confirm installation; no direct interchange claim; 420 (571); Catalogue date window is not a complete production/VIN interval. An open end means open at catalogue compilation, not confirmed manufacture in 2026. Full original code, emissions, gearbox and assembly must match supplier unit. Rolls-Royce displacement/assembly needs its own guide; BMW 760i pricing not transferred",
+      "sourceId": "EH103-APP0005",
+      "modelUrl": null,
+      "applicationCode": "N74 B68 A",
+      "applicationDates": "08/18 on (catalogue open end)",
+      "market": "European catalogue; UK VIN/specification to match",
+      "evidence": "https://www.mann-filter.com/content/dam/mann-filter/communication-media/brochures-catalogs/mann-filter-catalog-cars-transporters-2024-26-interactive.pdf#page=384",
+      "priceBasis": "Application guide from 2 Dec workbook; same-family reuse where applicable, not a confirmed supplier offer",
+      "sourceApproval": "No numeric guide assigned"
+    },
+    {
+      "id": "EH103-APP0007",
+      "make": "Rolls-Royce",
+      "model": "Rolls-Royce DAWN",
+      "chassis": "DAWN · 6.6 · N74B66A",
+      "used": null,
+      "reconditioned": null,
+      "status": "Quote only",
+      "scope": "09/15 on (catalogue open end); European catalogue; UK VIN/specification to match; Confirm installation; no direct interchange claim; 420 (571); Catalogue date window is not a complete production/VIN interval. An open end means open at catalogue compilation, not confirmed manufacture in 2026. Full original code, emissions, gearbox and assembly must match supplier unit. Rolls-Royce displacement/assembly needs its own guide; BMW 760i pricing not transferred",
+      "sourceId": "EH103-APP0007",
+      "modelUrl": null,
+      "applicationCode": "N74B66A",
+      "applicationDates": "09/15 on (catalogue open end)",
+      "market": "European catalogue; UK VIN/specification to match",
+      "evidence": "https://www.mann-filter.com/content/dam/mann-filter/communication-media/brochures-catalogs/mann-filter-catalog-cars-transporters-2024-26-interactive.pdf#page=384",
+      "priceBasis": "Application guide from 2 Dec workbook; same-family reuse where applicable, not a confirmed supplier offer",
+      "sourceApproval": "No numeric guide assigned"
+    },
+    {
+      "id": "EH103-APP0013",
+      "make": "Rolls-Royce",
+      "model": "Rolls-Royce Wraith",
+      "chassis": "Wraith · 6.6 V12 · N74B66A",
+      "used": null,
+      "reconditioned": null,
+      "status": "Quote only",
+      "scope": "11/12 on (catalogue open end); European catalogue; UK VIN/specification to match; Confirm installation; no direct interchange claim; 465 (632); Catalogue date window is not a complete production/VIN interval. An open end means open at catalogue compilation, not confirmed manufacture in 2026. Full original code, emissions, gearbox and assembly must match supplier unit. Rolls-Royce displacement/assembly needs its own guide; BMW 760i pricing not transferred",
+      "sourceId": "EH103-APP0013",
+      "modelUrl": null,
+      "applicationCode": "N74B66A",
+      "applicationDates": "11/12 on (catalogue open end)",
+      "market": "European catalogue; UK VIN/specification to match",
+      "evidence": "https://www.mann-filter.com/content/dam/mann-filter/communication-media/brochures-catalogs/mann-filter-catalog-cars-transporters-2024-26-interactive.pdf#page=385",
+      "priceBasis": "Application guide from 2 Dec workbook; same-family reuse where applicable, not a confirmed supplier offer",
+      "sourceApproval": "No numeric guide assigned"
+    }
+  ],
+  "summaryIds": [
+    "EH103-APP0001",
+    "EH103-APP0004",
+    "EH103-APP0005",
+    "EH103-APP0007",
+    "EH103-APP0013"
+  ],
+  "footnote": "December 2026 engine-only guide prices for selected applications. These are starting prices, not averages or confirmed offers. Delivery, fitting and any exchange charges are confirmed by your supplier. Where no approved application price is available, request a quote. A shared engine family does not establish interchangeability; some guides use authorised same-family price reuse. Catalogue applications require UK vehicle specification checks.",
+  "closingNote": "ENGINED connects buyers with independent UK engine suppliers. Purchases, warranty, delivery, returns and other terms are agreed directly with your chosen supplier, subject to applicable law."
+}

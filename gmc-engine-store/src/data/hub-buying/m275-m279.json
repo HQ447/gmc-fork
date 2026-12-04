@@ -1,0 +1,153 @@
+{
+  "version": "1.0-rollout",
+  "hubId": "EH076",
+  "hubUrl": "/engines/m275-m279",
+  "subject": "Mercedes-Benz M275 / M279",
+  "label": "Before you order",
+  "displayTitle": "Buying a Mercedes-Benz M275 / M279 engine – what to know before you enquire",
+  "intro": "Check guide pricing for your vehicle, included components, delivery arrangements and old-engine return terms before choosing a supplier.",
+  "updated": "December 2026",
+  "sections": [
+    {
+      "heading": "How Much Does a Replacement Mercedes-Benz M275 / M279 Engine Cost?",
+      "paragraphs": [
+        "The exact price depends on your vehicle, generation, engine suffix, condition and supplier. Even vehicles using the same engine family may require different engine assemblies. Compare the guide prices below and request a quote for your exact vehicle."
+      ],
+      "after": [
+        "Enter your registration or provide your exact engine code to request quotes. Confirm fitment, total price and included components with the supplier before buying."
+      ]
+    },
+    {
+      "heading": "What Components Come With a Replacement Mercedes-Benz M275 / M279 Engine?",
+      "paragraphs": [
+        "A replacement Mercedes-Benz M275 / M279 engine is typically supplied as a long block, with the cylinder block and cylinder head assembled. Used engines are removed from donor vehicles, often vehicles that were running before dismantling. This does not mean the engine has been independently tested. Donor mileage, service history and testing records may be incomplete or unavailable. Reconditioned engine preparation and testing also vary by supplier."
+      ],
+      "listLabel": "Not normally included in a long-block engine price:",
+      "items": [
+        "Turbocharger, where applicable",
+        "Fuel injectors and high-pressure fuel pump, where applicable",
+        "Ancillaries such as the alternator, starter motor and air-conditioning compressor",
+        "Fitting or installation labour"
+      ],
+      "after": [
+        "Your garage may be able to transfer suitable components from your original engine. Ask the supplier to confirm the exact components, condition, any available history and testing evidence, and the price of any additional parts before you buy."
+      ]
+    },
+    {
+      "heading": "Can I Have My Mercedes-Benz M275 / M279 Engine Delivered to My Garage?",
+      "paragraphs": [
+        "Yes. You can request delivery directly to your garage or workshop, or another suitable UK address. Arrange delivery directly with your chosen supplier and confirm availability for your postcode.",
+        "Engines are usually transported on a pallet. Check that your garage or delivery address has suitable access and unloading arrangements. Agree delivery charges, timescales and unloading requirements with the supplier before you order."
+      ]
+    },
+    {
+      "heading": "Do I Need to Return My Old Mercedes-Benz M275 / M279 Engine?",
+      "paragraphs": [
+        "Not necessarily. For a non-exchange engine purchase, you can normally keep your old engine. Some suppliers offer replacement engines on an exchange basis, which may require the old unit to be returned or an additional surcharge to be paid.",
+        "If you arrange fitting separately with a supplier or garage, confirm who will keep, return or dispose of your old engine. Check any collection charges, return requirements and refundable deposits before ordering.",
+        "Do not send your old engine to ENGINED; arrange any return or collection directly with your supplier."
+      ]
+    }
+  ],
+  "rows": [
+    {
+      "id": "EH076-APP0001",
+      "make": "Mercedes-Benz",
+      "model": "Mercedes-Benz CL",
+      "chassis": "C215 · CL 600 (C215) · M 275.950",
+      "used": null,
+      "reconditioned": 11500,
+      "status": "Approved",
+      "scope": "10/02-09/06; European catalogue; UK VIN/specification to match; Longitudinal; 367 (500); Catalogue date window is not a complete production/VIN interval. An open end means open at catalogue compilation, not confirmed manufacture in 2026. Full original code, emissions, gearbox and assembly must match supplier unit. AJ-authorised application guide from H107. Preserve the original base scope: SL R230/R231 V12 reconditioned listing. Adjustment £0.",
+      "sourceId": "H107",
+      "modelUrl": "https://www.engined.co.uk/mercedes-benz-engines/cl",
+      "applicationCode": "M 275.950",
+      "applicationDates": "10/02-09/06",
+      "market": "European catalogue; UK VIN/specification to match",
+      "evidence": "https://www.mann-filter.com/content/dam/mann-filter/communication-media/brochures-catalogs/mann-filter-catalog-cars-transporters-2024-26-interactive.pdf#page=266",
+      "priceBasis": "Application guide from 2 Dec workbook; same-family reuse where applicable, not a confirmed supplier offer",
+      "sourceApproval": "AJ, 2 December 2026: existing guides accepted; same-family application reuse permitted; maximum adjustment £100. This row uses £0 adjustment."
+    },
+    {
+      "id": "EH076-APP0006",
+      "make": "Mercedes-Benz",
+      "model": "Mercedes-Benz G-Class",
+      "chassis": "W461/463 · G 65 AMG (W463.274/275) · M 279.982",
+      "used": null,
+      "reconditioned": 11500,
+      "status": "Approved",
+      "scope": "06/12 on (catalogue open end); European catalogue; UK VIN/specification to match; Longitudinal; 450 (612); Catalogue date window is not a complete production/VIN interval. An open end means open at catalogue compilation, not confirmed manufacture in 2026. Full original code, emissions, gearbox and assembly must match supplier unit. AJ-authorised application guide from H107. Preserve the original base scope: SL R230/R231 V12 reconditioned listing. Adjustment £0.",
+      "sourceId": "H107",
+      "modelUrl": "https://www.engined.co.uk/mercedes-benz-engines/g-class",
+      "applicationCode": "M 279.982",
+      "applicationDates": "06/12 on (catalogue open end)",
+      "market": "European catalogue; UK VIN/specification to match",
+      "evidence": "https://www.mann-filter.com/content/dam/mann-filter/communication-media/brochures-catalogs/mann-filter-catalog-cars-transporters-2024-26-interactive.pdf#page=277",
+      "priceBasis": "Application guide from 2 Dec workbook; same-family reuse where applicable, not a confirmed supplier offer",
+      "sourceApproval": "AJ, 2 December 2026: existing guides accepted; same-family application reuse permitted; maximum adjustment £100. This row uses £0 adjustment."
+    },
+    {
+      "id": "EH076-APP0008",
+      "make": "Mercedes-Benz",
+      "model": "Mercedes-Benz Maybach II",
+      "chassis": "X222 · S 650 (X222) · M 279.980",
+      "used": null,
+      "reconditioned": 11500,
+      "status": "Approved",
+      "scope": "07/17 on (catalogue open end); European catalogue; UK VIN/specification to match; Longitudinal; 463 (629); Catalogue date window is not a complete production/VIN interval. An open end means open at catalogue compilation, not confirmed manufacture in 2026. Full original code, emissions, gearbox and assembly must match supplier unit. AJ-authorised application guide from H107. Preserve the original base scope: SL R230/R231 V12 reconditioned listing. Adjustment £0.",
+      "sourceId": "H107",
+      "modelUrl": null,
+      "applicationCode": "M 279.980",
+      "applicationDates": "07/17 on (catalogue open end)",
+      "market": "European catalogue; UK VIN/specification to match",
+      "evidence": "https://www.mann-filter.com/content/dam/mann-filter/communication-media/brochures-catalogs/mann-filter-catalog-cars-transporters-2024-26-interactive.pdf#page=284",
+      "priceBasis": "Application guide from 2 Dec workbook; same-family reuse where applicable, not a confirmed supplier offer",
+      "sourceApproval": "AJ, 2 December 2026: existing guides accepted; same-family application reuse permitted; maximum adjustment £100. This row uses £0 adjustment."
+    },
+    {
+      "id": "EH076-APP0010",
+      "make": "Mercedes-Benz",
+      "model": "Mercedes-Benz S-Class",
+      "chassis": "W220 · S 600 (W220) · M 275.950",
+      "used": null,
+      "reconditioned": 11500,
+      "status": "Approved",
+      "scope": "10/02-10/05; European catalogue; UK VIN/specification to match; Longitudinal; 367 (500); Catalogue date window is not a complete production/VIN interval. An open end means open at catalogue compilation, not confirmed manufacture in 2026. Full original code, emissions, gearbox and assembly must match supplier unit. AJ-authorised application guide from H107. Preserve the original base scope: SL R230/R231 V12 reconditioned listing. Adjustment £0.",
+      "sourceId": "H107",
+      "modelUrl": "https://www.engined.co.uk/mercedes-benz-engines/s-class",
+      "applicationCode": "M 275.950",
+      "applicationDates": "10/02-10/05",
+      "market": "European catalogue; UK VIN/specification to match",
+      "evidence": "https://www.mann-filter.com/content/dam/mann-filter/communication-media/brochures-catalogs/mann-filter-catalog-cars-transporters-2024-26-interactive.pdf#page=287",
+      "priceBasis": "Application guide from 2 Dec workbook; same-family reuse where applicable, not a confirmed supplier offer",
+      "sourceApproval": "AJ, 2 December 2026: existing guides accepted; same-family application reuse permitted; maximum adjustment £100. This row uses £0 adjustment."
+    },
+    {
+      "id": "EH076-APP0016",
+      "make": "Mercedes-Benz",
+      "model": "Mercedes-Benz SL",
+      "chassis": "R230 · SL 600 (R230.476) · M 275.951",
+      "used": null,
+      "reconditioned": 11500,
+      "status": "Approved",
+      "scope": "02/03-02/06; European catalogue; UK VIN/specification to match; Longitudinal; 368 (500); Catalogue date window is not a complete production/VIN interval. An open end means open at catalogue compilation, not confirmed manufacture in 2026. Full original code, emissions, gearbox and assembly must match supplier unit. AJ-authorised application guide from H107. Preserve the original base scope: SL R230/R231 V12 reconditioned listing. Adjustment £0.",
+      "sourceId": "H107",
+      "modelUrl": "https://www.engined.co.uk/mercedes-benz-engines/sl",
+      "applicationCode": "M 275.951",
+      "applicationDates": "02/03-02/06",
+      "market": "European catalogue; UK VIN/specification to match",
+      "evidence": "https://www.mann-filter.com/content/dam/mann-filter/communication-media/brochures-catalogs/mann-filter-catalog-cars-transporters-2024-26-interactive.pdf#page=290",
+      "priceBasis": "Application guide from 2 Dec workbook; same-family reuse where applicable, not a confirmed supplier offer",
+      "sourceApproval": "AJ, 2 December 2026: existing guides accepted; same-family application reuse permitted; maximum adjustment £100. This row uses £0 adjustment."
+    }
+  ],
+  "summaryIds": [
+    "EH076-APP0001",
+    "EH076-APP0006",
+    "EH076-APP0008",
+    "EH076-APP0010",
+    "EH076-APP0016"
+  ],
+  "footnote": "December 2026 engine-only guide prices for selected applications. These are starting prices, not averages or confirmed offers. Delivery, fitting and any exchange charges are confirmed by your supplier. Where no approved application price is available, request a quote. A shared engine family does not establish interchangeability; some guides use authorised same-family price reuse. Catalogue applications require UK vehicle specification checks.",
+  "closingNote": "ENGINED connects buyers with independent UK engine suppliers. Purchases, warranty, delivery, returns and other terms are agreed directly with your chosen supplier, subject to applicable law."
+}

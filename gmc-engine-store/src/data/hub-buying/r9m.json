@@ -1,0 +1,153 @@
+{
+  "version": "1.0-rollout",
+  "hubId": "EH116",
+  "hubUrl": "/engines/r9m",
+  "subject": "Renault, Nissan & Mercedes R9M",
+  "label": "Before you order",
+  "displayTitle": "Buying a Renault, Nissan & Mercedes R9M engine – what to know before you enquire",
+  "intro": "Check guide pricing for your vehicle, included components, delivery arrangements and old-engine return terms before choosing a supplier.",
+  "updated": "December 2026",
+  "sections": [
+    {
+      "heading": "How Much Does a Replacement Renault, Nissan & Mercedes R9M Engine Cost?",
+      "paragraphs": [
+        "The exact price depends on your vehicle, generation, engine suffix, condition and supplier. Even vehicles using the same engine family may require different engine assemblies. Compare the guide prices below and request a quote for your exact vehicle."
+      ],
+      "after": [
+        "Enter your registration or provide your exact engine code to request quotes. Confirm fitment, total price and included components with the supplier before buying."
+      ]
+    },
+    {
+      "heading": "What Components Come With a Replacement Renault, Nissan & Mercedes R9M Engine?",
+      "paragraphs": [
+        "A replacement Renault, Nissan & Mercedes R9M engine is typically supplied as a long block, with the cylinder block and cylinder head assembled. Used engines are removed from donor vehicles, often vehicles that were running before dismantling. This does not mean the engine has been independently tested. Donor mileage, service history and testing records may be incomplete or unavailable. Reconditioned engine preparation and testing also vary by supplier."
+      ],
+      "listLabel": "Not normally included in a long-block engine price:",
+      "items": [
+        "Turbocharger, where applicable",
+        "Fuel injectors and high-pressure fuel pump, where applicable",
+        "Ancillaries such as the alternator, starter motor and air-conditioning compressor",
+        "Fitting or installation labour"
+      ],
+      "after": [
+        "Your garage may be able to transfer suitable components from your original engine. Ask the supplier to confirm the exact components, condition, any available history and testing evidence, and the price of any additional parts before you buy."
+      ]
+    },
+    {
+      "heading": "Can I Have My Renault, Nissan & Mercedes R9M Engine Delivered to My Garage?",
+      "paragraphs": [
+        "Yes. You can request delivery directly to your garage or workshop, or another suitable UK address. Arrange delivery directly with your chosen supplier and confirm availability for your postcode.",
+        "Engines are usually transported on a pallet. Check that your garage or delivery address has suitable access and unloading arrangements. Agree delivery charges, timescales and unloading requirements with the supplier before you order."
+      ]
+    },
+    {
+      "heading": "Do I Need to Return My Old Renault, Nissan & Mercedes R9M Engine?",
+      "paragraphs": [
+        "Not necessarily. For a non-exchange engine purchase, you can normally keep your old engine. Some suppliers offer replacement engines on an exchange basis, which may require the old unit to be returned or an additional surcharge to be paid.",
+        "If you arrange fitting separately with a supplier or garage, confirm who will keep, return or dispose of your old engine. Check any collection charges, return requirements and refundable deposits before ordering.",
+        "Do not send your old engine to ENGINED; arrange any return or collection directly with your supplier."
+      ]
+    }
+  ],
+  "rows": [
+    {
+      "id": "EH116-APP0003",
+      "make": "Mercedes-Benz",
+      "model": "Mercedes-Benz Vito",
+      "chassis": "447 · 109 CDI (447) · OM 622.951",
+      "used": 1295,
+      "reconditioned": 2150,
+      "status": "Approved",
+      "scope": "09/14 on (catalogue open end); European catalogue; UK VIN/specification to match; Transverse; 65 (88); Catalogue date window is not a complete production/VIN interval. An open end means open at catalogue compilation, not confirmed manufacture in 2026. Full original code, emissions, gearbox and assembly must match supplier unit. AJ-authorised application guide from A143. Preserve the original base scope: Transverse Car/SUV (Megane, Scenic, Kadjar, Qashqai, X-Trail). Adjustment £0.",
+      "sourceId": "A143",
+      "modelUrl": "https://www.engined.co.uk/mercedes-benz-engines/vito",
+      "applicationCode": "OM 622.951",
+      "applicationDates": "09/14 on (catalogue open end)",
+      "market": "European catalogue; UK VIN/specification to match",
+      "evidence": "https://www.mann-filter.com/content/dam/mann-filter/communication-media/brochures-catalogs/mann-filter-catalog-cars-transporters-2024-26-interactive.pdf#page=300",
+      "priceBasis": "Application guide from 2 Dec workbook; same-family reuse where applicable, not a confirmed supplier offer",
+      "sourceApproval": "AJ, 2 December 2026: existing guides accepted; same-family application reuse permitted; maximum adjustment £100. This row uses £0 adjustment."
+    },
+    {
+      "id": "EH116-APP0016",
+      "make": "Nissan",
+      "model": "Nissan Qashqai",
+      "chassis": "Qashqai · 1.6 dCi (J10E, JJ10E) · R9M",
+      "used": 1295,
+      "reconditioned": 2150,
+      "status": "Approved",
+      "scope": "09/11-12/13; European catalogue; UK VIN/specification to match; Transverse; 96 (131); Catalogue date window is not a complete production/VIN interval. An open end means open at catalogue compilation, not confirmed manufacture in 2026. Full original code, emissions, gearbox and assembly must match supplier unit. AJ-authorised application guide from A143. Preserve the original base scope: Transverse Car/SUV (Megane, Scenic, Kadjar, Qashqai, X-Trail). Adjustment £0.",
+      "sourceId": "A143",
+      "modelUrl": "https://www.engined.co.uk/nissan-engines/qashqai",
+      "applicationCode": "R9M",
+      "applicationDates": "09/11-12/13",
+      "market": "European catalogue; UK VIN/specification to match",
+      "evidence": "https://www.mann-filter.com/content/dam/mann-filter/communication-media/brochures-catalogs/mann-filter-catalog-cars-transporters-2024-26-interactive.pdf#page=322",
+      "priceBasis": "Application guide from 2 Dec workbook; same-family reuse where applicable, not a confirmed supplier offer",
+      "sourceApproval": "AJ, 2 December 2026: existing guides accepted; same-family application reuse permitted; maximum adjustment £100. This row uses £0 adjustment."
+    },
+    {
+      "id": "EH116-APP0045",
+      "make": "Renault",
+      "model": "Renault Trafic",
+      "chassis": "Trafic III · 1.6 dCi 90 · R9M",
+      "used": 1295,
+      "reconditioned": 2150,
+      "status": "Approved",
+      "scope": "07/14 on (catalogue open end); European catalogue; UK VIN/specification to match; Transverse; 66 (90); Catalogue date window is not a complete production/VIN interval. An open end means open at catalogue compilation, not confirmed manufacture in 2026. Full original code, emissions, gearbox and assembly must match supplier unit. AJ-authorised application guide from A143. Preserve the original base scope: Transverse Car/SUV (Megane, Scenic, Kadjar, Qashqai, X-Trail). Adjustment £0.",
+      "sourceId": "A143",
+      "modelUrl": "https://www.engined.co.uk/renault-engines/trafic",
+      "applicationCode": "R9M",
+      "applicationDates": "07/14 on (catalogue open end)",
+      "market": "European catalogue; UK VIN/specification to match",
+      "evidence": "https://www.mann-filter.com/content/dam/mann-filter/communication-media/brochures-catalogs/mann-filter-catalog-cars-transporters-2024-26-interactive.pdf#page=382",
+      "priceBasis": "Application guide from 2 Dec workbook; same-family reuse where applicable, not a confirmed supplier offer",
+      "sourceApproval": "AJ, 2 December 2026: existing guides accepted; same-family application reuse permitted; maximum adjustment £100. This row uses £0 adjustment."
+    },
+    {
+      "id": "EH116-APP0051",
+      "make": "Vauxhall",
+      "model": "Vauxhall Vivaro",
+      "chassis": "X82 · 1.6 CDTI (X82) · R9M",
+      "used": 1295,
+      "reconditioned": 2150,
+      "status": "Approved",
+      "scope": "07/14 on (catalogue open end); European catalogue; UK VIN/specification to match; Transverse; 103 (140); Catalogue date window is not a complete production/VIN interval. An open end means open at catalogue compilation, not confirmed manufacture in 2026. Full original code, emissions, gearbox and assembly must match supplier unit. AJ-authorised application guide from A143. Preserve the original base scope: Transverse Car/SUV (Megane, Scenic, Kadjar, Qashqai, X-Trail). Adjustment £0.",
+      "sourceId": "A143",
+      "modelUrl": "https://www.engined.co.uk/vauxhall-engines/vivaro",
+      "applicationCode": "R9M",
+      "applicationDates": "07/14 on (catalogue open end)",
+      "market": "European catalogue; UK VIN/specification to match",
+      "evidence": "https://www.mann-filter.com/content/dam/mann-filter/communication-media/brochures-catalogs/mann-filter-catalog-cars-transporters-2024-26-interactive.pdf#page=455",
+      "priceBasis": "Application guide from 2 Dec workbook; same-family reuse where applicable, not a confirmed supplier offer",
+      "sourceApproval": "AJ, 2 December 2026: existing guides accepted; same-family application reuse permitted; maximum adjustment £100. This row uses £0 adjustment."
+    },
+    {
+      "id": "EH116-APP0001",
+      "make": "Mercedes-Benz",
+      "model": "Mercedes-Benz C-Class",
+      "chassis": "W205/A205/C205/S205 · C 180 BlueTEC (205) · OM 626.951",
+      "used": 1695,
+      "reconditioned": 2650,
+      "status": "Approved",
+      "scope": "07/14-07/18; European catalogue; UK VIN/specification to match; Longitudinal; 85 (116); Catalogue date window is not a complete production/VIN interval. An open end means open at catalogue compilation, not confirmed manufacture in 2026. Full original code, emissions, gearbox and assembly must match supplier unit. AJ-authorised application guide from A145. Preserve the original base scope: Mercedes C-Class (OM626). Adjustment £0.",
+      "sourceId": "A145",
+      "modelUrl": "https://www.engined.co.uk/mercedes-benz-engines/c-class",
+      "applicationCode": "OM 626.951",
+      "applicationDates": "07/14-07/18",
+      "market": "European catalogue; UK VIN/specification to match",
+      "evidence": "https://www.mann-filter.com/content/dam/mann-filter/communication-media/brochures-catalogs/mann-filter-catalog-cars-transporters-2024-26-interactive.pdf#page=264",
+      "priceBasis": "Application guide from 2 Dec workbook; same-family reuse where applicable, not a confirmed supplier offer",
+      "sourceApproval": "AJ, 2 December 2026: existing guides accepted; same-family application reuse permitted; maximum adjustment £100. This row uses £0 adjustment."
+    }
+  ],
+  "summaryIds": [
+    "EH116-APP0003",
+    "EH116-APP0016",
+    "EH116-APP0045",
+    "EH116-APP0051",
+    "EH116-APP0001"
+  ],
+  "footnote": "December 2026 engine-only guide prices for selected applications. These are starting prices, not averages or confirmed offers. Delivery, fitting and any exchange charges are confirmed by your supplier. Where no approved application price is available, request a quote. A shared engine family does not establish interchangeability; some guides use authorised same-family price reuse. Catalogue applications require UK vehicle specification checks.",
+  "closingNote": "ENGINED connects buyers with independent UK engine suppliers. Purchases, warranty, delivery, returns and other terms are agreed directly with your chosen supplier, subject to applicable law."
+}
