@@ -4,17 +4,21 @@ import ModelThemeShell from "@/components/model/ModelThemeShell";
 import ModelHero from "@/components/model/ModelHero";
 import ModelFeatured from "@/components/model/ModelFeatured";
 import ModelEngineTable from "@/components/model/ModelEngineTable";
+import ModelEngineFitted from "@/components/model/ModelEngineFitted";
 import ModelCompatibleListings from "@/components/model/ModelCompatibleListings";
 import ModelPriceGuide from "@/components/model/ModelPriceGuide";
 import Bmw1SeriesEngineCompatibility from "@/components/model/Bmw1SeriesEngineCompatibility";
 import Bmw1SeriesPriceGuide from "@/components/model/Bmw1SeriesPriceGuide";
 import Bmw1SeriesBeforeYouBuy from "@/components/model/Bmw1SeriesBeforeYouBuy";
+import ModelBeforeYouBuy from "@/components/model/ModelBeforeYouBuy";
 import ModelUsedGenerations from "@/components/model/ModelUsedGenerations";
 import ModelFaqs from "@/components/model/ModelFaqs";
 import ModelRelated from "@/components/model/ModelRelated";
 import ModelCta from "@/components/model/ModelCta";
 import PageJsonLd from "@/components/PageJsonLd";
 import { getModelData, modelSlugs } from "@/lib/model";
+import { buildModelFittedEngineData } from "@/lib/modelFittedEngineData";
+import { getModelBeforeYouOrder } from "@/lib/modelBeforeYouOrder";
 import { getListingsForModel, withModelEngineRowLinks } from "@/lib/listingRelationships";
 import { applyBmw1SeriesFaqPatches, buildBmw1SeriesSchema, bmw1SeriesModelUpdate } from "@/lib/bmw1SeriesModelUpdate";
 
@@ -42,6 +46,8 @@ export default function ModelPage({ params }: { params: Params }) {
   const data = getModelData(params.modelSlug);
   if (!data || data.brandSlug !== params.brandSlug) notFound();
   const isBmw1Series = params.brandSlug === "bmw-engines" && params.modelSlug === "1-series";
+  const modelBeforeYouOrder = isBmw1Series ? undefined : getModelBeforeYouOrder(params.brandSlug, params.modelSlug);
+  const fittedEngineData = isBmw1Series ? undefined : buildModelFittedEngineData(data);
   const compatibleListings = getListingsForModel(params.brandSlug, params.modelSlug);
   const engineTable = {
     ...data.engineTable,
@@ -62,7 +68,9 @@ export default function ModelPage({ params }: { params: Params }) {
           <ModelFeatured data={data.featured} />
           {isBmw1Series
             ? <Bmw1SeriesEngineCompatibility data={bmw1SeriesModelUpdate.compatibility} />
-            : <ModelEngineTable data={engineTable} />}
+            : fittedEngineData
+              ? <ModelEngineFitted data={fittedEngineData} brand={data.hero.brand} model={data.hero.model} subject={`${data.hero.brand} ${data.hero.model}`} />
+              : <ModelEngineTable data={engineTable} />}
           <ModelCompatibleListings brand={data.hero.brand} model={data.hero.model} listings={compatibleListings} />
           {isBmw1Series
             ? <Bmw1SeriesPriceGuide data={bmw1SeriesModelUpdate.priceGuide} compatibility={bmw1SeriesModelUpdate.compatibility} />
@@ -75,11 +83,18 @@ export default function ModelPage({ params }: { params: Params }) {
               subject={bmw1SeriesModelUpdate.subject}
             />
           )}
+          {!isBmw1Series && modelBeforeYouOrder && (
+            <ModelBeforeYouBuy
+              data={modelBeforeYouOrder.beforeYouOrder}
+              priceGuide={modelBeforeYouOrder.priceGuide}
+              subject={modelBeforeYouOrder.subject}
+            />
+          )}
           <ModelFaqs data={faqs} />
           <ModelRelated data={data.related} image={data.hero.carImage} imageLight={data.hero.carImageLight} />
           <ModelCta
             data={data.cta}
-            id={isBmw1Series ? "supplier-quote" : undefined}
+            id={isBmw1Series || modelBeforeYouOrder ? "supplier-quote" : undefined}
             quoteOptions={isBmw1Series ? {
               brand: "BMW",
               heading: "Get supplier quotes for your BMW 1 Series engine",

@@ -36,6 +36,7 @@ export default function Bmw1SeriesBeforeYouBuy({ data, priceGuide, subject }: {
       subject={subject}
       artwork={bmwBuyingArtwork}
       theme={modelTheme?.isDark ? "dark" : "light"}
+      linkHubRows
     />
   );
 }

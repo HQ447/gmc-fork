@@ -57,6 +57,8 @@ export type BrandBeforeYouOrder = {
   summaryGuide: {
     rows: { id: string; label: string }[];
     footnote: string;
+    summaryText?: string;
+    datePrefix?: "updated" | "dated" | "none";
   };
 };
 

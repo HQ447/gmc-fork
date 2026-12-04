@@ -6,7 +6,7 @@ type Data = ModelPageData["priceGuide"];
 export default function ModelPriceGuide({ data }: { data: Data }) {
   return (
     // band 4 (alt)
-    <section className="bg-[#f7f9fc] py-5 dark:bg-[#0a1120] sm:py-6">
+    <section id="engine-price-guide" className="bg-[#f7f9fc] py-5 dark:bg-[#0a1120] sm:py-6">
       <div className="mx-auto max-w-content px-4 sm:px-6 lg:px-8">
         {/* raised: the band behind is now #f7f9fc, so the panel goes white to stay legible */}
         <div className="relative rounded-xl border border-line bg-white p-4 dark:border-white/10 dark:bg-white/[0.04] sm:p-5 lg:p-6">

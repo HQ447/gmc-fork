@@ -1,33 +1,12 @@
 import source from "@/data/bmw-1-series-model-update.json";
 import type { BrandBeforeYouOrder, BrandRolloutPriceGuide, BrandRolloutPriceRow } from "@/lib/brandRollout";
+import type { ModelEngineApplication, ModelEngineCompatibilityData, ModelEngineFamily } from "@/lib/modelEngineCompatibility";
 import { hubSlugs } from "@/lib/hub";
 import { SITE_URL } from "@/lib/site";
 
-export type Bmw1SeriesApplication = {
-  generation: string;
-  start: number;
-  end: number | null;
-  litres: number[];
-  psMin: number;
-  psMax: number;
-  fuels: string[];
-  badges: string;
-};
-
-export type Bmw1SeriesFamily = {
-  code: string;
-  hubHref: string | null;
-  hubStatus: "existing-record" | "pending";
-  applications: Bmw1SeriesApplication[];
-};
-
-export type Bmw1SeriesCompatibility = {
-  heading: string;
-  intro: string;
-  notes: string;
-  generations: { id: string; label: string; years: string }[];
-  rows: Bmw1SeriesFamily[];
-};
+export type Bmw1SeriesApplication = ModelEngineApplication;
+export type Bmw1SeriesFamily = ModelEngineFamily;
+export type Bmw1SeriesCompatibility = ModelEngineCompatibilityData;
 
 const localHubRoutes = new Set(hubSlugs.map((slug) => slug.toLowerCase()));
 
