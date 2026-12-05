@@ -5,19 +5,20 @@ import Link from "next/link";
 import Icon from "../Icon";
 import type { HubPageData } from "@/lib/hub";
 import type { ListingReference } from "@/lib/listingRelationships";
+import { capitalizeTitleWords, formatEngineConditionText } from "@/lib/presentation";
 
 type Data = HubPageData["applications"];
 type Unit = Data["units"][number];
 
 function UnitCard({ u, ctaText, fav, onFav }: { u: Unit; ctaText: string; fav: boolean; onFav: () => void }) {
-  const recon = u.condition === "Reconditioned";
+  const recon = /reconditioned/i.test(u.condition);
   return (
     <div className="group flex h-full flex-col rounded-xl border border-line dark:border-white/12 bg-white dark:bg-white/[0.03] p-2 pb-3 transition-all duration-300 hover:border-primary-400/70 hover:shadow-[0_0_0_1px_rgba(59,130,246,0.25),0_14px_36px_-14px_rgba(8,16,32,0.35)]">
       {/* badge + heart float over the artwork instead of occupying their own row,
           so the full card width and height go to the engine */}
       <div className="relative z-10 -mb-6 flex items-start justify-between gap-2">
         <span className={`rounded-md px-2 py-0.5 text-[9.5px] font-bold uppercase tracking-wide ${recon ? "bg-primary-600 text-white" : "bg-[#eef1f6] text-ink-600 dark:bg-white/10 dark:text-white/70"}`}>
-          {u.condition}
+          {formatEngineConditionText(u.condition)}
         </span>
         <button type="button" onClick={onFav} aria-label="Save" className="shrink-0 text-ink-400 transition-colors hover:text-primary-600 dark:text-white/45">
           <Icon name="heart" className={`h-4 w-4 ${fav ? "fill-red-500 text-red-500" : ""}`} />
@@ -36,7 +37,7 @@ function UnitCard({ u, ctaText, fav, onFav }: { u: Unit; ctaText: string; fav: b
       </div>
 
       <div className="mt-1 flex flex-1 flex-col text-center lg:text-left">
-        <p className="text-[16px] font-bold leading-tight text-ink-900 dark:text-white lg:text-[15px]">{u.title}</p>
+        <p className="text-[16px] font-bold leading-tight text-ink-900 dark:text-white lg:text-[15px]">{capitalizeTitleWords(u.title)}</p>
         <p className="mt-1 text-[12px] leading-snug text-ink-500 dark:text-white/60 lg:text-[11.5px]">{u.subtitle}</p>
         <p className="mt-auto pt-2 text-[21px] font-extrabold leading-none text-ink-900 dark:text-white lg:text-[20px]">{u.price}</p>
         <Link href={u.href} className="mt-2 inline-flex items-center justify-center gap-1.5 text-[13px] font-bold text-primary-600 hover:text-primary-500 dark:text-primary-400 lg:justify-start lg:text-[13px]">
@@ -69,7 +70,7 @@ export default function HubApplications({ data, listings = [] }: { data: Data; l
     <section className="bg-white dark:bg-[#070c18] py-6 lg:py-7">
       <div className="mx-auto w-full max-w-[1440px] px-4 sm:px-6 lg:px-10 xl:px-14">
         <div className="lg:rounded-xl lg:border lg:border-line lg:dark:border-white/10 lg:bg-[#f7f9fc] lg:dark:bg-white/[0.02] lg:p-6">
-          <h2 className="text-[24px] font-bold leading-tight tracking-tight text-ink-900 dark:text-white sm:text-[28px] lg:text-[24px]">{data.title}</h2>
+          <h2 className="text-[24px] font-bold leading-tight tracking-tight text-ink-900 dark:text-white sm:text-[28px] lg:text-[24px]">{capitalizeTitleWords(data.title)}</h2>
           <p className="mt-2 max-w-4xl text-[13.5px] leading-[1.7] text-ink-600 dark:text-white/65 lg:mt-1.5 lg:text-[13px]">{data.subtitle}</p>
 
           {/* -------- desktop: all 8 units in one row, no slider -------- */}
@@ -181,7 +182,7 @@ export default function HubApplications({ data, listings = [] }: { data: Data; l
                     </span>
                     <span className="flex shrink-0 items-center gap-2">
                       <span className={`whitespace-nowrap rounded-full px-2 py-1 text-[9px] font-bold uppercase tracking-wide ${/recon/i.test(listing.condition) ? "bg-primary-50 text-primary-700 dark:bg-primary-400/10 dark:text-primary-300" : "bg-ink-100 text-ink-600 dark:bg-white/10 dark:text-white/60"}`}>
-                        {/recon/i.test(listing.condition) ? "Reconditioned" : "Used"}
+                        {formatEngineConditionText(/recon/i.test(listing.condition) ? "Reconditioned" : "Used")}
                       </span>
                       <Icon name="chevron-right" className="h-3.5 w-3.5 text-ink-400 transition-transform group-hover/item:translate-x-0.5 group-hover/item:text-primary-600 dark:text-white/35" />
                     </span>

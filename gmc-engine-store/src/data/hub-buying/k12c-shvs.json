@@ -1,0 +1,115 @@
+{
+  "version": "1.0-rollout",
+  "hubId": "EH058",
+  "hubUrl": "/engines/k12c-shvs",
+  "subject": "Suzuki K12C SHVS",
+  "label": "Before you order",
+  "displayTitle": "Buying A Suzuki K12C SHVS Engine – What To Know Before You Enquire",
+  "intro": "Check guide pricing for your vehicle, included components, delivery arrangements and old-engine return terms before choosing a supplier.",
+  "updated": "December 2026",
+  "sections": [
+    {
+      "heading": "How Much Does A Replacement Suzuki K12C SHVS Engine Cost?",
+      "paragraphs": [
+        "The exact price depends on your vehicle, generation, engine suffix, condition and supplier. Even vehicles using the same engine family may require different engine assemblies. Compare the guide prices below and request a quote for your exact vehicle."
+      ],
+      "after": [
+        "Enter your registration or provide your exact engine code to request quotes. Confirm fitment, total price and included components with the supplier before buying."
+      ]
+    },
+    {
+      "heading": "What Components Come With A Replacement Suzuki K12C SHVS Engine?",
+      "paragraphs": [
+        "A replacement Suzuki K12C SHVS engine is typically supplied as a long block, with the cylinder block and cylinder head assembled. Used engines are removed from donor vehicles, often vehicles that were running before dismantling. This does not mean the engine has been independently tested. Donor mileage, service history and testing records may be incomplete or unavailable. Reconditioned engine preparation and testing also vary by supplier."
+      ],
+      "listLabel": "Not normally included in a long-block engine price:",
+      "items": [
+        "Turbocharger, where applicable",
+        "Fuel injectors and high-pressure fuel pump, where applicable",
+        "Ancillaries such as the alternator, starter motor and air-conditioning compressor",
+        "Fitting or installation labour"
+      ],
+      "after": [
+        "Your garage may be able to transfer suitable components from your original engine. Ask the supplier to confirm the exact components, condition, any available history and testing evidence, and the price of any additional parts before you buy."
+      ]
+    },
+    {
+      "heading": "Can I Have My Suzuki K12C SHVS Engine Delivered To My Garage?",
+      "paragraphs": [
+        "Yes. You can request delivery directly to your garage or workshop, or another suitable UK address. Arrange delivery directly with your chosen supplier and confirm availability for your postcode.",
+        "Engines are usually transported on a pallet. Check that your garage or delivery address has suitable access and unloading arrangements. Agree delivery charges, timescales and unloading requirements with the supplier before you order."
+      ]
+    },
+    {
+      "heading": "Do I Need To Return My Old Suzuki K12C SHVS Engine?",
+      "paragraphs": [
+        "Not necessarily. For a non-exchange engine purchase, you can normally keep your old engine. Some suppliers offer replacement engines on an exchange basis, which may require the old unit to be returned or an additional surcharge to be paid.",
+        "If you arrange fitting separately with a supplier or garage, confirm who will keep, return or dispose of your old engine. Check any collection charges, return requirements and refundable deposits before ordering.",
+        "Do not send your old engine to ENGINED; arrange any return or collection directly with your supplier."
+      ]
+    }
+  ],
+  "rows": [
+    {
+      "id": "EH058-APP0001",
+      "make": "Suzuki",
+      "model": "Suzuki Baleno",
+      "chassis": "FW, EW · 1.2, 1.2 Hybrid · K12C",
+      "used": 495,
+      "reconditioned": 495,
+      "status": "Approved",
+      "scope": "02/16 on (catalogue open end); European catalogue; UK VIN/specification to match; Transverse; 66 (90); Catalogue date window is not a complete production/VIN interval. An open end means open at catalogue compilation, not confirmed manufacture in 2026. Full original code, emissions, gearbox and assembly must match supplier unit. AJ-authorised application guide from Q013. Preserve the original base scope: K12C, Suzuki Swift AZ 1.2 Dualjet SHVS 90 PS, 2017-2020; transverse. Adjustment £0.",
+      "sourceId": "Q013",
+      "modelUrl": null,
+      "applicationCode": "K12C",
+      "applicationDates": "02/16 on (catalogue open end)",
+      "market": "European catalogue; UK VIN/specification to match",
+      "evidence": "https://www.mann-filter.com/content/dam/mann-filter/communication-media/brochures-catalogs/mann-filter-catalog-cars-transporters-2024-26-interactive.pdf#page=420",
+      "priceBasis": "Application guide from 2 Dec workbook; same-family reuse where applicable, not a confirmed supplier offer",
+      "sourceApproval": "AJ, 2 December 2026: existing guides accepted; same-family application reuse permitted; maximum adjustment £100. This row uses £0 adjustment."
+    },
+    {
+      "id": "EH058-APP0002",
+      "make": "Suzuki",
+      "model": "Suzuki Ignis",
+      "chassis": "Ignis III · 1.2 · K12C",
+      "used": 495,
+      "reconditioned": 495,
+      "status": "Approved",
+      "scope": "10/16 on (catalogue open end); European catalogue; UK VIN/specification to match; Transverse; 66 (90); Catalogue date window is not a complete production/VIN interval. An open end means open at catalogue compilation, not confirmed manufacture in 2026. Full original code, emissions, gearbox and assembly must match supplier unit. AJ-authorised application guide from Q013. Preserve the original base scope: K12C, Suzuki Swift AZ 1.2 Dualjet SHVS 90 PS, 2017-2020; transverse. Adjustment £0.",
+      "sourceId": "Q013",
+      "modelUrl": "https://www.engined.co.uk/suzuki-engines/ignis",
+      "applicationCode": "K12C",
+      "applicationDates": "10/16 on (catalogue open end)",
+      "market": "European catalogue; UK VIN/specification to match",
+      "evidence": "https://www.mann-filter.com/content/dam/mann-filter/communication-media/brochures-catalogs/mann-filter-catalog-cars-transporters-2024-26-interactive.pdf#page=421",
+      "priceBasis": "Application guide from 2 Dec workbook; same-family reuse where applicable, not a confirmed supplier offer",
+      "sourceApproval": "AJ, 2 December 2026: existing guides accepted; same-family application reuse permitted; maximum adjustment £100. This row uses £0 adjustment."
+    },
+    {
+      "id": "EH058-APP0003",
+      "make": "Suzuki",
+      "model": "Suzuki Swift",
+      "chassis": "AZ · 1.2 (A2L412) · K12C",
+      "used": 495,
+      "reconditioned": 495,
+      "status": "Approved",
+      "scope": "05/17 on (catalogue open end); European catalogue; UK VIN/specification to match; Transverse; 66 (90); Catalogue date window is not a complete production/VIN interval. An open end means open at catalogue compilation, not confirmed manufacture in 2026. Full original code, emissions, gearbox and assembly must match supplier unit. AJ-authorised application guide from Q013. Preserve the original base scope: K12C, Suzuki Swift AZ 1.2 Dualjet SHVS 90 PS, 2017-2020; transverse. Adjustment £0.",
+      "sourceId": "Q013",
+      "modelUrl": "https://www.engined.co.uk/suzuki-engines/swift",
+      "applicationCode": "K12C",
+      "applicationDates": "05/17 on (catalogue open end)",
+      "market": "European catalogue; UK VIN/specification to match",
+      "evidence": "https://www.mann-filter.com/content/dam/mann-filter/communication-media/brochures-catalogs/mann-filter-catalog-cars-transporters-2024-26-interactive.pdf#page=422",
+      "priceBasis": "Application guide from 2 Dec workbook; same-family reuse where applicable, not a confirmed supplier offer",
+      "sourceApproval": "AJ, 2 December 2026: existing guides accepted; same-family application reuse permitted; maximum adjustment £100. This row uses £0 adjustment."
+    }
+  ],
+  "summaryIds": [
+    "EH058-APP0001",
+    "EH058-APP0002",
+    "EH058-APP0003"
+  ],
+  "footnote": "December 2026 engine-only guide prices for selected applications. These are starting prices, not averages or confirmed offers. Delivery, fitting and any exchange charges are confirmed by your supplier. Where no approved application price is available, request a quote. A shared engine family does not establish interchangeability; some guides use authorised same-family price reuse. Catalogue applications require UK vehicle specification checks.",
+  "closingNote": "ENGINED connects buyers with independent UK engine suppliers. Purchases, warranty, delivery, returns and other terms are agreed directly with your chosen supplier, subject to applicable law."
+}

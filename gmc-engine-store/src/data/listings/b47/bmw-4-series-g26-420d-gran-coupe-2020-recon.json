@@ -7,11 +7,11 @@
  "condition": "recon",
  "seo": {
   "title": "Reconditioned BMW B47 Engine — 4 Series G26 420d Gran Coupé | Engined",
-  "description": "BMW B47 reconditioned · 4 Series G26 420d Gran Coupé 2020-present · 190 hp · £2,495 · tested before dispatch · 12-month warranty · UK delivery.",
+  "description": "BMW B47 Reconditioned · 4 Series G26 420d Gran Coupé 2020-present · 190 hp · £2,495 · tested before dispatch · 12-month warranty · UK delivery.",
   "canonical": "https://engined.co.uk/engines/b47/bmw-4-series-g26-420d-gran-coupe-2020-recon/"
  },
  "hero": {
-  "title": "Reconditioned BMW B47 Engine — 4 Series G26 (420d) Gran Coupé 2020-present",
+  "title": "Reconditioned BMW B47 Engine — 4 Series G26 (420d) Gran Coupé 2020-Present",
   "subtitle": "Reconditioned B47 diesel engine for BMW 4 Series G26 420d Gran Coupé 2020-present — fixed price, tested before dispatch, UK delivery.",
   "sku": "SKU: B47-RECON-COMPACT-G26-420D",
   "options": [
@@ -24,7 +24,7 @@
    }
   ],
   "stockLabel": "In stock — ready to ship",
-  "imgAlt": "BMW B47 reconditioned diesel engine for 4 Series G26 420d Gran Coupé 2020-present — complete tested unit",
+  "imgAlt": "BMW B47 Reconditioned diesel engine for 4 Series G26 420d Gran Coupé 2020-present — complete tested unit",
   "specCards": [
    {
     "icon": "cog",
@@ -85,7 +85,7 @@
   ]
  },
  "cta": {
-  "line": "Buy this B47 reconditioned engine now, or view the full B47 engine range for other applications.",
+  "line": "Buy this B47 Reconditioned engine now, or view the full B47 engine range for other applications.",
   "crossLink": "← Back to all B47 engines"
  }
 }

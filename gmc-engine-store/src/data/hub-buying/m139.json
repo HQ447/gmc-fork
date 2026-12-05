@@ -1,0 +1,153 @@
+{
+  "version": "1.0-rollout",
+  "hubId": "EH063",
+  "hubUrl": "/engines/m139",
+  "subject": "Mercedes-AMG M139",
+  "label": "Before you order",
+  "displayTitle": "Buying A Mercedes-AMG M139 Engine – What To Know Before You Enquire",
+  "intro": "Check guide pricing for your vehicle, included components, delivery arrangements and old-engine return terms before choosing a supplier.",
+  "updated": "December 2026",
+  "sections": [
+    {
+      "heading": "How Much Does A Replacement Mercedes-AMG M139 Engine Cost?",
+      "paragraphs": [
+        "The exact price depends on your vehicle, generation, engine suffix, condition and supplier. Even vehicles using the same engine family may require different engine assemblies. Compare the guide prices below and request a quote for your exact vehicle."
+      ],
+      "after": [
+        "Enter your registration or provide your exact engine code to request quotes. Confirm fitment, total price and included components with the supplier before buying."
+      ]
+    },
+    {
+      "heading": "What Components Come With A Replacement Mercedes-AMG M139 Engine?",
+      "paragraphs": [
+        "A replacement Mercedes-AMG M139 engine is typically supplied as a long block, with the cylinder block and cylinder head assembled. Used engines are removed from donor vehicles, often vehicles that were running before dismantling. This does not mean the engine has been independently tested. Donor mileage, service history and testing records may be incomplete or unavailable. Reconditioned engine preparation and testing also vary by supplier."
+      ],
+      "listLabel": "Not normally included in a long-block engine price:",
+      "items": [
+        "Turbocharger, where applicable",
+        "Fuel injectors and high-pressure fuel pump, where applicable",
+        "Ancillaries such as the alternator, starter motor and air-conditioning compressor",
+        "Fitting or installation labour"
+      ],
+      "after": [
+        "Your garage may be able to transfer suitable components from your original engine. Ask the supplier to confirm the exact components, condition, any available history and testing evidence, and the price of any additional parts before you buy."
+      ]
+    },
+    {
+      "heading": "Can I Have My Mercedes-AMG M139 Engine Delivered To My Garage?",
+      "paragraphs": [
+        "Yes. You can request delivery directly to your garage or workshop, or another suitable UK address. Arrange delivery directly with your chosen supplier and confirm availability for your postcode.",
+        "Engines are usually transported on a pallet. Check that your garage or delivery address has suitable access and unloading arrangements. Agree delivery charges, timescales and unloading requirements with the supplier before you order."
+      ]
+    },
+    {
+      "heading": "Do I Need To Return My Old Mercedes-AMG M139 Engine?",
+      "paragraphs": [
+        "Not necessarily. For a non-exchange engine purchase, you can normally keep your old engine. Some suppliers offer replacement engines on an exchange basis, which may require the old unit to be returned or an additional surcharge to be paid.",
+        "If you arrange fitting separately with a supplier or garage, confirm who will keep, return or dispose of your old engine. Check any collection charges, return requirements and refundable deposits before ordering.",
+        "Do not send your old engine to ENGINED; arrange any return or collection directly with your supplier."
+      ]
+    }
+  ],
+  "rows": [
+    {
+      "id": "EH063-APP0001",
+      "make": "Mercedes-Benz",
+      "model": "Mercedes-Benz A-Class",
+      "chassis": "W177 · AMG A 45 (W177.053) · M 139.980",
+      "used": 5495,
+      "reconditioned": 7295,
+      "status": "Approved",
+      "scope": "07/19 on (catalogue open end); European catalogue; UK VIN/specification to match; Transverse; 285 (387); Catalogue date window is not a complete production/VIN interval. An open end means open at catalogue compilation, not confirmed manufacture in 2026. Full original code, emissions, gearbox and assembly must match supplier unit. AJ-authorised application guide from H096. Preserve the original base scope: Transverse 45 S. Adjustment £0.",
+      "sourceId": "H096",
+      "modelUrl": "https://www.engined.co.uk/mercedes-benz-engines/a-class",
+      "applicationCode": "M 139.980",
+      "applicationDates": "07/19 on (catalogue open end)",
+      "market": "European catalogue; UK VIN/specification to match",
+      "evidence": "https://www.mann-filter.com/content/dam/mann-filter/communication-media/brochures-catalogs/mann-filter-catalog-cars-transporters-2024-26-interactive.pdf#page=259",
+      "priceBasis": "Application guide from 2 Dec workbook; same-family reuse where applicable, not a confirmed supplier offer",
+      "sourceApproval": "AJ, 2 December 2026: existing guides accepted; same-family application reuse permitted; maximum adjustment £100. This row uses £0 adjustment."
+    },
+    {
+      "id": "EH063-APP0003",
+      "make": "Mercedes-Benz",
+      "model": "Mercedes-Benz CLA",
+      "chassis": "W118 · CLA 45 AMG (W118) · M 139.980",
+      "used": 5495,
+      "reconditioned": 7295,
+      "status": "Approved",
+      "scope": "07/19 on (catalogue open end); European catalogue; UK VIN/specification to match; Transverse; 285 (387); Catalogue date window is not a complete production/VIN interval. An open end means open at catalogue compilation, not confirmed manufacture in 2026. Full original code, emissions, gearbox and assembly must match supplier unit. AJ-authorised application guide from H096. Preserve the original base scope: Transverse 45 S. Adjustment £0.",
+      "sourceId": "H096",
+      "modelUrl": "https://www.engined.co.uk/mercedes-benz-engines/cla",
+      "applicationCode": "M 139.980",
+      "applicationDates": "07/19 on (catalogue open end)",
+      "market": "European catalogue; UK VIN/specification to match",
+      "evidence": "https://www.mann-filter.com/content/dam/mann-filter/communication-media/brochures-catalogs/mann-filter-catalog-cars-transporters-2024-26-interactive.pdf#page=267",
+      "priceBasis": "Application guide from 2 Dec workbook; same-family reuse where applicable, not a confirmed supplier offer",
+      "sourceApproval": "AJ, 2 December 2026: existing guides accepted; same-family application reuse permitted; maximum adjustment £100. This row uses £0 adjustment."
+    },
+    {
+      "id": "EH063-APP0005",
+      "make": "Mercedes-Benz",
+      "model": "Mercedes-Benz GLA",
+      "chassis": "H247 · 45 AMG (H247) · M 139.980",
+      "used": 5495,
+      "reconditioned": 7295,
+      "status": "Approved",
+      "scope": "06/20 on (catalogue open end); European catalogue; UK VIN/specification to match; Transverse; 285 (387); Catalogue date window is not a complete production/VIN interval. An open end means open at catalogue compilation, not confirmed manufacture in 2026. Full original code, emissions, gearbox and assembly must match supplier unit. AJ-authorised application guide from H096. Preserve the original base scope: Transverse 45 S. Adjustment £0.",
+      "sourceId": "H096",
+      "modelUrl": "https://www.engined.co.uk/mercedes-benz-engines/gla",
+      "applicationCode": "M 139.980",
+      "applicationDates": "06/20 on (catalogue open end)",
+      "market": "European catalogue; UK VIN/specification to match",
+      "evidence": "https://www.mann-filter.com/content/dam/mann-filter/communication-media/brochures-catalogs/mann-filter-catalog-cars-transporters-2024-26-interactive.pdf#page=280",
+      "priceBasis": "Application guide from 2 Dec workbook; same-family reuse where applicable, not a confirmed supplier offer",
+      "sourceApproval": "AJ, 2 December 2026: existing guides accepted; same-family application reuse permitted; maximum adjustment £100. This row uses £0 adjustment."
+    },
+    {
+      "id": "EH063-APP0010",
+      "make": "Mercedes-Benz",
+      "model": "Mercedes-Benz C-Class",
+      "chassis": "W206 · C 43 4MATIC · M139l; full suffix via VIN",
+      "used": null,
+      "reconditioned": null,
+      "status": "Quote only",
+      "scope": "2022-on; UK/ECE documented example; Longitudinal; 300 kW / 408 PS ICE; Longitudinal electric-turbo / hybrid configuration differs from transverse A45/CLA45/GLA45. No automatic long-block interchange. Hybrid equipment excluded from engine-only guide. Catalogue date window is not a complete production/VIN interval. An open end means open at catalogue compilation, not confirmed manufacture in 2026. Full original code, emissions, gearbox and assembly must match supplier unit. AJ-authorised application guide from H096. Preserve the original base scope: Transverse 45 S. Adjustment £0. Transverse H096 price not transferred to the distinct longitudinal electric-turbo / hybrid assembly.",
+      "sourceId": "EH063-APP0010",
+      "modelUrl": "https://www.engined.co.uk/mercedes-benz-engines/c-class",
+      "applicationCode": "M139l; full suffix via VIN",
+      "applicationDates": "2022-on",
+      "market": "UK/ECE documented example",
+      "evidence": "https://media.mbusa.com/news/the-new-mercedes-amg-c-43-sedan-more-power-greater-efficiency",
+      "priceBasis": "Application guide from 2 Dec workbook; same-family reuse where applicable, not a confirmed supplier offer",
+      "sourceApproval": "Longitudinal M139l electric-turbo configuration needs its own commercial base"
+    },
+    {
+      "id": "EH063-APP0009",
+      "make": "Mercedes-Benz",
+      "model": "Mercedes-Benz SL",
+      "chassis": "R232 · SL 43 · M139l; full suffix via VIN",
+      "used": null,
+      "reconditioned": null,
+      "status": "Quote only",
+      "scope": "2022-on; UK/ECE documented example; Longitudinal; 280 kW / 381 PS ICE; Longitudinal electric-turbo / hybrid configuration differs from transverse A45/CLA45/GLA45. No automatic long-block interchange. Hybrid equipment excluded from engine-only guide. Catalogue date window is not a complete production/VIN interval. An open end means open at catalogue compilation, not confirmed manufacture in 2026. Full original code, emissions, gearbox and assembly must match supplier unit. AJ-authorised application guide from H096. Preserve the original base scope: Transverse 45 S. Adjustment £0. Transverse H096 price not transferred to the distinct longitudinal electric-turbo / hybrid assembly.",
+      "sourceId": "EH063-APP0009",
+      "modelUrl": "https://www.engined.co.uk/mercedes-benz-engines/sl",
+      "applicationCode": "M139l; full suffix via VIN",
+      "applicationDates": "2022-on",
+      "market": "UK/ECE documented example",
+      "evidence": "https://media.mercedes-benz.com/en/article/2a148583-5f05-4ac3-9a9d-69cd885fd4ec",
+      "priceBasis": "Application guide from 2 Dec workbook; same-family reuse where applicable, not a confirmed supplier offer",
+      "sourceApproval": "Longitudinal M139l electric-turbo configuration needs its own commercial base"
+    }
+  ],
+  "summaryIds": [
+    "EH063-APP0001",
+    "EH063-APP0003",
+    "EH063-APP0005",
+    "EH063-APP0010",
+    "EH063-APP0009"
+  ],
+  "footnote": "December 2026 engine-only guide prices for selected applications. These are starting prices, not averages or confirmed offers. Delivery, fitting and any exchange charges are confirmed by your supplier. Where no approved application price is available, request a quote. A shared engine family does not establish interchangeability; some guides use authorised same-family price reuse. Catalogue applications require UK vehicle specification checks.",
+  "closingNote": "ENGINED connects buyers with independent UK engine suppliers. Purchases, warranty, delivery, returns and other terms are agreed directly with your chosen supplier, subject to applicable law."
+}

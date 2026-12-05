@@ -1,0 +1,118 @@
+{
+  "version": "1.0-pilot",
+  "hubId": "EH096",
+  "hubUrl": "/engines/n47",
+  "subject": "BMW N47",
+  "label": "Before you order",
+  "displayTitle": "Buying A BMW N47 Engine – What To Know Before You Enquire",
+  "intro": "Check guide pricing for your vehicle, included components, delivery arrangements and old-engine return terms before choosing a supplier.",
+  "updated": "December 2026",
+  "sections": [
+    {
+      "heading": "How Much Does A Replacement BMW N47 Engine Cost?",
+      "paragraphs": [
+        "The exact price depends on your vehicle, generation, engine suffix, condition and supplier. Even vehicles using the N47 family may require different engine assemblies. Compare the guide prices below and request a quote for your exact vehicle."
+      ],
+      "after": [
+        "Enter your registration or provide your exact engine code to request quotes. Confirm fitment, total price and included components with the supplier before buying."
+      ]
+    },
+    {
+      "heading": "What Components Come With A Replacement BMW N47 Engine?",
+      "paragraphs": [
+        "A replacement BMW N47 engine is typically supplied as a long block, with the cylinder block and cylinder head assembled. Used engines are removed from donor vehicles, often vehicles that were running before dismantling. This does not mean the engine has been independently tested. Donor mileage, service history and testing records may be incomplete or unavailable. Reconditioned engine preparation and testing also vary by supplier."
+      ],
+      "listLabel": "Not normally included in a long-block engine price:",
+      "items": [
+        "Turbocharger, where applicable",
+        "Fuel injectors and high-pressure fuel pump, where applicable",
+        "Ancillaries such as the alternator, starter motor and air-conditioning compressor",
+        "Fitting or installation labour"
+      ],
+      "after": [
+        "Your garage may be able to transfer suitable components from your original engine. Ask the supplier to confirm the exact components, condition, any available history and testing evidence, and the price of any additional parts before you buy."
+      ]
+    },
+    {
+      "heading": "Can I Have My BMW N47 Engine Delivered To My Garage?",
+      "paragraphs": [
+        "Yes. You can request delivery directly to your garage or workshop, or another suitable UK address. Arrange delivery directly with your chosen supplier and confirm availability for your postcode.",
+        "Engines are usually transported on a pallet. Check that your garage or delivery address has suitable access and unloading arrangements. Agree delivery charges, timescales and unloading requirements with the supplier before you order."
+      ]
+    },
+    {
+      "heading": "Do I Need To Return My Old BMW N47 Engine?",
+      "paragraphs": [
+        "Not necessarily. For a non-exchange engine purchase, you can normally keep your old engine. Some suppliers offer replacement engines on an exchange basis, which may require the old unit to be returned or an additional surcharge to be paid.",
+        "If you arrange fitting separately with a supplier or garage, confirm who will keep, return or dispose of your old engine. Check any collection charges, return requirements and refundable deposits before ordering.",
+        "Do not send your old engine to ENGINED; arrange any return or collection directly with your supplier."
+      ]
+    }
+  ],
+  "rows": [
+    {
+      "id": "A001",
+      "make": "BMW",
+      "model": "BMW 1 Series",
+      "chassis": "E8x / F2x",
+      "used": 1095,
+      "reconditioned": 1950,
+      "status": "Approved",
+      "scope": "Approved application guide, 2007–2014",
+      "sourceId": "A001"
+    },
+    {
+      "id": "A002",
+      "make": "BMW",
+      "model": "BMW 3 Series",
+      "chassis": "E9x / F3x",
+      "used": 1295,
+      "reconditioned": 2150,
+      "status": "Approved",
+      "scope": "Approved application guide, 2007–2014",
+      "sourceId": "A002"
+    },
+    {
+      "id": "A003",
+      "make": "BMW",
+      "model": "BMW 5 Series",
+      "chassis": "E6x / F1x",
+      "used": 1395,
+      "reconditioned": 2350,
+      "status": "Approved",
+      "scope": "Approved application guide, 2007–2014",
+      "sourceId": "A003"
+    },
+    {
+      "id": "N47-X1",
+      "make": "BMW",
+      "model": "BMW X1",
+      "chassis": "E84",
+      "used": null,
+      "reconditioned": null,
+      "status": "Quote only",
+      "scope": "A004 held; exact model-level price not cleared",
+      "sourceId": "A004"
+    },
+    {
+      "id": "N47-X3",
+      "make": "BMW",
+      "model": "BMW X3",
+      "chassis": "E83 / F25",
+      "used": null,
+      "reconditioned": null,
+      "status": "Quote only",
+      "scope": "A004 held; exact model-level price not cleared",
+      "sourceId": "A004"
+    }
+  ],
+  "summaryIds": [
+    "A001",
+    "A002",
+    "A003",
+    "N47-X1",
+    "N47-X3"
+  ],
+  "footnote": "December 2026 engine-only guide prices for selected applications. These are starting prices, not averages or confirmed offers. Delivery, fitting and any exchange charges are confirmed by your supplier. Where no approved application price is available, request a quote.",
+  "closingNote": "ENGINED connects buyers with independent UK engine suppliers. Purchases, warranty, delivery, returns and other terms are agreed directly with your chosen supplier, subject to applicable law."
+}

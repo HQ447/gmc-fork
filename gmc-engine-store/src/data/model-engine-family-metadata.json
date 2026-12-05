@@ -1,0 +1,5900 @@
+{
+  "audi-engines/a1": {
+    "EA111": {
+      "fuel": "Petrol",
+      "href": "/engines/ea111"
+    },
+    "EA189": {
+      "fuel": "Diesel",
+      "href": "/engines/ea189"
+    },
+    "EA211": {
+      "fuel": "Petrol",
+      "href": "/engines/ea211"
+    }
+  },
+  "audi-engines/a3": {
+    "EA113": {
+      "fuel": "Petrol",
+      "href": "/engines/ea113"
+    },
+    "EA189": {
+      "fuel": "Diesel",
+      "href": "/engines/ea189"
+    },
+    "EA288": {
+      "fuel": "Diesel",
+      "href": "/engines/ea288"
+    },
+    "EA888": {
+      "fuel": "Petrol",
+      "href": "/engines/ea888"
+    },
+    "EA211": {
+      "fuel": "Petrol",
+      "href": "/engines/ea211"
+    },
+    "EA111": {
+      "fuel": "Petrol",
+      "href": "/engines/ea111"
+    },
+    "EA855": {
+      "litres": [
+        2.5
+      ],
+      "fuel": "Petrol"
+    }
+  },
+  "audi-engines/a4": {
+    "EA189": {
+      "fuel": "Diesel",
+      "href": "/engines/ea189"
+    },
+    "EA288": {
+      "fuel": "Diesel",
+      "href": "/engines/ea288"
+    },
+    "EA888": {
+      "fuel": "Petrol",
+      "href": "/engines/ea888"
+    },
+    "EA113": {
+      "fuel": "Petrol",
+      "href": "/engines/ea113"
+    },
+    "EA837": {
+      "litres": [
+        3
+      ],
+      "fuel": "Petrol"
+    },
+    "EA897": {
+      "litres": [
+        3
+      ],
+      "fuel": "Diesel"
+    },
+    "EA896": {
+      "fuel": "Diesel",
+      "href": "/engines/ea896"
+    }
+  },
+  "audi-engines/a5": {
+    "EA189": {
+      "fuel": "Diesel",
+      "href": "/engines/ea189"
+    },
+    "EA288": {
+      "fuel": "Diesel",
+      "href": "/engines/ea288"
+    },
+    "EA888": {
+      "fuel": "Petrol",
+      "href": "/engines/ea888"
+    },
+    "EA837": {
+      "litres": [
+        3
+      ],
+      "fuel": "Petrol"
+    },
+    "EA897": {
+      "litres": [
+        3
+      ],
+      "fuel": "Diesel"
+    }
+  },
+  "audi-engines/a6": {
+    "EA189": {
+      "fuel": "Diesel",
+      "href": "/engines/ea189"
+    },
+    "EA288": {
+      "fuel": "Diesel",
+      "href": "/engines/ea288"
+    },
+    "EA888": {
+      "fuel": "Petrol",
+      "href": "/engines/ea888"
+    },
+    "EA113": {
+      "fuel": "Petrol",
+      "href": "/engines/ea113"
+    },
+    "EA837": {
+      "litres": [
+        3
+      ],
+      "fuel": "Petrol"
+    },
+    "EA897": {
+      "litres": [
+        3
+      ],
+      "fuel": "Diesel"
+    },
+    "EA896": {
+      "fuel": "Diesel",
+      "href": "/engines/ea896"
+    }
+  },
+  "audi-engines/a7": {
+    "EA837": {
+      "litres": [
+        3
+      ],
+      "fuel": "Petrol"
+    },
+    "EA897": {
+      "litres": [
+        3
+      ],
+      "fuel": "Diesel"
+    },
+    "EA839": {
+      "litres": [
+        3
+      ],
+      "fuel": "Petrol",
+      "href": "/engines/ea839"
+    }
+  },
+  "audi-engines/a8": {
+    "EA837": {
+      "litres": [
+        3
+      ],
+      "fuel": "Petrol"
+    },
+    "EA897": {
+      "litres": [
+        3
+      ],
+      "fuel": "Diesel"
+    },
+    "EA839": {
+      "litres": [
+        3
+      ],
+      "fuel": "Petrol",
+      "href": "/engines/ea839"
+    }
+  },
+  "audi-engines/q2": {
+    "EA211": {
+      "fuel": "Petrol",
+      "href": "/engines/ea211"
+    },
+    "EA288": {
+      "fuel": "Diesel",
+      "href": "/engines/ea288"
+    },
+    "EA888": {
+      "fuel": "Petrol",
+      "href": "/engines/ea888"
+    }
+  },
+  "audi-engines/q3": {
+    "EA288": {
+      "fuel": "Diesel",
+      "href": "/engines/ea288"
+    },
+    "EA888": {
+      "fuel": "Petrol",
+      "href": "/engines/ea888"
+    },
+    "EA855": {
+      "litres": [
+        2.5
+      ],
+      "fuel": "Petrol"
+    }
+  },
+  "audi-engines/q5": {
+    "EA189": {
+      "fuel": "Diesel",
+      "href": "/engines/ea189"
+    },
+    "EA288": {
+      "fuel": "Diesel",
+      "href": "/engines/ea288"
+    },
+    "EA888": {
+      "fuel": "Petrol",
+      "href": "/engines/ea888"
+    },
+    "EA837": {
+      "litres": [
+        3
+      ],
+      "fuel": "Petrol"
+    },
+    "EA897": {
+      "litres": [
+        3
+      ],
+      "fuel": "Diesel"
+    }
+  },
+  "audi-engines/q7": {
+    "EA837": {
+      "litres": [
+        3
+      ],
+      "fuel": "Petrol"
+    },
+    "EA897": {
+      "litres": [
+        3
+      ],
+      "fuel": "Diesel"
+    },
+    "EA839": {
+      "litres": [
+        3
+      ],
+      "fuel": "Petrol",
+      "href": "/engines/ea839"
+    }
+  },
+  "audi-engines/tt": {
+    "EA113": {
+      "fuel": "Petrol",
+      "href": "/engines/ea113"
+    },
+    "EA888": {
+      "fuel": "Petrol",
+      "href": "/engines/ea888"
+    },
+    "EA855": {
+      "litres": [
+        2.5
+      ],
+      "fuel": "Petrol"
+    }
+  },
+  "bmw-engines/2-series": {
+    "B37": {
+      "litres": [
+        1.5
+      ],
+      "fuel": "Diesel",
+      "href": "/engines/b37"
+    },
+    "B47": {
+      "litres": [
+        2
+      ],
+      "fuel": "Diesel",
+      "href": "/engines/b47"
+    },
+    "B48": {
+      "litres": [
+        2
+      ],
+      "fuel": "Petrol",
+      "href": "/engines/b48"
+    },
+    "N20": {
+      "litres": [
+        2
+      ],
+      "fuel": "Petrol",
+      "href": "/engines/n20"
+    },
+    "N55": {
+      "litres": [
+        3
+      ],
+      "fuel": "Petrol",
+      "href": "/engines/n55"
+    },
+    "B58": {
+      "litres": [
+        3
+      ],
+      "fuel": "Petrol",
+      "href": "/engines/b58"
+    },
+    "B38": {
+      "fuel": "Petrol",
+      "href": "/engines/b38"
+    }
+  },
+  "bmw-engines/3-series": {
+    "M43": {
+      "fuel": "Petrol",
+      "href": "/engines/m43"
+    },
+    "M47": {
+      "litres": [
+        2
+      ],
+      "fuel": "Diesel",
+      "href": "/engines/m47"
+    },
+    "M51": {
+      "litres": [
+        2.5
+      ],
+      "fuel": "Diesel"
+    },
+    "M52": {
+      "fuel": "Petrol"
+    },
+    "M54": {
+      "fuel": "Petrol"
+    },
+    "M57": {
+      "litres": [
+        3
+      ],
+      "fuel": "Diesel",
+      "href": "/engines/m57"
+    },
+    "N42": {
+      "fuel": "Petrol"
+    },
+    "N46": {
+      "fuel": "Petrol",
+      "href": "/engines/n46"
+    },
+    "N47": {
+      "fuel": "Diesel",
+      "href": "/engines/n47"
+    },
+    "N13": {
+      "litres": [
+        1.6
+      ],
+      "fuel": "Petrol",
+      "href": "/engines/n13"
+    },
+    "N54": {
+      "litres": [
+        3
+      ],
+      "fuel": "Petrol"
+    },
+    "N55": {
+      "litres": [
+        3
+      ],
+      "fuel": "Petrol",
+      "href": "/engines/n55"
+    },
+    "N57": {
+      "litres": [
+        3
+      ],
+      "fuel": "Diesel",
+      "href": "/engines/n57"
+    },
+    "N20": {
+      "litres": [
+        2
+      ],
+      "fuel": "Petrol",
+      "href": "/engines/n20"
+    },
+    "B47": {
+      "litres": [
+        2
+      ],
+      "fuel": "Diesel",
+      "href": "/engines/b47"
+    },
+    "B48": {
+      "litres": [
+        2
+      ],
+      "fuel": "Petrol",
+      "href": "/engines/b48"
+    },
+    "B57": {
+      "litres": [
+        3
+      ],
+      "fuel": "Diesel",
+      "href": "/engines/b57"
+    },
+    "B58": {
+      "litres": [
+        3
+      ],
+      "fuel": "Petrol",
+      "href": "/engines/b58"
+    },
+    "N43": {
+      "fuel": "Petrol",
+      "href": "/engines/n43"
+    },
+    "N52": {
+      "fuel": "Petrol",
+      "href": "/engines/n52"
+    }
+  },
+  "bmw-engines/4-series": {
+    "B47": {
+      "litres": [
+        2
+      ],
+      "fuel": "Diesel",
+      "href": "/engines/b47"
+    },
+    "B48": {
+      "litres": [
+        2
+      ],
+      "fuel": "Petrol",
+      "href": "/engines/b48"
+    },
+    "B57": {
+      "litres": [
+        3
+      ],
+      "fuel": "Diesel",
+      "href": "/engines/b57"
+    },
+    "B58": {
+      "litres": [
+        3
+      ],
+      "fuel": "Petrol",
+      "href": "/engines/b58"
+    },
+    "N20": {
+      "litres": [
+        2
+      ],
+      "fuel": "Petrol",
+      "href": "/engines/n20"
+    },
+    "N55": {
+      "litres": [
+        3
+      ],
+      "fuel": "Petrol",
+      "href": "/engines/n55"
+    },
+    "N57": {
+      "litres": [
+        3
+      ],
+      "fuel": "Diesel",
+      "href": "/engines/n57"
+    }
+  },
+  "bmw-engines/5-series": {
+    "M47": {
+      "litres": [
+        2
+      ],
+      "fuel": "Diesel",
+      "href": "/engines/m47"
+    },
+    "M51": {
+      "litres": [
+        2.5
+      ],
+      "fuel": "Diesel"
+    },
+    "M52": {
+      "fuel": "Petrol"
+    },
+    "M54": {
+      "fuel": "Petrol"
+    },
+    "M57": {
+      "litres": [
+        3
+      ],
+      "fuel": "Diesel",
+      "href": "/engines/m57"
+    },
+    "M62": {
+      "fuel": "Petrol",
+      "href": "/engines/m62"
+    },
+    "N46": {
+      "fuel": "Petrol",
+      "href": "/engines/n46"
+    },
+    "N47": {
+      "fuel": "Diesel",
+      "href": "/engines/n47"
+    },
+    "N20": {
+      "litres": [
+        2
+      ],
+      "fuel": "Petrol",
+      "href": "/engines/n20"
+    },
+    "N54": {
+      "litres": [
+        3
+      ],
+      "fuel": "Petrol"
+    },
+    "N55": {
+      "litres": [
+        3
+      ],
+      "fuel": "Petrol",
+      "href": "/engines/n55"
+    },
+    "N57": {
+      "litres": [
+        3
+      ],
+      "fuel": "Diesel",
+      "href": "/engines/n57"
+    },
+    "N62": {
+      "fuel": "Petrol",
+      "href": "/engines/n62"
+    },
+    "N63": {
+      "litres": [
+        4.4
+      ],
+      "fuel": "Petrol"
+    },
+    "B47": {
+      "litres": [
+        2
+      ],
+      "fuel": "Diesel",
+      "href": "/engines/b47"
+    },
+    "B48": {
+      "litres": [
+        2
+      ],
+      "fuel": "Petrol",
+      "href": "/engines/b48"
+    },
+    "B57": {
+      "litres": [
+        3
+      ],
+      "fuel": "Diesel",
+      "href": "/engines/b57"
+    },
+    "B58": {
+      "litres": [
+        3
+      ],
+      "fuel": "Petrol",
+      "href": "/engines/b58"
+    }
+  },
+  "bmw-engines/6-series": {
+    "M57": {
+      "litres": [
+        3
+      ],
+      "fuel": "Diesel",
+      "href": "/engines/m57"
+    },
+    "N57": {
+      "litres": [
+        3
+      ],
+      "fuel": "Diesel",
+      "href": "/engines/n57"
+    },
+    "N62": {
+      "fuel": "Petrol",
+      "href": "/engines/n62"
+    },
+    "N63": {
+      "litres": [
+        4.4
+      ],
+      "fuel": "Petrol"
+    },
+    "B47": {
+      "litres": [
+        2
+      ],
+      "fuel": "Diesel",
+      "href": "/engines/b47"
+    },
+    "B58": {
+      "litres": [
+        3
+      ],
+      "fuel": "Petrol",
+      "href": "/engines/b58"
+    },
+    "N55": {
+      "litres": [
+        3
+      ],
+      "fuel": "Petrol",
+      "href": "/engines/n55"
+    }
+  },
+  "bmw-engines/7-series": {
+    "M52": {
+      "fuel": "Petrol"
+    },
+    "M57": {
+      "litres": [
+        3
+      ],
+      "fuel": "Diesel",
+      "href": "/engines/m57"
+    },
+    "M62": {
+      "fuel": "Petrol",
+      "href": "/engines/m62"
+    },
+    "N57": {
+      "litres": [
+        3
+      ],
+      "fuel": "Diesel",
+      "href": "/engines/n57"
+    },
+    "N62": {
+      "fuel": "Petrol",
+      "href": "/engines/n62"
+    },
+    "N63": {
+      "litres": [
+        4.4
+      ],
+      "fuel": "Petrol"
+    },
+    "N74": {
+      "litres": [
+        6.6
+      ],
+      "fuel": "Petrol",
+      "href": "/engines/n74"
+    },
+    "B47": {
+      "litres": [
+        2
+      ],
+      "fuel": "Diesel",
+      "href": "/engines/b47"
+    },
+    "B48": {
+      "litres": [
+        2
+      ],
+      "fuel": "Petrol",
+      "href": "/engines/b48"
+    },
+    "B57": {
+      "litres": [
+        3
+      ],
+      "fuel": "Diesel",
+      "href": "/engines/b57"
+    },
+    "B58": {
+      "litres": [
+        3
+      ],
+      "fuel": "Petrol",
+      "href": "/engines/b58"
+    },
+    "N73": {
+      "litres": [
+        6
+      ],
+      "fuel": "Petrol",
+      "href": "/engines/n73"
+    }
+  },
+  "bmw-engines/8-series": {
+    "B57": {
+      "litres": [
+        3
+      ],
+      "fuel": "Diesel",
+      "href": "/engines/b57"
+    },
+    "B58": {
+      "litres": [
+        3
+      ],
+      "fuel": "Petrol",
+      "href": "/engines/b58"
+    }
+  },
+  "bmw-engines/m2": {
+    "N55": {
+      "litres": [
+        3
+      ],
+      "fuel": "Petrol",
+      "href": "/engines/n55"
+    },
+    "S55": {
+      "litres": [
+        3
+      ],
+      "fuel": "Petrol",
+      "href": "/engines/s55"
+    },
+    "S58": {
+      "litres": [
+        3
+      ],
+      "fuel": "Petrol",
+      "href": "/engines/s58"
+    }
+  },
+  "bmw-engines/m3": {
+    "S50": {
+      "fuel": "Petrol"
+    },
+    "S54": {
+      "litres": [
+        3.2
+      ],
+      "fuel": "Petrol",
+      "href": "/engines/s54"
+    },
+    "S65": {
+      "litres": [
+        4
+      ],
+      "fuel": "Petrol",
+      "href": "/engines/s65"
+    },
+    "S55": {
+      "litres": [
+        3
+      ],
+      "fuel": "Petrol",
+      "href": "/engines/s55"
+    },
+    "S58": {
+      "litres": [
+        3
+      ],
+      "fuel": "Petrol",
+      "href": "/engines/s58"
+    }
+  },
+  "bmw-engines/m4": {
+    "S55": {
+      "litres": [
+        3
+      ],
+      "fuel": "Petrol",
+      "href": "/engines/s55"
+    },
+    "S58": {
+      "litres": [
+        3
+      ],
+      "fuel": "Petrol",
+      "href": "/engines/s58"
+    }
+  },
+  "bmw-engines/m5": {
+    "S62": {
+      "litres": [
+        5
+      ],
+      "fuel": "Petrol",
+      "href": "/engines/s62"
+    },
+    "S85": {
+      "litres": [
+        5
+      ],
+      "fuel": "Petrol",
+      "href": "/engines/s85"
+    },
+    "S63": {
+      "litres": [
+        4.4
+      ],
+      "fuel": "Petrol",
+      "href": "/engines/s63"
+    },
+    "S68": {
+      "litres": [
+        4.4
+      ],
+      "fuel": "Petrol",
+      "href": "/engines/s68"
+    }
+  },
+  "bmw-engines/m6": {
+    "S85": {
+      "litres": [
+        5
+      ],
+      "fuel": "Petrol",
+      "href": "/engines/s85"
+    },
+    "S63": {
+      "litres": [
+        4.4
+      ],
+      "fuel": "Petrol",
+      "href": "/engines/s63"
+    }
+  },
+  "bmw-engines/m8": {
+    "S63": {
+      "litres": [
+        4.4
+      ],
+      "fuel": "Petrol",
+      "href": "/engines/s63"
+    }
+  },
+  "bmw-engines/x1": {
+    "B37": {
+      "litres": [
+        1.5
+      ],
+      "fuel": "Diesel",
+      "href": "/engines/b37"
+    },
+    "B47": {
+      "litres": [
+        2
+      ],
+      "fuel": "Diesel",
+      "href": "/engines/b47"
+    },
+    "B48": {
+      "litres": [
+        2
+      ],
+      "fuel": "Petrol",
+      "href": "/engines/b48"
+    },
+    "N20": {
+      "litres": [
+        2
+      ],
+      "fuel": "Petrol",
+      "href": "/engines/n20"
+    },
+    "N46": {
+      "fuel": "Petrol",
+      "href": "/engines/n46"
+    },
+    "N47": {
+      "fuel": "Diesel",
+      "href": "/engines/n47"
+    }
+  },
+  "bmw-engines/x2": {
+    "B47": {
+      "litres": [
+        2
+      ],
+      "fuel": "Diesel",
+      "href": "/engines/b47"
+    },
+    "B48": {
+      "litres": [
+        2
+      ],
+      "fuel": "Petrol",
+      "href": "/engines/b48"
+    },
+    "B38": {
+      "fuel": "Petrol",
+      "href": "/engines/b38"
+    }
+  },
+  "bmw-engines/x3": {
+    "M47": {
+      "litres": [
+        2
+      ],
+      "fuel": "Diesel",
+      "href": "/engines/m47"
+    },
+    "M54": {
+      "fuel": "Petrol"
+    },
+    "M57": {
+      "litres": [
+        3
+      ],
+      "fuel": "Diesel",
+      "href": "/engines/m57"
+    },
+    "N46": {
+      "fuel": "Petrol",
+      "href": "/engines/n46"
+    },
+    "N47": {
+      "fuel": "Diesel",
+      "href": "/engines/n47"
+    },
+    "N20": {
+      "litres": [
+        2
+      ],
+      "fuel": "Petrol",
+      "href": "/engines/n20"
+    },
+    "N55": {
+      "litres": [
+        3
+      ],
+      "fuel": "Petrol",
+      "href": "/engines/n55"
+    },
+    "N57": {
+      "litres": [
+        3
+      ],
+      "fuel": "Diesel",
+      "href": "/engines/n57"
+    },
+    "B47": {
+      "litres": [
+        2
+      ],
+      "fuel": "Diesel",
+      "href": "/engines/b47"
+    },
+    "B48": {
+      "litres": [
+        2
+      ],
+      "fuel": "Petrol",
+      "href": "/engines/b48"
+    },
+    "B58": {
+      "litres": [
+        3
+      ],
+      "fuel": "Petrol",
+      "href": "/engines/b58"
+    }
+  },
+  "bmw-engines/x4": {
+    "N55": {
+      "litres": [
+        3
+      ],
+      "fuel": "Petrol",
+      "href": "/engines/n55"
+    },
+    "N57": {
+      "litres": [
+        3
+      ],
+      "fuel": "Diesel",
+      "href": "/engines/n57"
+    },
+    "B47": {
+      "litres": [
+        2
+      ],
+      "fuel": "Diesel",
+      "href": "/engines/b47"
+    },
+    "B48": {
+      "litres": [
+        2
+      ],
+      "fuel": "Petrol",
+      "href": "/engines/b48"
+    },
+    "B58": {
+      "litres": [
+        3
+      ],
+      "fuel": "Petrol",
+      "href": "/engines/b58"
+    }
+  },
+  "bmw-engines/x5": {
+    "M54": {
+      "fuel": "Petrol"
+    },
+    "M57": {
+      "litres": [
+        3
+      ],
+      "fuel": "Diesel",
+      "href": "/engines/m57"
+    },
+    "M62": {
+      "fuel": "Petrol",
+      "href": "/engines/m62"
+    },
+    "N55": {
+      "litres": [
+        3
+      ],
+      "fuel": "Petrol",
+      "href": "/engines/n55"
+    },
+    "N57": {
+      "litres": [
+        3
+      ],
+      "fuel": "Diesel",
+      "href": "/engines/n57"
+    },
+    "N62": {
+      "fuel": "Petrol",
+      "href": "/engines/n62"
+    },
+    "N63": {
+      "litres": [
+        4.4
+      ],
+      "fuel": "Petrol"
+    },
+    "B47": {
+      "litres": [
+        2
+      ],
+      "fuel": "Diesel",
+      "href": "/engines/b47"
+    },
+    "B57": {
+      "litres": [
+        3
+      ],
+      "fuel": "Diesel",
+      "href": "/engines/b57"
+    },
+    "B58": {
+      "litres": [
+        3
+      ],
+      "fuel": "Petrol",
+      "href": "/engines/b58"
+    },
+    "S68": {
+      "litres": [
+        4.4
+      ],
+      "fuel": "Petrol",
+      "href": "/engines/s68"
+    },
+    "S63": {
+      "litres": [
+        4.4
+      ],
+      "fuel": "Petrol",
+      "href": "/engines/s63"
+    }
+  },
+  "bmw-engines/x6": {
+    "M57": {
+      "litres": [
+        3
+      ],
+      "fuel": "Diesel",
+      "href": "/engines/m57"
+    },
+    "N55": {
+      "litres": [
+        3
+      ],
+      "fuel": "Petrol",
+      "href": "/engines/n55"
+    },
+    "N57": {
+      "litres": [
+        3
+      ],
+      "fuel": "Diesel",
+      "href": "/engines/n57"
+    },
+    "N63": {
+      "litres": [
+        4.4
+      ],
+      "fuel": "Petrol"
+    },
+    "B47": {
+      "litres": [
+        2
+      ],
+      "fuel": "Diesel",
+      "href": "/engines/b47"
+    },
+    "B57": {
+      "litres": [
+        3
+      ],
+      "fuel": "Diesel",
+      "href": "/engines/b57"
+    },
+    "B58": {
+      "litres": [
+        3
+      ],
+      "fuel": "Petrol",
+      "href": "/engines/b58"
+    },
+    "S68": {
+      "litres": [
+        4.4
+      ],
+      "fuel": "Petrol",
+      "href": "/engines/s68"
+    },
+    "S63": {
+      "litres": [
+        4.4
+      ],
+      "fuel": "Petrol",
+      "href": "/engines/s63"
+    }
+  },
+  "bmw-engines/x7": {
+    "B57": {
+      "litres": [
+        3
+      ],
+      "fuel": "Diesel",
+      "href": "/engines/b57"
+    },
+    "B58": {
+      "litres": [
+        3
+      ],
+      "fuel": "Petrol",
+      "href": "/engines/b58"
+    },
+    "S68": {
+      "litres": [
+        4.4
+      ],
+      "fuel": "Petrol",
+      "href": "/engines/s68"
+    },
+    "N63": {
+      "litres": [
+        4.4
+      ],
+      "fuel": "Petrol"
+    }
+  },
+  "bmw-engines/xm": {
+    "S68": {
+      "litres": [
+        4.4
+      ],
+      "fuel": "Petrol",
+      "href": "/engines/s68"
+    }
+  },
+  "bmw-engines/z-series": {
+    "M43": {
+      "fuel": "Petrol",
+      "href": "/engines/m43"
+    },
+    "M52": {
+      "fuel": "Petrol"
+    },
+    "M54": {
+      "fuel": "Petrol"
+    },
+    "N46": {
+      "fuel": "Petrol",
+      "href": "/engines/n46"
+    },
+    "N54": {
+      "litres": [
+        3
+      ],
+      "fuel": "Petrol"
+    },
+    "N20": {
+      "litres": [
+        2
+      ],
+      "fuel": "Petrol",
+      "href": "/engines/n20"
+    },
+    "N55": {
+      "litres": [
+        3
+      ],
+      "fuel": "Petrol",
+      "href": "/engines/n55"
+    },
+    "B48": {
+      "litres": [
+        2
+      ],
+      "fuel": "Petrol",
+      "href": "/engines/b48"
+    },
+    "B58": {
+      "litres": [
+        3
+      ],
+      "fuel": "Petrol",
+      "href": "/engines/b58"
+    },
+    "S50": {
+      "fuel": "Petrol"
+    },
+    "S54": {
+      "litres": [
+        3.2
+      ],
+      "fuel": "Petrol",
+      "href": "/engines/s54"
+    }
+  },
+  "citroen-engines/berlingo": {
+    "DV6": {
+      "litres": [
+        1.6
+      ],
+      "fuel": "Diesel",
+      "href": "/engines/dv6"
+    },
+    "DW8": {
+      "litres": [
+        1.9
+      ],
+      "fuel": "Diesel"
+    },
+    "XUD9": {
+      "litres": [
+        1.9
+      ],
+      "fuel": "Diesel"
+    },
+    "DV5": {
+      "litres": [
+        1.5
+      ],
+      "fuel": "Diesel",
+      "href": "/engines/dv5"
+    },
+    "EB2": {
+      "litres": [
+        1.2
+      ],
+      "fuel": "Petrol",
+      "href": "/engines/eb2-puretech"
+    }
+  },
+  "citroen-engines/c1": {
+    "1KR-FE": {
+      "litres": [
+        1
+      ],
+      "fuel": "Petrol"
+    },
+    "DV4": {
+      "litres": [
+        1.4
+      ],
+      "fuel": "Diesel"
+    },
+    "EB2": {
+      "litres": [
+        1.2
+      ],
+      "fuel": "Petrol",
+      "href": "/engines/eb2-puretech"
+    }
+  },
+  "citroen-engines/c3": {
+    "TU": {
+      "fuel": "Petrol",
+      "href": "/engines/tu-series"
+    },
+    "DV4": {
+      "litres": [
+        1.4
+      ],
+      "fuel": "Diesel"
+    },
+    "EP3": {
+      "litres": [
+        1.4
+      ],
+      "fuel": "Petrol"
+    },
+    "EB2": {
+      "litres": [
+        1.2
+      ],
+      "fuel": "Petrol",
+      "href": "/engines/eb2-puretech"
+    },
+    "DV6": {
+      "litres": [
+        1.6
+      ],
+      "fuel": "Diesel",
+      "href": "/engines/dv6"
+    },
+    "DV5": {
+      "litres": [
+        1.5
+      ],
+      "fuel": "Diesel",
+      "href": "/engines/dv5"
+    }
+  },
+  "citroen-engines/c3-aircross": {
+    "EB2": {
+      "litres": [
+        1.2
+      ],
+      "fuel": "Petrol",
+      "href": "/engines/eb2-puretech"
+    },
+    "DV6": {
+      "litres": [
+        1.6
+      ],
+      "fuel": "Diesel",
+      "href": "/engines/dv6"
+    },
+    "DV5": {
+      "litres": [
+        1.5
+      ],
+      "fuel": "Diesel",
+      "href": "/engines/dv5"
+    }
+  },
+  "citroen-engines/c3-picasso": {
+    "EP6": {
+      "litres": [
+        1.6
+      ],
+      "fuel": "Petrol",
+      "href": "/engines/ep6"
+    },
+    "DV6": {
+      "litres": [
+        1.6
+      ],
+      "fuel": "Diesel",
+      "href": "/engines/dv6"
+    },
+    "EB2": {
+      "litres": [
+        1.2
+      ],
+      "fuel": "Petrol",
+      "href": "/engines/eb2-puretech"
+    }
+  },
+  "citroen-engines/c4": {
+    "EP3": {
+      "litres": [
+        1.4
+      ],
+      "fuel": "Petrol"
+    },
+    "EW10": {
+      "litres": [
+        2
+      ],
+      "fuel": "Petrol"
+    },
+    "DV6": {
+      "litres": [
+        1.6
+      ],
+      "fuel": "Diesel",
+      "href": "/engines/dv6"
+    },
+    "EB2": {
+      "litres": [
+        1.2
+      ],
+      "fuel": "Petrol",
+      "href": "/engines/eb2-puretech"
+    },
+    "DV5": {
+      "litres": [
+        1.5
+      ],
+      "fuel": "Diesel",
+      "href": "/engines/dv5"
+    },
+    "DW10": {
+      "litres": [
+        2
+      ],
+      "fuel": "Diesel",
+      "href": "/engines/dw10"
+    },
+    "EP6": {
+      "litres": [
+        1.6
+      ],
+      "fuel": "Petrol",
+      "href": "/engines/ep6"
+    }
+  },
+  "citroen-engines/c4-cactus": {
+    "EB2": {
+      "litres": [
+        1.2
+      ],
+      "fuel": "Petrol",
+      "href": "/engines/eb2-puretech"
+    },
+    "DV6": {
+      "litres": [
+        1.6
+      ],
+      "fuel": "Diesel",
+      "href": "/engines/dv6"
+    },
+    "DV5": {
+      "litres": [
+        1.5
+      ],
+      "fuel": "Diesel",
+      "href": "/engines/dv5"
+    }
+  },
+  "citroen-engines/c5-aircross": {
+    "EB2": {
+      "litres": [
+        1.2
+      ],
+      "fuel": "Petrol",
+      "href": "/engines/eb2-puretech"
+    },
+    "EP6": {
+      "litres": [
+        1.6
+      ],
+      "fuel": "Petrol",
+      "href": "/engines/ep6"
+    },
+    "DV5": {
+      "litres": [
+        1.5
+      ],
+      "fuel": "Diesel",
+      "href": "/engines/dv5"
+    },
+    "DW10": {
+      "litres": [
+        2
+      ],
+      "fuel": "Diesel",
+      "href": "/engines/dw10"
+    }
+  },
+  "hyundai-engines/i10": {
+    "Epsilon": {
+      "fuel": "Petrol"
+    },
+    "Kappa": {
+      "fuel": "Petrol"
+    }
+  },
+  "hyundai-engines/i20": {
+    "Kappa": {
+      "fuel": "Petrol"
+    },
+    "G4FD": {
+      "litres": [
+        1.6
+      ],
+      "fuel": "Petrol"
+    },
+    "D4FC": {
+      "litres": [
+        1.6
+      ],
+      "fuel": "Diesel"
+    },
+    "D4FB": {
+      "litres": [
+        1.6
+      ],
+      "fuel": "Diesel"
+    }
+  },
+  "hyundai-engines/i30": {
+    "G4FD": {
+      "litres": [
+        1.6
+      ],
+      "fuel": "Petrol"
+    },
+    "Kappa": {
+      "fuel": "Petrol"
+    },
+    "D4FB": {
+      "litres": [
+        1.6
+      ],
+      "fuel": "Diesel"
+    },
+    "D4FC": {
+      "litres": [
+        1.6
+      ],
+      "fuel": "Diesel"
+    },
+    "G4FJ": {
+      "litres": [
+        1.6
+      ],
+      "fuel": "Petrol"
+    }
+  },
+  "hyundai-engines/i40": {
+    "D4FD": {
+      "litres": [
+        1.7
+      ],
+      "fuel": "Diesel"
+    },
+    "G4NC": {
+      "litres": [
+        2
+      ],
+      "fuel": "Petrol"
+    }
+  },
+  "hyundai-engines/ix35": {
+    "D4HA": {
+      "litres": [
+        2
+      ],
+      "fuel": "Diesel"
+    },
+    "G4KD": {
+      "litres": [
+        2
+      ],
+      "fuel": "Petrol"
+    },
+    "D4FB": {
+      "litres": [
+        1.6
+      ],
+      "fuel": "Diesel"
+    },
+    "G4FD": {
+      "litres": [
+        1.6
+      ],
+      "fuel": "Petrol"
+    },
+    "D4FD": {
+      "litres": [
+        1.7
+      ],
+      "fuel": "Diesel"
+    }
+  },
+  "hyundai-engines/kona": {
+    "Kappa": {
+      "fuel": "Petrol"
+    },
+    "G4FJ": {
+      "litres": [
+        1.6
+      ],
+      "fuel": "Petrol"
+    },
+    "D4FB": {
+      "litres": [
+        1.6
+      ],
+      "fuel": "Diesel"
+    }
+  },
+  "hyundai-engines/santa-fe": {
+    "D4HA": {
+      "litres": [
+        2
+      ],
+      "fuel": "Diesel"
+    },
+    "D4HB": {
+      "litres": [
+        2.2
+      ],
+      "fuel": "Diesel"
+    }
+  },
+  "hyundai-engines/tucson": {
+    "D4HA": {
+      "litres": [
+        2
+      ],
+      "fuel": "Diesel"
+    },
+    "D4FD": {
+      "litres": [
+        1.7
+      ],
+      "fuel": "Diesel"
+    },
+    "D4FB": {
+      "litres": [
+        1.6
+      ],
+      "fuel": "Diesel"
+    },
+    "G4NC": {
+      "litres": [
+        2
+      ],
+      "fuel": "Petrol"
+    },
+    "G4FJ": {
+      "litres": [
+        1.6
+      ],
+      "fuel": "Petrol"
+    },
+    "G4FD": {
+      "litres": [
+        1.6
+      ],
+      "fuel": "Petrol"
+    }
+  },
+  "jaguar-engines/e-pace": {
+    "204DTD": {
+      "litres": [
+        2
+      ],
+      "fuel": "Diesel",
+      "href": "/engines/204dtd"
+    },
+    "AJ200P": {
+      "litres": [
+        2
+      ],
+      "fuel": "Petrol"
+    },
+    "AJ150P": {
+      "litres": [
+        1.5
+      ],
+      "fuel": "Petrol"
+    }
+  },
+  "jaguar-engines/f-pace": {
+    "204DTD": {
+      "litres": [
+        2
+      ],
+      "fuel": "Diesel",
+      "href": "/engines/204dtd"
+    },
+    "306DT": {
+      "litres": [
+        3
+      ],
+      "fuel": "Diesel",
+      "href": "/engines/306dt"
+    },
+    "AJ126": {
+      "litres": [
+        3
+      ],
+      "fuel": "Petrol",
+      "href": "/engines/aj126"
+    },
+    "AJ133": {
+      "litres": [
+        5
+      ],
+      "fuel": "Petrol",
+      "href": "/engines/aj133"
+    },
+    "AJ200P": {
+      "litres": [
+        2
+      ],
+      "fuel": "Petrol"
+    },
+    "AJ300": {
+      "litres": [
+        3
+      ],
+      "href": "/engines/aj300"
+    },
+    "AJD200": {
+      "litres": [
+        2
+      ],
+      "fuel": "Diesel",
+      "href": "/engines/ajd200"
+    }
+  },
+  "jaguar-engines/f-type": {
+    "AJ126": {
+      "litres": [
+        3
+      ],
+      "fuel": "Petrol",
+      "href": "/engines/aj126"
+    },
+    "AJ133": {
+      "litres": [
+        5
+      ],
+      "fuel": "Petrol",
+      "href": "/engines/aj133"
+    },
+    "AJ200P": {
+      "litres": [
+        2
+      ],
+      "fuel": "Petrol"
+    }
+  },
+  "jaguar-engines/s-type": {
+    "AJ-V8 Legacy": {
+      "fuel": "Petrol",
+      "href": "/engines/aj-v8-legacy"
+    },
+    "276DT": {
+      "litres": [
+        2.7
+      ],
+      "fuel": "Diesel",
+      "href": "/engines/276dt"
+    },
+    "AJ-V6": {
+      "fuel": "Petrol",
+      "href": "/engines/aj-v6-duratec"
+    }
+  },
+  "jaguar-engines/x-type": {
+    "AJ-V6": {
+      "fuel": "Petrol",
+      "href": "/engines/aj-v6-x-type"
+    },
+    "2.0 TDCi": {
+      "litres": [
+        2
+      ],
+      "fuel": "Diesel"
+    },
+    "2.2 TDCi": {
+      "litres": [
+        2.2
+      ],
+      "fuel": "Diesel"
+    }
+  },
+  "jaguar-engines/xe": {
+    "AJ126": {
+      "litres": [
+        3
+      ],
+      "fuel": "Petrol",
+      "href": "/engines/aj126"
+    },
+    "204DTD": {
+      "litres": [
+        2
+      ],
+      "fuel": "Diesel",
+      "href": "/engines/204dtd"
+    },
+    "AJ200P": {
+      "litres": [
+        2
+      ],
+      "fuel": "Petrol"
+    }
+  },
+  "jaguar-engines/xf": {
+    "276DT": {
+      "litres": [
+        2.7
+      ],
+      "fuel": "Diesel",
+      "href": "/engines/276dt"
+    },
+    "AJ-V8 Legacy": {
+      "fuel": "Petrol",
+      "href": "/engines/aj-v8-legacy"
+    },
+    "306DT": {
+      "litres": [
+        3
+      ],
+      "fuel": "Diesel",
+      "href": "/engines/306dt"
+    },
+    "AJ126": {
+      "litres": [
+        3
+      ],
+      "fuel": "Petrol",
+      "href": "/engines/aj126"
+    },
+    "AJ133": {
+      "litres": [
+        5
+      ],
+      "fuel": "Petrol",
+      "href": "/engines/aj133"
+    },
+    "204DTD": {
+      "litres": [
+        2
+      ],
+      "fuel": "Diesel",
+      "href": "/engines/204dtd"
+    },
+    "AJ200P": {
+      "litres": [
+        2
+      ],
+      "fuel": "Petrol"
+    },
+    "224DT": {
+      "litres": [
+        2.2
+      ],
+      "fuel": "Diesel"
+    }
+  },
+  "jaguar-engines/xj": {
+    "276DT": {
+      "litres": [
+        2.7
+      ],
+      "fuel": "Diesel",
+      "href": "/engines/276dt"
+    },
+    "306DT": {
+      "litres": [
+        3
+      ],
+      "fuel": "Diesel",
+      "href": "/engines/306dt"
+    },
+    "AJ126": {
+      "litres": [
+        3
+      ],
+      "fuel": "Petrol",
+      "href": "/engines/aj126"
+    },
+    "AJ133": {
+      "litres": [
+        5
+      ],
+      "fuel": "Petrol",
+      "href": "/engines/aj133"
+    },
+    "AJ-V8 Legacy": {
+      "fuel": "Petrol",
+      "href": "/engines/aj-v8-legacy"
+    }
+  },
+  "jaguar-engines/xk": {
+    "AJ-V8 Legacy": {
+      "fuel": "Petrol",
+      "href": "/engines/aj-v8-legacy"
+    },
+    "AJ133": {
+      "litres": [
+        5
+      ],
+      "fuel": "Petrol",
+      "href": "/engines/aj133"
+    }
+  },
+  "land-rover-engines/defender": {
+    "200TDI": {
+      "litres": [
+        2.5
+      ],
+      "fuel": "Diesel",
+      "href": "/engines/200tdi"
+    },
+    "300TDI": {
+      "litres": [
+        2.5
+      ],
+      "fuel": "Diesel",
+      "href": "/engines/300tdi"
+    },
+    "TD5": {
+      "litres": [
+        2.5
+      ],
+      "fuel": "Diesel",
+      "href": "/engines/td5"
+    },
+    "PUMA-2-4-TDCI": {
+      "litres": [
+        2.4
+      ],
+      "fuel": "Diesel",
+      "href": "/engines/puma-2-4-tdci"
+    },
+    "PUMA-2-2-TDCI": {
+      "litres": [
+        2.2
+      ],
+      "fuel": "Diesel"
+    },
+    "204DTD": {
+      "litres": [
+        2
+      ],
+      "fuel": "Diesel",
+      "href": "/engines/204dtd"
+    },
+    "AJ300": {
+      "litres": [
+        3
+      ],
+      "href": "/engines/aj300"
+    },
+    "508PS": {
+      "litres": [
+        5
+      ],
+      "fuel": "Petrol",
+      "href": "/engines/508ps"
+    }
+  },
+  "land-rover-engines/discovery": {
+    "200TDI": {
+      "litres": [
+        2.5
+      ],
+      "fuel": "Diesel",
+      "href": "/engines/200tdi"
+    },
+    "300TDI": {
+      "litres": [
+        2.5
+      ],
+      "fuel": "Diesel",
+      "href": "/engines/300tdi"
+    },
+    "TD5": {
+      "litres": [
+        2.5
+      ],
+      "fuel": "Diesel",
+      "href": "/engines/td5"
+    },
+    "276DT": {
+      "litres": [
+        2.7
+      ],
+      "fuel": "Diesel",
+      "href": "/engines/276dt"
+    },
+    "448PN": {
+      "litres": [
+        4.4
+      ],
+      "fuel": "Petrol",
+      "href": "/engines/448pn"
+    },
+    "406PN": {
+      "litres": [
+        4
+      ],
+      "fuel": "Petrol",
+      "href": "/engines/406pn"
+    },
+    "306DT": {
+      "litres": [
+        3
+      ],
+      "fuel": "Diesel",
+      "href": "/engines/306dt"
+    },
+    "204DTD": {
+      "litres": [
+        2
+      ],
+      "fuel": "Diesel",
+      "href": "/engines/204dtd"
+    },
+    "AJD200": {
+      "litres": [
+        2
+      ],
+      "fuel": "Diesel",
+      "href": "/engines/ajd200"
+    },
+    "AJ300": {
+      "litres": [
+        3
+      ],
+      "href": "/engines/aj300"
+    },
+    "508PS": {
+      "litres": [
+        5
+      ],
+      "fuel": "Petrol",
+      "href": "/engines/508ps"
+    }
+  },
+  "land-rover-engines/discovery-sport": {
+    "224DT": {
+      "litres": [
+        2.2
+      ],
+      "fuel": "Diesel"
+    },
+    "204DTD": {
+      "litres": [
+        2
+      ],
+      "fuel": "Diesel",
+      "href": "/engines/204dtd"
+    },
+    "AJ200P": {
+      "litres": [
+        2
+      ],
+      "fuel": "Petrol"
+    },
+    "AJ150P": {
+      "litres": [
+        1.5
+      ],
+      "fuel": "Petrol"
+    }
+  },
+  "land-rover-engines/freelander-1": {
+    "Rover-K": {
+      "litres": [
+        1.8
+      ],
+      "fuel": "Petrol"
+    },
+    "Rover-L": {
+      "litres": [
+        2
+      ],
+      "fuel": "Diesel"
+    },
+    "KV6": {
+      "fuel": "Petrol"
+    }
+  },
+  "land-rover-engines/freelander-2": {
+    "224DT": {
+      "litres": [
+        2.2
+      ],
+      "fuel": "Diesel"
+    },
+    "Si4": {
+      "litres": [
+        2
+      ],
+      "fuel": "Petrol"
+    },
+    "B6324S": {
+      "litres": [
+        3.2
+      ],
+      "fuel": "Petrol"
+    }
+  },
+  "land-rover-engines/range-rover": {
+    "37L": {
+      "litres": [
+        3.7
+      ],
+      "fuel": "Petrol",
+      "href": "/engines/37l"
+    },
+    "M57": {
+      "litres": [
+        3
+      ],
+      "fuel": "Diesel",
+      "href": "/engines/m57"
+    },
+    "M62": {
+      "fuel": "Petrol",
+      "href": "/engines/m62"
+    },
+    "448PN": {
+      "litres": [
+        4.4
+      ],
+      "fuel": "Petrol",
+      "href": "/engines/448pn"
+    },
+    "508PS": {
+      "litres": [
+        5
+      ],
+      "fuel": "Petrol",
+      "href": "/engines/508ps"
+    },
+    "448DT": {
+      "litres": [
+        4.4
+      ],
+      "fuel": "Diesel",
+      "href": "/engines/448dt"
+    },
+    "306DT": {
+      "litres": [
+        3
+      ],
+      "fuel": "Diesel",
+      "href": "/engines/306dt"
+    },
+    "AJD200": {
+      "litres": [
+        2
+      ],
+      "fuel": "Diesel",
+      "href": "/engines/ajd200"
+    },
+    "AJ300": {
+      "litres": [
+        3
+      ],
+      "href": "/engines/aj300"
+    },
+    "368DT": {
+      "litres": [
+        3.6
+      ],
+      "fuel": "Diesel",
+      "href": "/engines/368dt"
+    },
+    "306PS": {
+      "litres": [
+        3
+      ],
+      "fuel": "Petrol",
+      "href": "/engines/306ps"
+    }
+  },
+  "land-rover-engines/range-rover-evoque": {
+    "224DT": {
+      "litres": [
+        2.2
+      ],
+      "fuel": "Diesel"
+    },
+    "204DTD": {
+      "litres": [
+        2
+      ],
+      "fuel": "Diesel",
+      "href": "/engines/204dtd"
+    },
+    "AJ200P": {
+      "litres": [
+        2
+      ],
+      "fuel": "Petrol"
+    },
+    "AJ150P": {
+      "litres": [
+        1.5
+      ],
+      "fuel": "Petrol"
+    },
+    "Si4": {
+      "litres": [
+        2
+      ],
+      "fuel": "Petrol"
+    }
+  },
+  "land-rover-engines/range-rover-sport": {
+    "276DT": {
+      "litres": [
+        2.7
+      ],
+      "fuel": "Diesel",
+      "href": "/engines/276dt"
+    },
+    "508PS": {
+      "litres": [
+        5
+      ],
+      "fuel": "Petrol",
+      "href": "/engines/508ps"
+    },
+    "306DT": {
+      "litres": [
+        3
+      ],
+      "fuel": "Diesel",
+      "href": "/engines/306dt"
+    },
+    "368DT": {
+      "litres": [
+        3.6
+      ],
+      "fuel": "Diesel",
+      "href": "/engines/368dt"
+    },
+    "448DT": {
+      "litres": [
+        4.4
+      ],
+      "fuel": "Diesel",
+      "href": "/engines/448dt"
+    },
+    "306PS": {
+      "litres": [
+        3
+      ],
+      "fuel": "Petrol",
+      "href": "/engines/306ps"
+    },
+    "204DTD": {
+      "litres": [
+        2
+      ],
+      "fuel": "Diesel",
+      "href": "/engines/204dtd"
+    },
+    "AJD200": {
+      "litres": [
+        2
+      ],
+      "fuel": "Diesel",
+      "href": "/engines/ajd200"
+    },
+    "AJ300": {
+      "litres": [
+        3
+      ],
+      "href": "/engines/aj300"
+    },
+    "448PN": {
+      "litres": [
+        4.4
+      ],
+      "fuel": "Petrol",
+      "href": "/engines/448pn"
+    }
+  },
+  "land-rover-engines/range-rover-velar": {
+    "204DTD": {
+      "litres": [
+        2
+      ],
+      "fuel": "Diesel",
+      "href": "/engines/204dtd"
+    },
+    "306DT": {
+      "litres": [
+        3
+      ],
+      "fuel": "Diesel",
+      "href": "/engines/306dt"
+    },
+    "306PS": {
+      "litres": [
+        3
+      ],
+      "fuel": "Petrol",
+      "href": "/engines/306ps"
+    },
+    "AJ200P": {
+      "litres": [
+        2
+      ],
+      "fuel": "Petrol"
+    },
+    "AJD200": {
+      "litres": [
+        2
+      ],
+      "fuel": "Diesel",
+      "href": "/engines/ajd200"
+    },
+    "AJ300": {
+      "litres": [
+        3
+      ],
+      "href": "/engines/aj300"
+    },
+    "508PS": {
+      "litres": [
+        5
+      ],
+      "fuel": "Petrol",
+      "href": "/engines/508ps"
+    }
+  },
+  "mercedes-benz-engines/a-class": {
+    "M166": {
+      "fuel": "Petrol",
+      "href": "/engines/m166"
+    },
+    "OM668": {
+      "litres": [
+        1.7
+      ],
+      "fuel": "Diesel",
+      "href": "/engines/om668"
+    },
+    "OM640": {
+      "litres": [
+        2
+      ],
+      "fuel": "Diesel"
+    },
+    "M266": {
+      "fuel": "Petrol"
+    },
+    "OM607/OM608": {
+      "litres": [
+        1.5
+      ],
+      "fuel": "Diesel"
+    },
+    "M270": {
+      "fuel": "Petrol"
+    },
+    "M133": {
+      "litres": [
+        2
+      ],
+      "fuel": "Petrol",
+      "href": "/engines/m133"
+    },
+    "M139": {
+      "litres": [
+        2
+      ],
+      "fuel": "Petrol",
+      "href": "/engines/m139"
+    },
+    "M260": {
+      "litres": [
+        2
+      ],
+      "fuel": "Petrol",
+      "href": "/engines/m260"
+    },
+    "M282": {
+      "litres": [
+        1.3
+      ],
+      "fuel": "Petrol",
+      "href": "/engines/m282"
+    },
+    "OM651": {
+      "fuel": "Diesel",
+      "href": "/engines/om651"
+    },
+    "OM654": {
+      "litres": [
+        2
+      ],
+      "fuel": "Diesel",
+      "href": "/engines/om654"
+    }
+  },
+  "mercedes-benz-engines/amg-gt": {
+    "M178": {
+      "litres": [
+        4
+      ],
+      "fuel": "Petrol"
+    },
+    "M177": {
+      "litres": [
+        4
+      ],
+      "fuel": "Petrol",
+      "href": "/engines/m177"
+    },
+    "M139": {
+      "litres": [
+        2
+      ],
+      "fuel": "Petrol",
+      "href": "/engines/m139"
+    }
+  },
+  "mercedes-benz-engines/b-class": {
+    "M266": {
+      "fuel": "Petrol"
+    },
+    "OM640": {
+      "litres": [
+        2
+      ],
+      "fuel": "Diesel"
+    },
+    "OM607/OM608": {
+      "litres": [
+        1.5
+      ],
+      "fuel": "Diesel"
+    },
+    "M270": {
+      "fuel": "Petrol"
+    },
+    "M260": {
+      "litres": [
+        2
+      ],
+      "fuel": "Petrol",
+      "href": "/engines/m260"
+    },
+    "M282": {
+      "litres": [
+        1.3
+      ],
+      "fuel": "Petrol",
+      "href": "/engines/m282"
+    },
+    "OM651": {
+      "fuel": "Diesel",
+      "href": "/engines/om651"
+    },
+    "OM654": {
+      "litres": [
+        2
+      ],
+      "fuel": "Diesel",
+      "href": "/engines/om654"
+    }
+  },
+  "mercedes-benz-engines/c-class": {
+    "M112": {
+      "fuel": "Petrol",
+      "href": "/engines/m112"
+    },
+    "M271": {
+      "fuel": "Petrol",
+      "href": "/engines/m271"
+    },
+    "M272": {
+      "fuel": "Petrol",
+      "href": "/engines/m272"
+    },
+    "M274": {
+      "fuel": "Petrol",
+      "href": "/engines/m274"
+    },
+    "M264": {
+      "litres": [
+        2
+      ],
+      "fuel": "Petrol",
+      "href": "/engines/m264"
+    },
+    "M276": {
+      "fuel": "Petrol",
+      "href": "/engines/m276"
+    },
+    "M156": {
+      "litres": [
+        6.2
+      ],
+      "fuel": "Petrol",
+      "href": "/engines/m156"
+    },
+    "M177": {
+      "litres": [
+        4
+      ],
+      "fuel": "Petrol",
+      "href": "/engines/m177"
+    },
+    "M139": {
+      "litres": [
+        2
+      ],
+      "fuel": "Petrol",
+      "href": "/engines/m139"
+    },
+    "M254": {
+      "litres": [
+        2
+      ],
+      "fuel": "Petrol"
+    },
+    "OM611": {
+      "fuel": "Diesel",
+      "href": "/engines/om611"
+    },
+    "OM646": {
+      "fuel": "Diesel",
+      "href": "/engines/om646"
+    },
+    "OM642": {
+      "litres": [
+        3
+      ],
+      "fuel": "Diesel",
+      "href": "/engines/om642"
+    },
+    "OM651": {
+      "fuel": "Diesel",
+      "href": "/engines/om651"
+    },
+    "OM654": {
+      "litres": [
+        2
+      ],
+      "fuel": "Diesel",
+      "href": "/engines/om654"
+    },
+    "OM626": {
+      "litres": [
+        1.6
+      ],
+      "fuel": "Diesel"
+    }
+  },
+  "mercedes-benz-engines/citan": {
+    "OM607/OM608": {
+      "litres": [
+        1.5
+      ],
+      "fuel": "Diesel"
+    },
+    "M282": {
+      "litres": [
+        1.3
+      ],
+      "fuel": "Petrol",
+      "href": "/engines/m282"
+    }
+  },
+  "mercedes-benz-engines/cl": {
+    "M112": {
+      "fuel": "Petrol",
+      "href": "/engines/m112"
+    },
+    "M113": {
+      "litres": [
+        5
+      ],
+      "fuel": "Petrol"
+    },
+    "M273": {
+      "fuel": "Petrol",
+      "href": "/engines/m273"
+    },
+    "M275/M279": {
+      "fuel": "Petrol",
+      "href": "/engines/m275-m279"
+    },
+    "M278": {
+      "litres": [
+        4.7
+      ],
+      "fuel": "Petrol",
+      "href": "/engines/m278"
+    }
+  },
+  "mercedes-benz-engines/cla": {
+    "M270": {
+      "fuel": "Petrol"
+    },
+    "M133": {
+      "litres": [
+        2
+      ],
+      "fuel": "Petrol",
+      "href": "/engines/m133"
+    },
+    "M139": {
+      "litres": [
+        2
+      ],
+      "fuel": "Petrol",
+      "href": "/engines/m139"
+    },
+    "M260": {
+      "litres": [
+        2
+      ],
+      "fuel": "Petrol",
+      "href": "/engines/m260"
+    },
+    "M282": {
+      "litres": [
+        1.3
+      ],
+      "fuel": "Petrol",
+      "href": "/engines/m282"
+    },
+    "OM607/OM608": {
+      "litres": [
+        1.5
+      ],
+      "fuel": "Diesel"
+    },
+    "OM651": {
+      "fuel": "Diesel",
+      "href": "/engines/om651"
+    },
+    "OM654": {
+      "litres": [
+        2
+      ],
+      "fuel": "Diesel",
+      "href": "/engines/om654"
+    }
+  },
+  "mercedes-benz-engines/clk": {
+    "M112": {
+      "fuel": "Petrol",
+      "href": "/engines/m112"
+    },
+    "M113": {
+      "litres": [
+        5
+      ],
+      "fuel": "Petrol"
+    },
+    "M271": {
+      "fuel": "Petrol",
+      "href": "/engines/m271"
+    },
+    "M272": {
+      "fuel": "Petrol",
+      "href": "/engines/m272"
+    },
+    "M156": {
+      "litres": [
+        6.2
+      ],
+      "fuel": "Petrol",
+      "href": "/engines/m156"
+    },
+    "OM611": {
+      "fuel": "Diesel",
+      "href": "/engines/om611"
+    },
+    "OM646": {
+      "fuel": "Diesel",
+      "href": "/engines/om646"
+    },
+    "OM642": {
+      "litres": [
+        3
+      ],
+      "fuel": "Diesel",
+      "href": "/engines/om642"
+    }
+  },
+  "mercedes-benz-engines/cls": {
+    "M272": {
+      "fuel": "Petrol",
+      "href": "/engines/m272"
+    },
+    "M273": {
+      "fuel": "Petrol",
+      "href": "/engines/m273"
+    },
+    "M276": {
+      "fuel": "Petrol",
+      "href": "/engines/m276"
+    },
+    "M278": {
+      "litres": [
+        4.7
+      ],
+      "fuel": "Petrol",
+      "href": "/engines/m278"
+    },
+    "M156": {
+      "litres": [
+        6.2
+      ],
+      "fuel": "Petrol",
+      "href": "/engines/m156"
+    },
+    "M157": {
+      "litres": [
+        5.5
+      ],
+      "fuel": "Petrol",
+      "href": "/engines/m157"
+    },
+    "M256": {
+      "litres": [
+        3
+      ],
+      "fuel": "Petrol",
+      "href": "/engines/m256"
+    },
+    "OM642": {
+      "litres": [
+        3
+      ],
+      "fuel": "Diesel",
+      "href": "/engines/om642"
+    },
+    "OM651": {
+      "fuel": "Diesel",
+      "href": "/engines/om651"
+    },
+    "OM656": {
+      "litres": [
+        3
+      ],
+      "fuel": "Diesel",
+      "href": "/engines/om656"
+    }
+  },
+  "mercedes-benz-engines/e-class": {
+    "M112": {
+      "fuel": "Petrol",
+      "href": "/engines/m112"
+    },
+    "M113": {
+      "litres": [
+        5
+      ],
+      "fuel": "Petrol"
+    },
+    "M271": {
+      "fuel": "Petrol",
+      "href": "/engines/m271"
+    },
+    "M272": {
+      "fuel": "Petrol",
+      "href": "/engines/m272"
+    },
+    "M273": {
+      "fuel": "Petrol",
+      "href": "/engines/m273"
+    },
+    "M274": {
+      "fuel": "Petrol",
+      "href": "/engines/m274"
+    },
+    "M264": {
+      "litres": [
+        2
+      ],
+      "fuel": "Petrol",
+      "href": "/engines/m264"
+    },
+    "M276": {
+      "fuel": "Petrol",
+      "href": "/engines/m276"
+    },
+    "M278": {
+      "litres": [
+        4.7
+      ],
+      "fuel": "Petrol",
+      "href": "/engines/m278"
+    },
+    "M156": {
+      "litres": [
+        6.2
+      ],
+      "fuel": "Petrol",
+      "href": "/engines/m156"
+    },
+    "M157": {
+      "litres": [
+        5.5
+      ],
+      "fuel": "Petrol",
+      "href": "/engines/m157"
+    },
+    "M177": {
+      "litres": [
+        4
+      ],
+      "fuel": "Petrol",
+      "href": "/engines/m177"
+    },
+    "M256": {
+      "litres": [
+        3
+      ],
+      "fuel": "Petrol",
+      "href": "/engines/m256"
+    },
+    "M254": {
+      "litres": [
+        2
+      ],
+      "fuel": "Petrol"
+    },
+    "OM611": {
+      "fuel": "Diesel",
+      "href": "/engines/om611"
+    },
+    "OM612/OM647": {
+      "litres": [
+        2.7
+      ],
+      "fuel": "Diesel",
+      "href": "/engines/om612-om647"
+    },
+    "OM613/OM648": {
+      "litres": [
+        3.2
+      ],
+      "fuel": "Diesel",
+      "href": "/engines/om613-om648"
+    },
+    "OM646": {
+      "fuel": "Diesel",
+      "href": "/engines/om646"
+    },
+    "OM642": {
+      "litres": [
+        3
+      ],
+      "fuel": "Diesel",
+      "href": "/engines/om642"
+    },
+    "OM651": {
+      "fuel": "Diesel",
+      "href": "/engines/om651"
+    },
+    "OM654": {
+      "litres": [
+        2
+      ],
+      "fuel": "Diesel",
+      "href": "/engines/om654"
+    },
+    "OM656": {
+      "litres": [
+        3
+      ],
+      "fuel": "Diesel",
+      "href": "/engines/om656"
+    }
+  },
+  "mercedes-benz-engines/g-class": {
+    "M113": {
+      "litres": [
+        5
+      ],
+      "fuel": "Petrol"
+    },
+    "M273": {
+      "fuel": "Petrol",
+      "href": "/engines/m273"
+    },
+    "M176": {
+      "litres": [
+        4
+      ],
+      "fuel": "Petrol",
+      "href": "/engines/m176"
+    },
+    "M157": {
+      "litres": [
+        5.5
+      ],
+      "fuel": "Petrol",
+      "href": "/engines/m157"
+    },
+    "M177": {
+      "litres": [
+        4
+      ],
+      "fuel": "Petrol",
+      "href": "/engines/m177"
+    },
+    "OM612/OM647": {
+      "litres": [
+        2.7
+      ],
+      "fuel": "Diesel",
+      "href": "/engines/om612-om647"
+    },
+    "OM642": {
+      "litres": [
+        3
+      ],
+      "fuel": "Diesel",
+      "href": "/engines/om642"
+    },
+    "OM656": {
+      "litres": [
+        3
+      ],
+      "fuel": "Diesel",
+      "href": "/engines/om656"
+    }
+  },
+  "mercedes-benz-engines/gla": {
+    "M270": {
+      "fuel": "Petrol"
+    },
+    "M133": {
+      "litres": [
+        2
+      ],
+      "fuel": "Petrol",
+      "href": "/engines/m133"
+    },
+    "M139": {
+      "litres": [
+        2
+      ],
+      "fuel": "Petrol",
+      "href": "/engines/m139"
+    },
+    "M260": {
+      "litres": [
+        2
+      ],
+      "fuel": "Petrol",
+      "href": "/engines/m260"
+    },
+    "M282": {
+      "litres": [
+        1.3
+      ],
+      "fuel": "Petrol",
+      "href": "/engines/m282"
+    },
+    "OM607/OM608": {
+      "litres": [
+        1.5
+      ],
+      "fuel": "Diesel"
+    },
+    "OM651": {
+      "fuel": "Diesel",
+      "href": "/engines/om651"
+    },
+    "OM654": {
+      "litres": [
+        2
+      ],
+      "fuel": "Diesel",
+      "href": "/engines/om654"
+    }
+  },
+  "mercedes-benz-engines/glb": {
+    "M260": {
+      "litres": [
+        2
+      ],
+      "fuel": "Petrol",
+      "href": "/engines/m260"
+    },
+    "M282": {
+      "litres": [
+        1.3
+      ],
+      "fuel": "Petrol",
+      "href": "/engines/m282"
+    },
+    "OM654": {
+      "litres": [
+        2
+      ],
+      "fuel": "Diesel",
+      "href": "/engines/om654"
+    }
+  },
+  "mercedes-benz-engines/glc": {
+    "M274": {
+      "fuel": "Petrol",
+      "href": "/engines/m274"
+    },
+    "M264": {
+      "litres": [
+        2
+      ],
+      "fuel": "Petrol",
+      "href": "/engines/m264"
+    },
+    "M254": {
+      "litres": [
+        2
+      ],
+      "fuel": "Petrol"
+    },
+    "M276": {
+      "fuel": "Petrol",
+      "href": "/engines/m276"
+    },
+    "M177": {
+      "litres": [
+        4
+      ],
+      "fuel": "Petrol",
+      "href": "/engines/m177"
+    },
+    "OM651": {
+      "fuel": "Diesel",
+      "href": "/engines/om651"
+    },
+    "OM654": {
+      "litres": [
+        2
+      ],
+      "fuel": "Diesel",
+      "href": "/engines/om654"
+    },
+    "OM642": {
+      "litres": [
+        3
+      ],
+      "fuel": "Diesel",
+      "href": "/engines/om642"
+    }
+  },
+  "mercedes-benz-engines/gle": {
+    "M276": {
+      "fuel": "Petrol",
+      "href": "/engines/m276"
+    },
+    "M278": {
+      "litres": [
+        4.7
+      ],
+      "fuel": "Petrol",
+      "href": "/engines/m278"
+    },
+    "M157": {
+      "litres": [
+        5.5
+      ],
+      "fuel": "Petrol",
+      "href": "/engines/m157"
+    },
+    "M256": {
+      "litres": [
+        3
+      ],
+      "fuel": "Petrol",
+      "href": "/engines/m256"
+    },
+    "M176": {
+      "litres": [
+        4
+      ],
+      "fuel": "Petrol",
+      "href": "/engines/m176"
+    },
+    "M177": {
+      "litres": [
+        4
+      ],
+      "fuel": "Petrol",
+      "href": "/engines/m177"
+    },
+    "OM642": {
+      "litres": [
+        3
+      ],
+      "fuel": "Diesel",
+      "href": "/engines/om642"
+    },
+    "OM651": {
+      "fuel": "Diesel",
+      "href": "/engines/om651"
+    },
+    "OM656": {
+      "litres": [
+        3
+      ],
+      "fuel": "Diesel",
+      "href": "/engines/om656"
+    },
+    "OM654": {
+      "litres": [
+        2
+      ],
+      "fuel": "Diesel",
+      "href": "/engines/om654"
+    }
+  },
+  "mercedes-benz-engines/glk": {
+    "M272": {
+      "fuel": "Petrol",
+      "href": "/engines/m272"
+    },
+    "M276": {
+      "fuel": "Petrol",
+      "href": "/engines/m276"
+    },
+    "OM651": {
+      "fuel": "Diesel",
+      "href": "/engines/om651"
+    },
+    "OM642": {
+      "litres": [
+        3
+      ],
+      "fuel": "Diesel",
+      "href": "/engines/om642"
+    }
+  },
+  "mercedes-benz-engines/gls": {
+    "M278": {
+      "litres": [
+        4.7
+      ],
+      "fuel": "Petrol",
+      "href": "/engines/m278"
+    },
+    "M157": {
+      "litres": [
+        5.5
+      ],
+      "fuel": "Petrol",
+      "href": "/engines/m157"
+    },
+    "M176": {
+      "litres": [
+        4
+      ],
+      "fuel": "Petrol",
+      "href": "/engines/m176"
+    },
+    "M177": {
+      "litres": [
+        4
+      ],
+      "fuel": "Petrol",
+      "href": "/engines/m177"
+    },
+    "M256": {
+      "litres": [
+        3
+      ],
+      "fuel": "Petrol",
+      "href": "/engines/m256"
+    },
+    "OM642": {
+      "litres": [
+        3
+      ],
+      "fuel": "Diesel",
+      "href": "/engines/om642"
+    },
+    "OM656": {
+      "litres": [
+        3
+      ],
+      "fuel": "Diesel",
+      "href": "/engines/om656"
+    }
+  },
+  "mercedes-benz-engines/r-class": {
+    "M272": {
+      "fuel": "Petrol",
+      "href": "/engines/m272"
+    },
+    "M273": {
+      "fuel": "Petrol",
+      "href": "/engines/m273"
+    },
+    "OM642": {
+      "litres": [
+        3
+      ],
+      "fuel": "Diesel",
+      "href": "/engines/om642"
+    }
+  },
+  "mercedes-benz-engines/s-class": {
+    "M112": {
+      "fuel": "Petrol",
+      "href": "/engines/m112"
+    },
+    "M113": {
+      "litres": [
+        5
+      ],
+      "fuel": "Petrol"
+    },
+    "M273": {
+      "fuel": "Petrol",
+      "href": "/engines/m273"
+    },
+    "M275/M279": {
+      "fuel": "Petrol",
+      "href": "/engines/m275-m279"
+    },
+    "M276": {
+      "fuel": "Petrol",
+      "href": "/engines/m276"
+    },
+    "M278": {
+      "litres": [
+        4.7
+      ],
+      "fuel": "Petrol",
+      "href": "/engines/m278"
+    },
+    "M176": {
+      "litres": [
+        4
+      ],
+      "fuel": "Petrol",
+      "href": "/engines/m176"
+    },
+    "M177": {
+      "litres": [
+        4
+      ],
+      "fuel": "Petrol",
+      "href": "/engines/m177"
+    },
+    "M157": {
+      "litres": [
+        5.5
+      ],
+      "fuel": "Petrol",
+      "href": "/engines/m157"
+    },
+    "M256": {
+      "litres": [
+        3
+      ],
+      "fuel": "Petrol",
+      "href": "/engines/m256"
+    },
+    "OM613/OM648": {
+      "litres": [
+        3.2
+      ],
+      "fuel": "Diesel",
+      "href": "/engines/om613-om648"
+    },
+    "OM642": {
+      "litres": [
+        3
+      ],
+      "fuel": "Diesel",
+      "href": "/engines/om642"
+    },
+    "OM656": {
+      "litres": [
+        3
+      ],
+      "fuel": "Diesel",
+      "href": "/engines/om656"
+    }
+  },
+  "mercedes-benz-engines/sl": {
+    "M112": {
+      "fuel": "Petrol",
+      "href": "/engines/m112"
+    },
+    "M113": {
+      "litres": [
+        5
+      ],
+      "fuel": "Petrol"
+    },
+    "M272": {
+      "fuel": "Petrol",
+      "href": "/engines/m272"
+    },
+    "M273": {
+      "fuel": "Petrol",
+      "href": "/engines/m273"
+    },
+    "M275/M279": {
+      "fuel": "Petrol",
+      "href": "/engines/m275-m279"
+    },
+    "M276": {
+      "fuel": "Petrol",
+      "href": "/engines/m276"
+    },
+    "M278": {
+      "litres": [
+        4.7
+      ],
+      "fuel": "Petrol",
+      "href": "/engines/m278"
+    },
+    "M156": {
+      "litres": [
+        6.2
+      ],
+      "fuel": "Petrol",
+      "href": "/engines/m156"
+    },
+    "M157": {
+      "litres": [
+        5.5
+      ],
+      "fuel": "Petrol",
+      "href": "/engines/m157"
+    },
+    "M177": {
+      "litres": [
+        4
+      ],
+      "fuel": "Petrol",
+      "href": "/engines/m177"
+    },
+    "M139": {
+      "litres": [
+        2
+      ],
+      "fuel": "Petrol",
+      "href": "/engines/m139"
+    }
+  },
+  "mercedes-benz-engines/slk-slc": {
+    "M271": {
+      "fuel": "Petrol",
+      "href": "/engines/m271"
+    },
+    "M272": {
+      "fuel": "Petrol",
+      "href": "/engines/m272"
+    },
+    "M276": {
+      "fuel": "Petrol",
+      "href": "/engines/m276"
+    },
+    "M156": {
+      "litres": [
+        6.2
+      ],
+      "fuel": "Petrol",
+      "href": "/engines/m156"
+    },
+    "OM651": {
+      "fuel": "Diesel",
+      "href": "/engines/om651"
+    }
+  },
+  "mercedes-benz-engines/sprinter": {
+    "OM601/OM602": {
+      "fuel": "Diesel"
+    },
+    "OM611": {
+      "fuel": "Diesel",
+      "href": "/engines/om611"
+    },
+    "OM646": {
+      "fuel": "Diesel",
+      "href": "/engines/om646"
+    },
+    "OM642": {
+      "litres": [
+        3
+      ],
+      "fuel": "Diesel",
+      "href": "/engines/om642"
+    },
+    "OM651": {
+      "fuel": "Diesel",
+      "href": "/engines/om651"
+    },
+    "OM654": {
+      "litres": [
+        2
+      ],
+      "fuel": "Diesel",
+      "href": "/engines/om654"
+    }
+  },
+  "mercedes-benz-engines/v-class": {
+    "OM611": {
+      "fuel": "Diesel",
+      "href": "/engines/om611"
+    },
+    "OM646": {
+      "fuel": "Diesel",
+      "href": "/engines/om646"
+    },
+    "OM651": {
+      "fuel": "Diesel",
+      "href": "/engines/om651"
+    },
+    "OM642": {
+      "litres": [
+        3
+      ],
+      "fuel": "Diesel",
+      "href": "/engines/om642"
+    },
+    "OM622": {
+      "fuel": "Diesel"
+    },
+    "OM654": {
+      "litres": [
+        2
+      ],
+      "fuel": "Diesel",
+      "href": "/engines/om654"
+    },
+    "M112": {
+      "fuel": "Petrol",
+      "href": "/engines/m112"
+    },
+    "M272": {
+      "fuel": "Petrol",
+      "href": "/engines/m272"
+    }
+  },
+  "mercedes-benz-engines/vito": {
+    "OM601/OM602": {
+      "fuel": "Diesel"
+    },
+    "OM611": {
+      "fuel": "Diesel",
+      "href": "/engines/om611"
+    },
+    "OM646": {
+      "fuel": "Diesel",
+      "href": "/engines/om646"
+    },
+    "OM651": {
+      "fuel": "Diesel",
+      "href": "/engines/om651"
+    },
+    "OM642": {
+      "litres": [
+        3
+      ],
+      "fuel": "Diesel",
+      "href": "/engines/om642"
+    },
+    "OM622": {
+      "fuel": "Diesel"
+    },
+    "OM654": {
+      "litres": [
+        2
+      ],
+      "fuel": "Diesel",
+      "href": "/engines/om654"
+    },
+    "M112": {
+      "fuel": "Petrol",
+      "href": "/engines/m112"
+    },
+    "M272": {
+      "fuel": "Petrol",
+      "href": "/engines/m272"
+    }
+  },
+  "mercedes-benz-engines/x-class": {
+    "OM642": {
+      "litres": [
+        3
+      ],
+      "fuel": "Diesel",
+      "href": "/engines/om642"
+    },
+    "OM699": {
+      "litres": [
+        2.3
+      ],
+      "fuel": "Diesel"
+    }
+  },
+  "mini-engines/clubman": {
+    "Prince": {
+      "fuel": "Petrol",
+      "href": "/engines/prince"
+    },
+    "B37": {
+      "litres": [
+        1.5
+      ],
+      "fuel": "Diesel",
+      "href": "/engines/b37"
+    },
+    "B38": {
+      "fuel": "Petrol",
+      "href": "/engines/b38"
+    },
+    "B47": {
+      "litres": [
+        2
+      ],
+      "fuel": "Diesel",
+      "href": "/engines/b47"
+    },
+    "B48": {
+      "litres": [
+        2
+      ],
+      "fuel": "Petrol",
+      "href": "/engines/b48"
+    }
+  },
+  "mini-engines/convertible": {
+    "Tritec": {
+      "fuel": "Petrol",
+      "href": "/engines/tritec"
+    },
+    "Prince": {
+      "fuel": "Petrol",
+      "href": "/engines/prince"
+    },
+    "B37": {
+      "litres": [
+        1.5
+      ],
+      "fuel": "Diesel",
+      "href": "/engines/b37"
+    },
+    "B38": {
+      "fuel": "Petrol",
+      "href": "/engines/b38"
+    },
+    "B48": {
+      "litres": [
+        2
+      ],
+      "fuel": "Petrol",
+      "href": "/engines/b48"
+    }
+  },
+  "mini-engines/countryman": {
+    "Prince": {
+      "fuel": "Petrol",
+      "href": "/engines/prince"
+    },
+    "B37": {
+      "litres": [
+        1.5
+      ],
+      "fuel": "Diesel",
+      "href": "/engines/b37"
+    },
+    "B38": {
+      "fuel": "Petrol",
+      "href": "/engines/b38"
+    },
+    "B47": {
+      "litres": [
+        2
+      ],
+      "fuel": "Diesel",
+      "href": "/engines/b47"
+    },
+    "B48": {
+      "litres": [
+        2
+      ],
+      "fuel": "Petrol",
+      "href": "/engines/b48"
+    }
+  },
+  "mini-engines/coupe": {
+    "Prince": {
+      "fuel": "Petrol",
+      "href": "/engines/prince"
+    }
+  },
+  "mini-engines/hatch": {
+    "Tritec": {
+      "fuel": "Petrol",
+      "href": "/engines/tritec"
+    },
+    "1ND-TV": {
+      "litres": [
+        1.4
+      ],
+      "fuel": "Diesel"
+    },
+    "EP3": {
+      "litres": [
+        1.4
+      ],
+      "fuel": "Petrol"
+    },
+    "Prince": {
+      "fuel": "Petrol",
+      "href": "/engines/prince"
+    },
+    "B37": {
+      "litres": [
+        1.5
+      ],
+      "fuel": "Diesel",
+      "href": "/engines/b37"
+    },
+    "B38": {
+      "fuel": "Petrol",
+      "href": "/engines/b38"
+    },
+    "B47": {
+      "litres": [
+        2
+      ],
+      "fuel": "Diesel",
+      "href": "/engines/b47"
+    },
+    "B48": {
+      "litres": [
+        2
+      ],
+      "fuel": "Petrol",
+      "href": "/engines/b48"
+    }
+  },
+  "mini-engines/paceman": {
+    "Prince": {
+      "fuel": "Petrol",
+      "href": "/engines/prince"
+    }
+  },
+  "mini-engines/roadster": {
+    "Prince": {
+      "fuel": "Petrol",
+      "href": "/engines/prince"
+    }
+  },
+  "nissan-engines/370z": {
+    "VQ37VHR": {
+      "litres": [
+        3.7
+      ],
+      "fuel": "Petrol",
+      "href": "/engines/vq35-37-v6"
+    }
+  },
+  "nissan-engines/gt-r": {
+    "VR38DETT": {
+      "litres": [
+        3.8
+      ],
+      "fuel": "Petrol"
+    }
+  },
+  "nissan-engines/juke": {
+    "HR16DE": {
+      "litres": [
+        1.6
+      ],
+      "fuel": "Petrol",
+      "href": "/engines/hr16de"
+    },
+    "HR12": {
+      "litres": [
+        1.2
+      ],
+      "fuel": "Petrol"
+    },
+    "HR10DDT": {
+      "litres": [
+        1
+      ],
+      "fuel": "Petrol"
+    },
+    "H5FT": {
+      "litres": [
+        1.2
+      ],
+      "fuel": "Petrol",
+      "href": "/engines/h5ft"
+    },
+    "K9K": {
+      "litres": [
+        1.5
+      ],
+      "fuel": "Diesel",
+      "href": "/engines/k9k"
+    },
+    "MR16DDT": {
+      "litres": [
+        1.6
+      ],
+      "fuel": "Petrol",
+      "href": "/engines/mr16ddt"
+    }
+  },
+  "nissan-engines/micra": {
+    "CR14DE": {
+      "litres": [
+        1.4
+      ],
+      "fuel": "Petrol"
+    },
+    "HR12": {
+      "litres": [
+        1.2
+      ],
+      "fuel": "Petrol"
+    },
+    "HR09DET": {
+      "litres": [
+        0.9
+      ],
+      "fuel": "Petrol"
+    },
+    "HR10DDT": {
+      "litres": [
+        1
+      ],
+      "fuel": "Petrol"
+    }
+  },
+  "nissan-engines/navara": {
+    "YD25DDTi": {
+      "litres": [
+        2.5
+      ],
+      "fuel": "Diesel",
+      "href": "/engines/yd25ddti"
+    },
+    "V9X": {
+      "litres": [
+        3
+      ],
+      "fuel": "Diesel"
+    },
+    "YS23": {
+      "litres": [
+        2.3
+      ],
+      "fuel": "Diesel"
+    }
+  },
+  "nissan-engines/note": {
+    "HR16DE": {
+      "litres": [
+        1.6
+      ],
+      "fuel": "Petrol",
+      "href": "/engines/hr16de"
+    },
+    "CR14DE": {
+      "litres": [
+        1.4
+      ],
+      "fuel": "Petrol"
+    },
+    "HR12": {
+      "litres": [
+        1.2
+      ],
+      "fuel": "Petrol"
+    },
+    "K9K": {
+      "litres": [
+        1.5
+      ],
+      "fuel": "Diesel",
+      "href": "/engines/k9k"
+    }
+  },
+  "nissan-engines/pulsar": {
+    "H5FT": {
+      "litres": [
+        1.2
+      ],
+      "fuel": "Petrol",
+      "href": "/engines/h5ft"
+    },
+    "K9K": {
+      "litres": [
+        1.5
+      ],
+      "fuel": "Diesel",
+      "href": "/engines/k9k"
+    },
+    "MR16DDT": {
+      "litres": [
+        1.6
+      ],
+      "fuel": "Petrol",
+      "href": "/engines/mr16ddt"
+    }
+  },
+  "nissan-engines/qashqai": {
+    "HR16DE": {
+      "litres": [
+        1.6
+      ],
+      "fuel": "Petrol",
+      "href": "/engines/hr16de"
+    },
+    "R9M": {
+      "litres": [
+        1.6
+      ],
+      "fuel": "Diesel",
+      "href": "/engines/r9m"
+    },
+    "MR20DD": {
+      "litres": [
+        2
+      ],
+      "fuel": "Petrol",
+      "href": "/engines/mr20dd"
+    },
+    "MR20DE": {
+      "litres": [
+        2
+      ],
+      "fuel": "Petrol"
+    },
+    "R9N": {
+      "litres": [
+        2
+      ],
+      "fuel": "Diesel"
+    },
+    "K9K": {
+      "litres": [
+        1.5
+      ],
+      "fuel": "Diesel",
+      "href": "/engines/k9k"
+    },
+    "H5FT": {
+      "litres": [
+        1.2
+      ],
+      "fuel": "Petrol",
+      "href": "/engines/h5ft"
+    },
+    "HR13DDT": {
+      "litres": [
+        1.3
+      ],
+      "fuel": "Petrol"
+    }
+  },
+  "nissan-engines/x-trail": {
+    "YD22": {
+      "litres": [
+        2
+      ],
+      "fuel": "Diesel"
+    },
+    "M9R": {
+      "litres": [
+        2
+      ],
+      "fuel": "Diesel",
+      "href": "/engines/m9r"
+    },
+    "R9M": {
+      "litres": [
+        1.6
+      ],
+      "fuel": "Diesel",
+      "href": "/engines/r9m"
+    },
+    "MR20DD": {
+      "litres": [
+        2
+      ],
+      "fuel": "Petrol",
+      "href": "/engines/mr20dd"
+    },
+    "R9N": {
+      "litres": [
+        2
+      ],
+      "fuel": "Diesel"
+    },
+    "HR13DDT": {
+      "litres": [
+        1.3
+      ],
+      "fuel": "Petrol"
+    }
+  },
+  "peugeot-engines/108": {
+    "EB2": {
+      "litres": [
+        1.2
+      ],
+      "fuel": "Petrol",
+      "href": "/engines/eb2-puretech"
+    },
+    "1KR-FE": {
+      "litres": [
+        1
+      ],
+      "fuel": "Petrol"
+    }
+  },
+  "peugeot-engines/208": {
+    "EB2": {
+      "litres": [
+        1.2
+      ],
+      "fuel": "Petrol",
+      "href": "/engines/eb2-puretech"
+    },
+    "DV6": {
+      "litres": [
+        1.6
+      ],
+      "fuel": "Diesel",
+      "href": "/engines/dv6"
+    },
+    "DV5": {
+      "litres": [
+        1.5
+      ],
+      "fuel": "Diesel",
+      "href": "/engines/dv5"
+    },
+    "EP6": {
+      "litres": [
+        1.6
+      ],
+      "fuel": "Petrol",
+      "href": "/engines/ep6"
+    }
+  },
+  "peugeot-engines/308": {
+    "EP3": {
+      "litres": [
+        1.4
+      ],
+      "fuel": "Petrol"
+    },
+    "EP6": {
+      "litres": [
+        1.6
+      ],
+      "fuel": "Petrol",
+      "href": "/engines/ep6"
+    },
+    "EB2": {
+      "litres": [
+        1.2
+      ],
+      "fuel": "Petrol",
+      "href": "/engines/eb2-puretech"
+    },
+    "DV6": {
+      "litres": [
+        1.6
+      ],
+      "fuel": "Diesel",
+      "href": "/engines/dv6"
+    },
+    "DV5": {
+      "litres": [
+        1.5
+      ],
+      "fuel": "Diesel",
+      "href": "/engines/dv5"
+    },
+    "DW10": {
+      "litres": [
+        2
+      ],
+      "fuel": "Diesel",
+      "href": "/engines/dw10"
+    }
+  },
+  "peugeot-engines/508": {
+    "DW12": {
+      "litres": [
+        2.2
+      ],
+      "fuel": "Diesel"
+    },
+    "DW10": {
+      "litres": [
+        2
+      ],
+      "fuel": "Diesel",
+      "href": "/engines/dw10"
+    },
+    "EP6": {
+      "litres": [
+        1.6
+      ],
+      "fuel": "Petrol",
+      "href": "/engines/ep6"
+    },
+    "DV6": {
+      "litres": [
+        1.6
+      ],
+      "fuel": "Diesel",
+      "href": "/engines/dv6"
+    },
+    "DV5": {
+      "litres": [
+        1.5
+      ],
+      "fuel": "Diesel",
+      "href": "/engines/dv5"
+    }
+  },
+  "peugeot-engines/2008": {
+    "EB2": {
+      "litres": [
+        1.2
+      ],
+      "fuel": "Petrol",
+      "href": "/engines/eb2-puretech"
+    },
+    "DV6": {
+      "litres": [
+        1.6
+      ],
+      "fuel": "Diesel",
+      "href": "/engines/dv6"
+    },
+    "DV5": {
+      "litres": [
+        1.5
+      ],
+      "fuel": "Diesel",
+      "href": "/engines/dv5"
+    }
+  },
+  "peugeot-engines/3008": {
+    "EP6": {
+      "litres": [
+        1.6
+      ],
+      "fuel": "Petrol",
+      "href": "/engines/ep6"
+    },
+    "EB2": {
+      "litres": [
+        1.2
+      ],
+      "fuel": "Petrol",
+      "href": "/engines/eb2-puretech"
+    },
+    "DV6": {
+      "litres": [
+        1.6
+      ],
+      "fuel": "Diesel",
+      "href": "/engines/dv6"
+    },
+    "DV5": {
+      "litres": [
+        1.5
+      ],
+      "fuel": "Diesel",
+      "href": "/engines/dv5"
+    },
+    "DW10": {
+      "litres": [
+        2
+      ],
+      "fuel": "Diesel",
+      "href": "/engines/dw10"
+    }
+  },
+  "peugeot-engines/5008": {
+    "EP6": {
+      "litres": [
+        1.6
+      ],
+      "fuel": "Petrol",
+      "href": "/engines/ep6"
+    },
+    "EB2": {
+      "litres": [
+        1.2
+      ],
+      "fuel": "Petrol",
+      "href": "/engines/eb2-puretech"
+    },
+    "DV6": {
+      "litres": [
+        1.6
+      ],
+      "fuel": "Diesel",
+      "href": "/engines/dv6"
+    },
+    "DV5": {
+      "litres": [
+        1.5
+      ],
+      "fuel": "Diesel",
+      "href": "/engines/dv5"
+    },
+    "DW10": {
+      "litres": [
+        2
+      ],
+      "fuel": "Diesel",
+      "href": "/engines/dw10"
+    }
+  },
+  "peugeot-engines/boxer": {
+    "DW10": {
+      "litres": [
+        2
+      ],
+      "fuel": "Diesel",
+      "href": "/engines/dw10"
+    },
+    "PUMA-2-2-TDCI": {
+      "litres": [
+        2.2
+      ],
+      "fuel": "Diesel"
+    }
+  },
+  "peugeot-engines/expert": {
+    "DV6": {
+      "litres": [
+        1.6
+      ],
+      "fuel": "Diesel",
+      "href": "/engines/dv6"
+    },
+    "DV5": {
+      "litres": [
+        1.5
+      ],
+      "fuel": "Diesel",
+      "href": "/engines/dv5"
+    },
+    "DW10": {
+      "litres": [
+        2
+      ],
+      "fuel": "Diesel",
+      "href": "/engines/dw10"
+    }
+  },
+  "peugeot-engines/partner": {
+    "DV6": {
+      "litres": [
+        1.6
+      ],
+      "fuel": "Diesel",
+      "href": "/engines/dv6"
+    },
+    "DV5": {
+      "litres": [
+        1.5
+      ],
+      "fuel": "Diesel",
+      "href": "/engines/dv5"
+    },
+    "DW8": {
+      "litres": [
+        1.9
+      ],
+      "fuel": "Diesel"
+    },
+    "XUD9": {
+      "litres": [
+        1.9
+      ],
+      "fuel": "Diesel"
+    },
+    "EB2": {
+      "litres": [
+        1.2
+      ],
+      "fuel": "Petrol",
+      "href": "/engines/eb2-puretech"
+    }
+  },
+  "peugeot-engines/rcz": {
+    "EP6": {
+      "litres": [
+        1.6
+      ],
+      "fuel": "Petrol",
+      "href": "/engines/ep6"
+    },
+    "DW10": {
+      "litres": [
+        2
+      ],
+      "fuel": "Diesel",
+      "href": "/engines/dw10"
+    }
+  },
+  "renault-engines/captur": {
+    "K9K": {
+      "litres": [
+        1.5
+      ],
+      "fuel": "Diesel",
+      "href": "/engines/k9k"
+    },
+    "H4Bt": {
+      "litres": [
+        0.9
+      ],
+      "fuel": "Petrol"
+    },
+    "H4D": {
+      "litres": [
+        1
+      ],
+      "fuel": "Petrol"
+    },
+    "H5FT": {
+      "litres": [
+        1.2
+      ],
+      "fuel": "Petrol",
+      "href": "/engines/h5ft"
+    },
+    "H4M": {
+      "litres": [
+        1.6
+      ],
+      "fuel": "Petrol"
+    },
+    "HR13DDT": {
+      "litres": [
+        1.3
+      ],
+      "fuel": "Petrol"
+    }
+  },
+  "renault-engines/clio": {
+    "SCe": {
+      "fuel": "Petrol",
+      "href": "/engines/sce"
+    },
+    "K9K": {
+      "litres": [
+        1.5
+      ],
+      "fuel": "Diesel",
+      "href": "/engines/k9k"
+    },
+    "K4M": {
+      "litres": [
+        1.6
+      ],
+      "fuel": "Petrol"
+    },
+    "H4Bt": {
+      "litres": [
+        0.9
+      ],
+      "fuel": "Petrol"
+    },
+    "H4D": {
+      "litres": [
+        1
+      ],
+      "fuel": "Petrol"
+    },
+    "D4F": {
+      "litres": [
+        1.2
+      ],
+      "fuel": "Petrol"
+    }
+  },
+  "renault-engines/kadjar": {
+    "K9K": {
+      "litres": [
+        1.5
+      ],
+      "fuel": "Diesel",
+      "href": "/engines/k9k"
+    },
+    "R9M": {
+      "litres": [
+        1.6
+      ],
+      "fuel": "Diesel",
+      "href": "/engines/r9m"
+    },
+    "H5FT": {
+      "litres": [
+        1.2
+      ],
+      "fuel": "Petrol",
+      "href": "/engines/h5ft"
+    },
+    "HR13DDT": {
+      "litres": [
+        1.3
+      ],
+      "fuel": "Petrol"
+    },
+    "R9N": {
+      "litres": [
+        2
+      ],
+      "fuel": "Diesel"
+    }
+  },
+  "renault-engines/master": {
+    "M9T": {
+      "litres": [
+        2.3
+      ],
+      "fuel": "Diesel",
+      "href": "/engines/m9t"
+    },
+    "G9T/G9U": {
+      "fuel": "Diesel"
+    }
+  },
+  "renault-engines/megane": {
+    "K9K": {
+      "litres": [
+        1.5
+      ],
+      "fuel": "Diesel",
+      "href": "/engines/k9k"
+    },
+    "F9Q": {
+      "litres": [
+        1.9
+      ],
+      "fuel": "Diesel"
+    },
+    "K4M": {
+      "litres": [
+        1.6
+      ],
+      "fuel": "Petrol"
+    },
+    "M4R": {
+      "litres": [
+        2
+      ],
+      "fuel": "Petrol"
+    },
+    "R9M": {
+      "litres": [
+        1.6
+      ],
+      "fuel": "Diesel",
+      "href": "/engines/r9m"
+    },
+    "HR13DDT": {
+      "litres": [
+        1.3
+      ],
+      "fuel": "Petrol"
+    },
+    "H5FT": {
+      "litres": [
+        1.2
+      ],
+      "fuel": "Petrol",
+      "href": "/engines/h5ft"
+    }
+  },
+  "renault-engines/scenic": {
+    "K9K": {
+      "litres": [
+        1.5
+      ],
+      "fuel": "Diesel",
+      "href": "/engines/k9k"
+    },
+    "F9Q": {
+      "litres": [
+        1.9
+      ],
+      "fuel": "Diesel"
+    },
+    "K4M": {
+      "litres": [
+        1.6
+      ],
+      "fuel": "Petrol"
+    },
+    "M4R": {
+      "litres": [
+        2
+      ],
+      "fuel": "Petrol"
+    },
+    "R9M": {
+      "litres": [
+        1.6
+      ],
+      "fuel": "Diesel",
+      "href": "/engines/r9m"
+    },
+    "HR13DDT": {
+      "litres": [
+        1.3
+      ],
+      "fuel": "Petrol"
+    },
+    "H5FT": {
+      "litres": [
+        1.2
+      ],
+      "fuel": "Petrol",
+      "href": "/engines/h5ft"
+    }
+  },
+  "renault-engines/trafic": {
+    "G9T/G9U": {
+      "fuel": "Diesel"
+    },
+    "F9Q": {
+      "litres": [
+        1.9
+      ],
+      "fuel": "Diesel"
+    },
+    "M9R": {
+      "litres": [
+        2
+      ],
+      "fuel": "Diesel",
+      "href": "/engines/m9r"
+    },
+    "R9M": {
+      "litres": [
+        1.6
+      ],
+      "fuel": "Diesel",
+      "href": "/engines/r9m"
+    }
+  },
+  "renault-engines/twingo": {
+    "SCe": {
+      "fuel": "Petrol",
+      "href": "/engines/sce"
+    },
+    "H4Bt": {
+      "litres": [
+        0.9
+      ],
+      "fuel": "Petrol"
+    },
+    "D4F": {
+      "litres": [
+        1.2
+      ],
+      "fuel": "Petrol"
+    }
+  },
+  "seat-engines/alhambra": {
+    "EA189": {
+      "fuel": "Diesel",
+      "href": "/engines/ea189"
+    },
+    "EA288": {
+      "fuel": "Diesel",
+      "href": "/engines/ea288"
+    },
+    "EA888": {
+      "fuel": "Petrol",
+      "href": "/engines/ea888"
+    },
+    "VR6": {
+      "fuel": "Petrol",
+      "href": "/engines/vr6"
+    }
+  },
+  "seat-engines/arona": {
+    "EA211": {
+      "fuel": "Petrol",
+      "href": "/engines/ea211"
+    },
+    "EA288": {
+      "fuel": "Diesel",
+      "href": "/engines/ea288"
+    }
+  },
+  "seat-engines/ateca": {
+    "EA288": {
+      "fuel": "Diesel",
+      "href": "/engines/ea288"
+    },
+    "EA211": {
+      "fuel": "Petrol",
+      "href": "/engines/ea211"
+    },
+    "EA888": {
+      "fuel": "Petrol",
+      "href": "/engines/ea888"
+    }
+  },
+  "seat-engines/ibiza": {
+    "EA111": {
+      "fuel": "Petrol",
+      "href": "/engines/ea111"
+    },
+    "EA211": {
+      "fuel": "Petrol",
+      "href": "/engines/ea211"
+    },
+    "EA189": {
+      "fuel": "Diesel",
+      "href": "/engines/ea189"
+    },
+    "EA288": {
+      "fuel": "Diesel",
+      "href": "/engines/ea288"
+    },
+    "1.0-MPI": {
+      "litres": [
+        1
+      ],
+      "fuel": "Petrol",
+      "href": "/engines/1-0-mpi"
+    },
+    "CFWA": {
+      "litres": [
+        1.2
+      ],
+      "fuel": "Diesel"
+    }
+  },
+  "seat-engines/leon": {
+    "EA189": {
+      "fuel": "Diesel",
+      "href": "/engines/ea189"
+    },
+    "EA288": {
+      "fuel": "Diesel",
+      "href": "/engines/ea288"
+    },
+    "EA888": {
+      "fuel": "Petrol",
+      "href": "/engines/ea888"
+    },
+    "EA211": {
+      "fuel": "Petrol",
+      "href": "/engines/ea211"
+    },
+    "EA113": {
+      "fuel": "Petrol",
+      "href": "/engines/ea113"
+    },
+    "EA111": {
+      "fuel": "Petrol",
+      "href": "/engines/ea111"
+    }
+  },
+  "seat-engines/tarraco": {
+    "EA288": {
+      "fuel": "Diesel",
+      "href": "/engines/ea288"
+    },
+    "EA211": {
+      "fuel": "Petrol",
+      "href": "/engines/ea211"
+    },
+    "EA888": {
+      "fuel": "Petrol",
+      "href": "/engines/ea888"
+    }
+  },
+  "suzuki-engines/celerio": {
+    "K10B": {
+      "litres": [
+        1
+      ],
+      "fuel": "Petrol"
+    }
+  },
+  "suzuki-engines/ignis": {
+    "D13A": {
+      "litres": [
+        1.3
+      ],
+      "fuel": "Diesel",
+      "href": "/engines/d13a"
+    },
+    "M13A": {
+      "litres": [
+        1.3
+      ],
+      "fuel": "Petrol"
+    },
+    "K12B": {
+      "litres": [
+        1.2
+      ],
+      "fuel": "Petrol"
+    },
+    "K12C": {
+      "litres": [
+        1.2
+      ],
+      "fuel": "Petrol",
+      "href": "/engines/k12c-dualjet"
+    },
+    "K12D": {
+      "litres": [
+        1.2
+      ],
+      "fuel": "Petrol"
+    }
+  },
+  "suzuki-engines/jimny": {
+    "G13BB": {
+      "litres": [
+        1.3
+      ],
+      "fuel": "Petrol"
+    },
+    "M13A": {
+      "litres": [
+        1.3
+      ],
+      "fuel": "Petrol"
+    },
+    "K15B": {
+      "litres": [
+        1.5
+      ],
+      "fuel": "Petrol",
+      "href": "/engines/k14b-k15b"
+    }
+  },
+  "suzuki-engines/s-cross": {
+    "D16AA": {
+      "litres": [
+        1.6
+      ],
+      "fuel": "Diesel"
+    },
+    "M16A": {
+      "litres": [
+        1.6
+      ],
+      "fuel": "Petrol"
+    },
+    "K14C": {
+      "litres": [
+        1.4
+      ],
+      "fuel": "Petrol"
+    },
+    "K14D": {
+      "litres": [
+        1.4
+      ],
+      "fuel": "Petrol / petrol mild hybrid"
+    },
+    "K15C": {
+      "litres": [
+        1.5
+      ],
+      "fuel": "Petrol hybrid"
+    }
+  },
+  "suzuki-engines/swift": {
+    "D13A": {
+      "litres": [
+        1.3
+      ],
+      "fuel": "Diesel",
+      "href": "/engines/d13a"
+    },
+    "M13A": {
+      "litres": [
+        1.3
+      ],
+      "fuel": "Petrol"
+    },
+    "M15A": {
+      "litres": [
+        1.5
+      ],
+      "fuel": "Petrol"
+    },
+    "M16A": {
+      "litres": [
+        1.6
+      ],
+      "fuel": "Petrol"
+    },
+    "K10B": {
+      "litres": [
+        1
+      ],
+      "fuel": "Petrol"
+    },
+    "K12B": {
+      "litres": [
+        1.2
+      ],
+      "fuel": "Petrol"
+    },
+    "K12C": {
+      "litres": [
+        1.2
+      ],
+      "fuel": "Petrol",
+      "href": "/engines/k12c-dualjet"
+    },
+    "K12D": {
+      "litres": [
+        1.2
+      ],
+      "fuel": "Petrol"
+    },
+    "Z12E": {
+      "litres": [
+        1.2
+      ],
+      "fuel": "Petrol"
+    },
+    "K14C": {
+      "litres": [
+        1.4
+      ],
+      "fuel": "Petrol"
+    }
+  },
+  "suzuki-engines/vitara": {
+    "D16AA": {
+      "litres": [
+        1.6
+      ],
+      "fuel": "Diesel"
+    },
+    "M16A": {
+      "litres": [
+        1.6
+      ],
+      "fuel": "Petrol"
+    },
+    "K14C": {
+      "litres": [
+        1.4
+      ],
+      "fuel": "Petrol"
+    },
+    "K14D": {
+      "litres": [
+        1.4
+      ],
+      "fuel": "Petrol / petrol mild hybrid"
+    },
+    "K15C": {
+      "litres": [
+        1.5
+      ],
+      "fuel": "Petrol hybrid"
+    }
+  },
+  "toyota-engines/auris": {
+    "1ZR": {
+      "litres": [
+        1.6
+      ],
+      "fuel": "Petrol"
+    },
+    "2ZR": {
+      "litres": [
+        1.8
+      ],
+      "fuel": "Petrol"
+    },
+    "1ND-TV": {
+      "litres": [
+        1.4
+      ],
+      "fuel": "Diesel"
+    },
+    "1AD-FTV": {
+      "litres": [
+        2
+      ],
+      "fuel": "Diesel"
+    },
+    "2AD-FHV": {
+      "litres": [
+        2.2
+      ],
+      "fuel": "Diesel"
+    },
+    "2ZR-FXE": {
+      "litres": [
+        1.8
+      ],
+      "fuel": "Petrol hybrid"
+    }
+  },
+  "toyota-engines/avensis": {
+    "1ZZ": {
+      "litres": [
+        1.8
+      ],
+      "fuel": "Petrol"
+    },
+    "3ZZ": {
+      "litres": [
+        1.6
+      ],
+      "fuel": "Petrol"
+    },
+    "1ZR": {
+      "litres": [
+        1.6
+      ],
+      "fuel": "Petrol"
+    },
+    "2ZR": {
+      "litres": [
+        1.8
+      ],
+      "fuel": "Petrol"
+    },
+    "1AD-FTV": {
+      "litres": [
+        2
+      ],
+      "fuel": "Diesel"
+    },
+    "1CD-FTV": {
+      "litres": [
+        2
+      ],
+      "fuel": "Diesel"
+    },
+    "2AD-FHV": {
+      "litres": [
+        2.2
+      ],
+      "fuel": "Diesel"
+    },
+    "2WW": {
+      "litres": [
+        2
+      ],
+      "fuel": "Diesel"
+    }
+  },
+  "toyota-engines/aygo": {
+    "1KR-FE": {
+      "litres": [
+        1
+      ],
+      "fuel": "Petrol"
+    },
+    "DV4": {
+      "litres": [
+        1.4
+      ],
+      "fuel": "Diesel"
+    }
+  },
+  "toyota-engines/c-hr": {
+    "2ZR-FXE": {
+      "litres": [
+        1.8
+      ],
+      "fuel": "Petrol hybrid"
+    },
+    "M20A-FXS": {
+      "litres": [
+        2
+      ],
+      "fuel": "Petrol hybrid"
+    },
+    "8NR-FTS": {
+      "litres": [
+        1.2
+      ],
+      "fuel": "Petrol"
+    }
+  },
+  "toyota-engines/corolla": {
+    "1ZZ": {
+      "litres": [
+        1.8
+      ],
+      "fuel": "Petrol"
+    },
+    "3ZZ": {
+      "litres": [
+        1.6
+      ],
+      "fuel": "Petrol"
+    },
+    "4ZZ": {
+      "litres": [
+        1.4
+      ],
+      "fuel": "Petrol"
+    },
+    "1ZR": {
+      "litres": [
+        1.6
+      ],
+      "fuel": "Petrol"
+    },
+    "2ZR": {
+      "litres": [
+        1.8
+      ],
+      "fuel": "Petrol"
+    },
+    "1ND-TV": {
+      "litres": [
+        1.4
+      ],
+      "fuel": "Diesel"
+    },
+    "1AD-FTV": {
+      "litres": [
+        2
+      ],
+      "fuel": "Diesel"
+    },
+    "2ZR-FXE": {
+      "litres": [
+        1.8
+      ],
+      "fuel": "Petrol hybrid"
+    },
+    "M20A-FXS": {
+      "litres": [
+        2
+      ],
+      "fuel": "Petrol hybrid"
+    }
+  },
+  "toyota-engines/gt86": {
+    "FA20": {
+      "litres": [
+        2
+      ],
+      "fuel": "Petrol"
+    }
+  },
+  "toyota-engines/land-cruiser": {
+    "1KZ-TE": {
+      "litres": [
+        3
+      ],
+      "fuel": "Diesel"
+    },
+    "1KD-FTV": {
+      "litres": [
+        3
+      ],
+      "fuel": "Diesel"
+    },
+    "1GD-FTV": {
+      "litres": [
+        2.8
+      ],
+      "fuel": "Diesel"
+    }
+  },
+  "toyota-engines/prius": {
+    "1NZ-FXE": {
+      "litres": [
+        1.5
+      ],
+      "fuel": "Petrol hybrid"
+    },
+    "2ZR-FXE": {
+      "litres": [
+        1.8
+      ],
+      "fuel": "Petrol hybrid"
+    },
+    "M20A-FXS": {
+      "litres": [
+        2
+      ],
+      "fuel": "Petrol hybrid"
+    }
+  },
+  "toyota-engines/proace": {
+    "DV6": {
+      "litres": [
+        1.6
+      ],
+      "fuel": "Diesel",
+      "href": "/engines/dv6"
+    },
+    "DW10": {
+      "litres": [
+        2
+      ],
+      "fuel": "Diesel",
+      "href": "/engines/dw10"
+    },
+    "DV5": {
+      "litres": [
+        1.5
+      ],
+      "fuel": "Diesel",
+      "href": "/engines/dv5"
+    }
+  },
+  "toyota-engines/rav4": {
+    "1AZ-FE": {
+      "litres": [
+        2
+      ],
+      "fuel": "Petrol"
+    },
+    "2AZ-FE": {
+      "litres": [
+        2.4
+      ],
+      "fuel": "Petrol"
+    },
+    "3ZR-FAE": {
+      "litres": [
+        2
+      ],
+      "fuel": "Petrol"
+    },
+    "2AD-FHV": {
+      "litres": [
+        2.2
+      ],
+      "fuel": "Diesel"
+    },
+    "2AR-FXE": {
+      "litres": [
+        2.5
+      ],
+      "fuel": "Petrol hybrid"
+    },
+    "A25A-FXS": {
+      "litres": [
+        2.5
+      ],
+      "fuel": "Petrol hybrid"
+    },
+    "M20A-FKS": {
+      "litres": [
+        2
+      ],
+      "fuel": "Petrol"
+    },
+    "1AD-FTV": {
+      "litres": [
+        2
+      ],
+      "fuel": "Diesel"
+    }
+  },
+  "toyota-engines/supra": {
+    "B58": {
+      "litres": [
+        3
+      ],
+      "fuel": "Petrol",
+      "href": "/engines/b58-toyota-supra"
+    },
+    "B48": {
+      "litres": [
+        2
+      ],
+      "fuel": "Petrol",
+      "href": "/engines/b48"
+    }
+  },
+  "toyota-engines/verso": {
+    "1ZR": {
+      "litres": [
+        1.6
+      ],
+      "fuel": "Petrol"
+    },
+    "2ZR": {
+      "litres": [
+        1.8
+      ],
+      "fuel": "Petrol"
+    },
+    "1AD-FTV": {
+      "litres": [
+        2
+      ],
+      "fuel": "Diesel"
+    },
+    "2AD-FHV": {
+      "litres": [
+        2.2
+      ],
+      "fuel": "Diesel"
+    },
+    "1WW": {
+      "litres": [
+        1.6
+      ],
+      "fuel": "Diesel"
+    }
+  },
+  "toyota-engines/yaris": {
+    "1KR-FE": {
+      "litres": [
+        1
+      ],
+      "fuel": "Petrol"
+    },
+    "1SZ": {
+      "litres": [
+        1
+      ],
+      "fuel": "Petrol"
+    },
+    "1NR": {
+      "litres": [
+        1.2
+      ],
+      "fuel": "Petrol"
+    },
+    "1ND-TV": {
+      "litres": [
+        1.4
+      ],
+      "fuel": "Diesel"
+    },
+    "1NZ-FXE": {
+      "litres": [
+        1.5
+      ],
+      "fuel": "Petrol hybrid"
+    },
+    "M15A-FXE": {
+      "litres": [
+        1.5
+      ],
+      "fuel": "Petrol hybrid"
+    }
+  },
+  "vauxhall-engines/astra": {
+    "1.3-CDTI": {
+      "litres": [
+        1.3
+      ],
+      "fuel": "Diesel",
+      "href": "/engines/1-3-cdti-multijet"
+    },
+    "B20DTH": {
+      "litres": [
+        2
+      ],
+      "fuel": "Diesel",
+      "href": "/engines/b20dth"
+    },
+    "DV5": {
+      "litres": [
+        1.5
+      ],
+      "fuel": "Diesel",
+      "href": "/engines/dv5"
+    },
+    "EB2": {
+      "litres": [
+        1.2
+      ],
+      "fuel": "Petrol",
+      "href": "/engines/eb2-puretech"
+    },
+    "Ecotec": {
+      "fuel": "Petrol",
+      "href": "/engines/ecotec-family-0"
+    },
+    "A14NET": {
+      "litres": [
+        1.4
+      ],
+      "fuel": "Petrol",
+      "href": "/engines/a14net"
+    },
+    "A16LER": {
+      "litres": [
+        1.6
+      ],
+      "fuel": "Petrol"
+    },
+    "A17DTR": {
+      "litres": [
+        1.7
+      ],
+      "fuel": "Diesel"
+    },
+    "A20DTH": {
+      "litres": [
+        2
+      ],
+      "fuel": "Diesel"
+    },
+    "B10/B15XFT": {
+      "fuel": "Petrol"
+    },
+    "B16DTH": {
+      "litres": [
+        1.6
+      ],
+      "fuel": "Diesel"
+    }
+  },
+  "vauxhall-engines/combo": {
+    "1.3-CDTI": {
+      "litres": [
+        1.3
+      ],
+      "fuel": "Diesel",
+      "href": "/engines/1-3-cdti-multijet"
+    },
+    "DV5": {
+      "litres": [
+        1.5
+      ],
+      "fuel": "Diesel",
+      "href": "/engines/dv5"
+    },
+    "EB2": {
+      "litres": [
+        1.2
+      ],
+      "fuel": "Petrol",
+      "href": "/engines/eb2-puretech"
+    },
+    "B16DTH": {
+      "litres": [
+        1.6
+      ],
+      "fuel": "Diesel"
+    },
+    "DV6": {
+      "litres": [
+        1.6
+      ],
+      "fuel": "Diesel",
+      "href": "/engines/dv6"
+    }
+  },
+  "vauxhall-engines/corsa": {
+    "1.3-CDTI": {
+      "litres": [
+        1.3
+      ],
+      "fuel": "Diesel",
+      "href": "/engines/1-3-cdti-multijet"
+    },
+    "DV5": {
+      "litres": [
+        1.5
+      ],
+      "fuel": "Diesel",
+      "href": "/engines/dv5"
+    },
+    "EB2": {
+      "litres": [
+        1.2
+      ],
+      "fuel": "Petrol",
+      "href": "/engines/eb2-puretech"
+    },
+    "Ecotec": {
+      "fuel": "Petrol",
+      "href": "/engines/ecotec-family-0"
+    },
+    "A14NET": {
+      "litres": [
+        1.4
+      ],
+      "fuel": "Petrol",
+      "href": "/engines/a14net"
+    },
+    "A16LER": {
+      "litres": [
+        1.6
+      ],
+      "fuel": "Petrol"
+    },
+    "A17DTR": {
+      "litres": [
+        1.7
+      ],
+      "fuel": "Diesel"
+    },
+    "B10/B15XFT": {
+      "fuel": "Petrol"
+    }
+  },
+  "vauxhall-engines/insignia": {
+    "B20DTH": {
+      "litres": [
+        2
+      ],
+      "fuel": "Diesel",
+      "href": "/engines/b20dth"
+    },
+    "A20DTH": {
+      "litres": [
+        2
+      ],
+      "fuel": "Diesel"
+    },
+    "B10/B15XFT": {
+      "fuel": "Petrol"
+    },
+    "B20NFT": {
+      "litres": [
+        2
+      ],
+      "fuel": "Petrol"
+    },
+    "A16LER": {
+      "litres": [
+        1.6
+      ],
+      "fuel": "Petrol"
+    },
+    "B16DTH": {
+      "litres": [
+        1.6
+      ],
+      "fuel": "Diesel"
+    }
+  },
+  "vauxhall-engines/mokka": {
+    "EB2": {
+      "litres": [
+        1.2
+      ],
+      "fuel": "Petrol",
+      "href": "/engines/eb2-puretech"
+    },
+    "A17DTR": {
+      "litres": [
+        1.7
+      ],
+      "fuel": "Diesel"
+    },
+    "B16DTH": {
+      "litres": [
+        1.6
+      ],
+      "fuel": "Diesel"
+    },
+    "A14NET": {
+      "litres": [
+        1.4
+      ],
+      "fuel": "Petrol",
+      "href": "/engines/a14net"
+    },
+    "DV5": {
+      "litres": [
+        1.5
+      ],
+      "fuel": "Diesel",
+      "href": "/engines/dv5"
+    }
+  },
+  "vauxhall-engines/vivaro": {
+    "DV5": {
+      "litres": [
+        1.5
+      ],
+      "fuel": "Diesel",
+      "href": "/engines/dv5"
+    },
+    "F9Q": {
+      "litres": [
+        1.9
+      ],
+      "fuel": "Diesel"
+    },
+    "G9T/G9U": {
+      "fuel": "Diesel"
+    },
+    "R9M": {
+      "litres": [
+        1.6
+      ],
+      "fuel": "Diesel",
+      "href": "/engines/r9m"
+    },
+    "M9R": {
+      "litres": [
+        2
+      ],
+      "fuel": "Diesel",
+      "href": "/engines/m9r"
+    },
+    "DW10": {
+      "litres": [
+        2
+      ],
+      "fuel": "Diesel",
+      "href": "/engines/dw10"
+    }
+  },
+  "volkswagen-engines/arteon": {
+    "EA288": {
+      "fuel": "Diesel",
+      "href": "/engines/ea288"
+    },
+    "EA211": {
+      "fuel": "Petrol",
+      "href": "/engines/ea211"
+    },
+    "EA888": {
+      "fuel": "Petrol",
+      "href": "/engines/ea888"
+    }
+  },
+  "volkswagen-engines/golf": {
+    "EA189": {
+      "fuel": "Diesel",
+      "href": "/engines/ea189"
+    },
+    "EA288": {
+      "fuel": "Diesel",
+      "href": "/engines/ea288"
+    },
+    "VR6": {
+      "fuel": "Petrol",
+      "href": "/engines/vr6"
+    },
+    "EA111": {
+      "fuel": "Petrol",
+      "href": "/engines/ea111"
+    },
+    "EA113": {
+      "fuel": "Petrol",
+      "href": "/engines/ea113"
+    },
+    "EA211": {
+      "fuel": "Petrol",
+      "href": "/engines/ea211"
+    },
+    "EA888": {
+      "fuel": "Petrol",
+      "href": "/engines/ea888"
+    }
+  },
+  "volkswagen-engines/passat": {
+    "EA288": {
+      "fuel": "Diesel",
+      "href": "/engines/ea288"
+    },
+    "VR6": {
+      "fuel": "Petrol",
+      "href": "/engines/vr6"
+    },
+    "EA189": {
+      "fuel": "Diesel",
+      "href": "/engines/ea189"
+    },
+    "EA111": {
+      "fuel": "Petrol",
+      "href": "/engines/ea111"
+    },
+    "EA113": {
+      "fuel": "Petrol",
+      "href": "/engines/ea113"
+    },
+    "EA211": {
+      "fuel": "Petrol",
+      "href": "/engines/ea211"
+    },
+    "EA888": {
+      "fuel": "Petrol",
+      "href": "/engines/ea888"
+    },
+    "W8": {
+      "litres": [
+        4
+      ],
+      "fuel": "Petrol",
+      "href": "/engines/w8"
+    }
+  },
+  "volkswagen-engines/polo": {
+    "CFWA": {
+      "litres": [
+        1.2
+      ],
+      "fuel": "Diesel"
+    },
+    "EA111": {
+      "fuel": "Petrol",
+      "href": "/engines/ea111"
+    },
+    "EA211": {
+      "fuel": "Petrol",
+      "href": "/engines/ea211"
+    },
+    "EA189": {
+      "fuel": "Diesel",
+      "href": "/engines/ea189"
+    },
+    "EA288": {
+      "fuel": "Diesel",
+      "href": "/engines/ea288"
+    },
+    "1.0-MPI": {
+      "litres": [
+        1
+      ],
+      "fuel": "Petrol",
+      "href": "/engines/1-0-mpi"
+    }
+  },
+  "volkswagen-engines/sharan": {
+    "EA288": {
+      "fuel": "Diesel",
+      "href": "/engines/ea288"
+    },
+    "VR6": {
+      "fuel": "Petrol",
+      "href": "/engines/vr6"
+    },
+    "EA189": {
+      "fuel": "Diesel",
+      "href": "/engines/ea189"
+    },
+    "EA888": {
+      "fuel": "Petrol",
+      "href": "/engines/ea888"
+    }
+  },
+  "volkswagen-engines/t-roc": {
+    "EA288": {
+      "fuel": "Diesel",
+      "href": "/engines/ea288"
+    },
+    "EA211": {
+      "fuel": "Petrol",
+      "href": "/engines/ea211"
+    },
+    "EA888": {
+      "fuel": "Petrol",
+      "href": "/engines/ea888"
+    }
+  },
+  "volkswagen-engines/tiguan": {
+    "EA888": {
+      "fuel": "Petrol",
+      "href": "/engines/ea888"
+    },
+    "EA189": {
+      "fuel": "Diesel",
+      "href": "/engines/ea189"
+    },
+    "EA288": {
+      "fuel": "Diesel",
+      "href": "/engines/ea288"
+    },
+    "EA211": {
+      "fuel": "Petrol",
+      "href": "/engines/ea211"
+    },
+    "EA111": {
+      "fuel": "Petrol",
+      "href": "/engines/ea111"
+    }
+  },
+  "volkswagen-engines/touareg": {
+    "VR6": {
+      "fuel": "Petrol",
+      "href": "/engines/vr6"
+    },
+    "EA837": {
+      "litres": [
+        3
+      ],
+      "fuel": "Petrol"
+    },
+    "EA897": {
+      "litres": [
+        3
+      ],
+      "fuel": "Diesel"
+    },
+    "EA839": {
+      "litres": [
+        3
+      ],
+      "fuel": "Petrol",
+      "href": "/engines/ea839"
+    }
+  },
+  "volkswagen-engines/touran": {
+    "EA288": {
+      "fuel": "Diesel",
+      "href": "/engines/ea288"
+    },
+    "EA189": {
+      "fuel": "Diesel",
+      "href": "/engines/ea189"
+    },
+    "EA211": {
+      "fuel": "Petrol",
+      "href": "/engines/ea211"
+    },
+    "EA111": {
+      "fuel": "Petrol",
+      "href": "/engines/ea111"
+    }
+  },
+  "volkswagen-engines/up": {
+    "1.0-MPI": {
+      "litres": [
+        1
+      ],
+      "fuel": "Petrol",
+      "href": "/engines/1-0-mpi"
+    }
+  },
+  "volvo-engines/s60": {
+    "D5244T": {
+      "litres": [
+        2.4
+      ],
+      "fuel": "Diesel",
+      "href": "/engines/d5244t"
+    },
+    "T5/T6": {
+      "fuel": "Petrol",
+      "href": "/engines/t5-t6-legacy"
+    },
+    "DV6": {
+      "litres": [
+        1.6
+      ],
+      "fuel": "Diesel",
+      "href": "/engines/dv6"
+    },
+    "B4164T": {
+      "litres": [
+        1.6
+      ],
+      "fuel": "Petrol"
+    },
+    "D5204T": {
+      "litres": [
+        2
+      ],
+      "fuel": "Diesel"
+    },
+    "Drive-E-diesel": {
+      "litres": [
+        2
+      ],
+      "fuel": "Diesel",
+      "href": "/engines/drive-e-diesel"
+    },
+    "Drive-E-petrol": {
+      "litres": [
+        2
+      ],
+      "fuel": "Petrol",
+      "href": "/engines/drive-e-petrol"
+    }
+  },
+  "volvo-engines/s90": {
+    "Drive-E-diesel": {
+      "litres": [
+        2
+      ],
+      "fuel": "Diesel",
+      "href": "/engines/drive-e-diesel"
+    },
+    "Drive-E-petrol": {
+      "litres": [
+        2
+      ],
+      "fuel": "Petrol",
+      "href": "/engines/drive-e-petrol"
+    }
+  },
+  "volvo-engines/v40": {
+    "T5/T6": {
+      "fuel": "Petrol",
+      "href": "/engines/t5-t6-legacy"
+    },
+    "DV6": {
+      "litres": [
+        1.6
+      ],
+      "fuel": "Diesel",
+      "href": "/engines/dv6"
+    },
+    "B4164T": {
+      "litres": [
+        1.6
+      ],
+      "fuel": "Petrol"
+    },
+    "D5204T": {
+      "litres": [
+        2
+      ],
+      "fuel": "Diesel"
+    },
+    "Drive-E-diesel": {
+      "litres": [
+        2
+      ],
+      "fuel": "Diesel",
+      "href": "/engines/drive-e-diesel"
+    },
+    "Drive-E-petrol": {
+      "litres": [
+        2
+      ],
+      "fuel": "Petrol",
+      "href": "/engines/drive-e-petrol"
+    }
+  },
+  "volvo-engines/v60": {
+    "DV6": {
+      "litres": [
+        1.6
+      ],
+      "fuel": "Diesel",
+      "href": "/engines/dv6"
+    },
+    "B4164T": {
+      "litres": [
+        1.6
+      ],
+      "fuel": "Petrol"
+    },
+    "D5204T": {
+      "litres": [
+        2
+      ],
+      "fuel": "Diesel"
+    },
+    "Drive-E-diesel": {
+      "litres": [
+        2
+      ],
+      "fuel": "Diesel",
+      "href": "/engines/drive-e-diesel"
+    },
+    "Drive-E-petrol": {
+      "litres": [
+        2
+      ],
+      "fuel": "Petrol",
+      "href": "/engines/drive-e-petrol"
+    },
+    "D5244T": {
+      "litres": [
+        2.4
+      ],
+      "fuel": "Diesel",
+      "href": "/engines/d5244t"
+    }
+  },
+  "volvo-engines/v90": {
+    "Drive-E-diesel": {
+      "litres": [
+        2
+      ],
+      "fuel": "Diesel",
+      "href": "/engines/drive-e-diesel"
+    },
+    "Drive-E-petrol": {
+      "litres": [
+        2
+      ],
+      "fuel": "Petrol",
+      "href": "/engines/drive-e-petrol"
+    }
+  },
+  "volvo-engines/xc60": {
+    "D5244T": {
+      "litres": [
+        2.4
+      ],
+      "fuel": "Diesel",
+      "href": "/engines/d5244t"
+    },
+    "D5204T": {
+      "litres": [
+        2
+      ],
+      "fuel": "Diesel"
+    },
+    "B6304T/B6324S": {
+      "fuel": "Petrol"
+    },
+    "Drive-E-diesel": {
+      "litres": [
+        2
+      ],
+      "fuel": "Diesel",
+      "href": "/engines/drive-e-diesel"
+    },
+    "Drive-E-petrol": {
+      "litres": [
+        2
+      ],
+      "fuel": "Petrol",
+      "href": "/engines/drive-e-petrol"
+    }
+  },
+  "volvo-engines/xc90": {
+    "D5244T": {
+      "litres": [
+        2.4
+      ],
+      "fuel": "Diesel",
+      "href": "/engines/d5244t"
+    },
+    "T5/T6": {
+      "fuel": "Petrol",
+      "href": "/engines/t5-t6-legacy"
+    },
+    "B8444S": {
+      "litres": [
+        4.4
+      ],
+      "fuel": "Petrol"
+    },
+    "B6304T/B6324S": {
+      "fuel": "Petrol"
+    },
+    "Drive-E-diesel": {
+      "litres": [
+        2
+      ],
+      "fuel": "Diesel",
+      "href": "/engines/drive-e-diesel"
+    },
+    "Drive-E-petrol": {
+      "litres": [
+        2
+      ],
+      "fuel": "Petrol",
+      "href": "/engines/drive-e-petrol"
+    }
+  }
+}

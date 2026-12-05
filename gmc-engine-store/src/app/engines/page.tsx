@@ -4,12 +4,12 @@ import hubPage from "@/data/hubPage.json";
 
 export const metadata: Metadata = {
   title: "All Engine Families | GMC Engine Store",
-  description: "Browse GMC engine hubs by engine code and find compatible used or reconditioned units.",
+  description: "Browse GMC engine hubs by engine code and find compatible Used or Reconditioned units.",
   alternates: { canonical: "/engines" },
 };
 
 export default function EnginesPage() {
-  const hubs = Object.entries(hubPage).sort(([, a], [, b]) => {
+  const hubs = Object.entries(hubPage as Record<string, any>).sort(([, a], [, b]) => {
     const left = `${a.hero.brand} ${a.engineSlug}`;
     const right = `${b.hero.brand} ${b.engineSlug}`;
     return left.localeCompare(right);

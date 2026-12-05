@@ -8,7 +8,7 @@
       "legalName": "PRESTIGE AUTO ENGINEERING LTD",
       "url": "https://www.engined.co.uk/",
       "slogan": "GENUINE MOTOR CONNECTION",
-      "description": "Connecting buyers with independent UK suppliers of used and reconditioned engines.",
+      "description": "Connecting buyers with independent UK suppliers of Used and Reconditioned engines.",
       "identifier": {
         "@type": "PropertyValue",
         "propertyID": "Companies House company number",
@@ -60,10 +60,10 @@
         "WebPage",
         "FAQPage"
       ],
-      "@id": "https://www.engined.co.uk/used-engines#webpage",
+      "@id": "https://www.engined.co.uk/Used-engines#webpage",
       "url": "https://www.engined.co.uk/used-engines",
       "name": "Used engines: what to know before buying",
-      "description": "Understand used engine history, donor vehicles, testing and short supplier warranties, with practical checks before requesting a quote.",
+      "description": "Understand Used engine history, donor vehicles, testing and short supplier warranties, with practical checks before requesting a quote.",
       "isPartOf": {
         "@id": "https://www.engined.co.uk/#website"
       },
@@ -71,7 +71,7 @@
         "@id": "https://www.engined.co.uk/#organization"
       },
       "breadcrumb": {
-        "@id": "https://www.engined.co.uk/used-engines#breadcrumb"
+        "@id": "https://www.engined.co.uk/Used-engines#breadcrumb"
       },
       "inLanguage": "en-GB",
       "mainEntity": [
@@ -80,14 +80,14 @@
           "name": "Does a used engine always come with service history?",
           "acceptedAnswer": {
             "@type": "Answer",
-            "text": "No. A used engine may have partial or unknown history. Ask the supplier what is documented and request evidence for mileage and testing claims."
+            "text": "No. A Used engine may have partial or unknown history. Ask the supplier what is documented and request evidence for mileage and testing claims."
           }
         }
       ]
     },
     {
       "@type": "BreadcrumbList",
-      "@id": "https://www.engined.co.uk/used-engines#breadcrumb",
+      "@id": "https://www.engined.co.uk/Used-engines#breadcrumb",
       "itemListElement": [
         {
           "@type": "ListItem",
@@ -99,7 +99,7 @@
           "@type": "ListItem",
           "position": 2,
           "name": "Used engines: what to know before buying",
-          "item": "https://www.engined.co.uk/used-engines"
+          "item": "https://www.engined.co.uk/Used-engines"
         }
       ]
     }

@@ -1,0 +1,153 @@
+{
+  "version": "1.0-rollout",
+  "hubId": "EH040",
+  "hubUrl": "/engines/dv5",
+  "subject": "Peugeot, Citroën & Vauxhall DV5",
+  "label": "Before you order",
+  "displayTitle": "Buying A Peugeot, Citroën & Vauxhall DV5 Engine – What To Know Before You Enquire",
+  "intro": "Check guide pricing for your vehicle, included components, delivery arrangements and old-engine return terms before choosing a supplier.",
+  "updated": "December 2026",
+  "sections": [
+    {
+      "heading": "How Much Does A Replacement Peugeot, Citroën & Vauxhall DV5 Engine Cost?",
+      "paragraphs": [
+        "The exact price depends on your vehicle, generation, engine suffix, condition and supplier. Even vehicles using the same engine family may require different engine assemblies. Compare the guide prices below and request a quote for your exact vehicle."
+      ],
+      "after": [
+        "Enter your registration or provide your exact engine code to request quotes. Confirm fitment, total price and included components with the supplier before buying."
+      ]
+    },
+    {
+      "heading": "What Components Come With A Replacement Peugeot, Citroën & Vauxhall DV5 Engine?",
+      "paragraphs": [
+        "A replacement Peugeot, Citroën & Vauxhall DV5 engine is typically supplied as a long block, with the cylinder block and cylinder head assembled. Used engines are removed from donor vehicles, often vehicles that were running before dismantling. This does not mean the engine has been independently tested. Donor mileage, service history and testing records may be incomplete or unavailable. Reconditioned engine preparation and testing also vary by supplier."
+      ],
+      "listLabel": "Not normally included in a long-block engine price:",
+      "items": [
+        "Turbocharger, where applicable",
+        "Fuel injectors and high-pressure fuel pump, where applicable",
+        "Ancillaries such as the alternator, starter motor and air-conditioning compressor",
+        "Fitting or installation labour"
+      ],
+      "after": [
+        "Your garage may be able to transfer suitable components from your original engine. Ask the supplier to confirm the exact components, condition, any available history and testing evidence, and the price of any additional parts before you buy."
+      ]
+    },
+    {
+      "heading": "Can I Have My Peugeot, Citroën & Vauxhall DV5 Engine Delivered To My Garage?",
+      "paragraphs": [
+        "Yes. You can request delivery directly to your garage or workshop, or another suitable UK address. Arrange delivery directly with your chosen supplier and confirm availability for your postcode.",
+        "Engines are usually transported on a pallet. Check that your garage or delivery address has suitable access and unloading arrangements. Agree delivery charges, timescales and unloading requirements with the supplier before you order."
+      ]
+    },
+    {
+      "heading": "Do I Need To Return My Old Peugeot, Citroën & Vauxhall DV5 Engine?",
+      "paragraphs": [
+        "Not necessarily. For a non-exchange engine purchase, you can normally keep your old engine. Some suppliers offer replacement engines on an exchange basis, which may require the old unit to be returned or an additional surcharge to be paid.",
+        "If you arrange fitting separately with a supplier or garage, confirm who will keep, return or dispose of your old engine. Check any collection charges, return requirements and refundable deposits before ordering.",
+        "Do not send your old engine to ENGINED; arrange any return or collection directly with your supplier."
+      ]
+    }
+  ],
+  "rows": [
+    {
+      "id": "EH040-APP0043",
+      "make": "Peugeot",
+      "model": "Peugeot 208",
+      "chassis": "208 · 1.5 BlueHDi 100 · DV5RD",
+      "used": 1695,
+      "reconditioned": 2395,
+      "status": "Approved",
+      "scope": "01/18 on (catalogue open end); European catalogue; UK VIN/specification to match; Transverse; 75 (102); Catalogue date window is not a complete production/VIN interval. An open end means open at catalogue compilation, not confirmed manufacture in 2026. Full original code, emissions, gearbox and assembly must match supplier unit. AJ-authorised application guide from A195. Preserve the original base scope: Vauxhall Passenger Cars (Astra, Corsa, Crossland, Grandland). Adjustment £0.",
+      "sourceId": "A195",
+      "modelUrl": "https://www.engined.co.uk/peugeot-engines/208",
+      "applicationCode": "DV5RD",
+      "applicationDates": "01/18 on (catalogue open end)",
+      "market": "European catalogue; UK VIN/specification to match",
+      "evidence": "https://www.mann-filter.com/content/dam/mann-filter/communication-media/brochures-catalogs/mann-filter-catalog-cars-transporters-2024-26-interactive.pdf#page=341",
+      "priceBasis": "Application guide from 2 Dec workbook; same-family reuse where applicable, not a confirmed supplier offer",
+      "sourceApproval": "AJ, 2 December 2026: existing guides accepted; same-family application reuse permitted; maximum adjustment £100. This row uses £0 adjustment."
+    },
+    {
+      "id": "EH040-APP0057",
+      "make": "Peugeot",
+      "model": "Peugeot 5008",
+      "chassis": "P87 · 1.5 BlueHDi 130 · DV5RC",
+      "used": 1695,
+      "reconditioned": 2395,
+      "status": "Approved",
+      "scope": "01/18 on (catalogue open end); European catalogue; UK VIN/specification to match; Transverse; 96 (131); Catalogue date window is not a complete production/VIN interval. An open end means open at catalogue compilation, not confirmed manufacture in 2026. Full original code, emissions, gearbox and assembly must match supplier unit. AJ-authorised application guide from A195. Preserve the original base scope: Vauxhall Passenger Cars (Astra, Corsa, Crossland, Grandland). Adjustment £0.",
+      "sourceId": "A195",
+      "modelUrl": "https://www.engined.co.uk/peugeot-engines/5008",
+      "applicationCode": "DV5RC",
+      "applicationDates": "01/18 on (catalogue open end)",
+      "market": "European catalogue; UK VIN/specification to match",
+      "evidence": "https://www.mann-filter.com/content/dam/mann-filter/communication-media/brochures-catalogs/mann-filter-catalog-cars-transporters-2024-26-interactive.pdf#page=348",
+      "priceBasis": "Application guide from 2 Dec workbook; same-family reuse where applicable, not a confirmed supplier offer",
+      "sourceApproval": "AJ, 2 December 2026: existing guides accepted; same-family application reuse permitted; maximum adjustment £100. This row uses £0 adjustment."
+    },
+    {
+      "id": "EH040-APP0056",
+      "make": "Peugeot",
+      "model": "Peugeot 508",
+      "chassis": "R8 · 1.5 BlueHDi 130 · DV5RC",
+      "used": 1695,
+      "reconditioned": 2395,
+      "status": "Approved",
+      "scope": "08/18 on (catalogue open end); European catalogue; UK VIN/specification to match; Transverse; 96 (131); Catalogue date window is not a complete production/VIN interval. An open end means open at catalogue compilation, not confirmed manufacture in 2026. Full original code, emissions, gearbox and assembly must match supplier unit. AJ-authorised application guide from A195. Preserve the original base scope: Vauxhall Passenger Cars (Astra, Corsa, Crossland, Grandland). Adjustment £0.",
+      "sourceId": "A195",
+      "modelUrl": "https://www.engined.co.uk/peugeot-engines/508",
+      "applicationCode": "DV5RC",
+      "applicationDates": "08/18 on (catalogue open end)",
+      "market": "European catalogue; UK VIN/specification to match",
+      "evidence": "https://www.mann-filter.com/content/dam/mann-filter/communication-media/brochures-catalogs/mann-filter-catalog-cars-transporters-2024-26-interactive.pdf#page=348",
+      "priceBasis": "Application guide from 2 Dec workbook; same-family reuse where applicable, not a confirmed supplier offer",
+      "sourceApproval": "AJ, 2 December 2026: existing guides accepted; same-family application reuse permitted; maximum adjustment £100. This row uses £0 adjustment."
+    },
+    {
+      "id": "EH040-APP0062",
+      "make": "Peugeot",
+      "model": "Peugeot Partner",
+      "chassis": "K9 · 1.5 BlueHDi 75 · DV5RE",
+      "used": 1695,
+      "reconditioned": 2395,
+      "status": "Approved",
+      "scope": "08/18 on (catalogue open end); European catalogue; UK VIN/specification to match; Transverse; 55 (75); Catalogue date window is not a complete production/VIN interval. An open end means open at catalogue compilation, not confirmed manufacture in 2026. Full original code, emissions, gearbox and assembly must match supplier unit. AJ-authorised application guide from A195. Preserve the original base scope: Vauxhall Passenger Cars (Astra, Corsa, Crossland, Grandland). Adjustment £0.",
+      "sourceId": "A195",
+      "modelUrl": "https://www.engined.co.uk/peugeot-engines/partner",
+      "applicationCode": "DV5RE",
+      "applicationDates": "08/18 on (catalogue open end)",
+      "market": "European catalogue; UK VIN/specification to match",
+      "evidence": "https://www.mann-filter.com/content/dam/mann-filter/communication-media/brochures-catalogs/mann-filter-catalog-cars-transporters-2024-26-interactive.pdf#page=353",
+      "priceBasis": "Application guide from 2 Dec workbook; same-family reuse where applicable, not a confirmed supplier offer",
+      "sourceApproval": "AJ, 2 December 2026: existing guides accepted; same-family application reuse permitted; maximum adjustment £100. This row uses £0 adjustment."
+    },
+    {
+      "id": "EH040-APP0076",
+      "make": "Vauxhall",
+      "model": "Vauxhall Combo",
+      "chassis": "X19 · 1.5 Diesel · D15DT",
+      "used": 1895,
+      "reconditioned": 2595,
+      "status": "Approved",
+      "scope": "08/18 on (catalogue open end); European catalogue; UK VIN/specification to match; Transverse; 75 (102); Catalogue date window is not a complete production/VIN interval. An open end means open at catalogue compilation, not confirmed manufacture in 2026. Full original code, emissions, gearbox and assembly must match supplier unit. AJ-authorised application guide from A196. Preserve the original base scope: Vauxhall Vans (Combo, Vivaro). Adjustment £0.",
+      "sourceId": "A196",
+      "modelUrl": "https://www.engined.co.uk/vauxhall-engines/combo",
+      "applicationCode": "D15DT",
+      "applicationDates": "08/18 on (catalogue open end)",
+      "market": "European catalogue; UK VIN/specification to match",
+      "evidence": "https://www.mann-filter.com/content/dam/mann-filter/communication-media/brochures-catalogs/mann-filter-catalog-cars-transporters-2024-26-interactive.pdf#page=453",
+      "priceBasis": "Application guide from 2 Dec workbook; same-family reuse where applicable, not a confirmed supplier offer",
+      "sourceApproval": "AJ, 2 December 2026: existing guides accepted; same-family application reuse permitted; maximum adjustment £100. This row uses £0 adjustment."
+    }
+  ],
+  "summaryIds": [
+    "EH040-APP0043",
+    "EH040-APP0057",
+    "EH040-APP0056",
+    "EH040-APP0062",
+    "EH040-APP0076"
+  ],
+  "footnote": "December 2026 engine-only guide prices for selected applications. These are starting prices, not averages or confirmed offers. Delivery, fitting and any exchange charges are confirmed by your supplier. Where no approved application price is available, request a quote. A shared engine family does not establish interchangeability; some guides use authorised same-family price reuse. Catalogue applications require UK vehicle specification checks.",
+  "closingNote": "ENGINED connects buyers with independent UK engine suppliers. Purchases, warranty, delivery, returns and other terms are agreed directly with your chosen supplier, subject to applicable law."
+}

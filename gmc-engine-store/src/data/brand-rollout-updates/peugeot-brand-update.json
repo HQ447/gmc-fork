@@ -1,0 +1,308 @@
+{
+  "brand": "Peugeot",
+  "brandUrl": "/peugeot-engines",
+  "priceGuide": {
+    "heading": "Peugeot Replacement Engine Price Guide",
+    "intro": "Explore indicative engine-only starting prices for Peugeot engine families. Select an engine code to view its applications, or request quotes for your exact vehicle.",
+    "columns": [
+      "Engine family",
+      "Used from",
+      "Reconditioned from",
+      "Application note"
+    ],
+    "updated": "December 2026",
+    "footnote": "Engine-only guide prices updated December 2026. These are indicative starting prices, not confirmed offers. Prices vary by exact specification, condition, included components and availability. Delivery, fitting and any exchange charges are confirmed by your chosen supplier. Request a quote where no approved price is shown. Model examples do not establish fitment.",
+    "rows": [
+      {
+        "id": "EH041",
+        "engine": "DV6 1.6 HDi",
+        "used": 750,
+        "reconditioned": 1400,
+        "href": "/engines/dv6",
+        "note": "Confirm exact engine code and application with your supplier.",
+        "stage": "live",
+        "status": "Approved",
+        "sourceIds": [
+          "EH041"
+        ]
+      },
+      {
+        "id": "EH040",
+        "engine": "DV5 1.5 BlueHDi",
+        "used": 1695,
+        "reconditioned": 2395,
+        "href": "/engines/dv5",
+        "note": "Confirm exact engine code and application with your supplier.",
+        "stage": "live",
+        "status": "Approved",
+        "sourceIds": [
+          "EH040"
+        ]
+      },
+      {
+        "id": "EH054",
+        "engine": "EP6 1.6 petrol",
+        "used": 1295,
+        "reconditioned": 1595,
+        "href": "/engines/ep6",
+        "note": "Confirm exact engine code and application with your supplier.",
+        "stage": "live",
+        "status": "Approved",
+        "sourceIds": [
+          "EH054"
+        ]
+      },
+      {
+        "id": "HUB-0147",
+        "engine": "1KR-FE 1.0 petrol",
+        "used": 525,
+        "reconditioned": 1150,
+        "href": null,
+        "note": "Confirm exact engine code and application with your supplier.",
+        "stage": "planned",
+        "status": "Approved",
+        "sourceIds": [
+          "HUB-0147"
+        ]
+      },
+      {
+        "id": "EH042",
+        "engine": "DW10 2.0 HDi",
+        "used": 1495,
+        "reconditioned": 1495,
+        "href": "/engines/dw10",
+        "note": "Confirm exact engine code and application with your supplier.",
+        "stage": "live",
+        "status": "Approved",
+        "sourceIds": [
+          "EH042"
+        ]
+      },
+      {
+        "id": "EH129",
+        "engine": "TU-SERIES",
+        "used": 495,
+        "reconditioned": 850,
+        "href": "/engines/tu-series",
+        "note": "Confirm exact engine code and application with your supplier.",
+        "stage": "live",
+        "status": "Approved",
+        "sourceIds": [
+          "EH129"
+        ]
+      },
+      {
+        "id": "HUB-0035",
+        "engine": "DW8",
+        "used": 525,
+        "reconditioned": 1150,
+        "href": null,
+        "note": "Confirm exact engine code and application with your supplier.",
+        "stage": "planned",
+        "status": "Approved",
+        "sourceIds": [
+          "HUB-0035"
+        ]
+      },
+      {
+        "id": "HUB-0099",
+        "engine": "DV4",
+        "used": 525,
+        "reconditioned": 1200,
+        "href": null,
+        "note": "Confirm exact engine code and application with your supplier.",
+        "stage": "planned",
+        "status": "Approved",
+        "sourceIds": [
+          "HUB-0099"
+        ]
+      },
+      {
+        "id": "HUB-0100",
+        "engine": "EC5",
+        "used": 600,
+        "reconditioned": 1250,
+        "href": null,
+        "note": "Confirm exact engine code and application with your supplier.",
+        "stage": "planned",
+        "status": "Approved",
+        "sourceIds": [
+          "HUB-0100"
+        ]
+      },
+      {
+        "id": "HUB-0101",
+        "engine": "EP3",
+        "used": 650,
+        "reconditioned": 1350,
+        "href": null,
+        "note": "Confirm exact engine code and application with your supplier.",
+        "stage": "planned",
+        "status": "Approved",
+        "sourceIds": [
+          "HUB-0101"
+        ]
+      },
+      {
+        "id": "HUB-0102",
+        "engine": "ET3",
+        "used": 600,
+        "reconditioned": 1250,
+        "href": null,
+        "note": "Confirm exact engine code and application with your supplier.",
+        "stage": "planned",
+        "status": "Approved",
+        "sourceIds": [
+          "HUB-0102"
+        ]
+      },
+      {
+        "id": "HUB-0103",
+        "engine": "EW10",
+        "used": 675,
+        "reconditioned": 1425,
+        "href": null,
+        "note": "Confirm exact engine code and application with your supplier.",
+        "stage": "planned",
+        "status": "Approved",
+        "sourceIds": [
+          "HUB-0103"
+        ]
+      },
+      {
+        "id": "HUB-0193",
+        "engine": "XUD9",
+        "used": 525,
+        "reconditioned": 1150,
+        "href": null,
+        "note": "Confirm exact engine code and application with your supplier.",
+        "stage": "planned",
+        "status": "Approved",
+        "sourceIds": [
+          "HUB-0193"
+        ]
+      },
+      {
+        "id": "GAP-H115",
+        "engine": "DW12 2.2 HDi",
+        "used": 950,
+        "reconditioned": 1875,
+        "href": null,
+        "note": "Confirm exact engine code and application with your supplier.",
+        "stage": "planned",
+        "status": "Approved",
+        "sourceIds": [
+          "GAP-H115"
+        ]
+      },
+      {
+        "id": "HOLD-peugeot-01",
+        "engine": "PureTech EB2",
+        "used": null,
+        "reconditioned": null,
+        "href": null,
+        "note": "Request a supplier quote for your exact engine specification.",
+        "stage": "review",
+        "status": "Quote only",
+        "sourceIds": []
+      }
+    ]
+  },
+  "beforeYouOrder": {
+    "label": "Before you order",
+    "sections": [
+      {
+        "heading": "How Much Does A Replacement Peugeot Engine Cost?",
+        "paragraphs": [
+          "Prices vary by engine code, specification, condition and supplier. The table below compares five selected engine families. Check the total price and what is included in your supplier’s quote before buying."
+        ],
+        "after": [
+          "For more Peugeot engine families, see the full engine price guide above. Enter your registration or provide your engine code to request quotes."
+        ]
+      },
+      {
+        "heading": "What Components Come With A Replacement Peugeot Engine?",
+        "paragraphs": [
+          "A replacement Peugeot engine is typically supplied as a long block, with the cylinder block and cylinder head assembled. Used engines are removed from donor vehicles, often vehicles that were running before dismantling. This does not mean the engine has been independently tested. Donor mileage, service history and testing records may be incomplete or unavailable. Reconditioned engine preparation and testing also vary by supplier."
+        ],
+        "listLabel": "Not normally included in a long-block engine price:",
+        "items": [
+          "Turbocharger, where applicable",
+          "Fuel injectors and high-pressure fuel pump, where applicable",
+          "Ancillaries such as the alternator, starter motor and air-conditioning compressor",
+          "Fitting or installation labour"
+        ],
+        "after": [
+          "Your garage may be able to transfer suitable components from your original engine. Ask the supplier to confirm the exact components, condition, any available history and testing evidence, and the price of any additional parts before you buy."
+        ]
+      },
+      {
+        "heading": "Can I Have My Peugeot Engine Delivered To My Garage?",
+        "paragraphs": [
+          "Yes. You can request delivery directly to your garage or workshop, or another suitable UK address. Arrange delivery directly with your chosen supplier and confirm availability for your postcode.",
+          "Engines are usually transported on a pallet. Check that your garage or delivery address has suitable access and unloading arrangements. Agree delivery charges, timescales and unloading requirements with the supplier before you order."
+        ]
+      },
+      {
+        "heading": "Do I Need To Return My Old Peugeot Engine?",
+        "paragraphs": [
+          "Not necessarily. For a non-exchange engine purchase, you can normally keep your old engine. Some suppliers offer replacement engines on an exchange basis, which may require the old unit to be returned or an additional surcharge to be paid.",
+          "If you arrange fitting separately with a supplier or garage, confirm who will keep, return or dispose of your old engine. Check any collection charges, return requirements and refundable deposits before ordering.",
+          "Do not send your old engine to ENGINED; arrange any return or collection directly with your supplier."
+        ]
+      }
+    ],
+    "closingNote": "ENGINED connects buyers with independent UK engine suppliers. Purchases, warranty, delivery, returns and other terms are agreed directly with your chosen supplier, subject to applicable law.",
+    "displayTitle": "Buying A Peugeot Engine – What To Know Before You Enquire",
+    "intro": "Check guide pricing, included components, delivery arrangements and old-engine return terms before choosing a supplier.",
+    "summaryGuide": {
+      "rows": [
+        {
+          "id": "EH041",
+          "label": "DV6 1.6 HDi"
+        },
+        {
+          "id": "EH040",
+          "label": "DV5 1.5 BlueHDi"
+        },
+        {
+          "id": "EH054",
+          "label": "EP6 1.6 petrol"
+        },
+        {
+          "id": "HUB-0147",
+          "label": "1KR-FE 1.0 petrol"
+        },
+        {
+          "id": "EH042",
+          "label": "DW10 2.0 HDi"
+        }
+      ],
+      "footnote": "These are indicative engine-only starting prices for the selected families, not averages or confirmed offers. Final prices and included components depend on the supplier, specification, condition and availability."
+    }
+  },
+  "additionalFaqs": [
+    {
+      "question": "Does it cost anything to request Peugeot engine quotes?",
+      "answer": "No. Requesting engine quotes through ENGINED is free for buyers and there is no obligation to buy."
+    },
+    {
+      "question": "Can I request a Peugeot engine if it is not listed on this page?",
+      "answer": "Yes. Enter your vehicle registration or provide the model, year and engine details in your enquiry. Suitable suppliers can confirm whether they can source the engine and provide a quote. Availability is not guaranteed."
+    }
+  ],
+  "heldRecords": [
+    {
+      "reason": "EH051 EB2-PURETECH and EH115 PURETECH-EB2: different approved guides; hold both until scope reconciled."
+    },
+    {
+      "reason": "EP6 and Prince overlap; do not duplicate an EP6 price with another Prince row."
+    },
+    {
+      "engine": "PureTech EB2",
+      "reason": "Two existing workbook EB2 hub records have differing guides; verify exact scope before publishing a numeric price."
+    }
+  ],
+  "version": "2.0",
+  "releaseNote": "Staging candidate: reconcile full guide with production compatibility and existing hub routes before replacement. The compact summary uses five approved workbook rows. Existing FAQ text/schema untouched; optional FAQs require separate approval."
+}

@@ -12,7 +12,7 @@ export default function BrandUsedVsRecon({ data, brand }: { data: Data; brand: s
   return (
     <section className="bg-white py-5 sm:py-8">
       <div className="mx-auto max-w-content px-4 sm:px-6 lg:px-8">
-        <h2 className="text-[24px] font-extrabold tracking-tight text-ink-900 sm:text-[28px]">Used or reconditioned {brand} replacement engines?</h2>
+        <h2 className="text-[24px] font-extrabold tracking-tight text-ink-900 sm:text-[28px]">Used Or Reconditioned {brand}  Replacement Engines?</h2>
         <p className="mt-1 text-[13px] text-ink-500">Compare the options, then confirm the engine condition and scope with your supplier.</p>
         <div className="mt-4 grid gap-5 sm:mt-6 lg:grid-cols-2">
           {data.options.slice(0, 2).map((option, index) => {

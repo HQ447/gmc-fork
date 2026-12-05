@@ -4,6 +4,7 @@ import usedVs from "@/data/usedVsReconditioned.json";
 import rawGuides from "@/data/buyersGuides.json";
 import { resolveLinks } from "@/lib/links";
 import warranty from "@/data/warrantyDelivery.json";
+import { capitalizeTitleWords } from "@/lib/presentation";
 
 const guides = resolveLinks(rawGuides);
 
@@ -28,7 +29,7 @@ function InfoCard({ id, title, link, items }: { id?: string; title: string; link
               <span className="grid place-items-center w-12 h-12 rounded-full border border-primary-200 bg-primary-50 text-primary-600 shrink-0">
                 <Icon name={item.icon} className="w-[26px] h-[26px]" />
               </span>
-              <p className="text-[14px] font-bold text-ink-900 leading-snug">{item.title}</p>
+              <p className="text-[14px] font-bold text-ink-900 leading-snug">{capitalizeTitleWords(item.title)}</p>
             </div>
             <div>
               <p className="mt-2 text-[12px] leading-snug text-ink-500">{item.description}</p>

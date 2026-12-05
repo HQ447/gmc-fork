@@ -1,0 +1,153 @@
+{
+  "version": "1.0-rollout",
+  "hubId": "EH054",
+  "hubUrl": "/engines/ep6",
+  "subject": "Peugeot & Citroën EP6",
+  "label": "Before you order",
+  "displayTitle": "Buying A Peugeot & Citroën EP6 Engine – What To Know Before You Enquire",
+  "intro": "Check guide pricing for your vehicle, included components, delivery arrangements and old-engine return terms before choosing a supplier.",
+  "updated": "December 2026",
+  "sections": [
+    {
+      "heading": "How Much Does A Replacement Peugeot & Citroën EP6 Engine Cost?",
+      "paragraphs": [
+        "The exact price depends on your vehicle, generation, engine suffix, condition and supplier. Even vehicles using the same engine family may require different engine assemblies. Compare the guide prices below and request a quote for your exact vehicle."
+      ],
+      "after": [
+        "Enter your registration or provide your exact engine code to request quotes. Confirm fitment, total price and included components with the supplier before buying."
+      ]
+    },
+    {
+      "heading": "What Components Come With A Replacement Peugeot & Citroën EP6 Engine?",
+      "paragraphs": [
+        "A replacement Peugeot & Citroën EP6 engine is typically supplied as a long block, with the cylinder block and cylinder head assembled. Used engines are removed from donor vehicles, often vehicles that were running before dismantling. This does not mean the engine has been independently tested. Donor mileage, service history and testing records may be incomplete or unavailable. Reconditioned engine preparation and testing also vary by supplier."
+      ],
+      "listLabel": "Not normally included in a long-block engine price:",
+      "items": [
+        "Turbocharger, where applicable",
+        "Fuel injectors and high-pressure fuel pump, where applicable",
+        "Ancillaries such as the alternator, starter motor and air-conditioning compressor",
+        "Fitting or installation labour"
+      ],
+      "after": [
+        "Your garage may be able to transfer suitable components from your original engine. Ask the supplier to confirm the exact components, condition, any available history and testing evidence, and the price of any additional parts before you buy."
+      ]
+    },
+    {
+      "heading": "Can I Have My Peugeot & Citroën EP6 Engine Delivered To My Garage?",
+      "paragraphs": [
+        "Yes. You can request delivery directly to your garage or workshop, or another suitable UK address. Arrange delivery directly with your chosen supplier and confirm availability for your postcode.",
+        "Engines are usually transported on a pallet. Check that your garage or delivery address has suitable access and unloading arrangements. Agree delivery charges, timescales and unloading requirements with the supplier before you order."
+      ]
+    },
+    {
+      "heading": "Do I Need To Return My Old Peugeot & Citroën EP6 Engine?",
+      "paragraphs": [
+        "Not necessarily. For a non-exchange engine purchase, you can normally keep your old engine. Some suppliers offer replacement engines on an exchange basis, which may require the old unit to be returned or an additional surcharge to be paid.",
+        "If you arrange fitting separately with a supplier or garage, confirm who will keep, return or dispose of your old engine. Check any collection charges, return requirements and refundable deposits before ordering.",
+        "Do not send your old engine to ENGINED; arrange any return or collection directly with your supplier."
+      ]
+    }
+  ],
+  "rows": [
+    {
+      "id": "EH054-APP0073",
+      "make": "Peugeot",
+      "model": "Peugeot 208",
+      "chassis": "208 · 1.6 GTI · EP6CDTX",
+      "used": 1295,
+      "reconditioned": 1595,
+      "status": "Approved",
+      "scope": "08/12 on (catalogue open end); European catalogue; UK VIN/specification to match; Transverse; 147 (200); Catalogue date window is not a complete production/VIN interval. An open end means open at catalogue compilation, not confirmed manufacture in 2026. Full original code, emissions, gearbox and assembly must match supplier unit. AJ-authorised application guide from A134. Preserve the original base scope: Standard Turbo (THP 150–165). Adjustment £0.",
+      "sourceId": "A134",
+      "modelUrl": "https://www.engined.co.uk/peugeot-engines/208",
+      "applicationCode": "EP6CDTX",
+      "applicationDates": "08/12 on (catalogue open end)",
+      "market": "European catalogue; UK VIN/specification to match",
+      "evidence": "https://www.mann-filter.com/content/dam/mann-filter/communication-media/brochures-catalogs/mann-filter-catalog-cars-transporters-2024-26-interactive.pdf#page=341",
+      "priceBasis": "Application guide from 2 Dec workbook; same-family reuse where applicable, not a confirmed supplier offer",
+      "sourceApproval": "AJ, 2 December 2026: existing guides accepted; same-family application reuse permitted; maximum adjustment £100. This row uses £0 adjustment."
+    },
+    {
+      "id": "EH054-APP0096",
+      "make": "Peugeot",
+      "model": "Peugeot 3008",
+      "chassis": "3008 · 1.6 THP · EP6DT",
+      "used": 1295,
+      "reconditioned": 1595,
+      "status": "Approved",
+      "scope": "06/09-08/16; European catalogue; UK VIN/specification to match; Transverse; 110 (150); Source groups code variants under one model/date row; serial/VIN determines the original revision. Catalogue date window is not a complete production/VIN interval. An open end means open at catalogue compilation, not confirmed manufacture in 2026. Full original code, emissions, gearbox and assembly must match supplier unit. AJ-authorised application guide from A134. Preserve the original base scope: Standard Turbo (THP 150–165). Adjustment £0.",
+      "sourceId": "A134",
+      "modelUrl": "https://www.engined.co.uk/peugeot-engines/3008",
+      "applicationCode": "EP6DT",
+      "applicationDates": "06/09-08/16",
+      "market": "European catalogue; UK VIN/specification to match",
+      "evidence": "https://www.mann-filter.com/content/dam/mann-filter/communication-media/brochures-catalogs/mann-filter-catalog-cars-transporters-2024-26-interactive.pdf#page=345",
+      "priceBasis": "Application guide from 2 Dec workbook; same-family reuse where applicable, not a confirmed supplier offer",
+      "sourceApproval": "AJ, 2 December 2026: existing guides accepted; same-family application reuse permitted; maximum adjustment £100. This row uses £0 adjustment."
+    },
+    {
+      "id": "EH054-APP0083",
+      "make": "Peugeot",
+      "model": "Peugeot 308",
+      "chassis": "308 · 1.6 GTI · EP6CDTX",
+      "used": 1295,
+      "reconditioned": 1595,
+      "status": "Approved",
+      "scope": "08/10-12/14; European catalogue; UK VIN/specification to match; Transverse; 147 (200); Catalogue date window is not a complete production/VIN interval. An open end means open at catalogue compilation, not confirmed manufacture in 2026. Full original code, emissions, gearbox and assembly must match supplier unit. AJ-authorised application guide from A134. Preserve the original base scope: Standard Turbo (THP 150–165). Adjustment £0.",
+      "sourceId": "A134",
+      "modelUrl": "https://www.engined.co.uk/peugeot-engines/308",
+      "applicationCode": "EP6CDTX",
+      "applicationDates": "08/10-12/14",
+      "market": "European catalogue; UK VIN/specification to match",
+      "evidence": "https://www.mann-filter.com/content/dam/mann-filter/communication-media/brochures-catalogs/mann-filter-catalog-cars-transporters-2024-26-interactive.pdf#page=343",
+      "priceBasis": "Application guide from 2 Dec workbook; same-family reuse where applicable, not a confirmed supplier offer",
+      "sourceApproval": "AJ, 2 December 2026: existing guides accepted; same-family application reuse permitted; maximum adjustment £100. This row uses £0 adjustment."
+    },
+    {
+      "id": "EH054-APP0125",
+      "make": "Peugeot",
+      "model": "Peugeot 5008",
+      "chassis": "5008 · 1.6 THP 150 · EP6DT",
+      "used": 1295,
+      "reconditioned": 1595,
+      "status": "Approved",
+      "scope": "02/12-03/17; European catalogue; UK VIN/specification to match; Transverse; 110 (150); Catalogue date window is not a complete production/VIN interval. An open end means open at catalogue compilation, not confirmed manufacture in 2026. Full original code, emissions, gearbox and assembly must match supplier unit. AJ-authorised application guide from A134. Preserve the original base scope: Standard Turbo (THP 150–165). Adjustment £0.",
+      "sourceId": "A134",
+      "modelUrl": "https://www.engined.co.uk/peugeot-engines/5008",
+      "applicationCode": "EP6DT",
+      "applicationDates": "02/12-03/17",
+      "market": "European catalogue; UK VIN/specification to match",
+      "evidence": "https://www.mann-filter.com/content/dam/mann-filter/communication-media/brochures-catalogs/mann-filter-catalog-cars-transporters-2024-26-interactive.pdf#page=348",
+      "priceBasis": "Application guide from 2 Dec workbook; same-family reuse where applicable, not a confirmed supplier offer",
+      "sourceApproval": "AJ, 2 December 2026: existing guides accepted; same-family application reuse permitted; maximum adjustment £100. This row uses £0 adjustment."
+    },
+    {
+      "id": "EH054-APP0113",
+      "make": "Peugeot",
+      "model": "Peugeot 508",
+      "chassis": "508 · 1.6 THP · EP6FDT",
+      "used": 1295,
+      "reconditioned": 1595,
+      "status": "Approved",
+      "scope": "01/12-12/18; European catalogue; UK VIN/specification to match; Transverse; 121 (165); Source groups code variants under one model/date row; serial/VIN determines the original revision. Catalogue date window is not a complete production/VIN interval. An open end means open at catalogue compilation, not confirmed manufacture in 2026. Full original code, emissions, gearbox and assembly must match supplier unit. AJ-authorised application guide from A134. Preserve the original base scope: Standard Turbo (THP 150–165). Adjustment £0.",
+      "sourceId": "A134",
+      "modelUrl": "https://www.engined.co.uk/peugeot-engines/508",
+      "applicationCode": "EP6FDT",
+      "applicationDates": "01/12-12/18",
+      "market": "European catalogue; UK VIN/specification to match",
+      "evidence": "https://www.mann-filter.com/content/dam/mann-filter/communication-media/brochures-catalogs/mann-filter-catalog-cars-transporters-2024-26-interactive.pdf#page=347",
+      "priceBasis": "Application guide from 2 Dec workbook; same-family reuse where applicable, not a confirmed supplier offer",
+      "sourceApproval": "AJ, 2 December 2026: existing guides accepted; same-family application reuse permitted; maximum adjustment £100. This row uses £0 adjustment."
+    }
+  ],
+  "summaryIds": [
+    "EH054-APP0073",
+    "EH054-APP0096",
+    "EH054-APP0083",
+    "EH054-APP0125",
+    "EH054-APP0113"
+  ],
+  "footnote": "December 2026 engine-only guide prices for selected applications. These are starting prices, not averages or confirmed offers. Delivery, fitting and any exchange charges are confirmed by your supplier. Where no approved application price is available, request a quote. A shared engine family does not establish interchangeability; some guides use authorised same-family price reuse. Catalogue applications require UK vehicle specification checks.",
+  "closingNote": "ENGINED connects buyers with independent UK engine suppliers. Purchases, warranty, delivery, returns and other terms are agreed directly with your chosen supplier, subject to applicable law."
+}

@@ -34,6 +34,20 @@ a {
   text-decoration: none;
 }
 
+/* Keep visible page and section titles in title case across the site. */
+h1,
+h2,
+h3,
+h4,
+h5,
+h6 {
+  text-transform: capitalize;
+}
+
+summary {
+  text-transform: capitalize;
+}
+
 ::-webkit-scrollbar {
   width: 10px;
   height: 10px;
@@ -129,7 +143,8 @@ a {
 }
 @media (prefers-reduced-motion: reduce) {
   .hero-float,
-  .brand-marquee { animation: none; }
+  .brand-marquee,
+  .animate-chevron-nudge { animation: none; }
 }
 
 /* hide scrollbars on carousels */
@@ -213,18 +228,335 @@ a {
   }
 }
 
+.model-hero-plate {
+  position: relative;
+  isolation: isolate;
+  overflow: visible;
+  height: 160px;
+  background: radial-gradient(ellipse 66% 23% at 50% 91%, rgba(31, 111, 238, 0.14), transparent 74%);
+}
+
+.model-hero-plate::before {
+  position: absolute;
+  z-index: 0;
+  right: 16%;
+  bottom: 1px;
+  left: 16%;
+  height: 34px;
+  border-radius: 50%;
+  background: radial-gradient(ellipse, rgba(66, 153, 255, 0.2), rgba(31, 94, 220, 0.08) 46%, transparent 74%);
+  content: "";
+  filter: blur(13px);
+  pointer-events: none;
+}
+
+.model-hero-plate::after {
+  position: absolute;
+  z-index: 2;
+  bottom: 7px;
+  left: 50%;
+  width: 66%;
+  height: 22px;
+  border-radius: 50%;
+  background: radial-gradient(ellipse, rgba(0, 3, 10, 0.95) 0%, rgba(0, 5, 15, 0.7) 45%, transparent 75%);
+  content: "";
+  filter: blur(7px);
+  pointer-events: none;
+  transform: translateX(-50%);
+}
+
 .model-hero-car {
   position: absolute;
-  z-index: 50;
+  z-index: 10;
   left: 50%;
-  /* Keep the model car in the same lower plate band as the brand hero. The
-     engine rail owns the upper band, so cards never sit on top of the car. */
-  bottom: clamp(6px, 1.56cqw, 14px);
-  width: min(82%, 520px);
-  height: clamp(120px, 16.67cqw, 150px);
+  bottom: 12px;
+  width: min(104%, 500px);
+  height: 154px;
   transform: translateX(-50%);
   object-fit: contain;
   object-position: center bottom;
+}
+
+.model-hero-title-accent {
+  display: block;
+  width: 132px;
+  height: 18px;
+  margin-top: 4px;
+  overflow: visible;
+  filter: drop-shadow(0 0 5px rgba(59, 130, 246, 0.55));
+}
+
+.model-hero-bullet-disclosure {
+  min-width: 0;
+}
+
+.model-hero-bullet-summary::-webkit-details-marker {
+  display: none;
+}
+
+.model-hero-bullet-summary:focus-visible {
+  outline: 2px solid rgba(96, 165, 250, 0.8);
+  outline-offset: 3px;
+}
+
+.model-hero-bullet-detail {
+  display: block;
+  max-height: 6rem;
+  margin: 3px 0 1px 1.25rem;
+  overflow: hidden;
+  color: rgba(191, 219, 254, 0.76);
+  font-size: 0.92em;
+  line-height: 1.45;
+}
+
+.model-hero-bullet-disclosure[open] .model-hero-bullet-detail {
+  animation: modelBulletReveal 220ms cubic-bezier(0.2, 0.7, 0.2, 1) both;
+}
+
+.hub-hero-after-bullets-clamped {
+  white-space: nowrap;
+  text-overflow: ellipsis;
+}
+
+.hub-hero-after-bullets-measure {
+  position: absolute;
+  inset: 0 0 auto;
+  width: 100%;
+  max-height: none;
+  overflow: visible;
+  pointer-events: none;
+  visibility: hidden;
+}
+
+@keyframes chevronNudge {
+  0%, 100% { transform: translateY(0); }
+  50% { transform: translateY(2px); }
+}
+
+.animate-chevron-nudge {
+  animation: chevronNudge 1.8s ease-in-out infinite;
+}
+
+@keyframes modelBulletReveal {
+  from { max-height: 0; opacity: 0; transform: translateY(-3px); }
+  to { max-height: 6rem; opacity: 1; transform: translateY(0); }
+}
+
+.model-engine-card-face {
+  box-shadow: inset 0 1px 0 rgba(255, 255, 255, 0.22), inset 0 -22px 28px rgba(2, 9, 24, 0.2), inset 0 0 28px rgba(87, 157, 244, 0.1);
+  transition: border-color 220ms ease, box-shadow 220ms ease, background 220ms ease;
+}
+
+.model-engine-card-face-active {
+  box-shadow: inset 0 1px 0 rgba(255, 255, 255, 0.34), inset 0 0 34px rgba(87, 157, 244, 0.2), 0 0 20px -8px rgba(55, 142, 255, 0.78);
+}
+
+.model-engine-card-glow {
+  box-shadow: 0 18px 32px -18px rgba(0, 0, 0, 0.82);
+}
+
+.model-engine-card-glow-active {
+  box-shadow:
+    0 0 0 1px rgba(113, 190, 255, 0.42),
+    0 0 13px rgba(62, 150, 255, 0.75),
+    0 0 36px -5px rgba(35, 112, 255, 0.66),
+    0 24px 42px -20px rgba(0, 0, 0, 0.9);
+}
+
+.model-engine-card-highlight {
+  background:
+    linear-gradient(132deg, rgba(255, 255, 255, 0.24), rgba(255, 255, 255, 0.06) 18%, transparent 42%),
+    radial-gradient(145px 90px at 12% 0%, rgba(111, 186, 255, 0.27), transparent 76%),
+    linear-gradient(180deg, rgba(255, 255, 255, 0.06), transparent 44%);
+  opacity: 0.9;
+}
+
+.model-engine-popular {
+  color: rgba(182, 221, 255, 0.96);
+  font-family: "Segoe Print", "Bradley Hand", "Comic Sans MS", cursive;
+  font-size: 12px;
+  font-style: normal;
+  font-weight: 600;
+  letter-spacing: -0.035em;
+  line-height: 1;
+  opacity: 0;
+  text-shadow: 0 1px 8px rgba(31, 119, 255, 0.76);
+}
+
+.model-engine-popular-active {
+  opacity: 1;
+}
+
+.model-engine-popular-position {
+  top: -32px;
+}
+
+.model-engine-popular-phone-arrow {
+  position: absolute;
+  top: -13px;
+  left: clamp(-65px, -16.5vw, -52px);
+  width: clamp(82px, 26vw, 104px);
+  height: auto;
+  aspect-ratio: 120 / 44;
+  overflow: visible;
+  filter: drop-shadow(0 0 2px rgba(240, 247, 255, 0.55));
+}
+
+.model-engine-popular-phone {
+  top: calc(50% - 117px);
+  right: auto;
+  left: calc(50% + clamp(40px, 16vw, 62px));
+  color: rgba(245, 248, 255, 0.96);
+  font-size: clamp(12px, 3.3vw, 13px);
+  text-shadow: 0 1px 6px rgba(145, 190, 255, 0.46);
+}
+
+.model-engine-popular-arrow {
+  position: absolute;
+  top: 8px;
+  overflow: visible;
+}
+
+.model-engine-popular-arrow-mobile {
+  left: -18px;
+  width: 52px;
+  height: 32px;
+}
+
+.model-engine-popular-arrow-wide {
+  left: -8px;
+  width: 64px;
+  height: 42px;
+}
+
+.model-engine-carousel-arrow {
+  border-color: rgba(125, 183, 244, 0.46);
+  background: rgba(8, 21, 42, 0.72);
+  box-shadow: inset 0 1px 0 rgba(255, 255, 255, 0.12), 0 8px 20px -14px rgba(0, 0, 0, 0.85);
+  backdrop-filter: blur(12px) saturate(130%);
+  -webkit-backdrop-filter: blur(12px) saturate(130%);
+}
+
+.model-engine-carousel-arrow:hover {
+  border-color: rgba(147, 197, 253, 0.74);
+  background: rgba(29, 78, 145, 0.72);
+}
+
+.model-hero-badge {
+  position: relative;
+  isolation: isolate;
+  overflow: hidden;
+  border: 1px solid rgba(163, 205, 252, 0.28);
+  border-radius: 999px;
+  background:
+    radial-gradient(120% 100% at 14% 0%, rgba(164, 211, 255, 0.2), transparent 46%),
+    linear-gradient(118deg, rgba(255, 255, 255, 0.13), rgba(85, 154, 228, 0.055) 42%, rgba(13, 48, 94, 0.3) 100%),
+    rgba(3, 11, 25, 0.46);
+  box-shadow:
+    inset 0 1px 0 rgba(255, 255, 255, 0.25),
+    inset 0 -1px 0 rgba(63, 135, 222, 0.2),
+    inset 0 -16px 28px rgba(1, 7, 18, 0.16),
+    0 10px 24px -20px rgba(0, 0, 0, 0.92),
+    0 0 18px -14px rgba(69, 150, 255, 0.72);
+  backdrop-filter: blur(20px) saturate(160%);
+  -webkit-backdrop-filter: blur(20px) saturate(160%);
+}
+
+.model-hero-badge::before {
+  position: absolute;
+  inset: 0;
+  z-index: -1;
+  background:
+    linear-gradient(103deg, rgba(255, 255, 255, 0.2), transparent 25%, transparent 72%, rgba(115, 188, 255, 0.12)),
+    radial-gradient(80% 20% at 50% 0%, rgba(255, 255, 255, 0.2), transparent 80%);
+  content: "";
+  pointer-events: none;
+}
+
+.model-hero-badge > * {
+  position: relative;
+  z-index: 1;
+}
+
+@media (min-width: 640px) {
+  .model-engine-popular {
+    font-size: 16px;
+  }
+
+  .model-engine-popular-position {
+    top: -40px;
+  }
+
+  .model-hero-plate {
+    height: 190px;
+  }
+
+  .model-hero-car {
+    bottom: -12px;
+    width: min(92%, 620px);
+    height: 160px;
+  }
+}
+
+@media (min-width: 1024px) {
+  .model-hero-title-accent {
+    width: 146px;
+  }
+
+  .model-hero-plate {
+    height: 340px;
+    background: radial-gradient(ellipse 66% 24% at 50% 93%, rgba(31, 111, 238, 0.15), transparent 74%);
+  }
+
+  .model-hero-car {
+    bottom: -14px;
+    width: min(90%, 680px);
+    height: 270px;
+  }
+
+  .model-engine-popular-position {
+    top: -42px;
+  }
+
+  .model-engine-popular-arrow-wide {
+    left: -72px;
+  }
+}
+
+@media (max-width: 639px) {
+  .model-hero-plate {
+    height: 160px;
+  }
+
+  .model-hero-car {
+    bottom: -2px;
+    left: 46%;
+    height: clamp(126px, 39.5vw, 154px);
+  }
+
+  .model-hero-plate::after {
+    top: 0;
+    left: 50%;
+    bottom: 0;
+    width: 100%;
+    height: 100%;
+    background-image: radial-gradient(ellipse at center, rgba(0, 1, 5, 0.98) 0%, rgba(0, 3, 12, 0.88) 40%, rgba(22, 72, 132, 0.5) 72%, transparent 100%),
+      radial-gradient(ellipse at center, rgba(0, 1, 5, 0.98) 0%, rgba(0, 3, 12, 0.9) 40%, rgba(22, 72, 132, 0.52) 72%, transparent 100%);
+    background-position: 55% 80%, 76% 68%;
+    background-size: 50px 15px, 42px 22px;
+    background-repeat: no-repeat;
+    filter: blur(2px);
+  }
+
+  .model-hero-badge {
+    border-radius: 999px;
+  }
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .model-hero-bullet-disclosure[open] .model-hero-bullet-detail {
+    animation: none;
+  }
 }
 
 /* Keep essential-page text aligned and compact without card wrappers. */

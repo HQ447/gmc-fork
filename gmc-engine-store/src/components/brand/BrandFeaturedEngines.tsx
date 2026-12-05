@@ -69,7 +69,7 @@ export default function BrandFeaturedEngines({ data, brand, brandSlug }: { data:
       <div className="mx-auto max-w-content px-4 sm:px-6 lg:px-8">
         <div className="flex flex-col gap-3 sm:flex-row sm:items-end sm:justify-between">
           <div>
-            <h2 className="text-[24px] font-extrabold tracking-tight text-ink-900 sm:text-[28px]">Explore {brand} replacement engine listings</h2>
+            <h2 className="text-[24px] font-extrabold tracking-tight text-ink-900 sm:text-[28px]">Explore {brand}  Replacement Engine Listings</h2>
             <p className="mt-1 text-[13px] text-ink-500">Choose an engine application, then request quotes from suitable UK suppliers.</p>
           </div>
           <Link href={`/${brandSlug}#replacement-engines`} className="inline-flex items-center gap-1.5 text-[13px] font-bold text-primary-700 underline underline-offset-4 hover:text-primary-600">View all listings <Icon name="arrow-right" className="h-4 w-4" /></Link>

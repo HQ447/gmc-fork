@@ -1,0 +1,360 @@
+{
+  "brand": "Renault",
+  "brandUrl": "/renault-engines",
+  "priceGuide": {
+    "heading": "Renault Replacement Engine Price Guide",
+    "intro": "Explore indicative engine-only starting prices for Renault engine families. Select an engine code to view its applications, or request quotes for your exact vehicle.",
+    "columns": [
+      "Engine family",
+      "Used from",
+      "Reconditioned from",
+      "Application note"
+    ],
+    "updated": "December 2026",
+    "footnote": "Engine-only guide prices updated December 2026. These are indicative starting prices, not confirmed offers. Prices vary by exact specification, condition, included components and availability. Delivery, fitting and any exchange charges are confirmed by your chosen supplier. Request a quote where no approved price is shown. Model examples do not establish fitment.",
+    "rows": [
+      {
+        "id": "EH060",
+        "engine": "K9K 1.5 dCi",
+        "used": 750,
+        "reconditioned": 1500,
+        "href": "/engines/k9k",
+        "note": "Confirm exact engine code and application with your supplier.",
+        "stage": "live",
+        "status": "Approved",
+        "sourceIds": [
+          "EH060"
+        ]
+      },
+      {
+        "id": "EH086",
+        "engine": "M9R 2.0 dCi",
+        "used": 1695,
+        "reconditioned": 2495,
+        "href": "/engines/m9r",
+        "note": "Confirm exact engine code and application with your supplier.",
+        "stage": "live",
+        "status": "Approved",
+        "sourceIds": [
+          "EH086"
+        ]
+      },
+      {
+        "id": "EH055",
+        "engine": "H5FT 1.2 TCe",
+        "used": 1495,
+        "reconditioned": 2500,
+        "href": "/engines/h5ft",
+        "note": "Confirm exact engine code and application with your supplier.",
+        "stage": "live",
+        "status": "Approved",
+        "sourceIds": [
+          "EH055"
+        ]
+      },
+      {
+        "id": "HUB-0112",
+        "engine": "K4M 1.6 petrol",
+        "used": 575,
+        "reconditioned": 1350,
+        "href": null,
+        "note": "Confirm exact engine code and application with your supplier.",
+        "stage": "planned",
+        "status": "Approved",
+        "sourceIds": [
+          "HUB-0112"
+        ]
+      },
+      {
+        "id": "EH087",
+        "engine": "M9T 2.3 dCi",
+        "used": 1995,
+        "reconditioned": 2995,
+        "href": "/engines/m9t",
+        "note": "Confirm exact engine code and application with your supplier.",
+        "stage": "live",
+        "status": "Approved",
+        "sourceIds": [
+          "EH087"
+        ]
+      },
+      {
+        "id": "EH116",
+        "engine": "R9M",
+        "used": 1295,
+        "reconditioned": 2150,
+        "href": "/engines/r9m",
+        "note": "Confirm exact engine code and application with your supplier.",
+        "stage": "live",
+        "status": "Approved",
+        "sourceIds": [
+          "EH116"
+        ]
+      },
+      {
+        "id": "HUB-0043",
+        "engine": "G9T 2.2",
+        "used": 1100,
+        "reconditioned": 2100,
+        "href": null,
+        "note": "Confirm exact engine code and application with your supplier.",
+        "stage": "planned",
+        "status": "Approved",
+        "sourceIds": [
+          "HUB-0043"
+        ]
+      },
+      {
+        "id": "HUB-0104",
+        "engine": "D4F",
+        "used": null,
+        "reconditioned": null,
+        "href": null,
+        "note": "Specialist enquiry; no approved numerical guide.",
+        "stage": "planned",
+        "status": "(Estimated)",
+        "sourceIds": [
+          "HUB-0104"
+        ]
+      },
+      {
+        "id": "HUB-0105",
+        "engine": "D7F",
+        "used": null,
+        "reconditioned": null,
+        "href": null,
+        "note": "Specialist enquiry; no approved numerical guide.",
+        "stage": "planned",
+        "status": "(Estimated)",
+        "sourceIds": [
+          "HUB-0105"
+        ]
+      },
+      {
+        "id": "HUB-0106",
+        "engine": "F4R",
+        "used": null,
+        "reconditioned": null,
+        "href": null,
+        "note": "Specialist enquiry; no approved numerical guide.",
+        "stage": "planned",
+        "status": "(Estimated)",
+        "sourceIds": [
+          "HUB-0106"
+        ]
+      },
+      {
+        "id": "HUB-0107",
+        "engine": "F9Q",
+        "used": 675,
+        "reconditioned": 1500,
+        "href": null,
+        "note": "Confirm exact engine code and application with your supplier.",
+        "stage": "planned",
+        "status": "Approved",
+        "sourceIds": [
+          "HUB-0107"
+        ]
+      },
+      {
+        "id": "HUB-0108",
+        "engine": "G9U",
+        "used": 1100,
+        "reconditioned": 2100,
+        "href": null,
+        "note": "Confirm exact engine code and application with your supplier.",
+        "stage": "planned",
+        "status": "Approved",
+        "sourceIds": [
+          "HUB-0108"
+        ]
+      },
+      {
+        "id": "HUB-0109",
+        "engine": "H4Bt",
+        "used": 800,
+        "reconditioned": 1650,
+        "href": null,
+        "note": "Confirm exact engine code and application with your supplier.",
+        "stage": "planned",
+        "status": "Approved",
+        "sourceIds": [
+          "HUB-0109"
+        ]
+      },
+      {
+        "id": "HUB-0110",
+        "engine": "H4D",
+        "used": 950,
+        "reconditioned": 1775,
+        "href": null,
+        "note": "Confirm exact engine code and application with your supplier.",
+        "stage": "planned",
+        "status": "Approved",
+        "sourceIds": [
+          "HUB-0110"
+        ]
+      },
+      {
+        "id": "HUB-0111",
+        "engine": "H4M",
+        "used": 950,
+        "reconditioned": 1775,
+        "href": null,
+        "note": "Confirm exact engine code and application with your supplier.",
+        "stage": "planned",
+        "status": "Approved",
+        "sourceIds": [
+          "HUB-0111"
+        ]
+      },
+      {
+        "id": "HUB-0113",
+        "engine": "M4R",
+        "used": 825,
+        "reconditioned": 1700,
+        "href": null,
+        "note": "Confirm exact engine code and application with your supplier.",
+        "stage": "planned",
+        "status": "Approved",
+        "sourceIds": [
+          "HUB-0113"
+        ]
+      },
+      {
+        "id": "HUB-0114",
+        "engine": "M5Pt",
+        "used": 1350,
+        "reconditioned": 2350,
+        "href": null,
+        "note": "Confirm exact engine code and application with your supplier.",
+        "stage": "planned",
+        "status": "Approved",
+        "sourceIds": [
+          "HUB-0114"
+        ]
+      },
+      {
+        "id": "HUB-0090",
+        "engine": "R9N",
+        "used": 1525,
+        "reconditioned": 2600,
+        "href": null,
+        "note": "Confirm exact engine code and application with your supplier.",
+        "stage": "planned",
+        "status": "Approved",
+        "sourceIds": [
+          "HUB-0090"
+        ]
+      },
+      {
+        "id": "HOLD-renault-01",
+        "engine": "Energy TCe (other applications)",
+        "used": null,
+        "reconditioned": null,
+        "href": null,
+        "note": "Request a supplier quote for your exact engine specification.",
+        "stage": "review",
+        "status": "Quote only",
+        "sourceIds": []
+      }
+    ]
+  },
+  "beforeYouOrder": {
+    "label": "Before you order",
+    "sections": [
+      {
+        "heading": "How Much Does A Replacement Renault Engine Cost?",
+        "paragraphs": [
+          "Prices vary by engine code, specification, condition and supplier. The table below compares five selected engine families. Check the total price and what is included in your supplier’s quote before buying."
+        ],
+        "after": [
+          "For more Renault engine families, see the full engine price guide above. Enter your registration or provide your engine code to request quotes."
+        ]
+      },
+      {
+        "heading": "What Components Come With A Replacement Renault Engine?",
+        "paragraphs": [
+          "A replacement Renault engine is typically supplied as a long block, with the cylinder block and cylinder head assembled. Used engines are removed from donor vehicles, often vehicles that were running before dismantling. This does not mean the engine has been independently tested. Donor mileage, service history and testing records may be incomplete or unavailable. Reconditioned engine preparation and testing also vary by supplier."
+        ],
+        "listLabel": "Not normally included in a long-block engine price:",
+        "items": [
+          "Turbocharger, where applicable",
+          "Fuel injectors and high-pressure fuel pump, where applicable",
+          "Ancillaries such as the alternator, starter motor and air-conditioning compressor",
+          "Fitting or installation labour"
+        ],
+        "after": [
+          "Your garage may be able to transfer suitable components from your original engine. Ask the supplier to confirm the exact components, condition, any available history and testing evidence, and the price of any additional parts before you buy."
+        ]
+      },
+      {
+        "heading": "Can I Have My Renault Engine Delivered To My Garage?",
+        "paragraphs": [
+          "Yes. You can request delivery directly to your garage or workshop, or another suitable UK address. Arrange delivery directly with your chosen supplier and confirm availability for your postcode.",
+          "Engines are usually transported on a pallet. Check that your garage or delivery address has suitable access and unloading arrangements. Agree delivery charges, timescales and unloading requirements with the supplier before you order."
+        ]
+      },
+      {
+        "heading": "Do I Need To Return My Old Renault Engine?",
+        "paragraphs": [
+          "Not necessarily. For a non-exchange engine purchase, you can normally keep your old engine. Some suppliers offer replacement engines on an exchange basis, which may require the old unit to be returned or an additional surcharge to be paid.",
+          "If you arrange fitting separately with a supplier or garage, confirm who will keep, return or dispose of your old engine. Check any collection charges, return requirements and refundable deposits before ordering.",
+          "Do not send your old engine to ENGINED; arrange any return or collection directly with your supplier."
+        ]
+      }
+    ],
+    "closingNote": "ENGINED connects buyers with independent UK engine suppliers. Purchases, warranty, delivery, returns and other terms are agreed directly with your chosen supplier, subject to applicable law.",
+    "displayTitle": "Buying A Renault Engine – What To Know Before You Enquire",
+    "intro": "Check guide pricing, included components, delivery arrangements and old-engine return terms before choosing a supplier.",
+    "summaryGuide": {
+      "rows": [
+        {
+          "id": "EH060",
+          "label": "K9K 1.5 dCi"
+        },
+        {
+          "id": "EH086",
+          "label": "M9R 2.0 dCi"
+        },
+        {
+          "id": "EH055",
+          "label": "H5FT 1.2 TCe"
+        },
+        {
+          "id": "HUB-0112",
+          "label": "K4M 1.6 petrol"
+        },
+        {
+          "id": "EH087",
+          "label": "M9T 2.3 dCi"
+        }
+      ],
+      "footnote": "These are indicative engine-only starting prices for the selected families, not averages or confirmed offers. Final prices and included components depend on the supplier, specification, condition and availability."
+    }
+  },
+  "additionalFaqs": [
+    {
+      "question": "Does it cost anything to request Renault engine quotes?",
+      "answer": "No. Requesting engine quotes through ENGINED is free for buyers and there is no obligation to buy."
+    },
+    {
+      "question": "Can I request a Renault engine if it is not listed on this page?",
+      "answer": "Yes. Enter your vehicle registration or provide the model, year and engine details in your enquiry. Suitable suppliers can confirm whether they can source the engine and provide a quote. Availability is not guaranteed."
+    }
+  ],
+  "heldRecords": [
+    {
+      "reason": "Energy TCe generic EH053 may overlap H5FT; retain as distinct only if production scope differs."
+    },
+    {
+      "reason": "HR10DDT/H4D family alias overlap; use Renault H4D source for Renault; do not double count."
+    },
+    {
+      "engine": "Energy TCe (other applications)",
+      "reason": "Confirm exact engine code and avoid overlap with H5FT / H4D."
+    }
+  ],
+  "version": "2.0",
+  "releaseNote": "Staging candidate: reconcile full guide with production compatibility and existing hub routes before replacement. The compact summary uses five approved workbook rows. Existing FAQ text/schema untouched; optional FAQs require separate approval."
+}

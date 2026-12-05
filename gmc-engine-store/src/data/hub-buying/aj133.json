@@ -1,0 +1,153 @@
+{
+  "version": "1.0-rollout",
+  "hubId": "EH021",
+  "hubUrl": "/engines/aj133",
+  "subject": "Jaguar AJ133",
+  "label": "Before you order",
+  "displayTitle": "Buying A Jaguar AJ133 Engine – What To Know Before You Enquire",
+  "intro": "Check guide pricing for your vehicle, included components, delivery arrangements and old-engine return terms before choosing a supplier.",
+  "updated": "December 2026",
+  "sections": [
+    {
+      "heading": "How Much Does A Replacement Jaguar AJ133 Engine Cost?",
+      "paragraphs": [
+        "The exact price depends on your vehicle, generation, engine suffix, condition and supplier. Even vehicles using the same engine family may require different engine assemblies. Compare the guide prices below and request a quote for your exact vehicle."
+      ],
+      "after": [
+        "Enter your registration or provide your exact engine code to request quotes. Confirm fitment, total price and included components with the supplier before buying."
+      ]
+    },
+    {
+      "heading": "What Components Come With A Replacement Jaguar AJ133 Engine?",
+      "paragraphs": [
+        "A replacement Jaguar AJ133 engine is typically supplied as a long block, with the cylinder block and cylinder head assembled. Used engines are removed from donor vehicles, often vehicles that were running before dismantling. This does not mean the engine has been independently tested. Donor mileage, service history and testing records may be incomplete or unavailable. Reconditioned engine preparation and testing also vary by supplier."
+      ],
+      "listLabel": "Not normally included in a long-block engine price:",
+      "items": [
+        "Turbocharger, where applicable",
+        "Fuel injectors and high-pressure fuel pump, where applicable",
+        "Ancillaries such as the alternator, starter motor and air-conditioning compressor",
+        "Fitting or installation labour"
+      ],
+      "after": [
+        "Your garage may be able to transfer suitable components from your original engine. Ask the supplier to confirm the exact components, condition, any available history and testing evidence, and the price of any additional parts before you buy."
+      ]
+    },
+    {
+      "heading": "Can I Have My Jaguar AJ133 Engine Delivered To My Garage?",
+      "paragraphs": [
+        "Yes. You can request delivery directly to your garage or workshop, or another suitable UK address. Arrange delivery directly with your chosen supplier and confirm availability for your postcode.",
+        "Engines are usually transported on a pallet. Check that your garage or delivery address has suitable access and unloading arrangements. Agree delivery charges, timescales and unloading requirements with the supplier before you order."
+      ]
+    },
+    {
+      "heading": "Do I Need To Return My Old Jaguar AJ133 Engine?",
+      "paragraphs": [
+        "Not necessarily. For a non-exchange engine purchase, you can normally keep your old engine. Some suppliers offer replacement engines on an exchange basis, which may require the old unit to be returned or an additional surcharge to be paid.",
+        "If you arrange fitting separately with a supplier or garage, confirm who will keep, return or dispose of your old engine. Check any collection charges, return requirements and refundable deposits before ordering.",
+        "Do not send your old engine to ENGINED; arrange any return or collection directly with your supplier."
+      ]
+    }
+  ],
+  "rows": [
+    {
+      "id": "EH021-APP0008",
+      "make": "Jaguar",
+      "model": "Jaguar XF",
+      "chassis": "X250 · 5.0 V8 (X250) · 508PN(AJ133)",
+      "used": 3200,
+      "reconditioned": 5200,
+      "status": "Approved",
+      "scope": "03/09-04/15; European catalogue; UK VIN/specification to match; Longitudinal; 283 (385); Catalogue date window is not a complete production/VIN interval. An open end means open at catalogue compilation, not confirmed manufacture in 2026. Full original code, emissions, gearbox and assembly must match supplier unit. AJ-authorised application guide from A066. Preserve the original base scope: Jaguar XF (X250) 2009-2015. Adjustment £0.",
+      "sourceId": "A066",
+      "modelUrl": "https://www.engined.co.uk/jaguar-engines/xf",
+      "applicationCode": "508PN(AJ133)",
+      "applicationDates": "03/09-04/15",
+      "market": "European catalogue; UK VIN/specification to match",
+      "evidence": "https://www.mann-filter.com/content/dam/mann-filter/communication-media/brochures-catalogs/mann-filter-catalog-cars-transporters-2024-26-interactive.pdf#page=219",
+      "priceBasis": "Application guide from 2 Dec workbook; same-family reuse where applicable, not a confirmed supplier offer",
+      "sourceApproval": "AJ, 2 December 2026: existing guides accepted; same-family application reuse permitted; maximum adjustment £100. This row uses £0 adjustment."
+    },
+    {
+      "id": "EH021-APP0016",
+      "make": "Jaguar",
+      "model": "Jaguar XJ",
+      "chassis": "X351 · 5.0 V8 · 508PN(AJ133)",
+      "used": 3500,
+      "reconditioned": 5500,
+      "status": "Approved",
+      "scope": "10/09 on (catalogue open end); European catalogue; UK VIN/specification to match; Longitudinal; 283 (385); Catalogue date window is not a complete production/VIN interval. An open end means open at catalogue compilation, not confirmed manufacture in 2026. Full original code, emissions, gearbox and assembly must match supplier unit. AJ-authorised application guide from A067. Preserve the original base scope: Jaguar XJ (X351) 2009-present. Adjustment £0.",
+      "sourceId": "A067",
+      "modelUrl": "https://www.engined.co.uk/jaguar-engines/xj",
+      "applicationCode": "508PN(AJ133)",
+      "applicationDates": "10/09 on (catalogue open end)",
+      "market": "European catalogue; UK VIN/specification to match",
+      "evidence": "https://www.mann-filter.com/content/dam/mann-filter/communication-media/brochures-catalogs/mann-filter-catalog-cars-transporters-2024-26-interactive.pdf#page=221",
+      "priceBasis": "Application guide from 2 Dec workbook; same-family reuse where applicable, not a confirmed supplier offer",
+      "sourceApproval": "AJ, 2 December 2026: existing guides accepted; same-family application reuse permitted; maximum adjustment £100. This row uses £0 adjustment."
+    },
+    {
+      "id": "EH021-APP0017",
+      "make": "Jaguar",
+      "model": "Jaguar XK",
+      "chassis": "X150 · 5.0 V8 (XK) · 508PN(AJ133)",
+      "used": 3500,
+      "reconditioned": 5800,
+      "status": "Approved",
+      "scope": "01/09-07/14; European catalogue; UK VIN/specification to match; Longitudinal; 283 (385); Catalogue date window is not a complete production/VIN interval. An open end means open at catalogue compilation, not confirmed manufacture in 2026. Full original code, emissions, gearbox and assembly must match supplier unit. AJ-authorised application guide from A068. Preserve the original base scope: Jaguar XK / XKR (X150) 2009-2014. Adjustment £0.",
+      "sourceId": "A068",
+      "modelUrl": "https://www.engined.co.uk/jaguar-engines/xk",
+      "applicationCode": "508PN(AJ133)",
+      "applicationDates": "01/09-07/14",
+      "market": "European catalogue; UK VIN/specification to match",
+      "evidence": "https://www.mann-filter.com/content/dam/mann-filter/communication-media/brochures-catalogs/mann-filter-catalog-cars-transporters-2024-26-interactive.pdf#page=221",
+      "priceBasis": "Application guide from 2 Dec workbook; same-family reuse where applicable, not a confirmed supplier offer",
+      "sourceApproval": "AJ, 2 December 2026: existing guides accepted; same-family application reuse permitted; maximum adjustment £100. This row uses £0 adjustment."
+    },
+    {
+      "id": "EH021-APP0012",
+      "make": "Jaguar",
+      "model": "Jaguar XJ",
+      "chassis": "X351 · 5.0 V8 · 508PS(AJ133)",
+      "used": 4000,
+      "reconditioned": 6000,
+      "status": "Approved",
+      "scope": "06/17 on (catalogue open end); European catalogue; UK VIN/specification to match; Longitudinal; 423 (575); Catalogue date window is not a complete production/VIN interval. An open end means open at catalogue compilation, not confirmed manufacture in 2026. Full original code, emissions, gearbox and assembly must match supplier unit. AJ-authorised application guide from A069. Preserve the original base scope: Jaguar F-Type (X152) 2013-present. Adjustment £0.",
+      "sourceId": "A069",
+      "modelUrl": "https://www.engined.co.uk/jaguar-engines/xj",
+      "applicationCode": "508PS(AJ133)",
+      "applicationDates": "06/17 on (catalogue open end)",
+      "market": "European catalogue; UK VIN/specification to match",
+      "evidence": "https://www.mann-filter.com/content/dam/mann-filter/communication-media/brochures-catalogs/mann-filter-catalog-cars-transporters-2024-26-interactive.pdf#page=220",
+      "priceBasis": "Application guide from 2 Dec workbook; same-family reuse where applicable, not a confirmed supplier offer",
+      "sourceApproval": "AJ, 2 December 2026: existing guides accepted; same-family application reuse permitted; maximum adjustment £100. This row uses £0 adjustment."
+    },
+    {
+      "id": "EH021-APP0024",
+      "make": "Land Rover",
+      "model": "Land Rover Range Rover",
+      "chassis": "L322 · 5.0 V8 Supercharged (LM / L322) · 508PS(AJ133)",
+      "used": null,
+      "reconditioned": 8625,
+      "status": "Approved",
+      "scope": "09/09-08/12; European catalogue; UK VIN/specification to match; Longitudinal; 375 (510); Catalogue date window is not a complete production/VIN interval. An open end means open at catalogue compilation, not confirmed manufacture in 2026. Full original code, emissions, gearbox and assembly must match supplier unit. AJ-authorised application guide from Q071b. Preserve the original base scope: 508PS, Range Rover L322 5.0 supercharged V8, 2009-2012. Adjustment £0.",
+      "sourceId": "Q071b",
+      "modelUrl": "https://www.engined.co.uk/land-rover-engines/range-rover-l322",
+      "applicationCode": "508PS(AJ133)",
+      "applicationDates": "09/09-08/12",
+      "market": "European catalogue; UK VIN/specification to match",
+      "evidence": "https://www.mann-filter.com/content/dam/mann-filter/communication-media/brochures-catalogs/mann-filter-catalog-cars-transporters-2024-26-interactive.pdf#page=242",
+      "priceBasis": "Application guide from 2 Dec workbook; same-family reuse where applicable, not a confirmed supplier offer",
+      "sourceApproval": "AJ, 2 December 2026: existing guides accepted; same-family application reuse permitted; maximum adjustment £100. This row uses £0 adjustment."
+    }
+  ],
+  "summaryIds": [
+    "EH021-APP0008",
+    "EH021-APP0016",
+    "EH021-APP0017",
+    "EH021-APP0012",
+    "EH021-APP0024"
+  ],
+  "footnote": "December 2026 engine-only guide prices for selected applications. These are starting prices, not averages or confirmed offers. Delivery, fitting and any exchange charges are confirmed by your supplier. Where no approved application price is available, request a quote. A shared engine family does not establish interchangeability; some guides use authorised same-family price reuse. Catalogue applications require UK vehicle specification checks.",
+  "closingNote": "ENGINED connects buyers with independent UK engine suppliers. Purchases, warranty, delivery, returns and other terms are agreed directly with your chosen supplier, subject to applicable law."
+}

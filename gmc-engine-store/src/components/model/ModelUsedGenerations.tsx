@@ -1,5 +1,6 @@
 import Icon from "../Icon";
 import type { ModelPageData } from "@/lib/model";
+import { formatEngineConditionText } from "@/lib/presentation";
 
 export default function ModelUsedGenerations({ usedVsRecon, generations }: { usedVsRecon: ModelPageData["usedVsRecon"]; generations: ModelPageData["generations"] }) {
   return (
@@ -10,14 +11,14 @@ export default function ModelUsedGenerations({ usedVsRecon, generations }: { use
           <div className="rounded-xl border border-line dark:border-white/10 bg-[#f7f9fc] dark:bg-[#0a1120] p-6 sm:p-7">
             <div className="flex items-start gap-3">
               <span className="grid h-9 w-9 shrink-0 place-items-center rounded-lg bg-primary-600 text-white"><Icon name="help" className="w-5 h-5" /></span>
-              <h2 className="text-[18px] sm:text-[20px] font-extrabold tracking-tight text-ink-900 dark:text-white">{usedVsRecon.title}</h2>
+              <h2 className="text-[18px] sm:text-[20px] font-extrabold tracking-tight text-ink-900 dark:text-white">{formatEngineConditionText(usedVsRecon.title)}</h2>
             </div>
             <div className="mt-5 space-y-5">
               {usedVsRecon.options.map((o) => (
                 <div key={o.title}>
                   <div className="flex items-center gap-3">
                     <span className="grid h-11 w-11 shrink-0 place-items-center rounded-xl bg-primary-600 text-white"><Icon name={o.icon} className="w-6 h-6" /></span>
-                    <p className="text-[14px] font-bold text-primary-600 dark:text-primary-400">{o.title}</p>
+                    <p className="text-[14px] font-bold text-primary-600 dark:text-primary-400">{formatEngineConditionText(o.title)}</p>
                   </div>
                   <p className="mt-2.5 text-[12.5px] leading-relaxed text-ink-500 dark:text-white/60">{o.text}</p>
                 </div>

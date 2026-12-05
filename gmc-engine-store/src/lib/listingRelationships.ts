@@ -94,7 +94,7 @@ function readListings(): ListingReference[] {
 
 function modelReferences(): ModelReference[] {
   if (modelCache) return modelCache;
-  modelCache = (Object.values(modelPage) as any[]).map((model) => ({
+  modelCache = Object.values(modelPage as Record<string, any>).map((model) => ({
     brandSlug: model.brandSlug,
     modelSlug: model.slug,
     href: `/${model.brandSlug}/${model.slug}`,
@@ -123,6 +123,62 @@ function modelAliases(model: ModelReference): string[] {
   };
   aliases.push(...(known[model.modelSlug] ?? []));
   return [...new Set(aliases.map(compact).filter(Boolean))];
+}
+
+let heroBulletModelPrefixes: { model: ModelReference; pattern: RegExp; sortLength: number }[] | undefined;
+
+function heroBulletPrefixPattern(prefix: string): RegExp {
+  const tokens = compact(prefix).split("-").filter(Boolean);
+  const flexibleSeparators = "[\\s\\-‐‑‒–—]*";
+  const words = tokens.join(flexibleSeparators);
+  return new RegExp(`^(${words})(?=$|[^a-z0-9])`, "i");
+}
+
+/** Match the vehicle-name prefix in a hub hero bullet, adding a route only when one exists. */
+export function modelLinkForHeroBullet(label: string): { text: string; href?: string } | undefined {
+  if (!heroBulletModelPrefixes) {
+    heroBulletModelPrefixes = modelReferences()
+      .flatMap((model) => {
+        const brands = [model.brandName];
+        if (model.brandSlug === "volkswagen-engines") brands.push("VW");
+        if (model.brandSlug === "mercedes-benz-engines") brands.push("Mercedes");
+        const prefixes = brands.flatMap((brand) => modelAliases(model).map((alias) => `${brand} ${alias}`));
+        return [...new Set(prefixes.map((prefix) => compact(prefix)))].map((prefix) => ({
+          model,
+          pattern: heroBulletPrefixPattern(prefix),
+          sortLength: prefix.length,
+        }));
+      })
+      .sort((a, b) => b.sortLength - a.sortLength);
+  }
+
+  for (const { model, pattern } of heroBulletModelPrefixes) {
+    const matched = label.match(pattern)?.[1];
+    if (matched) return { text: matched, href: model.href };
+  }
+
+  // Keep unmatched model names eligible for accent styling without inventing a
+  // destination. When a model route is absent, use the longest known make and
+  // stop its vehicle name at the first engine-size/specification marker.
+  const makes = [...new Set(Object.values(brandPage as Record<string, any>)
+    .map((brand) => String(brand.hero?.brand ?? ""))
+    .filter(Boolean))]
+    .sort((a, b) => b.length - a.length);
+  makes.push("VW");
+
+  const fallbackMake = makes.find((make) => {
+    const matchedMake = label.slice(0, make.length);
+    const boundary = label[make.length];
+    return matchedMake.toLowerCase() === make.toLowerCase() && (!boundary || /\s/.test(boundary));
+  }) ?? label.match(/^\S+/)?.[0];
+  if (!fallbackMake) return undefined;
+
+  const remainder = label.slice(fallbackMake.length).trimStart();
+  const specStart = remainder.search(/\s+\d+(?:\.\d+)?(?:\s|$)|\s*[([]/);
+  const vehicleName = (specStart > 0 ? remainder.slice(0, specStart) : remainder.split(/\s+/)[0]).trim();
+  if (vehicleName) return { text: label.slice(0, label.length - remainder.length + vehicleName.length) };
+
+  return undefined;
 }
 
 function phraseInText(text: string, phrase: string): boolean {
@@ -192,6 +248,9 @@ export function withModelEngineRowLinks<T extends ModelEngineRow>(rows: T[], lis
   };
 
   return rows.map((row) => {
+    if ((row as T & { suppressEngineLink?: boolean }).suppressEngineLink) {
+      return { ...row, variantHref: undefined, codeHref: undefined, engineHref: undefined };
+    }
     const requestedCodes = row.code.split(/[,&/]+/).map(codeKey).filter(Boolean);
     const codeListings = listings.filter((listing) => {
       const listingCodes = [listing.engineCode, ...(listing.engineSlug.match(/[a-z]+\d+[a-z0-9]*/gi) ?? [])].map(codeKey);
@@ -234,6 +293,20 @@ export function modelLinksForCompatibility(brandName: string, modelName: string)
     return rowParts.some((part) => aliases.some((alias) => part === alias));
   });
   return candidates.filter((model, index) => candidates.findIndex((item) => item.href === model.href) === index);
+}
+
+/** Resolve a hub model row using its associated listing when the hub's make is insufficient. */
+export function modelLinksForHubCompatibility(brandName: string, modelName: string, rowHref?: string): ModelReference[] {
+  const directMatches = modelLinksForCompatibility(brandName, modelName);
+  if (directMatches.length) return directMatches;
+
+  const listingRoute = rowHref?.match(/^\/engines\/([^/]+)\/([^/]+)\/?$/);
+  if (!listingRoute) return [];
+
+  const listingModel = getModelForListing(listingRoute[1], listingRoute[2]);
+  if (!listingModel) return [];
+  const rowParts = modelName.split(/[&/]/).map(compact).filter(Boolean);
+  return modelAliases(listingModel).some((alias) => rowParts.includes(alias)) ? [listingModel] : [];
 }
 
 export function listingForChassis(listings: ListingReference[], chassis: string): ListingReference | undefined {

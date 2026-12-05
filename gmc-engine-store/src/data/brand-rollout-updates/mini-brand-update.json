@@ -1,0 +1,232 @@
+{
+  "brand": "MINI",
+  "brandUrl": "/mini-engines",
+  "priceGuide": {
+    "heading": "MINI Replacement Engine Price Guide",
+    "intro": "Explore indicative engine-only starting prices for MINI engine families. Select an engine code to view its applications, or request quotes for your exact vehicle.",
+    "columns": [
+      "Engine family",
+      "Used from",
+      "Reconditioned from",
+      "Application note"
+    ],
+    "updated": "December 2026",
+    "footnote": "Engine-only guide prices updated December 2026. These are indicative starting prices, not confirmed offers. Prices vary by exact specification, condition, included components and availability. Delivery, fitting and any exchange charges are confirmed by your chosen supplier. Request a quote where no approved price is shown. Model examples do not establish fitment.",
+    "rows": [
+      {
+        "id": "EH026",
+        "engine": "B37 1.5 diesel",
+        "used": 1530,
+        "reconditioned": 2250,
+        "href": "/engines/b37",
+        "note": "Confirm exact engine code and application with your supplier.",
+        "stage": "live",
+        "status": "Approved",
+        "sourceIds": [
+          "EH026"
+        ]
+      },
+      {
+        "id": "EH027",
+        "engine": "B38 1.5 petrol",
+        "used": 1705,
+        "reconditioned": 2340,
+        "href": "/engines/b38",
+        "note": "Confirm exact engine code and application with your supplier.",
+        "stage": "live",
+        "status": "Approved",
+        "sourceIds": [
+          "EH027"
+        ]
+      },
+      {
+        "id": "EH128",
+        "engine": "Tritec petrol",
+        "used": 750,
+        "reconditioned": 1500,
+        "href": "/engines/tritec",
+        "note": "Confirm exact engine code and application with your supplier.",
+        "stage": "live",
+        "status": "Approved",
+        "sourceIds": [
+          "EH128"
+        ]
+      },
+      {
+        "id": "EH113",
+        "engine": "Prince petrol",
+        "used": 1650,
+        "reconditioned": 2500,
+        "href": "/engines/prince",
+        "note": "Confirm exact engine code and application with your supplier.",
+        "stage": "live",
+        "status": "Approved",
+        "sourceIds": [
+          "EH113"
+        ]
+      },
+      {
+        "id": "HUB-0149",
+        "engine": "1ND-TV 1.4 diesel",
+        "used": 675,
+        "reconditioned": 1450,
+        "href": null,
+        "note": "Confirm exact engine code and application with your supplier.",
+        "stage": "planned",
+        "status": "Approved",
+        "sourceIds": [
+          "HUB-0149"
+        ]
+      },
+      {
+        "id": "EH029",
+        "engine": "B47-B48-MINI",
+        "used": 2495,
+        "reconditioned": 3200,
+        "href": "/engines/b47-b48-mini",
+        "note": "Confirm exact engine code and application with your supplier.",
+        "stage": "live",
+        "status": "Approved",
+        "sourceIds": [
+          "EH029"
+        ]
+      },
+      {
+        "id": "HUB-0101",
+        "engine": "EP3",
+        "used": 650,
+        "reconditioned": 1350,
+        "href": null,
+        "note": "Confirm exact engine code and application with your supplier.",
+        "stage": "planned",
+        "status": "Approved",
+        "sourceIds": [
+          "HUB-0101"
+        ]
+      },
+      {
+        "id": "HOLD-mini-01",
+        "engine": "B47 2.0 diesel",
+        "used": null,
+        "reconditioned": null,
+        "href": null,
+        "note": "Request a supplier quote for your exact engine specification.",
+        "stage": "review",
+        "status": "Quote only",
+        "sourceIds": []
+      },
+      {
+        "id": "HOLD-mini-02",
+        "engine": "B48 2.0 petrol",
+        "used": null,
+        "reconditioned": null,
+        "href": null,
+        "note": "Request a supplier quote for your exact engine specification.",
+        "stage": "review",
+        "status": "Quote only",
+        "sourceIds": []
+      }
+    ]
+  },
+  "beforeYouOrder": {
+    "label": "Before you order",
+    "sections": [
+      {
+        "heading": "How Much Does A Replacement MINI Engine Cost?",
+        "paragraphs": [
+          "Prices vary by engine code, specification, condition and supplier. The table below compares five selected engine families. Check the total price and what is included in your supplier’s quote before buying."
+        ],
+        "after": [
+          "For more MINI engine families, see the full engine price guide above. Enter your registration or provide your engine code to request quotes."
+        ]
+      },
+      {
+        "heading": "What Components Come With A Replacement MINI Engine?",
+        "paragraphs": [
+          "A replacement MINI engine is typically supplied as a long block, with the cylinder block and cylinder head assembled. Used engines are removed from donor vehicles, often vehicles that were running before dismantling. This does not mean the engine has been independently tested. Donor mileage, service history and testing records may be incomplete or unavailable. Reconditioned engine preparation and testing also vary by supplier."
+        ],
+        "listLabel": "Not normally included in a long-block engine price:",
+        "items": [
+          "Turbocharger, where applicable",
+          "Fuel injectors and high-pressure fuel pump, where applicable",
+          "Ancillaries such as the alternator, starter motor and air-conditioning compressor",
+          "Fitting or installation labour"
+        ],
+        "after": [
+          "Your garage may be able to transfer suitable components from your original engine. Ask the supplier to confirm the exact components, condition, any available history and testing evidence, and the price of any additional parts before you buy."
+        ]
+      },
+      {
+        "heading": "Can I Have My MINI Engine Delivered To My Garage?",
+        "paragraphs": [
+          "Yes. You can request delivery directly to your garage or workshop, or another suitable UK address. Arrange delivery directly with your chosen supplier and confirm availability for your postcode.",
+          "Engines are usually transported on a pallet. Check that your garage or delivery address has suitable access and unloading arrangements. Agree delivery charges, timescales and unloading requirements with the supplier before you order."
+        ]
+      },
+      {
+        "heading": "Do I Need To Return My Old MINI Engine?",
+        "paragraphs": [
+          "Not necessarily. For a non-exchange engine purchase, you can normally keep your old engine. Some suppliers offer replacement engines on an exchange basis, which may require the old unit to be returned or an additional surcharge to be paid.",
+          "If you arrange fitting separately with a supplier or garage, confirm who will keep, return or dispose of your old engine. Check any collection charges, return requirements and refundable deposits before ordering.",
+          "Do not send your old engine to ENGINED; arrange any return or collection directly with your supplier."
+        ]
+      }
+    ],
+    "closingNote": "ENGINED connects buyers with independent UK engine suppliers. Purchases, warranty, delivery, returns and other terms are agreed directly with your chosen supplier, subject to applicable law.",
+    "displayTitle": "Buying A MINI Engine – What To Know Before You Enquire",
+    "intro": "Check guide pricing, included components, delivery arrangements and old-engine return terms before choosing a supplier.",
+    "summaryGuide": {
+      "rows": [
+        {
+          "id": "EH026",
+          "label": "B37 1.5 diesel"
+        },
+        {
+          "id": "EH027",
+          "label": "B38 1.5 petrol"
+        },
+        {
+          "id": "EH128",
+          "label": "Tritec petrol"
+        },
+        {
+          "id": "EH113",
+          "label": "Prince petrol"
+        },
+        {
+          "id": "HUB-0149",
+          "label": "1ND-TV 1.4 diesel"
+        }
+      ],
+      "footnote": "These are indicative engine-only starting prices for the selected families, not averages or confirmed offers. Final prices and included components depend on the supplier, specification, condition and availability."
+    }
+  },
+  "additionalFaqs": [
+    {
+      "question": "Does it cost anything to request MINI engine quotes?",
+      "answer": "No. Requesting engine quotes through ENGINED is free for buyers and there is no obligation to buy."
+    },
+    {
+      "question": "Can I request a MINI engine if it is not listed on this page?",
+      "answer": "Yes. Enter your vehicle registration or provide the model, year and engine details in your enquiry. Suitable suppliers can confirm whether they can source the engine and provide a quote. Availability is not guaranteed."
+    }
+  ],
+  "heldRecords": [
+    {
+      "reason": "EH029 combined MINI B47/B48 is retained as a shared-scope guide only; do not infer a separate exact B47 or B48 price."
+    },
+    {
+      "reason": "EP3 and Prince overlap at family level; EP3 listed as a dedicated 1.4 application record; no assumption of interchangeability."
+    },
+    {
+      "engine": "B47 2.0 diesel",
+      "reason": "Confirm MINI-specific price and configuration; combined MINI hub is not an independently approved B47-only price."
+    },
+    {
+      "engine": "B48 2.0 petrol",
+      "reason": "Confirm MINI-specific price and configuration; combined MINI hub is not an independently approved B48-only price."
+    }
+  ],
+  "version": "2.0",
+  "releaseNote": "Staging candidate: reconcile full guide with production compatibility and existing hub routes before replacement. The compact summary uses five approved workbook rows. Existing FAQ text/schema untouched; optional FAQs require separate approval."
+}

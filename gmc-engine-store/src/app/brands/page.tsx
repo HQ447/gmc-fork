@@ -4,12 +4,12 @@ import brandPage from "@/data/brandPage.json";
 
 export const metadata: Metadata = {
   title: "All Engine Brands | GMC Engine Store",
-  description: "Browse GMC's available used and reconditioned engine pages by vehicle brand.",
+  description: "Browse GMC's available Used and Reconditioned engine pages by vehicle brand.",
   alternates: { canonical: "/brands" },
 };
 
 export default function BrandsPage() {
-  const brands = Object.entries(brandPage).sort(([, a], [, b]) => a.hero.name.localeCompare(b.hero.name));
+  const brands = Object.entries(brandPage as Record<string, any>).sort(([, a], [, b]) => a.hero.name.localeCompare(b.hero.name));
 
   return (
     <>

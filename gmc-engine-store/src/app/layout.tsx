@@ -10,7 +10,7 @@ import { SITE_URL } from "@/lib/site";
 export const metadata: Metadata = {
   title: "Replacement Engines | Used & Reconditioned | Engined",
   description:
-    "Find used and reconditioned replacement engines for your vehicle. Explore listings, request supplier quotes and arrange your purchase directly with a UK supplier.",
+    "Find Used and Reconditioned replacement engines for your vehicle. Explore listings, request supplier quotes and arrange your purchase directly with a UK supplier.",
   // relative canonicals in each page resolve against this; no canonical here, or every page would inherit one
   metadataBase: new URL(SITE_URL),
 };

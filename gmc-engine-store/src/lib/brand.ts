@@ -4,7 +4,7 @@ import { pageContext, resolveLinks } from "@/lib/links";
 import { resolveBrandImages } from "@/lib/imageMapping";
 import { brandHubs } from "@/lib/listingRelationships";
 
-// Types are inferred straight from the JSON so new pages/sections stay dynamic.
+// Brand page shapes are kept inferred from their smaller, stable data collection.
 export type BrandPageData = (typeof brandPage)[keyof typeof brandPage];
 
 export const brandSlugs = Object.keys(brandPage);

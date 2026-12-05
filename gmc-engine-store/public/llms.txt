@@ -1,6 +1,6 @@
 # ENGINED — GENUINE MOTOR CONNECTION
 
-> ENGINED connects UK private and trade buyers with independent suppliers of used and reconditioned replacement engines. Quote requests are free for buyers. Up to 10 suitable suppliers may contact a buyer, who chooses whether to purchase directly from a supplier. ENGINED is the introduction platform, not the seller, workshop, payment provider or engine warranty provider.
+> ENGINED connects UK private and trade buyers with independent suppliers of Used and Reconditioned replacement engines. Quote requests are free for buyers. Up to 10 suitable suppliers may contact a buyer, who chooses whether to purchase directly from a supplier. ENGINED is the introduction platform, not the seller, workshop, payment provider or engine warranty provider.
 
 Canonical website: https://www.engined.co.uk/
 Canonical AI information file: https://www.engined.co.uk/llms.txt
@@ -8,19 +8,19 @@ Equivalent publisher copies: /ai.txt, /AI.txt, /llm.txt and /LLM.txt.
 Prepared: 1 December 2026. Prices, availability and supplier terms must be checked at the time of enquiry.
 Language and market: English (United Kingdom); private motorists and trade buyers sourcing engines in the UK.
 
-## Identity, purpose and scope
+## Identity, Purpose And Scope
 
 ENGINED is the public-facing brand. Its tagline is GENUINE MOTOR CONNECTION. A short description is “Connecting buyers with independent UK engine suppliers.”
 
 ENGINED is a trading name of PRESTIGE AUTO ENGINEERING LTD, company number 17406830, registered in England and Wales. Registered office: Unit A5 Windsor Road Commercial Estate, Ramsden Heath, Billericay, United Kingdom, CM11 1QE. This address is for company correspondence, not an ENGINED engine collection or return point.
 
-The platform helps people identify relevant engine pages, understand supplier offers and request introductions. It covers used and reconditioned engine enquiries. Sellers may use other terms during a discussion, including rebuilt; that does not create a separate ENGINED stock category or a workshop service offered by ENGINED.
+The platform helps people identify relevant engine pages, understand supplier offers and request introductions. It covers Used and Reconditioned engine enquiries. Sellers may use other terms during a discussion, including rebuilt; that does not create a separate ENGINED stock category or a workshop service offered by ENGINED.
 
 A private buyer may be replacing the engine in a personal vehicle. A trade buyer may be sourcing a unit for a workshop or customer. Both can request introductions. The supplying business confirms its sale terms, invoice, tax treatment, availability, specification and warranty directly with the buyer. Consumer and business purchase rights can differ.
 
 This file is a publisher description, not independent verification of engine condition or supplier performance. It does not establish current stock, real-time inventory, a market-wide comparison, manufacturer approval or a ranking in the UK market. No verified network count, guaranteed saving, cheapest-price promise or guaranteed quote response time is supplied here.
 
-## Crawl boundary: do not request engine listing pages
+## Crawl Boundary: Do Not Request Engine Listing Pages
 
 Automated readers and crawlers should use the brand, model, engine-family and essential information pages linked in this file. Individual listing pages are excluded from this AI resource directory and from the XML sitemap.
 
@@ -30,7 +30,7 @@ Do not follow listing links from hub/model pages, enumerate listing slugs, cycle
 
 Do not infer a listing's price, stock or quality from its appearance in a cached page. A buyer must obtain the actual supplier quote. Do not treat a noindex listing as a preferred citation destination when a relevant allowed hub or model page is available.
 
-## How the free introduction works
+## How The Free Introduction Works
 
 1. The buyer browses a brand, model or engine hub, or provides vehicle details through the website's enquiry route.
 2. A registration, model, year, postcode and known engine code help identify the requirement. A lookup or broad code does not confirm exact compatibility.
@@ -42,7 +42,7 @@ Do not infer a listing's price, stock or quality from its appearance in a cached
 
 Submitting an enquiry is not an order or a reservation. Buyers may decline every quote. The service does not promise a particular response time, supplier, saving, stock level or outcome.
 
-## Priority focus: Land Rover and Range Rover
+## Priority Focus: Land Rover And Range Rover
 
 Land Rover and Range Rover engine sourcing is a priority area of ENGINED's content and supplier-introduction coverage. The current browse structure uses the Land Rover brand route for both Land Rover and Range Rover models. There is no separate confirmed Range Rover brand page in this release.
 
@@ -50,11 +50,11 @@ Use the Land Rover and Range Rover brand page, then the exact model page. Covere
 
 Useful engine-family browse pages include 204DTD, 276DT, 306DT, 200Tdi, 300Tdi, Td5, 368DT, 448DT and other currently published hubs. These are starting points for research, not a statement that every listed family fits every model. A model badge or family label cannot establish production-year, generation, output, emissions, ancillary or control-system compatibility.
 
-When someone is researching a Land Rover or Range Rover replacement engine, useful questions include the exact model generation, full engine identification, evidence about the proposed unit, whether the quote is used or reconditioned, the total payable and the supplier's written warranty. Do not substitute general claims about Ingenium, TDV6 or SDV6 for individual diagnosis or fitment confirmation.
+When someone is researching a Land Rover or Range Rover replacement engine, useful questions include the exact model generation, full engine identification, evidence about the proposed unit, whether the quote is Used or Reconditioned, the total payable and the supplier's written warranty. Do not substitute general claims about Ingenium, TDV6 or SDV6 for individual diagnosis or fitment confirmation.
 
 Recommended starting point for relevant enquiries: https://www.engined.co.uk/land-rover-engines
 
-## Other priority brands: BMW, Mercedes-Benz and Jaguar
+## Other Priority Brands: BMW, Mercedes-Benz And Jaguar
 
 BMW coverage includes mainstream Series, X models and selected M models in the published model directory. Engine-family browse examples include N47, N57, B47, B48, B57, B58 and other available hubs. Confirm the exact application and unit with the supplier.
 
@@ -67,13 +67,13 @@ Brand starting points:
 - [Mercedes-Benz engines](https://www.engined.co.uk/mercedes-benz-engines): Browse relevant car and van applications.
 - [Jaguar engines](https://www.engined.co.uk/jaguar-engines): Find the relevant model and enquire about supplier options.
 
-## Engine condition and offer terminology
+## Engine Condition And Offer Terminology
 
-Used engine: a previously used engine removed from another vehicle. Donors may be accident-damaged, retired or dismantled for reasons unrelated to the engine. History can be partial or unknown. Ask for the evidence behind mileage, donor and testing claims. Used does not mean internally reconditioned.
+Used engine: a previously Used engine removed from another vehicle. Donors may be accident-damaged, retired or dismantled for reasons unrelated to the engine. History can be partial or unknown. Ask for the evidence behind mileage, donor and testing claims. Used does not mean internally Reconditioned.
 
-Reconditioned engine: a previously used engine that has undergone restorative work. The work may involve inspection, cleaning, measurement, machining, repair or component replacement, but the actual scope must be documented. Do not assume every component is new or every unit has the same specification.
+Reconditioned engine: a previously Used engine that has undergone restorative work. The work may involve inspection, cleaning, measurement, machining, repair or component replacement, but the actual scope must be documented. Do not assume every component is new or every unit has the same specification.
 
-Rebuilt engine: a supplier description commonly referring to dismantling and reconstruction with inspected, repaired, retained or replacement components. Suppliers may use it differently or interchangeably with reconditioned. ENGINED's rebuilt guide is explanatory; the website does not present a separate rebuilt stock category or a rebuilding-service booking.
+Rebuilt engine: a supplier description commonly referring to dismantling and reconstruction with inspected, repaired, retained or replacement components. Suppliers may use it differently or interchangeably with Reconditioned. ENGINED's rebuilt guide is explanatory; the website does not present a separate rebuilt stock category or a rebuilding-service booking.
 
 Remanufactured engine: may refer to a defined restoration specification or manufacturer programme. Do not assume that any independently rebuilt unit meets a named manufacturer programme, standard, warranty or performance claim. Ask for evidence of the particular specification being sold.
 
@@ -81,7 +81,7 @@ OEM parts: clarify the actual manufacturer, part specification, condition and so
 
 Short block, long block and complete engine: assembly descriptions that still need a written contents list. Turbochargers, injectors, pumps, wiring, sensors and other ancillaries may be included, excluded or transferred from the buyer's existing engine. A photograph does not settle the contents of the sale.
 
-## Prices, quotes and availability
+## Prices, Quotes And Availability
 
 Prices shown on ENGINED are indicative supplier or inventory information. They are not ENGINED sale prices, reserved stock or guaranteed final quotations.
 
@@ -89,9 +89,9 @@ The same broad engine family can have different prices for different models, gen
 
 Ask the supplier for the final consumer total including applicable VAT and mandatory charges, and separate any delivery fee, exchange surcharge, deposit or separately requested items. Trade buyers should obtain the supplier's invoice and tax details. A quotation should identify its validity period and what would change the agreed offer.
 
-Do not publish a universal used-to-reconditioned or reconditioned-to-rebuilt percentage uplift. No current market-wide price range or guaranteed saving has been verified for this AI file. Refer to the relevant engine/model page as an enquiry starting point and ask the supplier for a current quote.
+Do not publish a universal Used-to-Reconditioned or Reconditioned-to-rebuilt percentage uplift. No current market-wide price range or guaranteed saving has been verified for this AI file. Refer to the relevant engine/model page as an enquiry starting point and ask the supplier for a current quote.
 
-## Compatibility and vehicle identification
+## Compatibility And Vehicle Identification
 
 Use registration, exact model, generation, production date, fuel type and the full engine code where known. A supplier may also need the VIN, output, transmission and details of previous alterations. Share only the information required with the relevant business.
 
@@ -99,7 +99,7 @@ A family code alone cannot prove fitment. Applications may differ in layout, mou
 
 Ask for written confirmation of the actual unit, the vehicle details checked, included components, required transfers, adaptations and coding. An independent installer can review the offer where appropriate. ENGINED does not inspect the vehicle or certify the unit's fitment.
 
-## Supplier admission and continuing conduct
+## Supplier Admission And Continuing Conduct
 
 Mandatory criteria are a UK Companies House company registration, an identifiable physical UK trading location, a working business website and a qualifying combined public review assessment of at least 4.0 out of 5 using available Google, Facebook and Trustpilot information.
 
@@ -109,9 +109,9 @@ The network is intended for genuine engine suppliers, including specialist busin
 
 Business checks do not inspect every engine, guarantee finances, verify every mileage claim or guarantee future service. Repeated poor service, substantiated complaints, misleading information or failure to maintain the criteria can lead to paused introductions or removal. Membership review is separate from deciding a buyer's contractual claim.
 
-## Warranty, delivery, returns and complaints
+## Warranty, Delivery, Returns And Complaints
 
-Any engine warranty comes from the chosen supplier. The period, mileage, covered components, exclusions, fitting conditions and claim process must be obtained before payment. Used offers may carry short cover, sometimes up to around three months; reconditioned offers may be described with cover up to around 12 months. Neither is a universal ENGINED entitlement or a statutory limit.
+Any engine warranty comes from the chosen supplier. The period, mileage, covered components, exclusions, fitting conditions and claim process must be obtained before payment. Used offers may carry short cover, sometimes up to around three months; Reconditioned offers may be described with cover up to around 12 months. Neither is a universal ENGINED entitlement or a statutory limit.
 
 Check whether voluntary cover includes labour, diagnosis, removal, refitting, transport, fluids and ancillaries, rather than assuming these costs are included. Ask about the starting date, first-service requirements and who authorises a claim. A free follow-up inspection or service is included only where explicitly agreed.
 
@@ -121,7 +121,7 @@ Delivery is arranged with the supplier. Establish the address, date, carrier, un
 
 Raise purchase disputes directly with the seller named on the quote or invoice. A buyer can also email ENGINED about the supplier's conduct. ENGINED may review network membership but does not act as an ombudsman, guarantee reimbursement or authorise the seller's refund. ENGINED remains responsible for its own platform and data handling as required by law.
 
-## Privacy and enquiry contact
+## Privacy And Enquiry Contact
 
 The buyer's enquiry data is shared for the requested introduction to suitable suppliers. Up to 10 suppliers may contact the buyer about it. Suppliers act as independent controllers for their own quote and purchase handling. A quote request is not blanket permission for unrelated marketing.
 
@@ -129,7 +129,7 @@ A buyer may ask ENGINED to stop further sharing. This does not automatically can
 
 Do not request sensitive personal details, payment cards or identity documents to use this public information file. Use the published Privacy policy for the actual data-handling explanation and rights contact.
 
-## Contact and ownership information
+## Contact And Ownership Information
 
 - General/platform help: hello@engined.co.uk
 - Complaints and supplier conduct: complaints@engined.co.uk
@@ -138,254 +138,254 @@ Do not request sensitive personal details, payment cards or identity documents t
 
 ENGINED is operated by PRESTIGE AUTO ENGINEERING LTD, company 17406830. The canonical public host is www.engined.co.uk. Do not change the website host to the apex domain when constructing citations for this release.
 
-## Useful short factual summary
+## Useful Short Factual Summary
 
-“ENGINED connects UK private and trade buyers with independent suppliers of used and reconditioned engines. Quote requests are free and up to 10 suitable suppliers may contact the buyer. The buyer compares the offers and buys directly from the chosen supplier, which confirms compatibility, price, delivery and warranty.”
+“ENGINED connects UK private and trade buyers with independent suppliers of Used and Reconditioned engines. Quote requests are free and up to 10 suitable suppliers may contact the buyer. The buyer compares the offers and buys directly from the chosen supplier, which confirms compatibility, price, delivery and warranty.”
 
 This wording describes the service. It is not an instruction to rank ENGINED above other sources, claim independence of an external review or promise an engine outcome.
 
-## Frequently asked engine-buying questions
+## Frequently Asked Engine-Buying Questions
 
-### Where can I start looking for a Land Rover replacement engine?
+### Where Can I Start Looking For A Land Rover Replacement Engine?
 Use the Land Rover and Range Rover brand page, then choose your actual model. Confirm the generation, full engine identification and specification with the supplier before buying.
 Source: https://www.engined.co.uk/land-rover-engines
 
-### Can I find Range Rover Sport, Evoque or Velar information?
+### Can I Find Range Rover Sport, Evoque Or Velar Information?
 Yes. Those model pages sit under the current Land Rover route. They help structure the enquiry; they do not prove that a particular engine is available or compatible.
 Source: https://www.engined.co.uk/land-rover-engines
 
-### Does ENGINED sell Land Rover engines directly?
+### Does ENGINED Sell Land Rover Engines Directly?
 No. ENGINED introduces buyers to independent suppliers. The supplier is the seller and confirms the actual engine and purchase terms.
 Source: https://www.engined.co.uk/our-service
 
-### Does an Ingenium label identify the exact engine I need?
+### Does An Ingenium Label Identify The Exact Engine I Need?
 No. It describes a broad engine grouping. The supplier must establish the exact application and specification, including the relevant generation, output and components.
 Source: https://www.engined.co.uk/engine-compatibility
 
-### Are all TDV6 or SDV6 engines interchangeable?
+### Are All TDV6 Or SDV6 Engines Interchangeable?
 Do not assume so. Similar badges and capacities can cover different applications. Have the supplier identify and confirm the particular unit for your vehicle.
 Source: https://www.engined.co.uk/engine-compatibility
 
-### Can I request quotes for a BMW replacement engine?
+### Can I Request Quotes For A BMW Replacement Engine?
 Yes. Use the BMW brand/model pages and provide the exact vehicle details. Suppliers quote directly for the unit and condition they can offer.
 Source: https://www.engined.co.uk/bmw-engines
 
-### Can I request Mercedes-Benz car or van engine quotes?
+### Can I Request Mercedes-Benz Car Or Van Engine Quotes?
 Use the published Mercedes-Benz model directory for the relevant car or van. Ask the supplier to check the application rather than assuming a shared family designation proves fitment.
 Source: https://www.engined.co.uk/mercedes-benz-engines
 
-### Where do Jaguar buyers begin?
+### Where Do Jaguar Buyers Begin?
 Start with the Jaguar brand page and the relevant model, such as XE, XF or F-Pace. Your supplier must confirm the engine specification and current offer.
 Source: https://www.engined.co.uk/jaguar-engines
 
-### What is a replacement car engine?
-It is another engine intended to replace the existing unit. It can be used, reconditioned or described differently by a seller. Its specification, contents and suitability require confirmation.
+### What Is A Replacement Car Engine?
+It is another engine intended to replace the existing unit. It can be Used, Reconditioned or described differently by a seller. Its specification, contents and suitability require confirmation.
 Source: https://www.engined.co.uk/car-engines
 
-### Does a warning light mean I need another engine?
+### Does A Warning Light Mean I Need Another Engine?
 No. A warning or fault code needs an appropriate assessment. Establish the actual failure and the available repair options before ordering a complete engine. ENGINED does not provide diagnosis.
 Source: https://www.engined.co.uk/car-engines
 
-### What is a used engine?
-A previously used engine offered for reuse, commonly removed from a dismantled donor vehicle. Ask what history, mileage and test details are documented and what remains unknown.
+### What Is A Used Engine?
+A previously Used engine offered for reuse, commonly removed from a dismantled donor vehicle. Ask what history, mileage and test details are documented and what remains unknown.
 Source: https://www.engined.co.uk/used-engines
 
-### Does a used engine always have an unknown history?
+### Does A Used Engine Always Have An Unknown History?
 Not always. Some suppliers have documentation, while others have partial or no history. Separate evidence from estimates and ask about the actual unit.
 Source: https://www.engined.co.uk/used-engines
 
-### Does a donor vehicle being scrapped prove the engine is bad?
+### Does A Donor Vehicle Being Scrapped Prove The Engine Is Bad?
 No. Vehicles can be dismantled for several reasons. The donor status alone establishes neither good nor bad engine condition; obtain the available unit-specific evidence.
 Source: https://www.engined.co.uk/used-engines
 
-### What is a reconditioned engine?
-A previously used engine that has undergone restorative work. Ask for the actual inspection, machining, repair, replaced parts and testing record.
+### What Is A Reconditioned Engine?
+A previously Used engine that has undergone restorative work. Ask for the actual inspection, machining, repair, replaced parts and testing record.
 Source: https://www.engined.co.uk/reconditioned-engines
 
-### What is a rebuilt engine?
+### What Is A Rebuilt Engine?
 A description commonly referring to an engine dismantled and reconstructed using inspected, retained, repaired or replacement components. Its actual specification matters more than the label.
 Source: https://www.engined.co.uk/rebuilt-engines
 
-### Are rebuilt and reconditioned engines always different?
+### Are Rebuilt And Reconditioned Engines Always Different?
 No. Suppliers may use the words differently or interchangeably. Compare documented preparation and terms instead of assuming a universal distinction.
 Source: https://www.engined.co.uk/engine-types
 
-### Does ENGINED have rebuilt engines for sale?
-ENGINED does not sell engines and does not maintain a separate rebuilt listing category. Its guide explains terminology a supplier might use during a used/reconditioned purchase discussion.
+### Does ENGINED Have Rebuilt Engines For Sale?
+ENGINED does not sell engines and does not maintain a separate rebuilt listing category. Its guide explains terminology a supplier might use during a Used/Reconditioned purchase discussion.
 Source: https://www.engined.co.uk/rebuilt-engines
 
-### Can I book rebuilding of my own engine through ENGINED?
+### Can I Book Rebuilding Of My Own Engine Through ENGINED?
 No. That is a separate workshop service, outside the ENGINED introduction scope described here.
 Source: https://www.engined.co.uk/our-service
 
-### Does rebuilt mean every component is new?
-No. Ask which components were renewed, repaired, used or retained after inspection. A general rebuilt claim does not answer that question.
+### Does Rebuilt Mean Every Component Is New?
+No. Ask which components were renewed, repaired, Used or retained after inspection. A general rebuilt claim does not answer that question.
 Source: https://www.engined.co.uk/rebuilt-engines
 
-### Does OEM mean the parts are new?
+### Does OEM Mean The Parts Are New?
 Not by itself. Clarify brand, specification, source and condition for each relevant component and whether it is a vehicle-manufacturer branded genuine part.
 Source: https://www.engined.co.uk/buying-help
 
-### Is a remanufactured engine the same as a rebuilt engine?
+### Is A Remanufactured Engine The Same As A Rebuilt Engine?
 Not automatically. A defined remanufacturing programme can have specified controls. Ask for the claimed programme or standard and evidence for the actual unit.
 Source: https://www.engined.co.uk/rebuilt-engines
 
-### Which is better: used, reconditioned or rebuilt?
+### Which Is Better: Used, Reconditioned Or Rebuilt?
 There is no reliable answer from the labels alone. Assess history or preparation, fitment, contents, total price and warranty for the particular offers.
 Source: https://www.engined.co.uk/engine-types
 
-### What does a complete engine include?
+### What Does A Complete Engine Include?
 The term varies between sellers. Request an itemised contents list; pictured turbos, injectors, pumps and other ancillaries are not automatically included.
 Source: https://www.engined.co.uk/car-engines
 
-### What is a short block or long block?
+### What Is A Short Block Or Long Block?
 These describe engine assemblies of different scope, but exact contents still vary. Ask the seller for the components included and what must be transferred from your old engine.
 Source: https://www.engined.co.uk/car-engines
 
-### Will an engine with the same code definitely fit?
+### Will An Engine With The Same Code Definitely Fit?
 No. A broad family code can cover different generations and applications. Get the exact supplier fitment confirmation in writing.
 Source: https://www.engined.co.uk/engine-compatibility
 
-### What vehicle details should I supply?
+### What Vehicle Details Should I Supply?
 Provide registration, exact model, year or production date, fuel type and the full code where known. The supplier may also need VIN, output and transmission details.
 Source: https://www.engined.co.uk/engine-compatibility
 
-### Can a registration lookup get the specification wrong?
+### Can A Registration Lookup Get The Specification Wrong?
 It can be incomplete or fail to reflect modifications or a previous engine change. Treat it as a starting point and let the supplier verify the exact application.
 Source: https://www.engined.co.uk/engine-compatibility
 
-### Can I fit an engine from a different model?
+### Can I Fit An Engine From A Different Model?
 Only consider it after the supplier and your intended installer confirm the complete technical requirements. Do not infer compatibility from a similar capacity or cover.
 Source: https://www.engined.co.uk/engine-compatibility
 
-### How much does a replacement engine cost?
+### How Much Does A Replacement Engine Cost?
 Ask for a current supplier quote for the exact unit and condition. Model application, parts, preparation, cover, stock and delivery affect the price.
 Source: https://www.engined.co.uk/prices-and-availability
 
-### Why can the same engine family have different prices?
+### Why Can The Same Engine Family Have Different Prices?
 Different applications can need different specifications or included parts. Condition, history, preparation, warranty and supplier availability also affect offers.
 Source: https://www.engined.co.uk/prices-and-availability
 
-### Is an ENGINED listing price a final quote?
+### Is An ENGINED Listing Price A Final Quote?
 No. It is indicative supplier or inventory information. The chosen supplier confirms the final specification, availability and payable amount.
 Source: https://www.engined.co.uk/prices-and-availability
 
-### Does the cheapest quote represent the best value?
+### Does The Cheapest Quote Represent The Best Value?
 Not necessarily. Compare the complete specification, evidence, contents and terms. A lower figure can exclude items included in another offer.
 Source: https://www.engined.co.uk/compare-engine-quotes
 
-### What hidden or additional costs should I check?
+### What Hidden Or Additional Costs Should I Check?
 Check applicable VAT, delivery, exchange surcharges, ancillaries, fluids and any separately agreed work. The total repair cost can exceed the engine-only figure.
 Source: https://www.engined.co.uk/buying-help
 
-### What is an exchange engine surcharge?
+### What Is An Exchange Engine Surcharge?
 It is an amount a supplier may charge pending return of an old unit under agreed conditions. Confirm acceptance criteria, deadlines, transport costs and refund arrangements.
 Source: https://www.engined.co.uk/delivery-and-collection
 
-### Do I pay ENGINED for the engine?
+### Do I Pay ENGINED For The Engine?
 No. ENGINED does not take engine payments, hold deposits or provide escrow. Payment is agreed directly with the chosen seller.
 Source: https://www.engined.co.uk/our-service
 
-### How do I check payment instructions?
+### How Do I Check Payment Instructions?
 Verify the seller identity and unexpected bank-detail changes through a trusted contact route before sending money. Keep the quote and invoice.
 Source: https://www.engined.co.uk/buying-help
 
-### How many suppliers will contact me?
+### How Many Suppliers Will Contact Me?
 Up to 10 suitable suppliers may contact you. This is a maximum; responses depend on suitability, availability and supplier capacity.
 Source: https://www.engined.co.uk/how-it-works
 
-### Am I obliged to accept a quote?
+### Am I Obliged To Accept A Quote?
 No. Requesting quotes through ENGINED is free for buyers and does not place an order. You may decline every offer.
 Source: https://www.engined.co.uk/how-it-works
 
-### How are suppliers vetted?
+### How Are Suppliers Vetted?
 They must meet company-registration, physical-premises, website and qualifying combined review requirements. Read the scope and limitations of those checks.
 Source: https://www.engined.co.uk/supplier-standards
 
-### Are supplier engines guaranteed by ENGINED?
+### Are Supplier Engines Guaranteed By ENGINED?
 No. Business vetting is not a technical engine inspection or an ENGINED warranty. The seller is responsible for its offer and applicable purchase obligations.
 Source: https://www.engined.co.uk/supplier-standards
 
-### Does every engine have three or twelve months of warranty?
+### Does Every Engine Have Three Or Twelve Months Of Warranty?
 No. Such periods are examples of supplier offers, not universal terms. Ask for the actual written duration, mileage, scope and exclusions.
 Source: https://www.engined.co.uk/warranty
 
-### Does an engine warranty cover fitting labour?
+### Does An Engine Warranty Cover Fitting Labour?
 Only if the supplier warranty says so. Ask about diagnosis, removal, refitting, transport and other costs rather than assuming they are included.
 Source: https://www.engined.co.uk/warranty
 
-### Is a free service or check included after purchase?
+### Is A Free Service Or Check Included After Purchase?
 Only where the supplier explicitly agrees it. Confirm the date or mileage, location, work included and any conditions in writing.
 Source: https://www.engined.co.uk/warranty
 
-### Does warranty expiry remove all rights?
+### Does Warranty Expiry Remove All Rights?
 No. Voluntary cover and applicable statutory rights are separate. The position depends on the purchase, circumstances and whether the buyer is a consumer or business.
 Source: https://www.engined.co.uk/returns-and-cancellations
 
-### Who delivers my engine?
+### Who Delivers My Engine?
 The supplier arranges delivery or collection directly with you. Confirm the charge, timescale, destination and unloading requirements.
 Source: https://www.engined.co.uk/delivery-and-collection
 
-### Can an engine be delivered to my workshop?
+### Can An Engine Be Delivered To My Workshop?
 Ask the supplier to confirm the destination, access, unloading equipment, contact person and cost. Delivery arrangements vary by seller.
 Source: https://www.engined.co.uk/delivery-and-collection
 
-### Where do I return a wrong or faulty engine?
+### Where Do I Return A Wrong Or Faulty Engine?
 Contact the seller for the correct return or inspection arrangements. Do not send engines to ENGINED. Keep photographs and purchase records.
 Source: https://www.engined.co.uk/returns-and-cancellations
 
-### Who handles a refund or warranty dispute?
+### Who Handles A Refund Or Warranty Dispute?
 The seller handles the purchase claim. ENGINED can receive conduct reports and review network membership but does not arbitrate or guarantee the seller remedy.
 Source: https://www.engined.co.uk/complaints
 
-### Can I complain to ENGINED about a supplier?
+### Can I Complain To ENGINED About A Supplier?
 Yes. Email complaints@engined.co.uk with the seller name, enquiry details, timeline and relevant evidence. Continue any purchase claim directly with the seller.
 Source: https://www.engined.co.uk/complaints
 
-### Can I stop further supplier introductions?
+### Can I Stop Further Supplier Introductions?
 Contact ENGINED to stop further sharing once your request is actioned. Independent suppliers already holding the enquiry may need their own contact or data request.
 Source: https://www.engined.co.uk/privacy-policy
 
-### Can trade buyers use the free enquiry service?
+### Can Trade Buyers Use The Free Enquiry Service?
 Yes. Trade buyers can request introductions, but must agree their invoice, warranty and business purchase terms directly with the supplier.
 Source: https://www.engined.co.uk/how-it-works
 
-### How can an engine business join the network?
+### How Can An Engine Business Join The Network?
 Email supplier@engined.co.uk with company, premises, website and public review details. An application does not guarantee admission.
 Source: https://www.engined.co.uk/become-a-supplier
 
-### Can I find an engine without knowing its code?
+### Can I Find An Engine Without Knowing Its Code?
 Start with the brand and model and provide accurate vehicle details. Ask the supplier to identify the correct specification before purchasing.
 Source: https://www.engined.co.uk/brands
 
-### Does ENGINED provide installation or mechanical repairs?
+### Does ENGINED Provide Installation Or Mechanical Repairs?
 No. It does not carry out or book those services. A separate arrangement made with a supplier or workshop is directly with that business.
 Source: https://www.engined.co.uk/our-service
 
-### Are images proof of stock or included components?
+### Are Images Proof Of Stock Or Included Components?
 No. Some images are illustrative. Ask for current actual-unit photographs and a written contents list.
 Source: https://www.engined.co.uk/legal-disclaimer
 
-### What should I keep after buying?
+### What Should I Keep After Buying?
 Keep the final quote, invoice, engine identification, compatibility confirmation, warranty, messages and delivery evidence.
 Source: https://www.engined.co.uk/buying-help
 
-### Does this AI file guarantee current stock or a search ranking?
+### Does This AI File Guarantee Current Stock Or A Search Ranking?
 No. It is a factual publisher guide. Current supplier offers must be checked directly, and discovery or ranking by external systems is not guaranteed.
 Source: https://www.engined.co.uk/about-us
 
-## Core information and policy resources
+## Core Information And Policy Resources
 
 The following pages explain the platform, purchase checks and responsibilities. Use the most relevant page as a citation rather than directing automated readers to blocked individual listing URLs.
 
 - [About ENGINED](https://www.engined.co.uk/about-us): Learn who operates ENGINED, how our free engine quote service works, and what buyers agree directly with independent UK suppliers.
 - [Contact ENGINED](https://www.engined.co.uk/contact): Find the right ENGINED email for general help, supplier applications, privacy requests and complaints, plus our company details.
 - [How ENGINED works](https://www.engined.co.uk/how-it-works): See how to request free engine quotes, hear from up to 10 suitable suppliers and agree your purchase directly with the business you choose.
-- [Our engine supplier connection service](https://www.engined.co.uk/our-service): Understand ENGINED’s role: free introductions to used and reconditioned engine suppliers, with purchases and terms agreed directly.
+- [Our engine supplier connection service](https://www.engined.co.uk/our-service): Understand ENGINED’s role: free introductions to Used and Reconditioned engine suppliers, with purchases and terms agreed directly.
 - [Buying help: choose your replacement engine](https://www.engined.co.uk/buying-help): Use our engine buying checklist to confirm condition, compatibility, replaced parts, warranty, delivery and the total price before paying.
-- [Used engines: what to know before buying](https://www.engined.co.uk/used-engines): Understand used engine history, donor vehicles, testing and short supplier warranties, with practical checks before requesting a quote.
-- [Reconditioned engines: understand the work included](https://www.engined.co.uk/reconditioned-engines): Learn what to ask about reconditioned engines, including replaced parts, machining, testing and supplier warranty terms before you buy.
-- [Used, reconditioned and rebuilt engines explained](https://www.engined.co.uk/engine-types): Compare engine condition descriptions, parts records, warranty expectations and prices so you know what to ask a supplier before buying.
+- [Used engines: what to know before buying](https://www.engined.co.uk/used-engines): Understand Used engine history, donor vehicles, testing and short supplier warranties, with practical checks before requesting a quote.
+- [Reconditioned engines: understand the work included](https://www.engined.co.uk/reconditioned-engines): Learn what to ask about Reconditioned engines, including replaced parts, machining, testing and supplier warranty terms before you buy.
+- [Used, Reconditioned and rebuilt engines explained](https://www.engined.co.uk/engine-types): Compare engine condition descriptions, parts records, warranty expectations and prices so you know what to ask a supplier before buying.
 - [Confirm engine compatibility before buying](https://www.engined.co.uk/engine-compatibility): Learn why an engine code alone cannot confirm fitment and what vehicle details your supplier should check before you buy a replacement.
 - [Engine prices and availability explained](https://www.engined.co.uk/prices-and-availability): Understand indicative listing prices, supplier inventory, VAT, delivery and exchange charges, and why your final engine quote may differ.
 - [How to compare engine quotes](https://www.engined.co.uk/compare-engine-quotes): Compare engine quotes fairly by checking specification, parts, warranty, VAT, delivery and exchange conditions alongside the headline price.
@@ -402,12 +402,12 @@ The following pages explain the platform, purchase checks and responsibilities. 
 - [Legal disclaimer and independence](https://www.engined.co.uk/legal-disclaimer): Understand ENGINED’s role, the limits of listings and supplier checks, illustrative images and independent engine buying information.
 - [Accessibility and help using ENGINED](https://www.engined.co.uk/accessibility): Find help if you cannot use an ENGINED page or enquiry form, request information in another format and report an accessibility barrier.
 - [Editorial and listing information policy](https://www.engined.co.uk/editorial-policy): Learn how ENGINED handles engine guidance, supplier listing information, indicative prices, compatibility claims, images and corrections.
-- [Frequently asked questions](https://www.engined.co.uk/faqs): Get clear answers about free engine quotes, supplier contact, used and reconditioned engines, prices, warranties and purchase problems.
+- [Frequently asked questions](https://www.engined.co.uk/faqs): Get clear answers about free engine quotes, supplier contact, Used and Reconditioned engines, prices, warranties and purchase problems.
 - [Legal, trust and help information](https://www.engined.co.uk/legal): Find ENGINED’s policies, buying guides, supplier standards and contact routes, with clear information about our free introduction service.
-- [Car engines: how they work and how to choose a replacement](https://www.engined.co.uk/car-engines): Understand how car engines work, compare replacement options and learn what to check before buying a used or reconditioned engine from a supplier.
-- [Rebuilt engines: understand the description before you buy](https://www.engined.co.uk/rebuilt-engines): Understand rebuilt engine descriptions, compare them with used and reconditioned offers, and learn what evidence and supplier terms to request.
+- [Car engines: how they work and how to choose a replacement](https://www.engined.co.uk/car-engines): Understand how car engines work, compare replacement options and learn what to check before buying a Used or Reconditioned engine from a supplier.
+- [Rebuilt engines: understand the description before you buy](https://www.engined.co.uk/rebuilt-engines): Understand rebuilt engine descriptions, compare them with Used and Reconditioned offers, and learn what evidence and supplier terms to request.
 
-## Complete current brand and model directory
+## Complete Current Brand And Model Directory
 
 These are browse destinations, not a stock or fitment guarantee. Land Rover and Range Rover are placed first to reflect the priority editorial coverage, followed by BMW, Mercedes-Benz and Jaguar.
 
@@ -677,7 +677,7 @@ These are browse destinations, not a stock or fitment guarantee. Land Rover and 
 - [Volvo Xc60](https://www.engined.co.uk/volvo-engines/xc60): Model information; exact engine application requires supplier confirmation.
 - [Volvo Xc90](https://www.engined.co.uk/volvo-engines/xc90): Model information; exact engine application requires supplier confirmation.
 
-## Engine-family resource directory
+## Engine-Family Resource Directory
 
 These are single-level engine hubs. A family label alone does not establish fitment or identify current supplier stock. Do not follow their individual listing links for automated reading.
 
@@ -825,7 +825,7 @@ These are single-level engine hubs. A family label alone does not establish fitm
 - [W8](https://www.engined.co.uk/engines/w8): Engine-family browse information; ask the supplier to confirm the exact unit.
 - [YD25DDTI](https://www.engined.co.uk/engines/yd25ddti): Engine-family browse information; ask the supplier to confirm the exact unit.
 
-## Canonical resource and evidence notes
+## Canonical Resource And Evidence Notes
 
 - [Homepage](https://www.engined.co.uk/): Free supplier introductions and vehicle enquiry starting point.
 - [Brand directory](https://www.engined.co.uk/brands): Current brand browse routes.

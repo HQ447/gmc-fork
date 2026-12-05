@@ -1,0 +1,153 @@
+{
+  "version": "1.0-rollout",
+  "hubId": "EH056",
+  "hubUrl": "/engines/hr16de",
+  "subject": "Nissan HR16DE",
+  "label": "Before you order",
+  "displayTitle": "Buying A Nissan HR16DE Engine – What To Know Before You Enquire",
+  "intro": "Check guide pricing for your vehicle, included components, delivery arrangements and old-engine return terms before choosing a supplier.",
+  "updated": "December 2026",
+  "sections": [
+    {
+      "heading": "How Much Does A Replacement Nissan HR16DE Engine Cost?",
+      "paragraphs": [
+        "The exact price depends on your vehicle, generation, engine suffix, condition and supplier. Even vehicles using the same engine family may require different engine assemblies. Compare the guide prices below and request a quote for your exact vehicle."
+      ],
+      "after": [
+        "Enter your registration or provide your exact engine code to request quotes. Confirm fitment, total price and included components with the supplier before buying."
+      ]
+    },
+    {
+      "heading": "What Components Come With A Replacement Nissan HR16DE Engine?",
+      "paragraphs": [
+        "A replacement Nissan HR16DE engine is typically supplied as a long block, with the cylinder block and cylinder head assembled. Used engines are removed from donor vehicles, often vehicles that were running before dismantling. This does not mean the engine has been independently tested. Donor mileage, service history and testing records may be incomplete or unavailable. Reconditioned engine preparation and testing also vary by supplier."
+      ],
+      "listLabel": "Not normally included in a long-block engine price:",
+      "items": [
+        "Turbocharger, where applicable",
+        "Fuel injectors and high-pressure fuel pump, where applicable",
+        "Ancillaries such as the alternator, starter motor and air-conditioning compressor",
+        "Fitting or installation labour"
+      ],
+      "after": [
+        "Your garage may be able to transfer suitable components from your original engine. Ask the supplier to confirm the exact components, condition, any available history and testing evidence, and the price of any additional parts before you buy."
+      ]
+    },
+    {
+      "heading": "Can I Have My Nissan HR16DE Engine Delivered To My Garage?",
+      "paragraphs": [
+        "Yes. You can request delivery directly to your garage or workshop, or another suitable UK address. Arrange delivery directly with your chosen supplier and confirm availability for your postcode.",
+        "Engines are usually transported on a pallet. Check that your garage or delivery address has suitable access and unloading arrangements. Agree delivery charges, timescales and unloading requirements with the supplier before you order."
+      ]
+    },
+    {
+      "heading": "Do I Need To Return My Old Nissan HR16DE Engine?",
+      "paragraphs": [
+        "Not necessarily. For a non-exchange engine purchase, you can normally keep your old engine. Some suppliers offer replacement engines on an exchange basis, which may require the old unit to be returned or an additional surcharge to be paid.",
+        "If you arrange fitting separately with a supplier or garage, confirm who will keep, return or dispose of your old engine. Check any collection charges, return requirements and refundable deposits before ordering.",
+        "Do not send your old engine to ENGINED; arrange any return or collection directly with your supplier."
+      ]
+    }
+  ],
+  "rows": [
+    {
+      "id": "EH056-APP0023",
+      "make": "Nissan",
+      "model": "Nissan Note",
+      "chassis": "E11 · 1.6 (E11) · HR16DE",
+      "used": 650,
+      "reconditioned": 1350,
+      "status": "Approved",
+      "scope": "03/06-06/12; European catalogue; UK VIN/specification to match; Transverse; 81 (110); Catalogue date window is not a complete production/VIN interval. An open end means open at catalogue compilation, not confirmed manufacture in 2026. Full original code, emissions, gearbox and assembly must match supplier unit. AJ-authorised application guide from A124. Preserve the original base scope: Note E11 / Cube Z12. Adjustment £0.",
+      "sourceId": "A124",
+      "modelUrl": "https://www.engined.co.uk/nissan-engines/note",
+      "applicationCode": "HR16DE",
+      "applicationDates": "03/06-06/12",
+      "market": "European catalogue; UK VIN/specification to match",
+      "evidence": "https://www.mann-filter.com/content/dam/mann-filter/communication-media/brochures-catalogs/mann-filter-catalog-cars-transporters-2024-26-interactive.pdf#page=315",
+      "priceBasis": "Application guide from 2 Dec workbook; same-family reuse where applicable, not a confirmed supplier offer",
+      "sourceApproval": "AJ, 2 December 2026: existing guides accepted; same-family application reuse permitted; maximum adjustment £100. This row uses £0 adjustment."
+    },
+    {
+      "id": "EH056-APP0015",
+      "make": "Nissan",
+      "model": "Nissan Juke",
+      "chassis": "F15 · 1.6 (F15) · HR16DE",
+      "used": 750,
+      "reconditioned": 1550,
+      "status": "Approved",
+      "scope": "03/13 on (catalogue open end); European catalogue; UK VIN/specification to match; Transverse; 83 (113); Catalogue date window is not a complete production/VIN interval. An open end means open at catalogue compilation, not confirmed manufacture in 2026. Full original code, emissions, gearbox and assembly must match supplier unit. AJ-authorised application guide from A123. Preserve the original base scope: Juke F15. Adjustment £0.",
+      "sourceId": "A123",
+      "modelUrl": "https://www.engined.co.uk/nissan-engines/juke",
+      "applicationCode": "HR16DE",
+      "applicationDates": "03/13 on (catalogue open end)",
+      "market": "European catalogue; UK VIN/specification to match",
+      "evidence": "https://www.mann-filter.com/content/dam/mann-filter/communication-media/brochures-catalogs/mann-filter-catalog-cars-transporters-2024-26-interactive.pdf#page=313",
+      "priceBasis": "Application guide from 2 Dec workbook; same-family reuse where applicable, not a confirmed supplier offer",
+      "sourceApproval": "AJ, 2 December 2026: existing guides accepted; same-family application reuse permitted; maximum adjustment £100. This row uses £0 adjustment."
+    },
+    {
+      "id": "EH056-APP0033",
+      "make": "Renault",
+      "model": "Renault Captur",
+      "chassis": "J5, H5 · 1.6 · H4M",
+      "used": 895,
+      "reconditioned": 1450,
+      "status": "Approved",
+      "scope": "02/18 on (catalogue open end); European catalogue; UK VIN/specification to match; Transverse; 84 (114); Catalogue date window is not a complete production/VIN interval. An open end means open at catalogue compilation, not confirmed manufacture in 2026. Full original code, emissions, gearbox and assembly must match supplier unit. AJ-authorised application guide from A122. Preserve the original base scope: Qashqai J10. Adjustment £0.",
+      "sourceId": "A122",
+      "modelUrl": "https://www.engined.co.uk/renault-engines/captur",
+      "applicationCode": "H4M",
+      "applicationDates": "02/18 on (catalogue open end)",
+      "market": "European catalogue; UK VIN/specification to match",
+      "evidence": "https://www.mann-filter.com/content/dam/mann-filter/communication-media/brochures-catalogs/mann-filter-catalog-cars-transporters-2024-26-interactive.pdf#page=361",
+      "priceBasis": "Application guide from 2 Dec workbook; same-family reuse where applicable, not a confirmed supplier offer",
+      "sourceApproval": "AJ, 2 December 2026: existing guides accepted; same-family application reuse permitted; maximum adjustment £100. This row uses £0 adjustment."
+    },
+    {
+      "id": "EH056-APP0036",
+      "make": "Renault",
+      "model": "Renault Clio",
+      "chassis": "Clio V · 1.6 E-Tech 140 · H4M",
+      "used": 895,
+      "reconditioned": 1450,
+      "status": "Approved",
+      "scope": "03/20 on (catalogue open end); European catalogue; UK VIN/specification to match; Transverse; 67 (91); Catalogue date window is not a complete production/VIN interval. An open end means open at catalogue compilation, not confirmed manufacture in 2026. Full original code, emissions, gearbox and assembly must match supplier unit. AJ-authorised application guide from A122. Preserve the original base scope: Qashqai J10. Adjustment £0.",
+      "sourceId": "A122",
+      "modelUrl": "https://www.engined.co.uk/renault-engines/clio",
+      "applicationCode": "H4M",
+      "applicationDates": "03/20 on (catalogue open end)",
+      "market": "European catalogue; UK VIN/specification to match",
+      "evidence": "https://www.mann-filter.com/content/dam/mann-filter/communication-media/brochures-catalogs/mann-filter-catalog-cars-transporters-2024-26-interactive.pdf#page=363",
+      "priceBasis": "Application guide from 2 Dec workbook; same-family reuse where applicable, not a confirmed supplier offer",
+      "sourceApproval": "AJ, 2 December 2026: existing guides accepted; same-family application reuse permitted; maximum adjustment £100. This row uses £0 adjustment."
+    },
+    {
+      "id": "EH056-APP0024",
+      "make": "Nissan",
+      "model": "Nissan NV200 / Evalia",
+      "chassis": "NV200 / Evalia · 1.6 (M20, M20M) · HR16DE",
+      "used": 950,
+      "reconditioned": 1650,
+      "status": "Approved",
+      "scope": "11/09 on (catalogue open end); European catalogue; UK VIN/specification to match; Transverse; 81 (110); Catalogue date window is not a complete production/VIN interval. An open end means open at catalogue compilation, not confirmed manufacture in 2026. Full original code, emissions, gearbox and assembly must match supplier unit. AJ-authorised application guide from A126. Preserve the original base scope: NV200 M20. Adjustment £0.",
+      "sourceId": "A126",
+      "modelUrl": null,
+      "applicationCode": "HR16DE",
+      "applicationDates": "11/09 on (catalogue open end)",
+      "market": "European catalogue; UK VIN/specification to match",
+      "evidence": "https://www.mann-filter.com/content/dam/mann-filter/communication-media/brochures-catalogs/mann-filter-catalog-cars-transporters-2024-26-interactive.pdf#page=317",
+      "priceBasis": "Application guide from 2 Dec workbook; same-family reuse where applicable, not a confirmed supplier offer",
+      "sourceApproval": "AJ, 2 December 2026: existing guides accepted; same-family application reuse permitted; maximum adjustment £100. This row uses £0 adjustment."
+    }
+  ],
+  "summaryIds": [
+    "EH056-APP0023",
+    "EH056-APP0015",
+    "EH056-APP0033",
+    "EH056-APP0036",
+    "EH056-APP0024"
+  ],
+  "footnote": "December 2026 engine-only guide prices for selected applications. These are starting prices, not averages or confirmed offers. Delivery, fitting and any exchange charges are confirmed by your supplier. Where no approved application price is available, request a quote. A shared engine family does not establish interchangeability; some guides use authorised same-family price reuse. Catalogue applications require UK vehicle specification checks.",
+  "closingNote": "ENGINED connects buyers with independent UK engine suppliers. Purchases, warranty, delivery, returns and other terms are agreed directly with your chosen supplier, subject to applicable law."
+}

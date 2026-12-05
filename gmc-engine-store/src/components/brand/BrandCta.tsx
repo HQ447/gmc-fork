@@ -26,7 +26,7 @@ export default function BrandCta({ data, brand }: { data: Data; brand: string })
           <div className="relative grid gap-7 lg:grid-cols-[1.1fr_0.9fr] lg:items-center">
             <div>
               <p className="text-[12px] font-extrabold uppercase tracking-[0.12em] text-primary-400">Request supplier quotes</p>
-              <h2 className="mt-2 max-w-xl text-[27px] font-extrabold leading-tight tracking-tight text-white sm:text-[34px]">Get quotes for your {brand} replacement engine</h2>
+              <h2 className="mt-2 max-w-xl text-[27px] font-extrabold leading-tight tracking-tight text-white sm:text-[34px]">Get Quotes For Your {brand}  Replacement Engine</h2>
               <p className="mt-3 max-w-xl text-[13px] leading-relaxed text-white/75">Enter your registration and postcode to find suitable UK suppliers. Choose supply only, supply and fit, or a rebuild of your existing engine.</p>
               <form onSubmit={submit} className="mt-5 max-w-[620px]">
                 <div className="grid gap-3 sm:grid-cols-2">

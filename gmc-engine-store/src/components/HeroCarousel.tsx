@@ -4,6 +4,7 @@ import { useRef, useState } from "react";
 import Link from "next/link";
 import Icon from "./Icon";
 import hero from "@/data/hero.json";
+import { formatEngineConditionText } from "@/lib/presentation";
 
 type Card = {
   code: string;
@@ -28,7 +29,7 @@ const featuredIndex = lead;
 
 // Same glass card as the desktop orbit: see-through navy glass, corners lit, blue left edge, white right edge.
 function CardFace({ card, active }: { card: Card; active: boolean }) {
-  const reconditioned = card.condition === "Reconditioned";
+  const reconditioned = /reconditioned/i.test(card.condition);
   return (
     <div className="relative">
       {/* outer bloom: blue on the left, white on the right; stronger on the centred card */}
@@ -83,7 +84,7 @@ function CardFace({ card, active }: { card: Card; active: boolean }) {
           <Icon name="heart" className="w-4 h-4 text-white/80" />
         </div>
         <span className={`relative mt-1.5 inline-block rounded-md px-1.5 py-0.5 text-[8px] font-bold uppercase tracking-wide ${reconditioned ? "bg-primary-600 text-white" : "bg-white/20 text-white"}`}>
-          {card.condition}
+          {formatEngineConditionText(card.condition)}
         </span>
         {/* eslint-disable-next-line @next/next/no-img-element */}
         <img src={card.image} alt="" className="relative mx-auto my-2 h-[120px] w-auto object-contain [filter:drop-shadow(0_8px_10px_rgba(0,0,0,0.6))]" draggable={false} />

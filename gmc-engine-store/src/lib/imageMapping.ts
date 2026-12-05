@@ -284,6 +284,78 @@ export function modelImageFor(brand: string, modelSlug: string, modelName?: stri
   );
 }
 
+const MODEL_BRAND_ALIASES = Object.keys(MODEL_FOLDER_BY_BRAND).sort((a, b) => normalize(b).length - normalize(a).length);
+
+function hubUnitBrand(defaultBrand: string, text: string): string {
+  const normalizedText = ` ${normalize(text)} `;
+  return MODEL_BRAND_ALIASES.find((alias) => normalizedText.includes(` ${normalize(alias)} `)) ?? defaultBrand;
+}
+
+function lastHubTitleSegment(value: string): string {
+  return value.split(/\s+(?:—|–|-)\s+/).at(-1)?.trim() ?? value;
+}
+
+function hubUnitModelCandidates(unit: Record<string, unknown>): string[] {
+  const title = String(unit.title ?? "").trim();
+  const subtitle = String(unit.subtitle ?? "").trim();
+  const id = String(unit.id ?? "").trim();
+  const href = String(unit.href ?? unit.buyHref ?? "").split(/[?#]/)[0];
+  const applicationSlug = href.split("/").filter(Boolean).at(-1) ?? "";
+  const candidates: string[] = [];
+  const seen = new Set<string>();
+
+  const add = (value: string) => {
+    const cleaned = value
+      .replace(/^(?:fits?|for)\s+/i, "")
+      .replace(/\s+/g, " ")
+      .trim();
+    const key = normalize(cleaned);
+    if (cleaned && key && !seen.has(key)) {
+      seen.add(key);
+      candidates.push(cleaned);
+    }
+  };
+
+  const addTextVariants = (value: string) => {
+    if (!value) return;
+    const segment = lastHubTitleSegment(value);
+    add(value);
+    if (segment !== value) add(segment);
+
+    // When a generation is written in parentheses, try the model plus each
+    // chassis code separately. This lets C-Class W204 and W205 resolve to
+    // their own 45-degree vehicle assets instead of sharing one generic image.
+    for (const subject of [...new Set([value, segment])]) {
+      for (const match of subject.matchAll(/\(([^)]*)\)/g)) {
+        const base = subject.slice(0, match.index).trim();
+        const codes = match[1].match(/\b(?:[A-Z]{1,3}\s?\d{1,3}[A-Z]?|\d{1,2}[A-Z])\b/gi) ?? [];
+        for (const code of codes) add(`${base} ${code}`);
+        add(base);
+      }
+
+      // A combined card such as “GLK & GLC” can use either named model's
+      // image; the same applies to alternatives separated by a slash.
+      for (const part of subject.split(/[,;&/]+|\s+(?:and|or)\s+/i)) add(part);
+    }
+  };
+
+  addTextVariants(title);
+  addTextVariants(subtitle);
+  addTextVariants(id);
+  addTextVariants(applicationSlug);
+  return candidates;
+}
+
+function hubUnitModelImage(unit: Record<string, unknown>, defaultBrand: string): string {
+  const context = [unit.title, unit.subtitle, unit.id, unit.href, unit.buyHref].map((value) => String(value ?? "")).join(" ");
+  const brand = hubUnitBrand(defaultBrand, context);
+  for (const candidate of hubUnitModelCandidates(unit)) {
+    const image = findModelAsset(brand, slugify(candidate), candidate);
+    if (image) return modelCutoutUrl(image);
+  }
+  return brandImageFor(brand);
+}
+
 export function brandImageFor(brand: string, variant: "default" | "hero" = "default"): string {
   const brandKey = pageBrandKey(brand);
   const hints = BRAND_REPRESENTATIVES[brandKey] ?? BRAND_REPRESENTATIVES[`${brandKey}-engines`] ?? [];
@@ -562,7 +634,10 @@ export function resolveHubImages<T extends Record<string, any>>(data: T, engineS
     hero: { ...data.hero, heroImage: engineImage, heroImageLight: engineImage },
     applications: {
       ...data.applications,
-      units: data.applications?.units?.map((unit: Record<string, unknown>) => ({ ...unit, image: engineImage })),
+      units: data.applications?.units?.map((unit: Record<string, unknown>) => ({
+        ...unit,
+        image: hubUnitModelImage(unit, String(data.hero?.brand ?? "")),
+      })),
     },
   } as T;
 }

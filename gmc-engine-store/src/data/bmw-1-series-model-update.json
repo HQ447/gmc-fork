@@ -1,0 +1,818 @@
+{
+  "version": "model-v1",
+  "brand": "BMW",
+  "model": "1 Series",
+  "subject": "BMW 1 Series",
+  "modelUrl": "/bmw-engines/1-series",
+  "compatibility": {
+    "heading": "Every Engine Fitted To The BMW 1 Series",
+    "intro": "Browse all 15 engine families, with key details, model years and output figures.",
+    "notes": "Years refer to BMW 1 Series applications, not worldwide engine production. Output is combustion-engine power in PS, not combined hybrid system output. Ranges summarise covered configurations, not every intermediate rating. Selected historic European-market applications are included where recorded; confirm your exact vehicle, engine suffix, layout and included components with your supplier. A family link is not a fitment or availability guarantee.",
+    "generations": [
+      {
+        "id": "E8x",
+        "label": "E81 / E82 / E87 / E88",
+        "years": "2004–2013"
+      },
+      {
+        "id": "F2x",
+        "label": "F20 / F21",
+        "years": "2011–2019"
+      },
+      {
+        "id": "F40",
+        "label": "F40",
+        "years": "2019–2024"
+      },
+      {
+        "id": "F70",
+        "label": "F70",
+        "years": "2024–present"
+      }
+    ],
+    "rows": [
+      {
+        "code": "M47",
+        "hubHref": "/engines/m47",
+        "hubStatus": "existing-record",
+        "applications": [
+          {
+            "generation": "E8x",
+            "start": 2004,
+            "end": 2007,
+            "litres": [
+              2
+            ],
+            "psMin": 122,
+            "psMax": 163,
+            "fuels": [
+              "Diesel"
+            ],
+            "badges": "118d, 120d"
+          }
+        ]
+      },
+      {
+        "code": "N45",
+        "hubHref": "/engines/n45",
+        "hubStatus": "existing-record",
+        "applications": [
+          {
+            "generation": "E8x",
+            "start": 2004,
+            "end": 2007,
+            "litres": [
+              1.6
+            ],
+            "psMin": 115,
+            "psMax": 115,
+            "fuels": [
+              "Petrol"
+            ],
+            "badges": "116i"
+          }
+        ]
+      },
+      {
+        "code": "N46",
+        "hubHref": "/engines/n46",
+        "hubStatus": "existing-record",
+        "applications": [
+          {
+            "generation": "E8x",
+            "start": 2004,
+            "end": 2007,
+            "litres": [
+              2
+            ],
+            "psMin": 129,
+            "psMax": 150,
+            "fuels": [
+              "Petrol"
+            ],
+            "badges": "118i, 120i"
+          }
+        ]
+      },
+      {
+        "code": "N43",
+        "hubHref": "/engines/n43",
+        "hubStatus": "existing-record",
+        "applications": [
+          {
+            "generation": "E8x",
+            "start": 2007,
+            "end": 2013,
+            "litres": [
+              1.6,
+              2
+            ],
+            "psMin": 122,
+            "psMax": 170,
+            "fuels": [
+              "Petrol"
+            ],
+            "badges": "116i, 118i, 120i"
+          }
+        ]
+      },
+      {
+        "code": "N47",
+        "hubHref": "/engines/n47",
+        "hubStatus": "existing-record",
+        "applications": [
+          {
+            "generation": "E8x",
+            "start": 2007,
+            "end": 2013,
+            "litres": [
+              2
+            ],
+            "psMin": 116,
+            "psMax": 204,
+            "fuels": [
+              "Diesel"
+            ],
+            "badges": "116d, 118d, 120d, 123d"
+          },
+          {
+            "generation": "F2x",
+            "start": 2011,
+            "end": 2015,
+            "litres": [
+              1.6,
+              2
+            ],
+            "psMin": 95,
+            "psMax": 218,
+            "fuels": [
+              "Diesel"
+            ],
+            "badges": "114d, 116d, 118d, 120d, 125d"
+          }
+        ]
+      },
+      {
+        "code": "N52",
+        "hubHref": "/engines/n52",
+        "hubStatus": "existing-record",
+        "applications": [
+          {
+            "generation": "E8x",
+            "start": 2005,
+            "end": 2013,
+            "litres": [
+              3
+            ],
+            "psMin": 218,
+            "psMax": 265,
+            "fuels": [
+              "Petrol"
+            ],
+            "badges": "125i, 130i"
+          }
+        ]
+      },
+      {
+        "code": "N54",
+        "hubHref": null,
+        "hubStatus": "pending",
+        "applications": [
+          {
+            "generation": "E8x",
+            "start": 2007,
+            "end": 2012,
+            "litres": [
+              3
+            ],
+            "psMin": 306,
+            "psMax": 340,
+            "fuels": [
+              "Petrol"
+            ],
+            "badges": "135i, 1 M Coupé"
+          }
+        ]
+      },
+      {
+        "code": "N55",
+        "hubHref": "/engines/n55",
+        "hubStatus": "existing-record",
+        "applications": [
+          {
+            "generation": "E8x",
+            "start": 2010,
+            "end": 2013,
+            "litres": [
+              3
+            ],
+            "psMin": 306,
+            "psMax": 306,
+            "fuels": [
+              "Petrol"
+            ],
+            "badges": "135i"
+          },
+          {
+            "generation": "F2x",
+            "start": 2012,
+            "end": 2016,
+            "litres": [
+              3
+            ],
+            "psMin": 320,
+            "psMax": 326,
+            "fuels": [
+              "Petrol"
+            ],
+            "badges": "M135i"
+          }
+        ]
+      },
+      {
+        "code": "N13",
+        "hubHref": "/engines/n13",
+        "hubStatus": "existing-record",
+        "applications": [
+          {
+            "generation": "F2x",
+            "start": 2011,
+            "end": 2016,
+            "litres": [
+              1.6
+            ],
+            "psMin": 102,
+            "psMax": 177,
+            "fuels": [
+              "Petrol"
+            ],
+            "badges": "114i, 116i, 118i, 120i"
+          }
+        ]
+      },
+      {
+        "code": "N20",
+        "hubHref": "/engines/n20",
+        "hubStatus": "existing-record",
+        "applications": [
+          {
+            "generation": "F2x",
+            "start": 2012,
+            "end": 2016,
+            "litres": [
+              2
+            ],
+            "psMin": 218,
+            "psMax": 218,
+            "fuels": [
+              "Petrol"
+            ],
+            "badges": "125i"
+          }
+        ]
+      },
+      {
+        "code": "B37",
+        "hubHref": "/engines/b37",
+        "hubStatus": "existing-record",
+        "applications": [
+          {
+            "generation": "F2x",
+            "start": 2015,
+            "end": 2019,
+            "litres": [
+              1.5
+            ],
+            "psMin": 95,
+            "psMax": 116,
+            "fuels": [
+              "Diesel"
+            ],
+            "badges": "114d, 116d"
+          },
+          {
+            "generation": "F40",
+            "start": 2019,
+            "end": 2024,
+            "litres": [
+              1.5
+            ],
+            "psMin": 116,
+            "psMax": 116,
+            "fuels": [
+              "Diesel"
+            ],
+            "badges": "116d"
+          }
+        ]
+      },
+      {
+        "code": "B38",
+        "hubHref": "/engines/b38",
+        "hubStatus": "existing-record",
+        "applications": [
+          {
+            "generation": "F2x",
+            "start": 2015,
+            "end": 2019,
+            "litres": [
+              1.5
+            ],
+            "psMin": 109,
+            "psMax": 136,
+            "fuels": [
+              "Petrol"
+            ],
+            "badges": "116i, 118i"
+          },
+          {
+            "generation": "F40",
+            "start": 2019,
+            "end": 2024,
+            "litres": [
+              1.5
+            ],
+            "psMin": 109,
+            "psMax": 140,
+            "fuels": [
+              "Petrol"
+            ],
+            "badges": "116i, 118i"
+          },
+          {
+            "generation": "F70",
+            "start": 2024,
+            "end": null,
+            "litres": [
+              1.5
+            ],
+            "psMin": 156,
+            "psMax": 156,
+            "fuels": [
+              "Petrol mild hybrid"
+            ],
+            "badges": "120"
+          }
+        ]
+      },
+      {
+        "code": "B47",
+        "hubHref": "/engines/b47",
+        "hubStatus": "existing-record",
+        "applications": [
+          {
+            "generation": "F2x",
+            "start": 2015,
+            "end": 2019,
+            "litres": [
+              2
+            ],
+            "psMin": 150,
+            "psMax": 224,
+            "fuels": [
+              "Diesel"
+            ],
+            "badges": "118d, 120d, 125d"
+          },
+          {
+            "generation": "F40",
+            "start": 2019,
+            "end": 2024,
+            "litres": [
+              2
+            ],
+            "psMin": 150,
+            "psMax": 190,
+            "fuels": [
+              "Diesel"
+            ],
+            "badges": "118d, 120d"
+          }
+        ]
+      },
+      {
+        "code": "B48",
+        "hubHref": "/engines/b48",
+        "hubStatus": "existing-record",
+        "applications": [
+          {
+            "generation": "F2x",
+            "start": 2016,
+            "end": 2019,
+            "litres": [
+              2
+            ],
+            "psMin": 184,
+            "psMax": 224,
+            "fuels": [
+              "Petrol"
+            ],
+            "badges": "120i, 125i"
+          },
+          {
+            "generation": "F40",
+            "start": 2019,
+            "end": 2024,
+            "litres": [
+              2
+            ],
+            "psMin": 178,
+            "psMax": 306,
+            "fuels": [
+              "Petrol"
+            ],
+            "badges": "120i, 128ti, M135i xDrive"
+          },
+          {
+            "generation": "F70",
+            "start": 2024,
+            "end": null,
+            "litres": [
+              2
+            ],
+            "psMin": 204,
+            "psMax": 204,
+            "fuels": [
+              "Petrol mild hybrid"
+            ],
+            "badges": "123 xDrive"
+          },
+          {
+            "generation": "F70",
+            "start": 2024,
+            "end": null,
+            "litres": [
+              2
+            ],
+            "psMin": 300,
+            "psMax": 300,
+            "fuels": [
+              "Petrol"
+            ],
+            "badges": "M135 xDrive"
+          }
+        ]
+      },
+      {
+        "code": "B58",
+        "hubHref": "/engines/b58",
+        "hubStatus": "existing-record",
+        "applications": [
+          {
+            "generation": "F2x",
+            "start": 2016,
+            "end": 2019,
+            "litres": [
+              3
+            ],
+            "psMin": 340,
+            "psMax": 340,
+            "fuels": [
+              "Petrol"
+            ],
+            "badges": "M140i"
+          }
+        ]
+      }
+    ]
+  },
+  "priceGuide": {
+    "heading": "BMW 1 Series Replacement Engine Price Guide",
+    "intro": "Compare indicative engine-only starting prices for selected BMW 1 Series applications. Where an approved application price is not available, request a supplier quote.",
+    "updated": "December 2026",
+    "footnote": "Guide prices updated December 2026. These are engine-only starting prices, not confirmed offers or current stock prices. Exact engine specification, availability, included components and additional charges are confirmed by your chosen supplier.",
+    "rows": [
+      {
+        "id": "QUOTE-M47",
+        "engine": "M47",
+        "used": null,
+        "reconditioned": null,
+        "href": "/engines/m47",
+        "note": "Request a model-specific quote.",
+        "status": "Quote only",
+        "stage": "live",
+        "source": {
+          "workbookId": "EH082",
+          "workbookRow": 87,
+          "applicationId": null,
+          "holdReason": "Family hub prices are for other models; 1 Series price not established."
+        }
+      },
+      {
+        "id": "H120",
+        "engine": "N45",
+        "used": 650,
+        "reconditioned": 1350,
+        "href": "/engines/n45",
+        "note": "E87 116i",
+        "status": "Approved",
+        "stage": "live",
+        "source": {
+          "workbookId": "EH094",
+          "workbookRow": 99,
+          "applicationId": "H120",
+          "holdReason": null
+        }
+      },
+      {
+        "id": "QUOTE-N46",
+        "engine": "N46",
+        "used": null,
+        "reconditioned": null,
+        "href": "/engines/n46",
+        "note": "Request a model-specific quote.",
+        "status": "Quote only",
+        "stage": "live",
+        "source": {
+          "workbookId": "EH095",
+          "workbookRow": 100,
+          "applicationId": null,
+          "holdReason": "H121 E8x/E9x £895/£1,895 differs from EH095 hub floor £795/£1,795; reconcile model scope before publishing."
+        }
+      },
+      {
+        "id": "H119",
+        "engine": "N43",
+        "used": 1195,
+        "reconditioned": 1895,
+        "href": "/engines/n43",
+        "note": "E8x/E9x application group",
+        "status": "Approved",
+        "stage": "live",
+        "source": {
+          "workbookId": "EH093",
+          "workbookRow": 98,
+          "applicationId": "H119",
+          "holdReason": null
+        }
+      },
+      {
+        "id": "A001",
+        "engine": "N47",
+        "used": 1095,
+        "reconditioned": 1950,
+        "href": "/engines/n47",
+        "note": "E8x / F20-F21; approved 2007–2014 guide scope",
+        "status": "Approved",
+        "stage": "live",
+        "source": {
+          "workbookId": "EH096",
+          "workbookRow": 101,
+          "applicationId": "A001",
+          "holdReason": null
+        }
+      },
+      {
+        "id": "QUOTE-N52",
+        "engine": "N52",
+        "used": null,
+        "reconditioned": null,
+        "href": "/engines/n52",
+        "note": "Request a model-specific quote.",
+        "status": "Quote only",
+        "stage": "live",
+        "source": {
+          "workbookId": "EH098",
+          "workbookRow": 103,
+          "applicationId": null,
+          "holdReason": "H124 generic N52 guide; 1 Series application-specific price not established."
+        }
+      },
+      {
+        "id": "QUOTE-N54",
+        "engine": "N54",
+        "used": null,
+        "reconditioned": null,
+        "href": null,
+        "note": "Request a model-specific quote.",
+        "status": "Quote only",
+        "stage": "pending",
+        "source": {
+          "workbookId": null,
+          "workbookRow": null,
+          "applicationId": null,
+          "holdReason": "No core existing hub row in final workbook; confirm model price and hub route."
+        }
+      },
+      {
+        "id": "QUOTE-N55",
+        "engine": "N55",
+        "used": null,
+        "reconditioned": null,
+        "href": "/engines/n55",
+        "note": "Request a model-specific quote.",
+        "status": "Quote only",
+        "stage": "live",
+        "source": {
+          "workbookId": "EH099",
+          "workbookRow": 104,
+          "applicationId": null,
+          "holdReason": "EH099 relates to wider N55 pricing; do not transfer mid/large car pricing to compact 1 Series."
+        }
+      },
+      {
+        "id": "H117",
+        "engine": "N13",
+        "used": 1495,
+        "reconditioned": 2495,
+        "href": "/engines/n13",
+        "note": "F20/F21",
+        "status": "Approved",
+        "stage": "live",
+        "source": {
+          "workbookId": "EH090",
+          "workbookRow": 95,
+          "applicationId": "H117",
+          "holdReason": null
+        }
+      },
+      {
+        "id": "H118",
+        "engine": "N20",
+        "used": 1595,
+        "reconditioned": 2195,
+        "href": "/engines/n20",
+        "note": "F20/F21 or F30/F31 application group",
+        "status": "Approved",
+        "stage": "live",
+        "source": {
+          "workbookId": "EH091",
+          "workbookRow": 96,
+          "applicationId": "H118",
+          "holdReason": null
+        }
+      },
+      {
+        "id": "H065",
+        "engine": "B37",
+        "used": 1530,
+        "reconditioned": 2250,
+        "href": "/engines/b37",
+        "note": "F20/F21 114d / 116d; confirm F40 separately",
+        "status": "Approved",
+        "stage": "live",
+        "source": {
+          "workbookId": "EH026",
+          "workbookRow": 31,
+          "applicationId": "H065",
+          "holdReason": null
+        }
+      },
+      {
+        "id": "QUOTE-B38",
+        "engine": "B38",
+        "used": null,
+        "reconditioned": null,
+        "href": "/engines/b38",
+        "note": "Request a model-specific quote.",
+        "status": "Quote only",
+        "stage": "live",
+        "source": {
+          "workbookId": "EH027",
+          "workbookRow": 32,
+          "applicationId": null,
+          "holdReason": "Approved reference explicitly withholds model pricing; do not transfer MINI/family figures or assume F70 mild-hybrid pricing."
+        }
+      },
+      {
+        "id": "A020",
+        "engine": "B47",
+        "used": 1695,
+        "reconditioned": 2495,
+        "href": "/engines/b47",
+        "note": "F20/F21 compact longitudinal; confirm F40 separately",
+        "status": "Approved",
+        "stage": "live",
+        "source": {
+          "workbookId": "EH028",
+          "workbookRow": 33,
+          "applicationId": "A020",
+          "holdReason": null
+        }
+      },
+      {
+        "id": "A025",
+        "engine": "B48",
+        "used": 2200,
+        "reconditioned": 2600,
+        "href": "/engines/b48",
+        "note": "1/2 Series compact; F20/F40; confirm F70 separately",
+        "status": "Approved",
+        "stage": "live",
+        "source": {
+          "workbookId": "EH030",
+          "workbookRow": 35,
+          "applicationId": "A025",
+          "holdReason": null
+        }
+      },
+      {
+        "id": "A032",
+        "engine": "B58",
+        "used": 5500,
+        "reconditioned": 6500,
+        "href": "/engines/b58",
+        "note": "F20/F21 M140i; compact performance group",
+        "status": "Approved",
+        "stage": "live",
+        "source": {
+          "workbookId": "EH033",
+          "workbookRow": 38,
+          "applicationId": "A032",
+          "holdReason": null
+        }
+      }
+    ]
+  },
+  "beforeYouOrder": {
+    "label": "Before you order",
+    "sections": [
+      {
+        "heading": "How Much Does A Replacement BMW 1 Series Engine Cost?",
+        "paragraphs": [
+          "Prices vary by engine code, specification, condition and supplier. The five examples cover three diesel and two petrol engine families. Check the total price and what is included in your supplier’s quote before buying."
+        ],
+        "after": [
+          "For other BMW 1 Series engine families, see the full engine price guide above. Enter your registration or provide your engine code to request quotes. Mild-hybrid F70 applications require a separate supplier quote; the guide prices shown do not establish a price for these newer specifications."
+        ]
+      },
+      {
+        "heading": "What Components Come With A Replacement BMW 1 Series Engine?",
+        "paragraphs": [
+          "A replacement BMW 1 Series engine is typically supplied as a long block, with the cylinder block and cylinder head assembled. Used engines are removed from donor vehicles, often vehicles that were running before dismantling. This does not mean the engine has been independently tested. Donor mileage, service history and testing records may be incomplete or unavailable. Reconditioned engine preparation and testing also vary by supplier."
+        ],
+        "listLabel": "Not normally included in a long-block engine price:",
+        "items": [
+          "Turbocharger, where applicable",
+          "Fuel injectors and high-pressure fuel pump, where applicable",
+          "Ancillaries such as the alternator, starter motor and air-conditioning compressor",
+          "Fitting or installation labour"
+        ],
+        "after": [
+          "Your garage may be able to transfer suitable components from your original engine. Ask the supplier to confirm the exact components, condition, any available history and testing evidence, and the price of any additional parts before you buy."
+        ]
+      },
+      {
+        "heading": "Can I Have My BMW 1 Series Engine Delivered To My Garage?",
+        "paragraphs": [
+          "Yes. You can request delivery directly to your garage or workshop, or another suitable UK address. Arrange delivery directly with your chosen supplier and confirm availability for your postcode.",
+          "Engines are usually transported on a pallet. Check that your garage or delivery address has suitable access and unloading arrangements. Agree delivery charges, timescales and unloading requirements with the supplier before you order."
+        ]
+      },
+      {
+        "heading": "Do I Need To Return My Old BMW 1 Series Engine?",
+        "paragraphs": [
+          "Not necessarily. For a non-exchange engine purchase, you can normally keep your old engine. Some suppliers offer replacement engines on an exchange basis, which may require the old unit to be returned or an additional surcharge to be paid.",
+          "If you arrange fitting separately with a supplier or garage, confirm who will keep, return or dispose of your old engine. Check any collection charges, return requirements and refundable deposits before ordering.",
+          "Do not send your old engine to ENGINED; arrange any return or collection directly with your supplier."
+        ]
+      }
+    ],
+    "closingNote": "ENGINED connects buyers with independent UK engine suppliers. Purchases, warranty, delivery, returns and other terms are agreed directly with your chosen supplier, subject to applicable law.",
+    "displayTitle": "Buying A BMW 1 Series Engine – What To Know Before You Enquire",
+    "intro": "Check guide pricing, included components, delivery arrangements and old-engine return terms before choosing a supplier.",
+    "summaryGuide": {
+      "rows": [
+        {
+          "id": "A001",
+          "label": "N47 2.0 diesel"
+        },
+        {
+          "id": "H065",
+          "label": "B37 1.5 diesel"
+        },
+        {
+          "id": "A020",
+          "label": "B47 2.0 diesel"
+        },
+        {
+          "id": "H117",
+          "label": "N13 1.6 turbo petrol"
+        },
+        {
+          "id": "A025",
+          "label": "B48 2.0 turbo petrol"
+        }
+      ],
+      "footnote": "Indicative engine-only starting prices for selected applications, not averages or confirmed offers. The N47 price applies to the approved 2.0-litre guide scope; different displacements, layouts and later applications may cost more or less. Final price and included components are confirmed by the supplier."
+    }
+  },
+  "faqPatches": [
+    {
+      "slot": 1,
+      "question": "Which engines were fitted to the BMW 1 Series?",
+      "answer": "Our BMW 1 Series catalogue covers 15 engine families across four generations from 2004 to the present, including diesel, petrol and selected petrol mild-hybrid applications. Use the engine family table above to narrow your search and confirm the exact specification with your supplier."
+    },
+    {
+      "slot": 2,
+      "question": "How do I know which engine my 1 Series has?",
+      "answer": "Enter your registration or provide your model, year and engine code. Engine families can contain different specifications and layouts, so your chosen supplier must confirm the exact engine before purchase."
+    },
+    {
+      "slot": 4,
+      "question": "What warranty and delivery come with a 1 Series engine?",
+      "answer": "Warranty, delivery and return terms vary by supplier. Ask your chosen supplier to confirm the warranty period, covered components, delivery charges, timescales and return conditions before purchasing."
+    }
+  ],
+  "releaseNote": "Reconcile production compatibility relation export, live hub routes and current schema before publishing. No global brand files are changed."
+}

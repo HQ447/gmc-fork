@@ -4,7 +4,7 @@ import guides from "@/data/buyersGuides.json";
 
 export const metadata: Metadata = {
   title: "Buying Guides | GMC Engine Store",
-  description: "Straightforward guidance for buying a used or reconditioned engine with confidence.",
+  description: "Straightforward guidance for buying a Used or Reconditioned engine with confidence.",
   alternates: { canonical: "/guides" },
 };
 

@@ -172,16 +172,16 @@
       ]
     },
     "about": {
-      "title": "About this unit",
+      "title": "About This Unit",
       "image": "/images/listings/listing_about.png",
       "paragraphs": [
-        "This is the OM651 in its longitudinal C-Class W204 configuration - the version fitted to the four-cylinder diesel W204 range from 2008 to 2014, carrying part number OM651-USED-W204. If you drive a Sprinter, Vito, or one of the transverse compact models, the correct unit for your vehicle is on its own application page - see the other applications below.",
-        "This used unit is removed from a donor vehicle, tested, and supplied with recorded mileage; a fully reconditioned option with new wear parts is available above as a selectable tab. Early OM651 engines were affected by injector sealing issues addressed under a Mercedes service campaign, and the camshaft drive sits at the transmission end - both reasons worn units are typically replaced complete rather than repaired in the vehicle. Every unit we supply has injector seats inspected and the drive assembly checked as standard before dispatch."
+        "This is the OM651 in its longitudinal C-Class W204 configuration - the version fitted to the four-cylinder diesel W204 range from 2008 to 2014, carrying part number OM651-Used-W204. If you drive a Sprinter, Vito, or one of the transverse compact models, the correct unit for your vehicle is on its own application page - see the other applications below.",
+        "This Used unit is removed from a donor vehicle, tested, and supplied with recorded mileage; a fully Reconditioned option with new wear parts is available above as a selectable tab. Early OM651 engines were affected by injector sealing issues addressed under a Mercedes service campaign, and the camshaft drive sits at the transmission end - both reasons worn units are typically replaced complete rather than repaired in the vehicle. Every unit we supply has injector seats inspected and the drive assembly checked as standard before dispatch."
       ]
     },
     "included": {
-      "title": "What's included",
-      "includedTitle": "Included with this engine:",
+      "title": "What's Included",
+      "includedTitle": "Included With This Engine:",
       "included": [
         "Tested long block with recorded mileage",
         "Injector seats inspected before dispatch",
@@ -189,7 +189,7 @@
         "Warranty term stated on this listing",
         "UK mainland delivery"
       ],
-      "excludedTitle": "Not included:",
+      "excludedTitle": "Not Included:",
       "excluded": [
         "Turbocharger(s), injectors and fuel pump",
         "Ancillaries - alternator, starter, aircon compressor",
@@ -198,7 +198,7 @@
       ]
     },
     "compatible": {
-      "title": "Compatible W204 models",
+      "title": "Compatible W204 Models",
       "intro": "This page covers the C-Class W204 application only. The full OM651 fitment reference is on the",
       "linkText": "Mercedes OM651 Engine guide.",
       "linkHref": "/engines/om651",
@@ -239,15 +239,15 @@
       "note": "Not compatible with pre-2008 OM646-engined C-Class cars, or the V6 diesel C320/C350 CDI."
     },
     "warranty": {
-      "title": "Warranty, returns & delivery",
+      "title": "Warranty, Returns & Delivery",
       "paragraphs": [
-        "The warranty term for this used unit is stated above before you buy; the reconditioned option carries a 12-month, unlimited-mileage warranty.",
+        "The warranty term for this Used unit is stated above before you buy; the Reconditioned option carries a 12-month, unlimited-mileage warranty.",
         "If the vehicle turns out not to be compatible, return the engine uninstalled within 14 days for a full refund including original delivery cost.",
         "UK mainland delivery only, typically 2–4 working days on a kerbside pallet, with tracking emailed on dispatch."
       ]
     },
     "otherApplications": {
-      "title": "Other OM651 applications",
+      "title": "Other OM651 Applications",
       "items": [
         {
           "label": "C-Class W205 | C220d/C250d",
@@ -270,9 +270,9 @@
       "footerLinkHref": "/engines/om651"
     },
     "whyBuy": {
-      "title": "Why buy from GMC?",
+      "title": "Why Buy From GMC?",
       "items": [
-        "Specialists in used & reconditioned engines",
+        "Specialists in Used & Reconditioned engines",
         "20,000+ engines supplied",
         "Verified fitment by registration",
         "Fixed prices - No hidden fees",
@@ -280,7 +280,7 @@
       ]
     },
     "faqs": {
-      "title": "C-Class W204 engine FAQs",
+      "title": "C-Class W204 Engine FAQs",
       "items": [
         {
           "q": "Q: Does this OM651 fit all diesel W204 C-Class models?",
@@ -292,15 +292,15 @@
         },
         {
           "q": "Q: My W204 is a 2009 car - should I worry about the injector issue?",
-          "a": "A: Early OM651 engines from roughly the 2009–2010 window were affected by injectors that could leak at the injector seat, addressed by a Mercedes service campaign at the time. Every used unit we supply has injector seats inspected before dispatch, and a reconditioned option with fully renewed injector seats is available as a selectable upgrade."
+          "a": "A: Early OM651 engines from roughly the 2009–2010 window were affected by injectors that could leak at the injector seat, addressed by a Mercedes service campaign at the time. Every Used unit we supply has injector seats inspected before dispatch, and a Reconditioned option with fully renewed injector seats is available as a selectable upgrade."
         },
         {
           "q": "Q: What if the engine doesn't fit after all?",
           "a": "A: If your vehicle turns out not to be compatible, return the engine uninstalled within 14 days of delivery for a full refund including original delivery cost. The registration checker exists to prevent this happening in the first place."
         },
         {
-          "q": "Q: What mileage and history does this used engine have?",
-          "a": "A: Recorded mileage and donor-vehicle history are shown on this listing before you buy, and every used unit is compression and leak-down tested prior to dispatch. If you'd prefer a fully rebuilt unit with new wear parts instead, the reconditioned option is shown as a selectable tab above at its own listed price."
+          "q": "Q: What mileage and history does this Used engine have?",
+          "a": "A: Recorded mileage and donor-vehicle history are shown on this listing before you buy, and every Used unit is compression and leak-down tested prior to dispatch. If you'd prefer a fully rebuilt unit with new wear parts instead, the Reconditioned option is shown as a selectable tab above at its own listed price."
         }
       ]
     }

@@ -1,0 +1,153 @@
+{
+  "version": "1.0-rollout",
+  "hubId": "EH111",
+  "hubUrl": "/engines/om656",
+  "subject": "Mercedes-Benz OM656",
+  "label": "Before you order",
+  "displayTitle": "Buying A Mercedes-Benz OM656 Engine – What To Know Before You Enquire",
+  "intro": "Check guide pricing for your vehicle, included components, delivery arrangements and old-engine return terms before choosing a supplier.",
+  "updated": "December 2026",
+  "sections": [
+    {
+      "heading": "How Much Does A Replacement Mercedes-Benz OM656 Engine Cost?",
+      "paragraphs": [
+        "The exact price depends on your vehicle, generation, engine suffix, condition and supplier. No approved numerical guide is available for the applications below. Request a quote for your exact vehicle."
+      ],
+      "after": [
+        "Enter your registration or provide your exact engine code to request quotes. Confirm fitment, total price and included components with the supplier before buying."
+      ]
+    },
+    {
+      "heading": "What Components Come With A Replacement Mercedes-Benz OM656 Engine?",
+      "paragraphs": [
+        "A replacement Mercedes-Benz OM656 engine is typically supplied as a long block, with the cylinder block and cylinder head assembled. Used engines are removed from donor vehicles, often vehicles that were running before dismantling. This does not mean the engine has been independently tested. Donor mileage, service history and testing records may be incomplete or unavailable. Reconditioned engine preparation and testing also vary by supplier."
+      ],
+      "listLabel": "Not normally included in a long-block engine price:",
+      "items": [
+        "Turbocharger, where applicable",
+        "Fuel injectors and high-pressure fuel pump, where applicable",
+        "Ancillaries such as the alternator, starter motor and air-conditioning compressor",
+        "Fitting or installation labour"
+      ],
+      "after": [
+        "Your garage may be able to transfer suitable components from your original engine. Ask the supplier to confirm the exact components, condition, any available history and testing evidence, and the price of any additional parts before you buy."
+      ]
+    },
+    {
+      "heading": "Can I Have My Mercedes-Benz OM656 Engine Delivered To My Garage?",
+      "paragraphs": [
+        "Yes. You can request delivery directly to your garage or workshop, or another suitable UK address. Arrange delivery directly with your chosen supplier and confirm availability for your postcode.",
+        "Engines are usually transported on a pallet. Check that your garage or delivery address has suitable access and unloading arrangements. Agree delivery charges, timescales and unloading requirements with the supplier before you order."
+      ]
+    },
+    {
+      "heading": "Do I Need To Return My Old Mercedes-Benz OM656 Engine?",
+      "paragraphs": [
+        "Not necessarily. For a non-exchange engine purchase, you can normally keep your old engine. Some suppliers offer replacement engines on an exchange basis, which may require the old unit to be returned or an additional surcharge to be paid.",
+        "If you arrange fitting separately with a supplier or garage, confirm who will keep, return or dispose of your old engine. Check any collection charges, return requirements and refundable deposits before ordering.",
+        "Do not send your old engine to ENGINED; arrange any return or collection directly with your supplier."
+      ]
+    }
+  ],
+  "rows": [
+    {
+      "id": "EH111-APP0001",
+      "make": "Mercedes-Benz",
+      "model": "Mercedes-Benz CLS",
+      "chassis": "C257 · 350 d (C257.320/321) · OM 656.929",
+      "used": null,
+      "reconditioned": null,
+      "status": "Quote only",
+      "scope": "02/18 on (catalogue open end); European catalogue; UK VIN/specification to match; Longitudinal; 210 (286); Catalogue date window is not a complete production/VIN interval. An open end means open at catalogue compilation, not confirmed manufacture in 2026. Full original code, emissions, gearbox and assembly must match supplier unit. AJ-authorised application guide from Q022. Preserve the original base scope: OM656.929, Mercedes E400d W213 3.0 I6 diesel 340 PS, 2018-2020. Adjustment £0.",
+      "sourceId": "Q022",
+      "modelUrl": "https://www.engined.co.uk/mercedes-benz-engines/cls",
+      "applicationCode": "OM 656.929",
+      "applicationDates": "02/18 on (catalogue open end)",
+      "market": "European catalogue; UK VIN/specification to match",
+      "evidence": "https://www.mann-filter.com/content/dam/mann-filter/communication-media/brochures-catalogs/mann-filter-catalog-cars-transporters-2024-26-interactive.pdf#page=270",
+      "priceBasis": "Application guide from 2 Dec workbook; same-family reuse where applicable, not a confirmed supplier offer",
+      "sourceApproval": "AJ, 2 December 2026: existing guides accepted; same-family application reuse permitted; maximum adjustment £100. This row uses £0 adjustment."
+    },
+    {
+      "id": "EH111-APP0005",
+      "make": "Mercedes-Benz",
+      "model": "Mercedes-Benz E-Class",
+      "chassis": "W/S213, A/C238 · E 350 d (238.320) · OM 656.929",
+      "used": null,
+      "reconditioned": null,
+      "status": "Quote only",
+      "scope": "11/18 on (catalogue open end); European catalogue; UK VIN/specification to match; Longitudinal; 210 (286); Catalogue date window is not a complete production/VIN interval. An open end means open at catalogue compilation, not confirmed manufacture in 2026. Full original code, emissions, gearbox and assembly must match supplier unit. AJ-authorised application guide from Q022. Preserve the original base scope: OM656.929, Mercedes E400d W213 3.0 I6 diesel 340 PS, 2018-2020. Adjustment £0.",
+      "sourceId": "Q022",
+      "modelUrl": "https://www.engined.co.uk/mercedes-benz-engines/e-class",
+      "applicationCode": "OM 656.929",
+      "applicationDates": "11/18 on (catalogue open end)",
+      "market": "European catalogue; UK VIN/specification to match",
+      "evidence": "https://www.mann-filter.com/content/dam/mann-filter/communication-media/brochures-catalogs/mann-filter-catalog-cars-transporters-2024-26-interactive.pdf#page=275",
+      "priceBasis": "Application guide from 2 Dec workbook; same-family reuse where applicable, not a confirmed supplier offer",
+      "sourceApproval": "AJ, 2 December 2026: existing guides accepted; same-family application reuse permitted; maximum adjustment £100. This row uses £0 adjustment."
+    },
+    {
+      "id": "EH111-APP0008",
+      "make": "Mercedes-Benz",
+      "model": "Mercedes-Benz G-Class",
+      "chassis": "W463 · G 350 d (W463.349) · OM 656.929",
+      "used": null,
+      "reconditioned": null,
+      "status": "Quote only",
+      "scope": "05/21-02/22; European catalogue; UK VIN/specification to match; Longitudinal; 183 (249); Catalogue date window is not a complete production/VIN interval. An open end means open at catalogue compilation, not confirmed manufacture in 2026. Full original code, emissions, gearbox and assembly must match supplier unit. AJ-authorised application guide from Q022. Preserve the original base scope: OM656.929, Mercedes E400d W213 3.0 I6 diesel 340 PS, 2018-2020. Adjustment £0.",
+      "sourceId": "Q022",
+      "modelUrl": "https://www.engined.co.uk/mercedes-benz-engines/g-class",
+      "applicationCode": "OM 656.929",
+      "applicationDates": "05/21-02/22",
+      "market": "European catalogue; UK VIN/specification to match",
+      "evidence": "https://www.mann-filter.com/content/dam/mann-filter/communication-media/brochures-catalogs/mann-filter-catalog-cars-transporters-2024-26-interactive.pdf#page=277",
+      "priceBasis": "Application guide from 2 Dec workbook; same-family reuse where applicable, not a confirmed supplier offer",
+      "sourceApproval": "AJ, 2 December 2026: existing guides accepted; same-family application reuse permitted; maximum adjustment £100. This row uses £0 adjustment."
+    },
+    {
+      "id": "EH111-APP0014",
+      "make": "Mercedes-Benz",
+      "model": "Mercedes-Benz GLE",
+      "chassis": "W167 · 350d 4MATIC (W167) · OM 656.929",
+      "used": null,
+      "reconditioned": null,
+      "status": "Quote only",
+      "scope": "10/21 on (catalogue open end); European catalogue; UK VIN/specification to match; Longitudinal; 183 (249); Catalogue date window is not a complete production/VIN interval. An open end means open at catalogue compilation, not confirmed manufacture in 2026. Full original code, emissions, gearbox and assembly must match supplier unit. AJ-authorised application guide from Q022. Preserve the original base scope: OM656.929, Mercedes E400d W213 3.0 I6 diesel 340 PS, 2018-2020. Adjustment £0.",
+      "sourceId": "Q022",
+      "modelUrl": "https://www.engined.co.uk/mercedes-benz-engines/gle",
+      "applicationCode": "OM 656.929",
+      "applicationDates": "10/21 on (catalogue open end)",
+      "market": "European catalogue; UK VIN/specification to match",
+      "evidence": "https://www.mann-filter.com/content/dam/mann-filter/communication-media/brochures-catalogs/mann-filter-catalog-cars-transporters-2024-26-interactive.pdf#page=282",
+      "priceBasis": "Application guide from 2 Dec workbook; same-family reuse where applicable, not a confirmed supplier offer",
+      "sourceApproval": "AJ, 2 December 2026: existing guides accepted; same-family application reuse permitted; maximum adjustment £100. This row uses £0 adjustment."
+    },
+    {
+      "id": "EH111-APP0021",
+      "make": "Mercedes-Benz",
+      "model": "Mercedes-Benz S-Class",
+      "chassis": "C223 · S 350 d (C223) · OM 656.929",
+      "used": null,
+      "reconditioned": null,
+      "status": "Quote only",
+      "scope": "09/20 on (catalogue open end); European catalogue; UK VIN/specification to match; Longitudinal; 210 (286); Catalogue date window is not a complete production/VIN interval. An open end means open at catalogue compilation, not confirmed manufacture in 2026. Full original code, emissions, gearbox and assembly must match supplier unit. AJ-authorised application guide from Q022. Preserve the original base scope: OM656.929, Mercedes E400d W213 3.0 I6 diesel 340 PS, 2018-2020. Adjustment £0.",
+      "sourceId": "Q022",
+      "modelUrl": "https://www.engined.co.uk/mercedes-benz-engines/s-class",
+      "applicationCode": "OM 656.929",
+      "applicationDates": "09/20 on (catalogue open end)",
+      "market": "European catalogue; UK VIN/specification to match",
+      "evidence": "https://www.mann-filter.com/content/dam/mann-filter/communication-media/brochures-catalogs/mann-filter-catalog-cars-transporters-2024-26-interactive.pdf#page=289",
+      "priceBasis": "Application guide from 2 Dec workbook; same-family reuse where applicable, not a confirmed supplier offer",
+      "sourceApproval": "AJ, 2 December 2026: existing guides accepted; same-family application reuse permitted; maximum adjustment £100. This row uses £0 adjustment."
+    }
+  ],
+  "summaryIds": [
+    "EH111-APP0001",
+    "EH111-APP0005",
+    "EH111-APP0008",
+    "EH111-APP0014",
+    "EH111-APP0021"
+  ],
+  "footnote": "Engine-only quotes for selected applications. Confirm engine specification, total price, delivery, fitting and any exchange charges directly with your supplier.",
+  "closingNote": "ENGINED connects buyers with independent UK engine suppliers. Purchases, warranty, delivery, returns and other terms are agreed directly with your chosen supplier, subject to applicable law."
+}

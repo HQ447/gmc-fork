@@ -8,13 +8,13 @@ export default function BrandAbout({ data, brand }: { data: Data; brand: string 
   const image = data.carImage;
 
   return (
-    <section className="bg-[#f4f7fb] py-5 sm:py-8">
+    <section className="bg-[#f4f7fb] py-5 dark:bg-[#070c18] sm:py-8">
       <div className="mx-auto grid max-w-content items-center gap-7 px-4 sm:px-6 lg:grid-cols-[0.95fr_1.2fr] lg:gap-10 lg:px-8">
         <div>
-          <p className="text-[12px] font-extrabold uppercase tracking-[0.16em] text-primary-700">Engine buying guidance</p>
-          <h2 className="mt-2 text-[25px] font-extrabold leading-tight tracking-tight text-ink-900 sm:text-[30px]">About {brand} replacement engines</h2>
-          {data.paragraphs.map((paragraph) => <p key={paragraph} className="mt-4 text-[13px] leading-relaxed text-ink-600">{paragraph}</p>)}
-          <Link href="#engine-families" className="mt-5 inline-flex items-center gap-2 text-[13px] font-bold text-primary-700 underline underline-offset-4 hover:text-primary-600">Explore {brand} engine families <Icon name="arrow-right" className="h-4 w-4" /></Link>
+          <p className="text-[12px] font-extrabold uppercase tracking-[0.16em] text-primary-700 dark:text-primary-400">Engine buying guidance</p>
+          <h2 className="mt-2 text-[25px] font-extrabold leading-tight tracking-tight text-ink-900 dark:text-white sm:text-[30px]">About {brand} replacement engines</h2>
+          {data.paragraphs.map((paragraph) => <p key={paragraph} className="mt-4 text-[13px] leading-relaxed text-ink-600 dark:text-white/70">{paragraph}</p>)}
+          <Link href="#engine-families" className="mt-5 inline-flex items-center gap-2 text-[13px] font-bold text-primary-700 underline underline-offset-4 hover:text-primary-600 dark:text-primary-400 dark:hover:text-primary-300">Explore {brand} engine families <Icon name="arrow-right" className="h-4 w-4" /></Link>
         </div>
         <figure className="relative min-h-[200px] overflow-hidden rounded-xl bg-cover bg-center sm:min-h-[245px] lg:min-h-[330px] lg:[clip-path:polygon(12%_0,100%_0,100%_100%,0_100%)]" style={{ backgroundImage: "url('/images/homepage/buying-guide-studio.png')" }}>
           <div aria-hidden className="absolute inset-0 bg-gradient-to-t from-[#040b1a]/55 via-transparent to-[#07162b]/20" />

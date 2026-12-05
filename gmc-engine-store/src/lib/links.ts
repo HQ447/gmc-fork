@@ -30,7 +30,7 @@ const TWO_PART = /^\/?([^/]+)\/([^/]+)$/;
 
 const brands = new Set(Object.keys(brandPage));
 const hubs = new Set(Object.keys(hubPage));
-const models = new Set((Object.values(modelPage) as { brandSlug: string; slug: string }[]).map((m) => `${m.brandSlug}/${m.slug}`));
+const models = new Set(Object.values(modelPage as Record<string, { brandSlug: string; slug: string }>).map((m) => `${m.brandSlug}/${m.slug}`));
 
 /* ---------------------------------------------------------------- listings */
 

@@ -1,5 +1,6 @@
 import Icon from "../Icon";
 import type { HubPageData } from "@/lib/hub";
+import { capitalizeTitleWords, formatEngineConditionText } from "@/lib/presentation";
 
 type Data = HubPageData["whatYouGet"];
 
@@ -40,7 +41,7 @@ export default function HubWhatYouGet({ data }: { data: Data }) {
                   <span className="grid h-8 w-8 shrink-0 place-items-center rounded-full border-2 border-primary-500 text-primary-600 dark:text-primary-400">
                     <Icon name="check" className="h-4 w-4" />
                   </span>
-                  <p className="text-[16px] font-bold text-ink-900 dark:text-white sm:text-[17px]">{data.includedTitle}</p>
+                  <p className="text-[16px] font-bold text-ink-900 dark:text-white sm:text-[17px]">{capitalizeTitleWords(data.includedTitle)}</p>
                 </div>
                 <p className="mt-3 text-[13px] leading-[1.75] text-ink-600 dark:text-white/70 sm:text-[13.5px]">{data.includedBody}</p>
               </div>
@@ -52,7 +53,7 @@ export default function HubWhatYouGet({ data }: { data: Data }) {
                   <span className="grid h-8 w-8 shrink-0 place-items-center rounded-full border-2 border-red-500 text-red-500">
                     <Icon name="close" className="h-4 w-4" />
                   </span>
-                  <p className="text-[16px] font-bold text-ink-900 dark:text-white sm:text-[17px]">{data.excludedTitle}</p>
+                  <p className="text-[16px] font-bold text-ink-900 dark:text-white sm:text-[17px]">{capitalizeTitleWords(data.excludedTitle)}</p>
                 </div>
                 <ul className="mt-3 space-y-2">
                   {data.excluded.map((t) => (
@@ -72,7 +73,7 @@ export default function HubWhatYouGet({ data }: { data: Data }) {
               <span className="grid h-8 w-8 shrink-0 place-items-center rounded-full border-2 border-primary-500 text-primary-600 dark:text-primary-400">
                 <Icon name="info" className="h-4 w-4" />
               </span>
-              <p className="text-[16px] font-bold text-ink-900 dark:text-white sm:text-[17px]">{data.asideTitle}</p>
+              <p className="text-[16px] font-bold text-ink-900 dark:text-white sm:text-[17px]">{formatEngineConditionText(capitalizeTitleWords(data.asideTitle))}</p>
             </div>
             <p className="mt-3 text-[13px] leading-[1.75] text-ink-600 dark:text-white/70 sm:text-[13.5px]">{data.asideBody}</p>
           </div>

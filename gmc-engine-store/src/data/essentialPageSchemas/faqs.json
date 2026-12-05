@@ -8,7 +8,7 @@
       "legalName": "PRESTIGE AUTO ENGINEERING LTD",
       "url": "https://www.engined.co.uk/",
       "slogan": "GENUINE MOTOR CONNECTION",
-      "description": "Connecting buyers with independent UK suppliers of used and reconditioned engines.",
+      "description": "Connecting buyers with independent UK suppliers of Used and Reconditioned engines.",
       "identifier": {
         "@type": "PropertyValue",
         "propertyID": "Companies House company number",
@@ -63,7 +63,7 @@
       "@id": "https://www.engined.co.uk/faqs#webpage",
       "url": "https://www.engined.co.uk/faqs",
       "name": "Frequently asked questions",
-      "description": "Get clear answers about free engine quotes, supplier contact, used and reconditioned engines, prices, warranties and purchase problems.",
+      "description": "Get clear answers about free engine quotes, supplier contact, Used and Reconditioned engines, prices, warranties and purchase problems.",
       "isPartOf": {
         "@id": "https://www.engined.co.uk/#website"
       },
@@ -80,7 +80,7 @@
           "name": "What is ENGINED?",
           "acceptedAnswer": {
             "@type": "Answer",
-            "text": "ENGINED — GENUINE MOTOR CONNECTION connects buyers with independent UK suppliers of used and reconditioned engines. It is a trading name of PRESTIGE AUTO ENGINEERING LTD."
+            "text": "ENGINED — GENUINE MOTOR CONNECTION connects buyers with independent UK suppliers of Used and Reconditioned engines. It is a trading name of PRESTIGE AUTO ENGINEERING LTD."
           }
         },
         {
@@ -112,7 +112,7 @@
           "name": "Does ENGINED provide fitting or rebuild services?",
           "acceptedAnswer": {
             "@type": "Answer",
-            "text": "No. ENGINED does not carry out or book workshop services. Its platform focuses on connecting buyers with suppliers of used and reconditioned engines."
+            "text": "No. ENGINED does not carry out or book workshop services. Its platform focuses on connecting buyers with suppliers of Used and Reconditioned engines."
           }
         },
         {
@@ -160,7 +160,7 @@
           "name": "Does every engine include the same warranty?",
           "acceptedAnswer": {
             "@type": "Answer",
-            "text": "No. Supplier warranty periods and scope vary. Used offers may include up to around three months and reconditioned offers up to around 12 months, but no universal period is promised. Applicable statutory rights remain separate."
+            "text": "No. Supplier warranty periods and scope vary. Used offers may include up to around three months and Reconditioned offers up to around 12 months, but no universal period is promised. Applicable statutory rights remain separate."
           }
         },
         {

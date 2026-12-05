@@ -1,0 +1,153 @@
+{
+  "version": "1.0-rollout",
+  "hubId": "EH088",
+  "hubUrl": "/engines/mr16ddt",
+  "subject": "Nissan MR16DDT",
+  "label": "Before you order",
+  "displayTitle": "Buying A Nissan MR16DDT Engine – What To Know Before You Enquire",
+  "intro": "Check guide pricing for your vehicle, included components, delivery arrangements and old-engine return terms before choosing a supplier.",
+  "updated": "December 2026",
+  "sections": [
+    {
+      "heading": "How Much Does A Replacement Nissan MR16DDT Engine Cost?",
+      "paragraphs": [
+        "The exact price depends on your vehicle, generation, engine suffix, condition and supplier. No approved numerical guide is available for the applications below. Request a quote for your exact vehicle."
+      ],
+      "after": [
+        "Enter your registration or provide your exact engine code to request quotes. Confirm fitment, total price and included components with the supplier before buying."
+      ]
+    },
+    {
+      "heading": "What Components Come With A Replacement Nissan MR16DDT Engine?",
+      "paragraphs": [
+        "A replacement Nissan MR16DDT engine is typically supplied as a long block, with the cylinder block and cylinder head assembled. Used engines are removed from donor vehicles, often vehicles that were running before dismantling. This does not mean the engine has been independently tested. Donor mileage, service history and testing records may be incomplete or unavailable. Reconditioned engine preparation and testing also vary by supplier."
+      ],
+      "listLabel": "Not normally included in a long-block engine price:",
+      "items": [
+        "Turbocharger, where applicable",
+        "Fuel injectors and high-pressure fuel pump, where applicable",
+        "Ancillaries such as the alternator, starter motor and air-conditioning compressor",
+        "Fitting or installation labour"
+      ],
+      "after": [
+        "Your garage may be able to transfer suitable components from your original engine. Ask the supplier to confirm the exact components, condition, any available history and testing evidence, and the price of any additional parts before you buy."
+      ]
+    },
+    {
+      "heading": "Can I Have My Nissan MR16DDT Engine Delivered To My Garage?",
+      "paragraphs": [
+        "Yes. You can request delivery directly to your garage or workshop, or another suitable UK address. Arrange delivery directly with your chosen supplier and confirm availability for your postcode.",
+        "Engines are usually transported on a pallet. Check that your garage or delivery address has suitable access and unloading arrangements. Agree delivery charges, timescales and unloading requirements with the supplier before you order."
+      ]
+    },
+    {
+      "heading": "Do I Need To Return My Old Nissan MR16DDT Engine?",
+      "paragraphs": [
+        "Not necessarily. For a non-exchange engine purchase, you can normally keep your old engine. Some suppliers offer replacement engines on an exchange basis, which may require the old unit to be returned or an additional surcharge to be paid.",
+        "If you arrange fitting separately with a supplier or garage, confirm who will keep, return or dispose of your old engine. Check any collection charges, return requirements and refundable deposits before ordering.",
+        "Do not send your old engine to ENGINED; arrange any return or collection directly with your supplier."
+      ]
+    }
+  ],
+  "rows": [
+    {
+      "id": "EH088-APP0001",
+      "make": "Nissan",
+      "model": "Nissan Juke",
+      "chassis": "F15, F15E · 1.6 DIG-T · MR16DDT",
+      "used": null,
+      "reconditioned": null,
+      "status": "Quote only",
+      "scope": "09/10-12/19; European catalogue; UK VIN/specification to match; Transverse; 140 (190); Catalogue date window is not a complete production/VIN interval. An open end means open at catalogue compilation, not confirmed manufacture in 2026. Full original code, emissions, gearbox and assembly must match supplier unit. AJ-authorised application guide from Q019. Preserve the original base scope: MR16DDT, Nissan Juke F15 1.6 DIG-T 190 PS, 2010-2019; transverse. Adjustment £0.",
+      "sourceId": "Q019",
+      "modelUrl": "https://www.engined.co.uk/nissan-engines/juke",
+      "applicationCode": "MR16DDT",
+      "applicationDates": "09/10-12/19",
+      "market": "European catalogue; UK VIN/specification to match",
+      "evidence": "https://www.mann-filter.com/content/dam/mann-filter/communication-media/brochures-catalogs/mann-filter-catalog-cars-transporters-2024-26-interactive.pdf#page=313",
+      "priceBasis": "Application guide from 2 Dec workbook; same-family reuse where applicable, not a confirmed supplier offer",
+      "sourceApproval": "AJ, 2 December 2026: existing guides accepted; same-family application reuse permitted; maximum adjustment £100. This row uses £0 adjustment."
+    },
+    {
+      "id": "EH088-APP0004",
+      "make": "Nissan",
+      "model": "Nissan Pulsar",
+      "chassis": "Pulsar · 1.6 DIG-T (C13M) · MR16DDT",
+      "used": null,
+      "reconditioned": null,
+      "status": "Quote only",
+      "scope": "02/15 on (catalogue open end); European catalogue; UK VIN/specification to match; Transverse; 140 (190); Catalogue date window is not a complete production/VIN interval. An open end means open at catalogue compilation, not confirmed manufacture in 2026. Full original code, emissions, gearbox and assembly must match supplier unit. AJ-authorised application guide from Q019. Preserve the original base scope: MR16DDT, Nissan Juke F15 1.6 DIG-T 190 PS, 2010-2019; transverse. Adjustment £0.",
+      "sourceId": "Q019",
+      "modelUrl": "https://www.engined.co.uk/nissan-engines/pulsar",
+      "applicationCode": "MR16DDT",
+      "applicationDates": "02/15 on (catalogue open end)",
+      "market": "European catalogue; UK VIN/specification to match",
+      "evidence": "https://www.mann-filter.com/content/dam/mann-filter/communication-media/brochures-catalogs/mann-filter-catalog-cars-transporters-2024-26-interactive.pdf#page=321",
+      "priceBasis": "Application guide from 2 Dec workbook; same-family reuse where applicable, not a confirmed supplier offer",
+      "sourceApproval": "AJ, 2 December 2026: existing guides accepted; same-family application reuse permitted; maximum adjustment £100. This row uses £0 adjustment."
+    },
+    {
+      "id": "EH088-APP0005",
+      "make": "Nissan",
+      "model": "Nissan Qashqai",
+      "chassis": "Qashqai II · 1.6 DIG-T (J11E) · MR16DDT",
+      "used": null,
+      "reconditioned": null,
+      "status": "Quote only",
+      "scope": "11/14 on (catalogue open end); European catalogue; UK VIN/specification to match; Transverse; 120 (163); Catalogue date window is not a complete production/VIN interval. An open end means open at catalogue compilation, not confirmed manufacture in 2026. Full original code, emissions, gearbox and assembly must match supplier unit. AJ-authorised application guide from Q019. Preserve the original base scope: MR16DDT, Nissan Juke F15 1.6 DIG-T 190 PS, 2010-2019; transverse. Adjustment £0.",
+      "sourceId": "Q019",
+      "modelUrl": "https://www.engined.co.uk/nissan-engines/qashqai",
+      "applicationCode": "MR16DDT",
+      "applicationDates": "11/14 on (catalogue open end)",
+      "market": "European catalogue; UK VIN/specification to match",
+      "evidence": "https://www.mann-filter.com/content/dam/mann-filter/communication-media/brochures-catalogs/mann-filter-catalog-cars-transporters-2024-26-interactive.pdf#page=322",
+      "priceBasis": "Application guide from 2 Dec workbook; same-family reuse where applicable, not a confirmed supplier offer",
+      "sourceApproval": "AJ, 2 December 2026: existing guides accepted; same-family application reuse permitted; maximum adjustment £100. This row uses £0 adjustment."
+    },
+    {
+      "id": "EH088-APP0006",
+      "make": "Nissan",
+      "model": "Nissan X-Trail",
+      "chassis": "T32 · 1.6 DIG-T (T32) · MR16DDT",
+      "used": null,
+      "reconditioned": null,
+      "status": "Quote only",
+      "scope": "06/15 on (catalogue open end); European catalogue; UK VIN/specification to match; Transverse; 120 (163); Catalogue date window is not a complete production/VIN interval. An open end means open at catalogue compilation, not confirmed manufacture in 2026. Full original code, emissions, gearbox and assembly must match supplier unit. AJ-authorised application guide from Q019. Preserve the original base scope: MR16DDT, Nissan Juke F15 1.6 DIG-T 190 PS, 2010-2019; transverse. Adjustment £0.",
+      "sourceId": "Q019",
+      "modelUrl": "https://www.engined.co.uk/nissan-engines/x-trail",
+      "applicationCode": "MR16DDT",
+      "applicationDates": "06/15 on (catalogue open end)",
+      "market": "European catalogue; UK VIN/specification to match",
+      "evidence": "https://www.mann-filter.com/content/dam/mann-filter/communication-media/brochures-catalogs/mann-filter-catalog-cars-transporters-2024-26-interactive.pdf#page=324",
+      "priceBasis": "Application guide from 2 Dec workbook; same-family reuse where applicable, not a confirmed supplier offer",
+      "sourceApproval": "AJ, 2 December 2026: existing guides accepted; same-family application reuse permitted; maximum adjustment £100. This row uses £0 adjustment."
+    },
+    {
+      "id": "EH088-APP0007",
+      "make": "Renault",
+      "model": "Renault Clio",
+      "chassis": "Clio IV · 1.6 RS · M5M",
+      "used": null,
+      "reconditioned": null,
+      "status": "Quote only",
+      "scope": "03/13 on (catalogue open end); European catalogue; UK VIN/specification to match; Transverse; 147 (200); Catalogue date window is not a complete production/VIN interval. An open end means open at catalogue compilation, not confirmed manufacture in 2026. Full original code, emissions, gearbox and assembly must match supplier unit. AJ-authorised application guide from Q019. Preserve the original base scope: MR16DDT, Nissan Juke F15 1.6 DIG-T 190 PS, 2010-2019; transverse. Adjustment £0.",
+      "sourceId": "Q019",
+      "modelUrl": "https://www.engined.co.uk/renault-engines/clio",
+      "applicationCode": "M5M",
+      "applicationDates": "03/13 on (catalogue open end)",
+      "market": "European catalogue; UK VIN/specification to match",
+      "evidence": "https://www.mann-filter.com/content/dam/mann-filter/communication-media/brochures-catalogs/mann-filter-catalog-cars-transporters-2024-26-interactive.pdf#page=363",
+      "priceBasis": "Application guide from 2 Dec workbook; same-family reuse where applicable, not a confirmed supplier offer",
+      "sourceApproval": "AJ, 2 December 2026: existing guides accepted; same-family application reuse permitted; maximum adjustment £100. This row uses £0 adjustment."
+    }
+  ],
+  "summaryIds": [
+    "EH088-APP0001",
+    "EH088-APP0004",
+    "EH088-APP0005",
+    "EH088-APP0006",
+    "EH088-APP0007"
+  ],
+  "footnote": "Engine-only quotes for selected applications. Confirm engine specification, total price, delivery, fitting and any exchange charges directly with your supplier.",
+  "closingNote": "ENGINED connects buyers with independent UK engine suppliers. Purchases, warranty, delivery, returns and other terms are agreed directly with your chosen supplier, subject to applicable law."
+}

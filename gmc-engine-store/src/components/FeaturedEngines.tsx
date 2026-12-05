@@ -4,6 +4,7 @@ import Link from "next/link";
 import Icon from "./Icon";
 import SectionHeading from "./SectionHeading";
 import rawEngines from "@/data/engines.json";
+import { formatEngineConditionText } from "@/lib/presentation";
 
 export default function FeaturedEngines({ data: engines }: { data: typeof rawEngines }) {
   return (
@@ -22,7 +23,7 @@ export default function FeaturedEngines({ data: engines }: { data: typeof rawEng
 
           <div className="grid grid-cols-2 lg:grid-cols-4 gap-3 sm:gap-4">
             {engines.engines.map((engine) => {
-              const reconditioned = engine.condition === "Reconditioned";
+              const reconditioned = /reconditioned/i.test(engine.condition);
               return (
                 <div
                   key={engine.id}
@@ -30,7 +31,7 @@ export default function FeaturedEngines({ data: engines }: { data: typeof rawEng
                 >
                   <div className="relative px-3 pt-3">
                     <span className={`absolute top-3 left-3 z-10 rounded-md px-2 py-0.5 text-[9px] font-bold uppercase tracking-wide ${reconditioned ? "bg-primary-100 text-primary-700" : "bg-ink-100 text-ink-700"}`} style={reconditioned ? {} : { background: "#e8ecf3" }}>
-                      {engine.condition}
+                      {formatEngineConditionText(engine.condition)}
                     </span>
                     {/* eslint-disable-next-line @next/next/no-img-element */}
                     <img src={engine.image} alt={engine.title} className="mx-auto h-[150px] sm:h-[160px] w-auto object-contain" />

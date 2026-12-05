@@ -1,0 +1,153 @@
+{
+  "version": "1.0-rollout",
+  "hubId": "EH130",
+  "hubUrl": "/engines/vq35-37-v6",
+  "subject": "Nissan VQ35/VQ37 V6",
+  "label": "Before you order",
+  "displayTitle": "Buying A Nissan VQ35/VQ37 V6 Engine – What To Know Before You Enquire",
+  "intro": "Check guide pricing for your vehicle, included components, delivery arrangements and old-engine return terms before choosing a supplier.",
+  "updated": "December 2026",
+  "sections": [
+    {
+      "heading": "How Much Does A Replacement Nissan VQ35/VQ37 V6 Engine Cost?",
+      "paragraphs": [
+        "The exact price depends on your vehicle, generation, engine suffix, condition and supplier. Even vehicles using the same engine family may require different engine assemblies. Compare the guide prices below and request a quote for your exact vehicle."
+      ],
+      "after": [
+        "Enter your registration or provide your exact engine code to request quotes. Confirm fitment, total price and included components with the supplier before buying."
+      ]
+    },
+    {
+      "heading": "What Components Come With A Replacement Nissan VQ35/VQ37 V6 Engine?",
+      "paragraphs": [
+        "A replacement Nissan VQ35/VQ37 V6 engine is typically supplied as a long block, with the cylinder block and cylinder head assembled. Used engines are removed from donor vehicles, often vehicles that were running before dismantling. This does not mean the engine has been independently tested. Donor mileage, service history and testing records may be incomplete or unavailable. Reconditioned engine preparation and testing also vary by supplier."
+      ],
+      "listLabel": "Not normally included in a long-block engine price:",
+      "items": [
+        "Turbocharger, where applicable",
+        "Fuel injectors and high-pressure fuel pump, where applicable",
+        "Ancillaries such as the alternator, starter motor and air-conditioning compressor",
+        "Fitting or installation labour"
+      ],
+      "after": [
+        "Your garage may be able to transfer suitable components from your original engine. Ask the supplier to confirm the exact components, condition, any available history and testing evidence, and the price of any additional parts before you buy."
+      ]
+    },
+    {
+      "heading": "Can I Have My Nissan VQ35/VQ37 V6 Engine Delivered To My Garage?",
+      "paragraphs": [
+        "Yes. You can request delivery directly to your garage or workshop, or another suitable UK address. Arrange delivery directly with your chosen supplier and confirm availability for your postcode.",
+        "Engines are usually transported on a pallet. Check that your garage or delivery address has suitable access and unloading arrangements. Agree delivery charges, timescales and unloading requirements with the supplier before you order."
+      ]
+    },
+    {
+      "heading": "Do I Need To Return My Old Nissan VQ35/VQ37 V6 Engine?",
+      "paragraphs": [
+        "Not necessarily. For a non-exchange engine purchase, you can normally keep your old engine. Some suppliers offer replacement engines on an exchange basis, which may require the old unit to be returned or an additional surcharge to be paid.",
+        "If you arrange fitting separately with a supplier or garage, confirm who will keep, return or dispose of your old engine. Check any collection charges, return requirements and refundable deposits before ordering.",
+        "Do not send your old engine to ENGINED; arrange any return or collection directly with your supplier."
+      ]
+    }
+  ],
+  "rows": [
+    {
+      "id": "EH130-APP0001",
+      "make": "Infiniti",
+      "model": "Infiniti EX",
+      "chassis": "EX · 35 V6 (J50) · VQ35HR",
+      "used": 2195,
+      "reconditioned": 2995,
+      "status": "Approved",
+      "scope": "01/07 on (catalogue open end); European catalogue; UK VIN/specification to match; Confirm installation; no direct interchange claim; 221 (295); Catalogue date window is not a complete production/VIN interval. An open end means open at catalogue compilation, not confirmed manufacture in 2026. Full original code, emissions, gearbox and assembly must match supplier unit. AJ-authorised application guide from A258. Preserve the original base scope: VQ35DE/HR — Sports Coupe/Sedan (Longitudinal). Adjustment £0.",
+      "sourceId": "A258",
+      "modelUrl": null,
+      "applicationCode": "VQ35HR",
+      "applicationDates": "01/07 on (catalogue open end)",
+      "market": "European catalogue; UK VIN/specification to match",
+      "evidence": "https://europe.nissannews.com/en-GB/releases/nissan-at-geneva-motor-show-2007",
+      "priceBasis": "Application guide from 2 Dec workbook; same-family reuse where applicable, not a confirmed supplier offer",
+      "sourceApproval": "AJ, 2 December 2026: existing guides accepted; same-family application reuse permitted; maximum adjustment £100. This row uses £0 adjustment."
+    },
+    {
+      "id": "EH130-APP0004",
+      "make": "Infiniti",
+      "model": "Infiniti FX",
+      "chassis": "FX · FX 35 (S50) · VQ35DE",
+      "used": 2195,
+      "reconditioned": 2995,
+      "status": "Approved",
+      "scope": "01/03-09/08; European catalogue; UK VIN/specification to match; Confirm installation; no direct interchange claim; 206 (280); Catalogue date window is not a complete production/VIN interval. An open end means open at catalogue compilation, not confirmed manufacture in 2026. Full original code, emissions, gearbox and assembly must match supplier unit. AJ-authorised application guide from A258. Preserve the original base scope: VQ35DE/HR — Sports Coupe/Sedan (Longitudinal). Adjustment £0.",
+      "sourceId": "A258",
+      "modelUrl": null,
+      "applicationCode": "VQ35DE",
+      "applicationDates": "01/03-09/08",
+      "market": "European catalogue; UK VIN/specification to match",
+      "evidence": "https://usa.nissannews.com/en-US/releases/2003-350z-press-kit",
+      "priceBasis": "Application guide from 2 Dec workbook; same-family reuse where applicable, not a confirmed supplier offer",
+      "sourceApproval": "AJ, 2 December 2026: existing guides accepted; same-family application reuse permitted; maximum adjustment £100. This row uses £0 adjustment."
+    },
+    {
+      "id": "EH130-APP0007",
+      "make": "Infiniti",
+      "model": "Infiniti G35",
+      "chassis": "G35 · 3.5 V6 (V35/CV35) · VQ35DE",
+      "used": 2195,
+      "reconditioned": 2995,
+      "status": "Approved",
+      "scope": "10/02-12/06; European catalogue; UK VIN/specification to match; Confirm installation; no direct interchange claim; 191 (260); Catalogue date window is not a complete production/VIN interval. An open end means open at catalogue compilation, not confirmed manufacture in 2026. Full original code, emissions, gearbox and assembly must match supplier unit. AJ-authorised application guide from A258. Preserve the original base scope: VQ35DE/HR — Sports Coupe/Sedan (Longitudinal). Adjustment £0.",
+      "sourceId": "A258",
+      "modelUrl": null,
+      "applicationCode": "VQ35DE",
+      "applicationDates": "10/02-12/06",
+      "market": "European catalogue; UK VIN/specification to match",
+      "evidence": "https://usa.nissannews.com/en-US/releases/2003-350z-press-kit",
+      "priceBasis": "Application guide from 2 Dec workbook; same-family reuse where applicable, not a confirmed supplier offer",
+      "sourceApproval": "AJ, 2 December 2026: existing guides accepted; same-family application reuse permitted; maximum adjustment £100. This row uses £0 adjustment."
+    },
+    {
+      "id": "EH130-APP0013",
+      "make": "Infiniti",
+      "model": "Infiniti JX35",
+      "chassis": "JX35 · 3.5 · VQ35DE",
+      "used": 2195,
+      "reconditioned": 2995,
+      "status": "Approved",
+      "scope": "11/12-09/13; European catalogue; UK VIN/specification to match; Confirm installation; no direct interchange claim; 195 (265); Catalogue date window is not a complete production/VIN interval. An open end means open at catalogue compilation, not confirmed manufacture in 2026. Full original code, emissions, gearbox and assembly must match supplier unit. AJ-authorised application guide from A258. Preserve the original base scope: VQ35DE/HR — Sports Coupe/Sedan (Longitudinal). Adjustment £0.",
+      "sourceId": "A258",
+      "modelUrl": null,
+      "applicationCode": "VQ35DE",
+      "applicationDates": "11/12-09/13",
+      "market": "European catalogue; UK VIN/specification to match",
+      "evidence": "https://usa.nissannews.com/en-US/releases/2003-350z-press-kit",
+      "priceBasis": "Application guide from 2 Dec workbook; same-family reuse where applicable, not a confirmed supplier offer",
+      "sourceApproval": "AJ, 2 December 2026: existing guides accepted; same-family application reuse permitted; maximum adjustment £100. This row uses £0 adjustment."
+    },
+    {
+      "id": "EH130-APP0034",
+      "make": "Nissan",
+      "model": "Nissan 370Z",
+      "chassis": "Z34 · 370Z / GT · VQ37VHR",
+      "used": 2995,
+      "reconditioned": 3800,
+      "status": "Approved",
+      "scope": "2009-2020 UK model range; Nismo from 2013; UK/ECE documented example; Longitudinal; 241 kW / 328 PS; Nissan UK brochure technical data. Do not extend UK availability to 2023 simply from an old catalogue open end. Catalogue date window is not a complete production/VIN interval. An open end means open at catalogue compilation, not confirmed manufacture in 2026. Full original code, emissions, gearbox and assembly must match supplier unit. AJ-authorised application guide from A259. Preserve the original base scope: VQ37VHR — Sports Coupe/Sedan (Longitudinal). Adjustment £0.",
+      "sourceId": "A259",
+      "modelUrl": "https://www.engined.co.uk/nissan-engines/370z",
+      "applicationCode": "VQ37VHR",
+      "applicationDates": "2009-2020 UK model range; Nismo from 2013",
+      "market": "UK/ECE documented example",
+      "evidence": "https://www.bassettsgroup.co.uk/images/brochures/Nissan_370Z_UK_Full.pdf#page=18 ; https://usa.nissannews.com/en-US/releases/us-2014-nissan-370z-coupe-press-kit",
+      "priceBasis": "Application guide from 2 Dec workbook; same-family reuse where applicable, not a confirmed supplier offer",
+      "sourceApproval": "AJ, 2 December 2026: existing guides accepted; same-family application reuse permitted; maximum adjustment £100. This row uses £0 adjustment."
+    }
+  ],
+  "summaryIds": [
+    "EH130-APP0001",
+    "EH130-APP0004",
+    "EH130-APP0007",
+    "EH130-APP0013",
+    "EH130-APP0034"
+  ],
+  "footnote": "December 2026 engine-only guide prices for selected applications. These are starting prices, not averages or confirmed offers. Delivery, fitting and any exchange charges are confirmed by your supplier. Where no approved application price is available, request a quote. A shared engine family does not establish interchangeability; some guides use authorised same-family price reuse. Catalogue applications require UK vehicle specification checks.",
+  "closingNote": "ENGINED connects buyers with independent UK engine suppliers. Purchases, warranty, delivery, returns and other terms are agreed directly with your chosen supplier, subject to applicable law."
+}

@@ -1,11 +1,20 @@
+"use client";
+
 import Link from "next/link";
 import Icon from "../Icon";
+import { useQuoteModal } from "@/components/quote/QuoteModal";
+import type { QuoteOptions } from "@/components/quote/QuoteForm";
 import type { ModelPageData } from "@/lib/model";
 
-export default function ModelCta({ data }: { data: ModelPageData["cta"] }) {
+export default function ModelCta({ data, id, quoteOptions }: {
+  data: ModelPageData["cta"];
+  id?: string;
+  quoteOptions?: QuoteOptions;
+}) {
+  const { open } = useQuoteModal();
   return (
     // band 8 (alt)
-    <section className="bg-[#f7f9fc] dark:bg-[#0a1120] py-6 lg:py-7">
+    <section id={id} className="bg-[#f7f9fc] dark:bg-[#0a1120] py-6 lg:py-7">
       <div className="max-w-content mx-auto px-4 sm:px-6 lg:px-8">
         <div className="navy-panel relative overflow-hidden rounded-xl border border-white/10 px-6 lg:px-10 py-8 lg:py-9">
           <div className="hero-dots absolute inset-0 opacity-40" />
@@ -15,9 +24,20 @@ export default function ModelCta({ data }: { data: ModelPageData["cta"] }) {
               <p className="mt-3 max-w-md text-[13px] leading-relaxed text-ink-400">{data.description}</p>
             </div>
             <div className="flex items-center lg:justify-end gap-6">
-              <Link href={data.buttonHref} className="inline-flex items-center gap-2 rounded-lg bg-primary-600 px-6 py-3.5 text-sm font-bold text-white hover:bg-primary-500 transition-colors">
-                <Icon name="search" className="w-4 h-4" /> {data.buttonText}
-              </Link>
+              {quoteOptions ? (
+                <button
+                  id={quoteOptions.returnFocusId}
+                  type="button"
+                  onClick={() => open(quoteOptions)}
+                  className="inline-flex items-center gap-2 rounded-lg bg-primary-600 px-6 py-3.5 text-sm font-bold text-white transition-colors hover:bg-primary-500 focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-primary-500 focus-visible:ring-offset-2"
+                >
+                  <Icon name="search" className="w-4 h-4" /> {data.buttonText}
+                </button>
+              ) : (
+                <Link href={data.buttonHref} className="inline-flex items-center gap-2 rounded-lg bg-primary-600 px-6 py-3.5 text-sm font-bold text-white hover:bg-primary-500 transition-colors">
+                  <Icon name="search" className="w-4 h-4" /> {data.buttonText}
+                </Link>
+              )}
               {/* eslint-disable-next-line @next/next/no-img-element */}
               <img src={data.image} alt="" className="vehicle-cutout hidden xl:block h-[130px] w-auto object-contain opacity-90" />
             </div>

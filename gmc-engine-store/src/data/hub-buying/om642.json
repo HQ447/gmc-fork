@@ -1,0 +1,153 @@
+{
+  "version": "1.0-rollout",
+  "hubId": "EH107",
+  "hubUrl": "/engines/om642",
+  "subject": "Mercedes-Benz OM642",
+  "label": "Before you order",
+  "displayTitle": "Buying A Mercedes-Benz OM642 Engine – What To Know Before You Enquire",
+  "intro": "Check guide pricing for your vehicle, included components, delivery arrangements and old-engine return terms before choosing a supplier.",
+  "updated": "December 2026",
+  "sections": [
+    {
+      "heading": "How Much Does A Replacement Mercedes-Benz OM642 Engine Cost?",
+      "paragraphs": [
+        "The exact price depends on your vehicle, generation, engine suffix, condition and supplier. Even vehicles using the same engine family may require different engine assemblies. Compare the guide prices below and request a quote for your exact vehicle."
+      ],
+      "after": [
+        "Enter your registration or provide your exact engine code to request quotes. Confirm fitment, total price and included components with the supplier before buying."
+      ]
+    },
+    {
+      "heading": "What Components Come With A Replacement Mercedes-Benz OM642 Engine?",
+      "paragraphs": [
+        "A replacement Mercedes-Benz OM642 engine is typically supplied as a long block, with the cylinder block and cylinder head assembled. Used engines are removed from donor vehicles, often vehicles that were running before dismantling. This does not mean the engine has been independently tested. Donor mileage, service history and testing records may be incomplete or unavailable. Reconditioned engine preparation and testing also vary by supplier."
+      ],
+      "listLabel": "Not normally included in a long-block engine price:",
+      "items": [
+        "Turbocharger, where applicable",
+        "Fuel injectors and high-pressure fuel pump, where applicable",
+        "Ancillaries such as the alternator, starter motor and air-conditioning compressor",
+        "Fitting or installation labour"
+      ],
+      "after": [
+        "Your garage may be able to transfer suitable components from your original engine. Ask the supplier to confirm the exact components, condition, any available history and testing evidence, and the price of any additional parts before you buy."
+      ]
+    },
+    {
+      "heading": "Can I Have My Mercedes-Benz OM642 Engine Delivered To My Garage?",
+      "paragraphs": [
+        "Yes. You can request delivery directly to your garage or workshop, or another suitable UK address. Arrange delivery directly with your chosen supplier and confirm availability for your postcode.",
+        "Engines are usually transported on a pallet. Check that your garage or delivery address has suitable access and unloading arrangements. Agree delivery charges, timescales and unloading requirements with the supplier before you order."
+      ]
+    },
+    {
+      "heading": "Do I Need To Return My Old Mercedes-Benz OM642 Engine?",
+      "paragraphs": [
+        "Not necessarily. For a non-exchange engine purchase, you can normally keep your old engine. Some suppliers offer replacement engines on an exchange basis, which may require the old unit to be returned or an additional surcharge to be paid.",
+        "If you arrange fitting separately with a supplier or garage, confirm who will keep, return or dispose of your old engine. Check any collection charges, return requirements and refundable deposits before ordering.",
+        "Do not send your old engine to ENGINED; arrange any return or collection directly with your supplier."
+      ]
+    }
+  ],
+  "rows": [
+    {
+      "id": "EH107-APP0011",
+      "make": "Mercedes-Benz",
+      "model": "Mercedes-Benz CLK",
+      "chassis": "A/C209 · CLK 320 CDI (209) · OM 642",
+      "used": 1795,
+      "reconditioned": 2695,
+      "status": "Approved",
+      "scope": "05/05-10/09; European catalogue; UK VIN/specification to match; Longitudinal; 165 (224); Catalogue date window is not a complete production/VIN interval. An open end means open at catalogue compilation, not confirmed manufacture in 2026. Full original code, emissions, gearbox and assembly must match supplier unit. AJ-authorised application guide from A051. Preserve the original base scope: C-Class W204. Adjustment £0.",
+      "sourceId": "A051",
+      "modelUrl": "https://www.engined.co.uk/mercedes-benz-engines/clk",
+      "applicationCode": "OM 642",
+      "applicationDates": "05/05-10/09",
+      "market": "European catalogue; UK VIN/specification to match",
+      "evidence": "https://www.mann-filter.com/content/dam/mann-filter/communication-media/brochures-catalogs/mann-filter-catalog-cars-transporters-2024-26-interactive.pdf#page=269",
+      "priceBasis": "Application guide from 2 Dec workbook; same-family reuse where applicable, not a confirmed supplier offer",
+      "sourceApproval": "AJ, 2 December 2026: existing guides accepted; same-family application reuse permitted; maximum adjustment £100. This row uses £0 adjustment."
+    },
+    {
+      "id": "EH107-APP0095",
+      "make": "Mercedes-Benz",
+      "model": "Mercedes-Benz Vito",
+      "chassis": "639 · 120 CDI V6 (639) · OM 642 LA",
+      "used": 1895,
+      "reconditioned": 2895,
+      "status": "Approved",
+      "scope": "04/06 on (catalogue open end); European catalogue; UK VIN/specification to match; Longitudinal; 150 (204); Catalogue date window is not a complete production/VIN interval. An open end means open at catalogue compilation, not confirmed manufacture in 2026. Full original code, emissions, gearbox and assembly must match supplier unit. AJ-authorised application guide from A057. Preserve the original base scope: Vito/Viano W639. Adjustment £0.",
+      "sourceId": "A057",
+      "modelUrl": "https://www.engined.co.uk/mercedes-benz-engines/vito",
+      "applicationCode": "OM 642 LA",
+      "applicationDates": "04/06 on (catalogue open end)",
+      "market": "European catalogue; UK VIN/specification to match",
+      "evidence": "https://www.mann-filter.com/content/dam/mann-filter/communication-media/brochures-catalogs/mann-filter-catalog-cars-transporters-2024-26-interactive.pdf#page=300",
+      "priceBasis": "Application guide from 2 Dec workbook; same-family reuse where applicable, not a confirmed supplier offer",
+      "sourceApproval": "AJ, 2 December 2026: existing guides accepted; same-family application reuse permitted; maximum adjustment £100. This row uses £0 adjustment."
+    },
+    {
+      "id": "EH107-APP0015",
+      "make": "Mercedes-Benz",
+      "model": "Mercedes-Benz CLS",
+      "chassis": "C219 · CLS 320 CDI (C219.322) · OM 642.920",
+      "used": 1995,
+      "reconditioned": 3095,
+      "status": "Approved",
+      "scope": "08/05-03/09; European catalogue; UK VIN/specification to match; Longitudinal; 165 (224); Catalogue date window is not a complete production/VIN interval. An open end means open at catalogue compilation, not confirmed manufacture in 2026. Full original code, emissions, gearbox and assembly must match supplier unit. AJ-authorised application guide from A053. Preserve the original base scope: S-Class / CLS. Adjustment £0.",
+      "sourceId": "A053",
+      "modelUrl": "https://www.engined.co.uk/mercedes-benz-engines/cls",
+      "applicationCode": "OM 642.920",
+      "applicationDates": "08/05-03/09",
+      "market": "European catalogue; UK VIN/specification to match",
+      "evidence": "https://www.mann-filter.com/content/dam/mann-filter/communication-media/brochures-catalogs/mann-filter-catalog-cars-transporters-2024-26-interactive.pdf#page=270",
+      "priceBasis": "Application guide from 2 Dec workbook; same-family reuse where applicable, not a confirmed supplier offer",
+      "sourceApproval": "AJ, 2 December 2026: existing guides accepted; same-family application reuse permitted; maximum adjustment £100. This row uses £0 adjustment."
+    },
+    {
+      "id": "EH107-APP0035",
+      "make": "Mercedes-Benz",
+      "model": "Mercedes-Benz G-Class",
+      "chassis": "W461 · G 280 CDI (W461) · OM 642.975",
+      "used": 2495,
+      "reconditioned": 3595,
+      "status": "Approved",
+      "scope": "05/07 on (catalogue open end); European catalogue; UK VIN/specification to match; Longitudinal; 135 (184); Catalogue date window is not a complete production/VIN interval. An open end means open at catalogue compilation, not confirmed manufacture in 2026. Full original code, emissions, gearbox and assembly must match supplier unit. AJ-authorised application guide from A055. Preserve the original base scope: G-Class W463. Adjustment £0.",
+      "sourceId": "A055",
+      "modelUrl": "https://www.engined.co.uk/mercedes-benz-engines/g-class",
+      "applicationCode": "OM 642.975",
+      "applicationDates": "05/07 on (catalogue open end)",
+      "market": "European catalogue; UK VIN/specification to match",
+      "evidence": "https://www.mann-filter.com/content/dam/mann-filter/communication-media/brochures-catalogs/mann-filter-catalog-cars-transporters-2024-26-interactive.pdf#page=276",
+      "priceBasis": "Application guide from 2 Dec workbook; same-family reuse where applicable, not a confirmed supplier offer",
+      "sourceApproval": "AJ, 2 December 2026: existing guides accepted; same-family application reuse permitted; maximum adjustment £100. This row uses £0 adjustment."
+    },
+    {
+      "id": "EH107-APP0097",
+      "make": "Mercedes-Benz",
+      "model": "Mercedes-Benz X-Class",
+      "chassis": "W470 · X 350d 4Matic (W470.252) · OM 642.889",
+      "used": null,
+      "reconditioned": 3895,
+      "status": "Approved",
+      "scope": "04/18 on (catalogue open end); European catalogue; UK VIN/specification to match; Longitudinal; 190 (258); Catalogue date window is not a complete production/VIN interval. An open end means open at catalogue compilation, not confirmed manufacture in 2026. Full original code, emissions, gearbox and assembly must match supplier unit. AJ-authorised application guide from A058. Preserve the original base scope: X-Class X470. Adjustment £0.",
+      "sourceId": "A058",
+      "modelUrl": "https://www.engined.co.uk/mercedes-benz-engines/x-class",
+      "applicationCode": "OM 642.889",
+      "applicationDates": "04/18 on (catalogue open end)",
+      "market": "European catalogue; UK VIN/specification to match",
+      "evidence": "https://www.mann-filter.com/content/dam/mann-filter/communication-media/brochures-catalogs/mann-filter-catalog-cars-transporters-2024-26-interactive.pdf#page=302",
+      "priceBasis": "Application guide from 2 Dec workbook; same-family reuse where applicable, not a confirmed supplier offer",
+      "sourceApproval": "AJ, 2 December 2026: existing guides accepted; same-family application reuse permitted; maximum adjustment £100. This row uses £0 adjustment."
+    }
+  ],
+  "summaryIds": [
+    "EH107-APP0011",
+    "EH107-APP0095",
+    "EH107-APP0015",
+    "EH107-APP0035",
+    "EH107-APP0097"
+  ],
+  "footnote": "December 2026 engine-only guide prices for selected applications. These are starting prices, not averages or confirmed offers. Delivery, fitting and any exchange charges are confirmed by your supplier. Where no approved application price is available, request a quote. A shared engine family does not establish interchangeability; some guides use authorised same-family price reuse. Catalogue applications require UK vehicle specification checks.",
+  "closingNote": "ENGINED connects buyers with independent UK engine suppliers. Purchases, warranty, delivery, returns and other terms are agreed directly with your chosen supplier, subject to applicable law."
+}

@@ -9,7 +9,7 @@
       "@id": "https://www.engined.co.uk/car-engines#webpage",
       "url": "https://www.engined.co.uk/car-engines",
       "name": "Car engines: how they work and how to choose a replacement",
-      "description": "Understand how car engines work, compare replacement options and learn what to check before buying a used or reconditioned engine from a supplier.",
+      "description": "Understand how car engines work, compare replacement options and learn what to check before buying a Used or Reconditioned engine from a supplier.",
       "inLanguage": "en-GB",
       "isPartOf": {
         "@id": "https://www.engined.co.uk/#website"
@@ -26,7 +26,7 @@
           "name": "What is the difference between a car engine and a replacement engine?",
           "acceptedAnswer": {
             "@type": "Answer",
-            "text": "A car engine is the vehicle’s power unit. A replacement engine is another unit intended to take the place of the existing engine. It may be used, reconditioned or described differently by the supplier; its specification must match the vehicle."
+            "text": "A car engine is the vehicle’s power unit. A replacement engine is another unit intended to take the place of the existing engine. It may be Used, Reconditioned or described differently by the supplier; its specification must match the vehicle."
           }
         },
         {
@@ -42,7 +42,7 @@
           "name": "Should I choose a used or reconditioned car engine?",
           "acceptedAnswer": {
             "@type": "Answer",
-            "text": "Compare the particular offers, documented history or preparation, total price and warranty. Used can cost less initially, while reconditioned work may address wear or damage; neither description proves the quality of an individual unit."
+            "text": "Compare the particular offers, documented history or preparation, total price and warranty. Used can cost less initially, while Reconditioned work may address wear or damage; neither description proves the quality of an individual unit."
           }
         },
         {
@@ -66,7 +66,7 @@
           "name": "Does ENGINED install replacement engines?",
           "acceptedAnswer": {
             "@type": "Answer",
-            "text": "No. ENGINED connects buyers with independent suppliers of used and reconditioned engines. It does not sell or fit engines or book workshop services."
+            "text": "No. ENGINED connects buyers with independent suppliers of Used and Reconditioned engines. It does not sell or fit engines or book workshop services."
           }
         }
       ]
@@ -93,7 +93,7 @@
       "@type": "Article",
       "@id": "https://www.engined.co.uk/car-engines#article",
       "headline": "Car engines: how they work and how to choose a replacement",
-      "description": "Understand how car engines work, compare replacement options and learn what to check before buying a used or reconditioned engine from a supplier.",
+      "description": "Understand how car engines work, compare replacement options and learn what to check before buying a Used or Reconditioned engine from a supplier.",
       "mainEntityOfPage": {
         "@id": "https://www.engined.co.uk/car-engines#webpage"
       },

@@ -14,7 +14,7 @@ export default function Footer() {
           <div className="col-span-2 lg:col-span-1">
             <Link href="/" className="flex items-center gap-2.5">
               {/* eslint-disable-next-line @next/next/no-img-element */}
-              <img src="/images/brands/logo.png" alt="Engined logo" className="w-10 h-10 object-contain" />
+              <img src="/images/brands/engined-logo-mark.png" alt="Engined logo" className="w-12 h-10 object-contain" />
               <span className="flex flex-col leading-none">
                 <span className="text-lg font-extrabold text-white">{footer.logo}</span>
                 <span className="text-[9px] tracking-[0.22em] text-ink-400 font-semibold uppercase mt-0.5">{footer.tagline}</span>

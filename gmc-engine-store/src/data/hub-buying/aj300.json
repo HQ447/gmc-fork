@@ -1,0 +1,153 @@
+{
+  "version": "1.0-rollout",
+  "hubId": "EH022",
+  "hubUrl": "/engines/aj300",
+  "subject": "Land Rover AJ300",
+  "label": "Before you order",
+  "displayTitle": "Buying A Land Rover AJ300 Engine – What To Know Before You Enquire",
+  "intro": "Check guide pricing for your vehicle, included components, delivery arrangements and old-engine return terms before choosing a supplier.",
+  "updated": "December 2026",
+  "sections": [
+    {
+      "heading": "How Much Does A Replacement Land Rover AJ300 Engine Cost?",
+      "paragraphs": [
+        "The exact price depends on your vehicle, generation, engine suffix, condition and supplier. Even vehicles using the same engine family may require different engine assemblies. Compare the guide prices below and request a quote for your exact vehicle."
+      ],
+      "after": [
+        "Enter your registration or provide your exact engine code to request quotes. Confirm fitment, total price and included components with the supplier before buying."
+      ]
+    },
+    {
+      "heading": "What Components Come With A Replacement Land Rover AJ300 Engine?",
+      "paragraphs": [
+        "A replacement Land Rover AJ300 engine is typically supplied as a long block, with the cylinder block and cylinder head assembled. Used engines are removed from donor vehicles, often vehicles that were running before dismantling. This does not mean the engine has been independently tested. Donor mileage, service history and testing records may be incomplete or unavailable. Reconditioned engine preparation and testing also vary by supplier."
+      ],
+      "listLabel": "Not normally included in a long-block engine price:",
+      "items": [
+        "Turbocharger, where applicable",
+        "Fuel injectors and high-pressure fuel pump, where applicable",
+        "Ancillaries such as the alternator, starter motor and air-conditioning compressor",
+        "Fitting or installation labour"
+      ],
+      "after": [
+        "Your garage may be able to transfer suitable components from your original engine. Ask the supplier to confirm the exact components, condition, any available history and testing evidence, and the price of any additional parts before you buy."
+      ]
+    },
+    {
+      "heading": "Can I Have My Land Rover AJ300 Engine Delivered To My Garage?",
+      "paragraphs": [
+        "Yes. You can request delivery directly to your garage or workshop, or another suitable UK address. Arrange delivery directly with your chosen supplier and confirm availability for your postcode.",
+        "Engines are usually transported on a pallet. Check that your garage or delivery address has suitable access and unloading arrangements. Agree delivery charges, timescales and unloading requirements with the supplier before you order."
+      ]
+    },
+    {
+      "heading": "Do I Need To Return My Old Land Rover AJ300 Engine?",
+      "paragraphs": [
+        "Not necessarily. For a non-exchange engine purchase, you can normally keep your old engine. Some suppliers offer replacement engines on an exchange basis, which may require the old unit to be returned or an additional surcharge to be paid.",
+        "If you arrange fitting separately with a supplier or garage, confirm who will keep, return or dispose of your old engine. Check any collection charges, return requirements and refundable deposits before ordering.",
+        "Do not send your old engine to ENGINED; arrange any return or collection directly with your supplier."
+      ]
+    }
+  ],
+  "rows": [
+    {
+      "id": "EH022-APP0001",
+      "make": "Jaguar",
+      "model": "Jaguar F-Pace",
+      "chassis": "X761 · 3.0 P400 · AJ20P6",
+      "used": 4500,
+      "reconditioned": 5500,
+      "status": "Approved",
+      "scope": "10/20 on (catalogue open end); European catalogue; UK VIN/specification to match; Longitudinal; 294 (400); Catalogue date window is not a complete production/VIN interval. An open end means open at catalogue compilation, not confirmed manufacture in 2026. Full original code, emissions, gearbox and assembly must match supplier unit. AJ-authorised application guide from Q007. Preserve the original base scope: PT306 / AJ20P6, Discovery 5 L462 P360 3.0 I6 petrol MHEV, MY2021-on. Adjustment £0.",
+      "sourceId": "Q007",
+      "modelUrl": "https://www.engined.co.uk/jaguar-engines/f-pace",
+      "applicationCode": "AJ20P6",
+      "applicationDates": "10/20 on (catalogue open end)",
+      "market": "European catalogue; UK VIN/specification to match",
+      "evidence": "https://www.mann-filter.com/content/dam/mann-filter/communication-media/brochures-catalogs/mann-filter-catalog-cars-transporters-2024-26-interactive.pdf#page=217",
+      "priceBasis": "Application guide from 2 Dec workbook; same-family reuse where applicable, not a confirmed supplier offer",
+      "sourceApproval": "AJ, 2 December 2026: existing guides accepted; same-family application reuse permitted; maximum adjustment £100. This row uses £0 adjustment."
+    },
+    {
+      "id": "EH022-APP0003",
+      "make": "Land Rover",
+      "model": "Land Rover Defender",
+      "chassis": "L663 · 3.0 P300 MHEV (L663) · AJ20P6",
+      "used": 4500,
+      "reconditioned": 5500,
+      "status": "Approved",
+      "scope": "05/22 on (catalogue open end); European catalogue; UK VIN/specification to match; Longitudinal; 221 (300); Catalogue date window is not a complete production/VIN interval. An open end means open at catalogue compilation, not confirmed manufacture in 2026. Full original code, emissions, gearbox and assembly must match supplier unit. AJ-authorised application guide from Q007. Preserve the original base scope: PT306 / AJ20P6, Discovery 5 L462 P360 3.0 I6 petrol MHEV, MY2021-on. Adjustment £0.",
+      "sourceId": "Q007",
+      "modelUrl": "https://www.engined.co.uk/land-rover-engines/defender-new",
+      "applicationCode": "AJ20P6",
+      "applicationDates": "05/22 on (catalogue open end)",
+      "market": "European catalogue; UK VIN/specification to match",
+      "evidence": "https://www.mann-filter.com/content/dam/mann-filter/communication-media/brochures-catalogs/mann-filter-catalog-cars-transporters-2024-26-interactive.pdf#page=239",
+      "priceBasis": "Application guide from 2 Dec workbook; same-family reuse where applicable, not a confirmed supplier offer",
+      "sourceApproval": "AJ, 2 December 2026: existing guides accepted; same-family application reuse permitted; maximum adjustment £100. This row uses £0 adjustment."
+    },
+    {
+      "id": "EH022-APP0005",
+      "make": "Land Rover",
+      "model": "Land Rover Discovery 5",
+      "chassis": "Discovery 5 / LR5 · 3.0 P360 MHEV · PT306 (AJ20P)6",
+      "used": 4500,
+      "reconditioned": 5500,
+      "status": "Approved",
+      "scope": "12/20 on (catalogue open end); European catalogue; UK VIN/specification to match; Longitudinal; 265 (360); Catalogue date window is not a complete production/VIN interval. An open end means open at catalogue compilation, not confirmed manufacture in 2026. Full original code, emissions, gearbox and assembly must match supplier unit. AJ-authorised application guide from Q007. Preserve the original base scope: PT306 / AJ20P6, Discovery 5 L462 P360 3.0 I6 petrol MHEV, MY2021-on. Adjustment £0.",
+      "sourceId": "Q007",
+      "modelUrl": "https://www.engined.co.uk/land-rover-engines/discovery-5",
+      "applicationCode": "PT306 (AJ20P)6",
+      "applicationDates": "12/20 on (catalogue open end)",
+      "market": "European catalogue; UK VIN/specification to match",
+      "evidence": "https://www.mann-filter.com/content/dam/mann-filter/communication-media/brochures-catalogs/mann-filter-catalog-cars-transporters-2024-26-interactive.pdf#page=240",
+      "priceBasis": "Application guide from 2 Dec workbook; same-family reuse where applicable, not a confirmed supplier offer",
+      "sourceApproval": "AJ, 2 December 2026: existing guides accepted; same-family application reuse permitted; maximum adjustment £100. This row uses £0 adjustment."
+    },
+    {
+      "id": "EH022-APP0007",
+      "make": "Land Rover",
+      "model": "Land Rover Range Rover Sport",
+      "chassis": "L494 · 3.0 P400 MHEV (L494) · PT306 (AJ20P6)",
+      "used": 4500,
+      "reconditioned": 5500,
+      "status": "Approved",
+      "scope": "02/19 on (catalogue open end); European catalogue; UK VIN/specification to match; Longitudinal; 294 (400); Catalogue date window is not a complete production/VIN interval. An open end means open at catalogue compilation, not confirmed manufacture in 2026. Full original code, emissions, gearbox and assembly must match supplier unit. AJ-authorised application guide from Q007. Preserve the original base scope: PT306 / AJ20P6, Discovery 5 L462 P360 3.0 I6 petrol MHEV, MY2021-on. Adjustment £0.",
+      "sourceId": "Q007",
+      "modelUrl": "https://www.engined.co.uk/land-rover-engines/range-rover-sport",
+      "applicationCode": "PT306 (AJ20P6)",
+      "applicationDates": "02/19 on (catalogue open end)",
+      "market": "European catalogue; UK VIN/specification to match",
+      "evidence": "https://www.mann-filter.com/content/dam/mann-filter/communication-media/brochures-catalogs/mann-filter-catalog-cars-transporters-2024-26-interactive.pdf#page=244",
+      "priceBasis": "Application guide from 2 Dec workbook; same-family reuse where applicable, not a confirmed supplier offer",
+      "sourceApproval": "AJ, 2 December 2026: existing guides accepted; same-family application reuse permitted; maximum adjustment £100. This row uses £0 adjustment."
+    },
+    {
+      "id": "EH022-APP0008",
+      "make": "Land Rover",
+      "model": "Land Rover Range Rover Velar",
+      "chassis": "L560 · 3.0 P400 MHEV · AJ20P6",
+      "used": 4500,
+      "reconditioned": 5500,
+      "status": "Approved",
+      "scope": "07/20 on (catalogue open end); European catalogue; UK VIN/specification to match; Longitudinal; 294 (400); Catalogue date window is not a complete production/VIN interval. An open end means open at catalogue compilation, not confirmed manufacture in 2026. Full original code, emissions, gearbox and assembly must match supplier unit. AJ-authorised application guide from Q007. Preserve the original base scope: PT306 / AJ20P6, Discovery 5 L462 P360 3.0 I6 petrol MHEV, MY2021-on. Adjustment £0.",
+      "sourceId": "Q007",
+      "modelUrl": "https://www.engined.co.uk/land-rover-engines/range-rover-velar",
+      "applicationCode": "AJ20P6",
+      "applicationDates": "07/20 on (catalogue open end)",
+      "market": "European catalogue; UK VIN/specification to match",
+      "evidence": "https://www.mann-filter.com/content/dam/mann-filter/communication-media/brochures-catalogs/mann-filter-catalog-cars-transporters-2024-26-interactive.pdf#page=245",
+      "priceBasis": "Application guide from 2 Dec workbook; same-family reuse where applicable, not a confirmed supplier offer",
+      "sourceApproval": "AJ, 2 December 2026: existing guides accepted; same-family application reuse permitted; maximum adjustment £100. This row uses £0 adjustment."
+    }
+  ],
+  "summaryIds": [
+    "EH022-APP0001",
+    "EH022-APP0003",
+    "EH022-APP0005",
+    "EH022-APP0007",
+    "EH022-APP0008"
+  ],
+  "footnote": "December 2026 engine-only guide prices for selected applications. These are starting prices, not averages or confirmed offers. Delivery, fitting and any exchange charges are confirmed by your supplier. Where no approved application price is available, request a quote. A shared engine family does not establish interchangeability; some guides use authorised same-family price reuse. Catalogue applications require UK vehicle specification checks.",
+  "closingNote": "ENGINED connects buyers with independent UK engine suppliers. Purchases, warranty, delivery, returns and other terms are agreed directly with your chosen supplier, subject to applicable law."
+}

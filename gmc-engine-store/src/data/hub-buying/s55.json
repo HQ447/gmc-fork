@@ -1,0 +1,115 @@
+{
+  "version": "1.0-rollout",
+  "hubId": "EH118",
+  "hubUrl": "/engines/s55",
+  "subject": "BMW S55",
+  "label": "Before you order",
+  "displayTitle": "Buying A BMW S55 Engine – What To Know Before You Enquire",
+  "intro": "Check guide pricing for your vehicle, included components, delivery arrangements and old-engine return terms before choosing a supplier.",
+  "updated": "December 2026",
+  "sections": [
+    {
+      "heading": "How Much Does A Replacement BMW S55 Engine Cost?",
+      "paragraphs": [
+        "The exact price depends on your vehicle, generation, engine suffix, condition and supplier. Even vehicles using the same engine family may require different engine assemblies. Compare the guide prices below and request a quote for your exact vehicle."
+      ],
+      "after": [
+        "Enter your registration or provide your exact engine code to request quotes. Confirm fitment, total price and included components with the supplier before buying."
+      ]
+    },
+    {
+      "heading": "What Components Come With A Replacement BMW S55 Engine?",
+      "paragraphs": [
+        "A replacement BMW S55 engine is typically supplied as a long block, with the cylinder block and cylinder head assembled. Used engines are removed from donor vehicles, often vehicles that were running before dismantling. This does not mean the engine has been independently tested. Donor mileage, service history and testing records may be incomplete or unavailable. Reconditioned engine preparation and testing also vary by supplier."
+      ],
+      "listLabel": "Not normally included in a long-block engine price:",
+      "items": [
+        "Turbocharger, where applicable",
+        "Fuel injectors and high-pressure fuel pump, where applicable",
+        "Ancillaries such as the alternator, starter motor and air-conditioning compressor",
+        "Fitting or installation labour"
+      ],
+      "after": [
+        "Your garage may be able to transfer suitable components from your original engine. Ask the supplier to confirm the exact components, condition, any available history and testing evidence, and the price of any additional parts before you buy."
+      ]
+    },
+    {
+      "heading": "Can I Have My BMW S55 Engine Delivered To My Garage?",
+      "paragraphs": [
+        "Yes. You can request delivery directly to your garage or workshop, or another suitable UK address. Arrange delivery directly with your chosen supplier and confirm availability for your postcode.",
+        "Engines are usually transported on a pallet. Check that your garage or delivery address has suitable access and unloading arrangements. Agree delivery charges, timescales and unloading requirements with the supplier before you order."
+      ]
+    },
+    {
+      "heading": "Do I Need To Return My Old BMW S55 Engine?",
+      "paragraphs": [
+        "Not necessarily. For a non-exchange engine purchase, you can normally keep your old engine. Some suppliers offer replacement engines on an exchange basis, which may require the old unit to be returned or an additional surcharge to be paid.",
+        "If you arrange fitting separately with a supplier or garage, confirm who will keep, return or dispose of your old engine. Check any collection charges, return requirements and refundable deposits before ordering.",
+        "Do not send your old engine to ENGINED; arrange any return or collection directly with your supplier."
+      ]
+    }
+  ],
+  "rows": [
+    {
+      "id": "EH118-APP0002",
+      "make": "BMW",
+      "model": "BMW M2",
+      "chassis": "F87 · M2 CS (F87) · S55 B30 A",
+      "used": 5995,
+      "reconditioned": 7995,
+      "status": "Approved",
+      "scope": "11/19 on (catalogue open end); European catalogue; UK VIN/specification to match; Longitudinal; 331 (450); Catalogue date window is not a complete production/VIN interval. An open end means open at catalogue compilation, not confirmed manufacture in 2026. Full original code, emissions, gearbox and assembly must match supplier unit. AJ-authorised application guide from A253. Preserve the original base scope: S55 — F80 M3 / F82/F83 M4 / F87 M2 Competition 2014–2021. Adjustment £0.",
+      "sourceId": "A253",
+      "modelUrl": "https://www.engined.co.uk/bmw-engines/m2",
+      "applicationCode": "S55 B30 A",
+      "applicationDates": "11/19 on (catalogue open end)",
+      "market": "European catalogue; UK VIN/specification to match",
+      "evidence": "https://www.mann-filter.com/content/dam/mann-filter/communication-media/brochures-catalogs/mann-filter-catalog-cars-transporters-2024-26-interactive.pdf#page=87",
+      "priceBasis": "Application guide from 2 Dec workbook; same-family reuse where applicable, not a confirmed supplier offer",
+      "sourceApproval": "AJ, 2 December 2026: existing guides accepted; same-family application reuse permitted; maximum adjustment £100. This row uses £0 adjustment."
+    },
+    {
+      "id": "EH118-APP0003",
+      "make": "BMW",
+      "model": "BMW M3",
+      "chassis": "F80 · M3 (F80) · S55B30",
+      "used": 5995,
+      "reconditioned": 7995,
+      "status": "Approved",
+      "scope": "05/14-10/18; European catalogue; UK VIN/specification to match; Longitudinal; 317 (431); Catalogue date window is not a complete production/VIN interval. An open end means open at catalogue compilation, not confirmed manufacture in 2026. Full original code, emissions, gearbox and assembly must match supplier unit. AJ-authorised application guide from A253. Preserve the original base scope: S55 — F80 M3 / F82/F83 M4 / F87 M2 Competition 2014–2021. Adjustment £0.",
+      "sourceId": "A253",
+      "modelUrl": "https://www.engined.co.uk/bmw-engines/m3",
+      "applicationCode": "S55B30",
+      "applicationDates": "05/14-10/18",
+      "market": "European catalogue; UK VIN/specification to match",
+      "evidence": "https://www.mann-filter.com/content/dam/mann-filter/communication-media/brochures-catalogs/mann-filter-catalog-cars-transporters-2024-26-interactive.pdf#page=91",
+      "priceBasis": "Application guide from 2 Dec workbook; same-family reuse where applicable, not a confirmed supplier offer",
+      "sourceApproval": "AJ, 2 December 2026: existing guides accepted; same-family application reuse permitted; maximum adjustment £100. This row uses £0 adjustment."
+    },
+    {
+      "id": "EH118-APP0004",
+      "make": "BMW",
+      "model": "BMW M4",
+      "chassis": "F82 · M4 (F82/F83) · S55B30",
+      "used": 5995,
+      "reconditioned": 7995,
+      "status": "Approved",
+      "scope": "05/14 on (catalogue open end); European catalogue; UK VIN/specification to match; Longitudinal; 317 (431); Catalogue date window is not a complete production/VIN interval. An open end means open at catalogue compilation, not confirmed manufacture in 2026. Full original code, emissions, gearbox and assembly must match supplier unit. AJ-authorised application guide from A253. Preserve the original base scope: S55 — F80 M3 / F82/F83 M4 / F87 M2 Competition 2014–2021. Adjustment £0.",
+      "sourceId": "A253",
+      "modelUrl": "https://www.engined.co.uk/bmw-engines/m4",
+      "applicationCode": "S55B30",
+      "applicationDates": "05/14 on (catalogue open end)",
+      "market": "European catalogue; UK VIN/specification to match",
+      "evidence": "https://www.mann-filter.com/content/dam/mann-filter/communication-media/brochures-catalogs/mann-filter-catalog-cars-transporters-2024-26-interactive.pdf#page=93",
+      "priceBasis": "Application guide from 2 Dec workbook; same-family reuse where applicable, not a confirmed supplier offer",
+      "sourceApproval": "AJ, 2 December 2026: existing guides accepted; same-family application reuse permitted; maximum adjustment £100. This row uses £0 adjustment."
+    }
+  ],
+  "summaryIds": [
+    "EH118-APP0002",
+    "EH118-APP0003",
+    "EH118-APP0004"
+  ],
+  "footnote": "December 2026 engine-only guide prices for selected applications. These are starting prices, not averages or confirmed offers. Delivery, fitting and any exchange charges are confirmed by your supplier. Where no approved application price is available, request a quote. A shared engine family does not establish interchangeability; some guides use authorised same-family price reuse. Catalogue applications require UK vehicle specification checks.",
+  "closingNote": "ENGINED connects buyers with independent UK engine suppliers. Purchases, warranty, delivery, returns and other terms are agreed directly with your chosen supplier, subject to applicable law."
+}

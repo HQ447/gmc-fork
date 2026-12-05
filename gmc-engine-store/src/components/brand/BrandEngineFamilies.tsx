@@ -82,7 +82,7 @@ export default function BrandEngineFamilies({ data, brand, brandSlug }: { data: 
         <div className="relative mx-auto max-w-content px-4 py-5 sm:px-6 sm:py-8 lg:px-8">
           <div className="flex flex-col gap-3 sm:flex-row sm:items-end sm:justify-between">
             <div>
-              <h2 className="text-[24px] font-extrabold tracking-tight text-white sm:text-[28px]">Explore {brand} engine families</h2>
+              <h2 className="text-[24px] font-extrabold tracking-tight text-white sm:text-[28px]">Explore {brand}  Engine Families</h2>
               <p className="mt-1 max-w-2xl text-[13px] text-white/65">Browse diesel and petrol engine families, then explore the relevant applications.</p>
             </div>
             <Link href="/engines" className="inline-flex items-center gap-1.5 text-[13px] font-bold text-white underline underline-offset-4 hover:text-primary-300">View all engine families <Icon name="arrow-right" className="h-4 w-4" /></Link>
