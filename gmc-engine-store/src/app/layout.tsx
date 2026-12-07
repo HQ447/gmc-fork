@@ -12,7 +12,12 @@ export const metadata: Metadata = {
   description:
     "Find Used and Reconditioned replacement engines for your vehicle. Explore listings, request supplier quotes and arrange your purchase directly with a UK supplier.",
   icons: {
-    icon: "/images/brands/engined-logo-mark.png",
+    icon: [
+      { url: "/favicon.svg", type: "image/svg+xml", sizes: "any" },
+      { url: "/favicon-32.png", type: "image/png", sizes: "32x32" },
+    ],
+    shortcut: "/favicon.svg",
+    apple: "/favicon-180.png",
   },
   // relative canonicals in each page resolve against this; no canonical here, or every page would inherit one
   metadataBase: new URL(SITE_URL),
