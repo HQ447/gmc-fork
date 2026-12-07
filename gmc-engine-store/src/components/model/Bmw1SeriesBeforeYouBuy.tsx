@@ -29,9 +29,16 @@ export default function Bmw1SeriesBeforeYouBuy({ data, priceGuide, subject }: {
   subject: string;
 }) {
   const modelTheme = useModelTheme();
+  const buyingData = {
+    ...data,
+    sections: data.sections.map((section) => ({
+      ...section,
+      after: section.after?.map((paragraph) => paragraph.replace(/full engine price guide/gi, "engine family table")),
+    })),
+  };
   return (
     <BrandBuyingSections
-      data={data}
+      data={buyingData}
       priceGuide={priceGuide}
       subject={subject}
       artwork={bmwBuyingArtwork}

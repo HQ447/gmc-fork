@@ -10,14 +10,14 @@ const checklists = [
 
 export default function BrandUsedVsRecon({ data, brand }: { data: Data; brand: string }) {
   return (
-    <section className="bg-white py-5 sm:py-8">
+    <section className="bg-white dark:bg-[#0b1226] py-5 sm:py-8">
       <div className="mx-auto max-w-content px-4 sm:px-6 lg:px-8">
-        <h2 className="text-[24px] font-extrabold tracking-tight text-ink-900 sm:text-[28px]">Used Or Reconditioned {brand}  Replacement Engines?</h2>
-        <p className="mt-1 text-[13px] text-ink-500">Compare the options, then confirm the engine condition and scope with your supplier.</p>
+        <h2 className="text-[24px] font-extrabold tracking-tight text-ink-900 dark:text-white sm:text-[28px]">Used Or Reconditioned {brand}  Replacement Engines?</h2>
+        <p className="mt-1 text-[13px] text-ink-500 dark:text-slate-300">Compare the options, then confirm the engine condition and scope with your supplier.</p>
         <div className="mt-4 grid gap-5 sm:mt-6 lg:grid-cols-2">
           {data.options.slice(0, 2).map((option, index) => {
             const image = (option as typeof option & { image?: string }).image || "/images/listings/engine.png";
-            return <article key={option.title} className="overflow-hidden rounded-xl border border-line bg-white"><div className="flex h-[190px] items-center justify-center bg-[#eef2f7] sm:h-[220px]"><img src={image} alt={`${option.title} representative`} loading="lazy" className="h-full w-full object-contain p-3 sm:p-4" /></div><div className="p-4 sm:p-5"><p className="text-[11px] font-extrabold uppercase tracking-wide text-primary-700">{index === 0 ? "Used engine" : "Reconditioned engine"}</p><h3 className="mt-1 text-[20px] font-extrabold leading-tight text-ink-900">{index === 0 ? "Previously fitted. Check its history." : "Rebuilt. Confirm the work completed."}</h3><p className="mt-2 text-[13px] leading-relaxed text-ink-500">{option.paragraphs[0]}</p><ul className="mt-4 divide-y divide-line">{checklists[index].map((item) => <li key={item} className="flex items-center gap-2 py-2 text-[12px] text-ink-700"><Icon name="check-circle" className="h-5 w-5 shrink-0 text-primary-600" />{item}</li>)}</ul></div></article>;
+            return <article key={option.title} className="overflow-hidden rounded-xl border border-line dark:border-white/10 bg-white dark:bg-[#0b1226]"><div className="flex h-[190px] items-center justify-center bg-[#eef2f7] dark:bg-[#15243a] sm:h-[220px]"><img src={image} alt={`${option.title} representative`} loading="lazy" className="h-full w-full object-contain p-3 sm:p-4" /></div><div className="p-4 sm:p-5"><p className="text-[11px] font-extrabold uppercase tracking-wide text-primary-700 dark:text-blue-300">{index === 0 ? "Used engine" : "Reconditioned engine"}</p><h3 className="mt-1 text-[20px] font-extrabold leading-tight text-ink-900 dark:text-white">{index === 0 ? "Previously fitted. Check its history." : "Rebuilt. Confirm the work completed."}</h3><p className="mt-2 text-[13px] leading-relaxed text-ink-500 dark:text-slate-300">{option.paragraphs[0]}</p><ul className="mt-4 divide-y divide-line dark:divide-white/10">{checklists[index].map((item) => <li key={item} className="flex items-center gap-2 py-2 text-[12px] text-ink-700 dark:text-slate-200"><Icon name="check-circle" className="h-5 w-5 shrink-0 text-primary-600" />{item}</li>)}</ul></div></article>;
           })}
         </div>
         <div className="mt-4 flex items-start gap-2 rounded-lg bg-navy-900 px-4 py-3 text-[12px] font-semibold leading-relaxed text-white sm:mt-5"><Icon name="info" className="mt-0.5 h-5 w-5 shrink-0 text-primary-400" />Warranty, delivery, returns and refunds depend on your chosen supplier. Confirm all terms before purchasing or authorising work.</div>

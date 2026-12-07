@@ -1,4 +1,17 @@
 /** @type {import('next').NextConfig} */
+const hubPages = require("./src/data/hubPage.json");
+
+function engineBrandSlug(brand) {
+  const slug = String(brand || "")
+    .normalize("NFKD")
+    .replace(/[\u0300-\u036f]/g, "")
+    .toLowerCase()
+    .replace(/&/g, "and")
+    .replace(/[^a-z0-9]+/g, "-")
+    .replace(/^-|-$/g, "");
+  return `${slug}-engine`;
+}
+
 const nextConfig = {
   reactStrictMode: true,
   async redirects() {
@@ -27,6 +40,11 @@ const nextConfig = {
         destination: "/terms-and-conditions",
         permanent: true,
       },
+      ...Object.entries(hubPages).map(([engineSlug, page]) => ({
+        source: `/engines/${engineSlug}`,
+        destination: `/engines/${engineBrandSlug(page.hero?.brand)}/${engineSlug}`,
+        permanent: true,
+      })),
       {
         source: "/:path*",
         has: [{ type: "host", value: "engined.co.uk" }],

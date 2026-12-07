@@ -11,11 +11,24 @@ import { createHash } from "crypto";
 const PUBLIC_DIR = path.join(process.cwd(), "public");
 const MODEL_FALLBACK = "/images/models/Modelpage_car.png";
 const ENGINE_FALLBACK = "/images/listings/engine.png";
+const MODEL_BODY_GROUPS: Array<[RegExp, string, string[]]> = [
+  [/\b(?:saloon|sedan)\b/i, "saloon", ["saloon", "sedan"]],
+  [/\b(?:hatchback|hatch)\b/i, "hatchback", ["hatchback", "hatch"]],
+  [/\bestate\b/i, "estate", ["estate", "wagon"]],
+  [/\bcoupe\b/i, "coupe", ["coupe"]],
+  [/\b(?:convertible|cabriolet|roadster)\b/i, "convertible", ["convertible", "cabriolet", "roadster"]],
+  [/\b(?:mpv|minivan)\b/i, "mpv", ["mpv", "minivan"]],
+  [/\b(?:suv|crossover)\b/i, "suv", ["suv", "crossover"]],
+  [/\b(?:pickup|pick-up|truck)\b/i, "pickup", ["pickup", "pick up", "truck"]],
+  [/\bvan\b/i, "van", ["van"]],
+];
 
 type Asset = { url: string; name: string; normalized: string; compact: string };
 
 const ASSET_CACHE = new Map<string, Asset[]>();
 const MODEL_RESULT_CACHE = new Map<string, string>();
+const MODEL_VARIANTS_CACHE = new Map<string, string[]>();
+const LISTING_VARIANTS_CACHE = new Map<string, string[]>();
 const ENGINE_RESULT_CACHE = new Map<string, string>();
 const MODEL_ASSET_VERSION_CACHE = new Map<string, string>();
 
@@ -166,6 +179,19 @@ function modelAssetVersion(url: string): string {
   }
 }
 
+const VEHICLE_IMAGE_COLORS = [
+  "british racing green", "green hell magno", "designo mocha black metallic", "designo diamond white",
+  "solarbeam yellow", "spectral blue", "vapour grey", "selenite grey", "graphite grey", "emerald fire",
+  "cavansite blue", "brilliant silver", "iridium silver", "moonlight silver", "hyacinth red", "jupiter red",
+  "firenze red", "polar white", "arctic white", "brilliant blue", "deep blue", "zircon", "titanium", "radiance",
+  "black", "white", "silver", "grey", "gray", "blue", "red", "green", "yellow", "bronze", "brown", "orange",
+];
+
+function vehicleImageColor(url: string): string | undefined {
+  const filename = normalize(path.basename(url));
+  return VEHICLE_IMAGE_COLORS.find((color) => filename.includes(color));
+}
+
 function modelCutoutUrl(url: string, variant?: "hero"): string {
   const params = new URLSearchParams({ src: url, v: modelAssetVersion(url) });
   if (variant) params.set("variant", variant);
@@ -211,6 +237,10 @@ function modelFolder(brand: string): string | undefined {
 function modelSearchTerms(modelSlug: string, modelName?: string): string[] {
   const key = normalize(modelSlug).replace(/ /g, "-");
   return [...new Set([modelSlug, modelName ?? "", key.replace(/-/g, " "), ...(MODEL_ALIASES[key] ?? [])].filter(Boolean).map(normalize))];
+}
+
+function containsAssetToken(asset: string, token: string): boolean {
+  return ` ${asset} `.includes(` ${token} `);
 }
 
 function viewScore(asset: Asset): number {
@@ -274,6 +304,115 @@ function findModelAsset(brand: string, modelSlug: string, modelName?: string, pr
     );
   const result = candidates[0]?.asset.url;
   MODEL_RESULT_CACHE.set(cacheKey, result ?? MODEL_FALLBACK);
+  return result;
+}
+
+/** Match a model against eligible image files and return distinct variations. */
+function selectModelAssetVariants(files: Asset[], modelSlug: string, modelName?: string, context = ""): string[] {
+  const body = MODEL_BODY_GROUPS.find(([pattern]) => pattern.test(context));
+  const terms = modelSearchTerms(modelSlug, modelName);
+  let candidates = files.map((asset) => {
+    let matchScore = 0;
+    for (const term of terms) {
+      const tokens = term.split(" ").filter(Boolean);
+      if (tokens.length === 1 && containsAssetToken(asset.normalized, tokens[0])) {
+        matchScore = Math.max(matchScore, 200 + term.length * 3);
+      }
+      if (tokens.length > 1 && asset.normalized.includes(term)) matchScore = Math.max(matchScore, 200 + term.length * 3);
+      if (tokens.length > 1 && tokens.every((token) => containsAssetToken(asset.normalized, token))) {
+        matchScore = Math.max(matchScore, 120 + tokens.length * 4);
+      }
+    }
+    return {
+      asset,
+      matchScore,
+      viewScore: viewScore(asset),
+      formatScore: formatScore(asset),
+      year: latestYear(asset),
+      duplicate: asset.name.includes("(1)") ? 1 : 0,
+    };
+  }).filter((item) => item.matchScore > 0);
+
+  if (body) {
+    const hasBodyLabels = candidates.some(({ asset }) => MODEL_BODY_GROUPS.some(([, , terms]) => terms.some((term) => asset.normalized.includes(term))));
+    if (hasBodyLabels) candidates = candidates.filter(({ asset }) => body[2].some((term) => asset.normalized.includes(term)));
+  } else {
+    // When an application label does not state a body style, keep the image
+    // pool consistent by preferring the most common body type for this model.
+    const bodyCounts = new Map<string, number>();
+    for (const { asset } of candidates) {
+      const assetBody = MODEL_BODY_GROUPS.find(([, , terms]) => terms.some((term) => asset.normalized.includes(term)))?.[1];
+      if (assetBody) bodyCounts.set(assetBody, (bodyCounts.get(assetBody) ?? 0) + 1);
+    }
+    const dominantBody = MODEL_BODY_GROUPS
+      .map(([, key]) => key)
+      .sort((a, b) => (bodyCounts.get(b) ?? 0) - (bodyCounts.get(a) ?? 0))
+      .find((key) => bodyCounts.has(key));
+    const bodyTerms = MODEL_BODY_GROUPS.find(([, key]) => key === dominantBody)?.[2];
+    if (bodyTerms) candidates = candidates.filter(({ asset }) => bodyTerms.some((term) => asset.normalized.includes(term)));
+  }
+
+  candidates.sort((a, b) =>
+    b.matchScore - a.matchScore ||
+    b.viewScore - a.viewScore ||
+    b.formatScore - a.formatScore ||
+    a.duplicate - b.duplicate ||
+    a.asset.url.localeCompare(b.asset.url),
+  );
+  const bestMatch = Math.max(0, ...candidates.map((item) => item.matchScore));
+  candidates = candidates.filter((item) => item.matchScore === bestMatch);
+  const bestView = Math.max(0, ...candidates.map((item) => item.viewScore));
+  candidates = candidates.filter((item) => item.viewScore === bestView);
+
+  const unique = new Map<string, string>();
+  for (const { asset } of candidates) {
+    const contentHash = modelAssetVersion(asset.url);
+    if (!unique.has(contentHash)) unique.set(contentHash, asset.url);
+  }
+  const firstByColor = new Map<string, string>();
+  const repeatedColors: string[] = [];
+  const unlabelledColors: string[] = [];
+  for (const url of unique.values()) {
+    const color = vehicleImageColor(url);
+    if (!color) unlabelledColors.push(url);
+    else if (firstByColor.has(color)) repeatedColors.push(url);
+    else firstByColor.set(color, url);
+  }
+  const result = [...firstByColor.values(), ...unlabelledColors, ...repeatedColors];
+  return result;
+}
+
+/** All distinct, well-matched vehicle renders, preferring the same view and format. */
+function findModelAssetVariants(brand: string, modelSlug: string, modelName?: string, context = ""): string[] {
+  const body = MODEL_BODY_GROUPS.find(([pattern]) => pattern.test(context));
+  const cacheKey = `${pageBrandKey(brand)}|${modelSlug}|${modelName ?? ""}|${body?.[1] ?? ""}`;
+  const cached = MODEL_VARIANTS_CACHE.get(cacheKey);
+  if (cached) return cached;
+  const folder = modelFolder(brand);
+  const files = folder
+    ? readAssets(path.join(PUBLIC_DIR, "images", "models", folder)).filter((asset) =>
+        /(?:45 angle front view|front view|flat side view|back view)/.test(asset.normalized),
+      )
+    : [];
+  const result = selectModelAssetVariants(files, modelSlug, modelName, context);
+  MODEL_VARIANTS_CACHE.set(cacheKey, result);
+  return result;
+}
+
+/** Vehicle-specific listing photos are a fallback when the model gallery has
+ * no asset for an exact model/chassis/body combination. Listing “-1” images
+ * are vehicle photos; “-2” images are engine close-ups and are excluded. */
+function findListingVehicleAssetVariants(brand: string, modelSlug: string, modelName?: string, context = ""): string[] {
+  const body = MODEL_BODY_GROUPS.find(([pattern]) => pattern.test(context));
+  const cacheKey = `${pageBrandKey(brand)}|${modelSlug}|${modelName ?? ""}|${body?.[1] ?? ""}`;
+  const cached = LISTING_VARIANTS_CACHE.get(cacheKey);
+  if (cached) return cached;
+  const folder = modelFolder(brand);
+  const files = folder
+    ? readAssets(path.join(PUBLIC_DIR, "images", "listings", folder)).filter((asset) => /[-_]1\.(?:avif|jpe?g|png|webp)$/i.test(asset.name))
+    : [];
+  const result = selectModelAssetVariants(files, modelSlug, modelName, context);
+  LISTING_VARIANTS_CACHE.set(cacheKey, result);
   return result;
 }
 
@@ -346,14 +485,131 @@ function hubUnitModelCandidates(unit: Record<string, unknown>): string[] {
   return candidates;
 }
 
-function hubUnitModelImage(unit: Record<string, unknown>, defaultBrand: string): string {
+function hubUnitVehicleIdentityCandidates(unit: Record<string, unknown>): string[] {
+  const title = String(unit.title ?? "");
+  const subtitle = String(unit.subtitle ?? "");
+  const id = String(unit.id ?? "");
+  const applicationSlug = String(unit.href ?? unit.buyHref ?? "").split(/[?#]/)[0].split("/").filter(Boolean).at(-1) ?? "";
+  const candidates: string[] = [];
+  const seen = new Set<string>();
+  const sourceText = [subtitle, title, id, applicationSlug].join(" ");
+  const displacements = [...new Set([...sourceText.matchAll(/\b(\d{1,2})[./-](\d)\b/g)].map((match) => `${match[1]}.${match[2]}`))];
+  const variantSuffixes = new Set<string>();
+  if (/\bv6\b/i.test(sourceText)) variantSuffixes.add("v6");
+  if (/\b(?:diesel|tdi|tdci|cdi|dci|hdi)\b/i.test(sourceText)) variantSuffixes.add("d");
+  const add = (value: string) => {
+    const cleaned = value.replace(/^(?:fits?|for)\s+/i, "").replace(/\s+/g, " ").trim();
+    const key = normalize(cleaned);
+    if (cleaned && key && !seen.has(key)) {
+      seen.add(key);
+      candidates.push(cleaned);
+    }
+  };
+
+  // The fitment text often combines the actual car with engine codes and
+  // years. Keep a paired model/chassis identity, but never fall back to a
+  // bare model or chassis code that could select a different generation.
+  for (const value of [subtitle, title, id, applicationSlug]) {
+    for (const match of value.matchAll(/\b([a-z]{1,2}\s?\d{1,3}[a-z]?|\d{1,2}\s?[a-z]{1,2})\b/gi)) {
+      const code = match[1].replace(/\s+/g, " ");
+      if (/^(?:v\d|ea\s?\d{2,3}|om\s?\d{3}|m\s?\d{3}|n\s?\d{2,3}|b\s?\d{2}|aj\s?\d{3}|k9k)$/i.test(code)) continue;
+      const before = value.slice(0, match.index).replace(/\([^)]*$/, " ").trim();
+      const prefix = before.match(/[a-z0-9]+(?:[- ][a-z0-9]+){0,4}$/i)?.[0]?.replace(/^(?:fits?|for)\s+/i, "").trim();
+      if (prefix && !/^(?:fits?|for)$/i.test(prefix)) add(`${prefix} ${code}`);
+    }
+  }
+  for (const identity of [...candidates]) {
+    for (const displacement of displacements) {
+      add(`${identity} ${displacement}`);
+      for (const suffix of variantSuffixes) add(`${identity} ${displacement} ${suffix}`);
+    }
+  }
+  candidates.sort((a, b) => b.length - a.length);
+
+  if (!candidates.length) {
+    // Labels without a chassis code still expose useful model names in their
+    // final title segment, such as “X-Type Petrol”. Strip non-identity details
+    // while keeping named models like X-Type and 3-Series intact.
+    for (const value of [title, subtitle]) {
+      const segment = lastHubTitleSegment(value);
+      const phrase = segment
+        .replace(/\b(?:fits?|for)\s+/gi, " ")
+        .replace(/\b(?:ea|om|aj|m|n|b)\s?-?\d{2,3}[a-z]?\b/gi, " ")
+        .replace(/\b\d+(?:\.\d+)?\s*(?:tfsi|tsi|fsi|tdi|cdi|dci|hdi|tdci|v\d|ps|hp|bhp)\b/gi, " ")
+        .replace(/\b\d{2,3}\s?(?:ps|hp|bhp)\b/gi, " ")
+        .replace(/\b(?:petrol|diesel|gasoline|saloon|sedan|hatchback|hatch|estate|wagon|coupe|convertible|cabriolet|roadster|mpv|minivan|suv|crossover|pickup|truck|van)\b/gi, " ")
+        .replace(/\b(?:19|20)\d{2}(?:\s*[-–]\s*(?:(?:19|20)\d{2}|present))?\b/gi, " ")
+        .replace(/\([^)]*\)/g, " ")
+        .replace(/\b\d+(?:\.\d+)?\b/g, " ")
+        .replace(/\s+/g, " ")
+        .trim();
+      if (phrase && (phrase.includes("-") || /\d/.test(phrase))) {
+        for (const displacement of displacements) {
+          for (const suffix of variantSuffixes) add(`${phrase} ${displacement} ${suffix}`);
+          add(`${phrase} ${displacement}`);
+        }
+        add(phrase);
+      }
+    }
+  }
+
+  return candidates;
+}
+
+function hubUnitImageFamilyKey(brand: string, candidate: string, context: string, images: string[]): string {
+  const normalized = normalize(candidate);
+  const validChassisCodes = (value: string) => [...value.matchAll(/\b([a-z]{1,2}\s?\d{1,3}[a-z]?|\d{1,2}\s?[a-z]{1,2})\b/gi)]
+    .map((match) => normalize(match[1]))
+    .filter((code) => !/^(?:v\d|ea\d{2,3}|om\d{3}|m\d{3}|n\d{2,3}|b\d{2}|aj\d{3}|k9k|[ab]\d{3})$/.test(code));
+  const candidateTokens = normalized.split(" ").filter(Boolean);
+  const candidateChassis = validChassisCodes(normalized).at(-1);
+  const imageNames = images.map((url) => normalize(path.basename(url))).join(" ");
+  const chassis = candidateChassis ?? validChassisCodes(imageNames).at(-1) ?? "";
+  const chassisIndex = chassis ? candidateTokens.lastIndexOf(chassis) : -1;
+  const modelTokens = chassisIndex >= 0
+    ? candidateTokens.slice(0, chassisIndex + 1)
+    : candidateTokens.filter((token) =>
+        token &&
+        !/^\d+$/.test(token) &&
+        !/^(?:v\d|d|tdi|tdci|cdi|dci|hdi)$/.test(token) &&
+        !/^[ab]\d{3}$/.test(token),
+      );
+  const body = MODEL_BODY_GROUPS.find(([pattern]) => pattern.test(context))?.[1] ??
+    images.map((url) => MODEL_BODY_GROUPS.find(([, , terms]) => terms.some((term) => normalize(path.basename(url)).includes(term)))?.[1]).find(Boolean) ?? "";
+  return `${pageBrandKey(brand)}|${modelTokens.join(" ")}|${chassis}|${body}`;
+}
+
+function hubUnitModelImageOptions(unit: Record<string, unknown>, defaultBrand: string): { familyKey: string; images: string[] } | undefined {
   const context = [unit.title, unit.subtitle, unit.id, unit.href, unit.buyHref].map((value) => String(value ?? "")).join(" ");
   const brand = hubUnitBrand(defaultBrand, context);
-  for (const candidate of hubUnitModelCandidates(unit)) {
-    const image = findModelAsset(brand, slugify(candidate), candidate);
-    if (image) return modelCutoutUrl(image);
+  const identities = hubUnitVehicleIdentityCandidates(unit);
+  for (const candidate of identities) {
+    const modelImages = findModelAssetVariants(brand, slugify(candidate), candidate, context);
+    const images = modelImages.length
+      ? modelImages
+      : findListingVehicleAssetVariants(brand, slugify(candidate), candidate, context);
+    if (images.length) {
+      const familyKey = hubUnitImageFamilyKey(brand, candidate, context, images);
+      return { familyKey, images };
+    }
   }
-  return brandImageFor(brand);
+  // A known model/chassis with no matching asset should keep the existing
+  // brand-level fallback instead of guessing a visually similar but incorrect
+  // vehicle or generation from a loose title match.
+  if (identities.length) return undefined;
+
+  for (const candidate of hubUnitModelCandidates(unit)) {
+    const images = findModelAssetVariants(brand, slugify(candidate), candidate, context);
+    if (images.length) {
+      // Different trim/year labels can resolve to the same model and body
+      // image pool. Keying by that pool lets repeated application cards cycle
+      // through its real colour/model variations instead of restarting at
+      // the first image for each slightly different label.
+      const familyKey = hubUnitImageFamilyKey(brand, candidate, context, images);
+      return { familyKey, images };
+    }
+  }
+  return undefined;
 }
 
 export function brandImageFor(brand: string, variant: "default" | "hero" = "default"): string {
@@ -629,15 +885,50 @@ export function resolveModelImages<T extends Record<string, any>>(data: T, brand
 
 export function resolveHubImages<T extends Record<string, any>>(data: T, engineSlug: string): T {
   const engineImage = engineImageFor(engineSlug, data.hero?.brand);
+  const sourceUnits: Array<Record<string, unknown>> = data.applications?.units ?? [];
+  const defaultBrand = String(data.hero?.brand ?? "");
+  const imageOptions: Array<ReturnType<typeof hubUnitModelImageOptions>> = sourceUnits.map((unit) => hubUnitModelImageOptions(unit, defaultBrand));
+  const familyPools = new Map<string, string[]>();
+  const familyHashes = new Map<string, Set<string>>();
+  for (const options of imageOptions) {
+    if (!options) continue;
+    const pool = familyPools.get(options.familyKey) ?? [];
+    const hashes = familyHashes.get(options.familyKey) ?? new Set<string>();
+    for (const image of options.images) {
+      const hash = modelAssetVersion(image);
+      if (hashes.has(hash)) continue;
+      hashes.add(hash);
+      pool.push(image);
+    }
+    familyPools.set(options.familyKey, pool);
+    familyHashes.set(options.familyKey, hashes);
+  }
+
+  const familyUsage = new Map<string, Set<string>>();
+  const familyCounts = new Map<string, number>();
+  const units = sourceUnits.map((unit: Record<string, unknown>, index: number) => {
+    const options = imageOptions[index];
+    if (!options) return { ...unit, image: brandImageFor(hubUnitBrand(defaultBrand, String(unit.title ?? ""))) };
+    const used = familyUsage.get(options.familyKey) ?? new Set<string>();
+    const pool = familyPools.get(options.familyKey) ?? options.images;
+    const assignmentIndex = familyCounts.get(options.familyKey) ?? 0;
+    const preferred = options.images.find((image) => !used.has(modelAssetVersion(image)));
+    const image =
+      preferred ??
+      pool.find((item) => !used.has(modelAssetVersion(item))) ??
+      pool[assignmentIndex % pool.length] ??
+      options.images[0];
+    used.add(modelAssetVersion(image));
+    familyUsage.set(options.familyKey, used);
+    familyCounts.set(options.familyKey, assignmentIndex + 1);
+    return { ...unit, image: modelCutoutUrl(image) };
+  });
   return {
     ...data,
     hero: { ...data.hero, heroImage: engineImage, heroImageLight: engineImage },
     applications: {
       ...data.applications,
-      units: data.applications?.units?.map((unit: Record<string, unknown>) => ({
-        ...unit,
-        image: hubUnitModelImage(unit, String(data.hero?.brand ?? "")),
-      })),
+      units,
     },
   } as T;
 }

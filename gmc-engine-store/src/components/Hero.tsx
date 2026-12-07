@@ -39,18 +39,18 @@ function RegistrationForm() {
       </div>
 
       {/* Description */}
-      <p className="relative mt-1.5 text-[12px] leading-snug text-white/75 lg:-mt-1 lg:pl-[72px] lg:text-[15px] lg:text-white/80">
+      <p className="relative mt-1.5 text-[12px] leading-snug text-white/85 lg:-mt-1 lg:pl-[72px] lg:text-[15px]">
         {hero.form.description}
       </p>
 
       {/* Form */}
       <form onSubmit={rc.onSubmit} className="relative mt-2.5 flex flex-col gap-2 sm:flex-row lg:mt-5 lg:gap-3">
-        <div className="flex h-[50px] shrink-0 items-center overflow-hidden rounded-lg bg-white sm:flex-1 lg:h-[54px]">
+        <div className="flex h-[50px] shrink-0 items-center overflow-hidden rounded-lg bg-white dark:border-[3px] dark:border-black dark:bg-[#ffcc00] sm:flex-1 lg:h-[54px]">
           {/* Country */}
-          <span className="flex items-center gap-1.5 self-stretch border-r border-line bg-[#eef1f6] px-2.5 py-1.5 lg:gap-2 lg:px-3">
+          <span className="flex items-center gap-1.5 self-stretch border-r border-line bg-[#eef1f6] px-2.5 py-1.5 dark:border-black dark:bg-[#0751a0] lg:gap-2 lg:px-3">
             <UkFlag className="h-[18px] w-7 rounded-sm lg:h-5 lg:w-8" />
 
-            <span className="text-[13px] font-bold text-ink-700 lg:text-[15px]">
+            <span className="text-[13px] font-bold text-ink-700 dark:text-[#ffcc00] lg:text-[15px]">
               {hero.form.countryFlag}
             </span>
           </span>
@@ -62,7 +62,7 @@ function RegistrationForm() {
             value={rc.reg} onChange={rc.onChange} name="reg" autoComplete="off" aria-label="Vehicle registration"
             /* text-base on mobile: iOS Safari auto-zooms the viewport on focus for
                any input under 16px, which pans the page and clips the hero */
-            className="min-w-0 flex-1 px-3 py-1.5 text-base sm:text-sm font-semibold tracking-wide text-ink-900 outline-none placeholder:text-ink-400 lg:px-4 lg:text-[16px]"
+            className="min-w-0 flex-1 bg-transparent px-3 py-1.5 text-base sm:text-sm font-semibold tracking-wide text-ink-900 outline-none placeholder:text-ink-400 dark:bg-[#ffcc00] dark:text-black dark:placeholder:text-black/60 lg:px-4 lg:text-[16px]"
           />
         </div>
 
@@ -80,7 +80,7 @@ function RegistrationForm() {
         <Icon name="arrow-right" className="h-4 w-4" />
       </Link>
       <p className="relative mt-2 text-[11px] leading-relaxed text-white/70 lg:text-[12px]">{hero.microcopy}</p>
-      <p className="relative mt-1 text-[11px] leading-relaxed text-white/55 lg:text-[12px]">{hero.roleStatement}</p>
+      <p className="relative mt-1 text-[11px] leading-relaxed text-white/75 lg:text-[12px]">{hero.roleStatement}</p>
     </div>
   );
 }
@@ -123,7 +123,7 @@ export default function Hero({ cardHrefs }: { cardHrefs: Record<string, string> 
             </h1>
 
             {/* Description */}
-            <p className="mt-1 max-w-md text-[10px] leading-snug text-ink-400 lg:mt-5 lg:text-[15px]">
+            <p className="mt-1 max-w-md text-[10px] leading-snug text-white/85 lg:mt-5 lg:text-[15px]">
   {hero.description}
 </p>
 

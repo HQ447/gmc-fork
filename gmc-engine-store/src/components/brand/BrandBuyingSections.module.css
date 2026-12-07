@@ -310,6 +310,7 @@
 
 .stack { display: grid; align-content: start; gap: 8px; }
 .side { display: grid; grid-template-columns: minmax(70px, 22%) minmax(0, 1fr); align-items: start; align-self: start; gap: 11px; height: 168px; min-height: 0; max-height: 168px; overflow-y: auto; overscroll-behavior-y: auto; scrollbar-width: thin; }
+.sideNoArt { grid-template-columns: minmax(0, 1fr); }
 .sideArt {
   position: relative;
   display: block;
@@ -430,6 +431,7 @@
   }
   .layout { grid-template-columns: minmax(0, 1fr); }
   .side { grid-template-columns: 82px minmax(0, 1fr); height: 148px; max-height: 148px; }
+  .sideNoArt { grid-template-columns: minmax(0, 1fr); }
   .section[data-buying-scope="hub"] .sideCopy h2 { font-size: calc(clamp(15px, 1.25vw, 18px) - 1px); }
 }
 

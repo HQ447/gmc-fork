@@ -14,7 +14,7 @@ export default function CTA() {
         <div className="mt-2 lg:mt-3 grid grid-cols-1 lg:grid-cols-2 gap-5 items-center">
           <div>
             <h2 className="text-2xl sm:text-3xl font-extrabold tracking-tight text-white">{data.title}</h2>
-            <p className="mt-1 max-w-md text-[13px] leading-relaxed text-ink-400">{data.description}</p>
+            <p className="mt-1 max-w-md text-[13px] leading-relaxed text-white/80">{data.description}</p>
           </div>
 
           <form onSubmit={rc.onSubmit} className="flex flex-col gap-2.5">

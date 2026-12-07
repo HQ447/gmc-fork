@@ -1,6 +1,6 @@
 "use client";
 
-import { useState } from "react";
+import { useEffect, useRef, useState, type KeyboardEvent as ReactKeyboardEvent } from "react";
 import Link from "next/link";
 import Icon from "../Icon";
 import type { HubPageData } from "@/lib/hub";
@@ -52,7 +52,6 @@ function UnitCard({ u, ctaText, fav, onFav }: { u: Unit; ctaText: string; fav: b
 export default function HubApplications({ data, listings = [] }: { data: Data; listings?: ListingReference[] }) {
   const units = data.units;
   const n = units.length;
-
   const [favs, setFavs] = useState<Set<string>>(new Set());
   const toggle = (id: string) =>
     setFavs((p) => {
@@ -60,11 +59,42 @@ export default function HubApplications({ data, listings = [] }: { data: Data; l
       s.has(id) ? s.delete(id) : s.add(id);
       return s;
     });
+  const carouselRef = useRef<HTMLDivElement>(null);
+  const [hasOverflow, setHasOverflow] = useState(false);
+  const [canScrollLeft, setCanScrollLeft] = useState(false);
+  const [canScrollRight, setCanScrollRight] = useState(false);
 
-  // Mobile — coverflow: one centred card with its neighbours peeking, stepped by
-  // the arrows that overlay the active card's edges.
-  const [center, setCenter] = useState(0);
-  const step = (dir: 1 | -1) => setCenter((c) => (c + dir + n) % n);
+  useEffect(() => {
+    const carousel = carouselRef.current;
+    if (!carousel) return;
+    const update = () => {
+      const overflow = carousel.scrollWidth > carousel.clientWidth + 1;
+      setHasOverflow(overflow);
+      setCanScrollLeft(carousel.scrollLeft > 1);
+      setCanScrollRight(carousel.scrollLeft + carousel.clientWidth < carousel.scrollWidth - 1);
+    };
+    update();
+    carousel.addEventListener("scroll", update, { passive: true });
+    const observer = new ResizeObserver(update);
+    observer.observe(carousel);
+    if (carousel.firstElementChild) observer.observe(carousel.firstElementChild);
+    return () => {
+      carousel.removeEventListener("scroll", update);
+      observer.disconnect();
+    };
+  }, [n]);
+
+  const scrollCards = (direction: -1 | 1) => {
+    const carousel = carouselRef.current;
+    if (!carousel) return;
+    carousel.scrollBy({ left: direction * Math.max(carousel.clientWidth * 0.82, 220), behavior: "smooth" });
+  };
+
+  const handleCarouselKeyDown = (event: ReactKeyboardEvent<HTMLDivElement>) => {
+    if (event.key !== "ArrowLeft" && event.key !== "ArrowRight") return;
+    event.preventDefault();
+    scrollCards(event.key === "ArrowRight" ? 1 : -1);
+  };
 
   return (
     <section className="bg-white dark:bg-[#070c18] py-6 lg:py-7">
@@ -72,86 +102,53 @@ export default function HubApplications({ data, listings = [] }: { data: Data; l
         <div className="lg:rounded-xl lg:border lg:border-line lg:dark:border-white/10 lg:bg-[#f7f9fc] lg:dark:bg-white/[0.02] lg:p-6">
           <h2 className="text-[24px] font-bold leading-tight tracking-tight text-ink-900 dark:text-white sm:text-[28px] lg:text-[24px]">{capitalizeTitleWords(data.title)}</h2>
           <p className="mt-2 max-w-4xl text-[13.5px] leading-[1.7] text-ink-600 dark:text-white/65 lg:mt-1.5 lg:text-[13px]">{data.subtitle}</p>
+          <div className="mt-4 flex min-h-9 items-center justify-end gap-2">
+            <p className="sr-only" role="status" aria-live="polite">{n} vehicle applications available</p>
+            {hasOverflow && (
+              <>
+                <button
+                  type="button"
+                  onClick={() => scrollCards(-1)}
+                  disabled={!canScrollLeft}
+                  aria-label="Scroll vehicle applications left"
+                  className="grid h-9 w-9 place-items-center rounded-full border border-line bg-white text-ink-700 transition-colors hover:border-primary-300 hover:text-primary-700 focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-primary-500 disabled:cursor-not-allowed disabled:opacity-35 dark:border-white/15 dark:bg-white/[0.04] dark:text-white/80"
+                >
+                  <Icon name="chevron-left" className="h-4 w-4" />
+                </button>
+                <button
+                  type="button"
+                  onClick={() => scrollCards(1)}
+                  disabled={!canScrollRight}
+                  aria-label="Scroll vehicle applications right"
+                  className="grid h-9 w-9 place-items-center rounded-full border border-line bg-white text-ink-700 transition-colors hover:border-primary-300 hover:text-primary-700 focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-primary-500 disabled:cursor-not-allowed disabled:opacity-35 dark:border-white/15 dark:bg-white/[0.04] dark:text-white/80"
+                >
+                  <Icon name="chevron-right" className="h-4 w-4" />
+                </button>
+              </>
+            )}
+          </div>
 
-          {/* -------- desktop: all 8 units in one row, no slider -------- */}
-          <div className="mt-5 hidden grid-cols-8 items-stretch gap-3 lg:grid xl:gap-4">
-            {units.map((u) => (
-              <UnitCard key={u.id} u={u} ctaText={data.ctaText} fav={favs.has(u.id)} onFav={() => toggle(u.id)} />
+          <div
+            ref={carouselRef}
+            role="region"
+            aria-label="Vehicle applications"
+            aria-roledescription="carousel"
+            tabIndex={0}
+            onKeyDown={handleCarouselKeyDown}
+            className="flex w-full min-w-0 snap-x snap-mandatory gap-3 overflow-x-auto overscroll-x-contain scroll-smooth pb-2 focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-primary-500 [scrollbar-width:none] [&::-webkit-scrollbar]:hidden sm:gap-4"
+          >
+            {units.map((u, index) => (
+              <div
+                key={`${u.id}-${index}`}
+                role="group"
+                aria-roledescription="slide"
+                aria-label={`${index + 1} of ${n}: ${u.title}`}
+                className="w-[82vw] max-w-[290px] shrink-0 snap-start sm:w-[42vw] sm:max-w-[320px] lg:w-[calc(25%_-_12px)] lg:min-w-[220px] lg:max-w-none xl:w-[calc((100%-6rem)/7)] xl:min-w-0"
+              >
+                <UnitCard u={u} ctaText={data.ctaText} fav={favs.has(u.id)} onFav={() => toggle(u.id)} />
+              </div>
             ))}
           </div>
-        </div>
-
-        {/* -------- mobile: swipeable coverflow with edge arrows -------- */}
-        {/* No fixed stage height. Every card is absolutely positioned, so nothing
-            was contributing height and the 450px guess left a big empty band under
-            the cards. This invisible in-flow copy of the active card sizes the
-            stage to exactly the card — no dead space, and no clipping if the copy
-            wraps to more lines on a narrow phone. */}
-        <div className="relative mt-3 lg:hidden">
-          <div aria-hidden className="pointer-events-none invisible mx-auto w-[54vw] max-w-[250px]">
-            <UnitCard u={units[center]} ctaText={data.ctaText} fav={false} onFav={() => {}} />
-          </div>
-
-          <div className="absolute inset-0 overflow-hidden">
-            {units.map((u, i) => {
-              const pos = (i - center + n) % n;
-              const isCenter = pos === 0;
-              const isRight = pos === 1;
-              const isLeft = pos === n - 1;
-              const visible = isCenter || isLeft || isRight;
-              // 104% of a card's own width: the neighbours clear the active card's
-              // edge (which spans ±50%) with a small gap, so they sit BESIDE it
-              // and peek, instead of being stacked behind it
-              const x = isCenter ? 0 : isRight ? 104 : -104;
-              return (
-                <div
-                  key={u.id}
-                  onClick={() => !isCenter && setCenter(i)}
-                  // narrower card: it reads taller, and the space freed at the
-                  // sides is what lets the neighbours actually show
-                  className="absolute left-1/2 top-1/2 w-[54vw] max-w-[250px] cursor-pointer transition-all duration-500 ease-out"
-                  style={{
-                    transform: `translate(calc(-50% + ${x}%), -50%) scale(${isCenter ? 1 : 0.94})`,
-                    zIndex: isCenter ? 30 : 20,
-                    opacity: visible ? (isCenter ? 1 : 0.7) : 0,
-                    pointerEvents: visible ? "auto" : "none",
-                  }}
-                >
-                  <UnitCard u={u} ctaText={data.ctaText} fav={favs.has(u.id)} onFav={() => toggle(u.id)} />
-                </div>
-              );
-            })}
-          </div>
-
-          {/* arrows sit over the active card's left/right edges */}
-          <button
-            type="button"
-            onClick={() => step(-1)}
-            aria-label="Previous unit"
-            className="absolute left-[calc(50%-27vw-14px)] top-1/2 z-40 grid h-11 w-11 -translate-y-1/2 place-items-center rounded-full border border-ink-400/40 dark:border-white/25 bg-white/80 dark:bg-white/10 text-ink-700 dark:text-white backdrop-blur transition-colors hover:border-primary-400"
-          >
-            <Icon name="chevron-left" className="h-5 w-5" />
-          </button>
-          <button
-            type="button"
-            onClick={() => step(1)}
-            aria-label="Next unit"
-            className="absolute right-[calc(50%-27vw-14px)] top-1/2 z-40 grid h-11 w-11 -translate-y-1/2 place-items-center rounded-full border border-ink-400/40 dark:border-white/25 bg-white/80 dark:bg-white/10 text-ink-700 dark:text-white backdrop-blur transition-colors hover:border-primary-400"
-          >
-            <Icon name="chevron-right" className="h-5 w-5" />
-          </button>
-        </div>
-
-        {/* one dot per unit */}
-        <div className="mt-3 flex items-center justify-center gap-2 lg:hidden">
-          {units.map((_, i) => (
-            <button
-              key={i}
-              onClick={() => setCenter(i)}
-              aria-label={`Unit ${i + 1}`}
-              className={`h-2 w-2 rounded-full transition-colors ${center === i ? "bg-primary-600" : "bg-ink-400/45 dark:bg-white/25"}`}
-            />
-          ))}
         </div>
 
         <details id="all-applications" className="group mt-5 overflow-hidden rounded-xl border border-line bg-[#f7f9fc] shadow-sm dark:border-white/10 dark:bg-white/[0.03]">

@@ -8,6 +8,7 @@ import { hubSlugs } from "@/lib/hub";
 import ModelHeroCarousel from "./ModelHeroCarousel";
 import AccentHeading from "@/components/hero/AccentHeading";
 import HeroBulletList from "@/components/hero/HeroBulletList";
+import { engineHubHref } from "@/lib/engineRoutes";
 
 type Data = ModelPageData["hero"] & { heading?: string; bullets?: string[] };
 
@@ -19,7 +20,7 @@ function getEngineBulletLinks(bullets?: string[]): Record<string, string> {
     const label = bullet.match(/^\s*(?:[-*+]\s*)?\*\*(.+?):\*\*/)?.[1];
     if (!label) continue;
     const slug = engineHubByCode.get(label.replace(/[^a-z0-9]/gi, "").toLowerCase());
-    if (slug) links[label] = `/engines/${slug}`;
+    if (slug) links[label] = engineHubHref(slug);
   }
   return links;
 }

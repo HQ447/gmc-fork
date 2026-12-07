@@ -7,6 +7,7 @@ import { pageContext, resolveLinks } from "@/lib/links";
 import { brandSlugFor } from "@/lib/slugs";
 import { resolveListingImages } from "@/lib/imageMapping";
 import { getModelForListing } from "@/lib/listingRelationships";
+import { engineHubHref } from "@/lib/engineRoutes";
 
 /**
  * Listing pages come from two places:
@@ -174,7 +175,7 @@ function siblings(engineSlug: string, applicationSlug: string, n = 4) {
 
 function fromSlim(s: Slim): ListingPageData {
   const hub = hubSlugs.includes(s.engineSlug);
-  const hubHref = hub ? `/engines/${s.engineSlug}` : "";
+  const hubHref = hub ? engineHubHref(s.engineSlug) : "";
   const model = getModelForListing(s.engineSlug, s.applicationSlug);
   const brandHref = `/${model?.brandSlug ?? brandSlugFor(s.brand)}`;
   const gallery: GalleryItem[] = s.hero.gallery.length
@@ -203,7 +204,7 @@ function fromSlim(s: Slim): ListingPageData {
     breadcrumb: [
       { label: "Home", href: "/" },
       { label: `${model?.brandName ?? s.brandName} Engines`, href: brandHref },
-      { label: `${s.engineCode} Engine`, href: `/engines/${s.engineSlug}` },
+      { label: `${s.engineCode} Engine`, href: engineHubHref(s.engineSlug) },
       { label: shortLabel(s.hero.title), href: "" },
     ],
     hero: {

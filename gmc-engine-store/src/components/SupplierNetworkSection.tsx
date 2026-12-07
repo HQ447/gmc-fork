@@ -52,7 +52,7 @@ export default function SupplierNetworkSection() {
   });
 
   return (
-    <section id="supplier-network" className="scroll-mt-24 bg-white pb-8 sm:pb-10 lg:pb-12" aria-labelledby="supplier-network-heading">
+    <section id="supplier-network" className="scroll-mt-24 bg-white pb-8 dark:bg-[#070c18] sm:pb-10 lg:pb-12" aria-labelledby="supplier-network-heading">
       <div className="mx-auto max-w-[1240px] px-4 sm:px-6 lg:px-5">
         <div className="overflow-hidden rounded-[24px] bg-[#071a34] p-4 text-white sm:p-6 lg:p-7">
           <div className="grid gap-6 lg:grid-cols-[.92fr_1.08fr] lg:items-center lg:gap-7">
@@ -76,22 +76,22 @@ export default function SupplierNetworkSection() {
               </div>
 
               <form onSubmit={supplierSearch.onSubmit} className="relative mt-5 flex flex-col gap-2 sm:flex-row lg:gap-3">
-                <div className="flex h-[50px] shrink-0 items-center overflow-hidden rounded-lg bg-white sm:flex-1 lg:h-[54px]">
-                  <span className="flex items-center gap-1.5 self-stretch border-r border-line bg-[#eef1f6] px-2.5 py-1.5 lg:gap-2 lg:px-3">
+                <div className="flex h-[50px] shrink-0 items-center overflow-hidden rounded-lg bg-white dark:border-[3px] dark:border-black dark:bg-[#ffcc00] sm:flex-1 lg:h-[54px]">
+                  <span className="flex items-center gap-1.5 self-stretch border-r border-line bg-[#eef1f6] px-2.5 py-1.5 dark:border-black dark:bg-[#0751a0] lg:gap-2 lg:px-3">
                     <UkFlag className="h-[18px] w-7 rounded-sm lg:h-5 lg:w-8" />
-                    <span className="text-[13px] font-bold text-ink-700 lg:text-[15px]">GB</span>
+                    <span className="text-[13px] font-bold text-ink-700 dark:text-[#ffcc00] lg:text-[15px]">GB</span>
                   </span>
                   <input
                     type="text"
                     value={supplierSearch.reg}
                     onChange={supplierSearch.onChange}
-                    placeholder="ENTER REG"
+                    placeholder="REG HERE"
                     aria-label="Vehicle registration"
                     autoComplete="off"
-                    className="min-w-0 flex-1 px-3 py-1.5 text-base font-semibold tracking-wide text-ink-900 outline-none placeholder:text-ink-400 lg:px-4 lg:text-[16px]"
+                    className="min-w-0 flex-1 bg-transparent px-3 py-1.5 text-base font-semibold tracking-wide text-ink-900 outline-none placeholder:text-ink-400 dark:bg-[#ffcc00] dark:text-black dark:placeholder:text-black/60 lg:px-4 lg:text-[16px]"
                   />
                 </div>
-                <button type="submit" className="inline-flex h-[46px] shrink-0 items-center justify-center gap-2 rounded-lg bg-white px-4 text-[15px] font-bold text-[#071a34] transition-all duration-200 ease-out hover:bg-primary-50 focus-visible:outline-none focus-visible:ring-4 focus-visible:ring-primary-200 lg:h-[54px] lg:px-5 lg:text-[16px]">
+                <button type="submit" className="inline-flex h-[46px] shrink-0 items-center justify-center gap-2 rounded-lg border border-transparent bg-white px-4 text-[15px] font-bold text-[#071a34] transition-all duration-200 ease-out hover:bg-primary-50 focus-visible:outline-none focus-visible:ring-4 focus-visible:ring-primary-200 dark:border-primary-400 dark:bg-primary-600 dark:text-white dark:hover:bg-primary-500 lg:h-[54px] lg:px-5 lg:text-[16px]">
                   Find Suitable Engine Suppliers
                   <Icon name="arrow-right" className="h-5 w-5" />
                 </button>

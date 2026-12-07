@@ -8,7 +8,7 @@
     "title": "Find Replacement Engines By Registration",
     "description": "Enter your registration to help us match your engine requirements with suitable suppliers.",
     "countryFlag": "GB",
-    "placeholder": "Enter Reg Number",
+    "placeholder": "REG HERE",
     "buttonText": "Find My Replacement Engine",
     "badges": []
   },

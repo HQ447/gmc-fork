@@ -22,9 +22,6 @@ export default function ModelThemeShell({ children }: { children: React.ReactNod
     const saved = (localStorage.getItem("gmc-model-theme") as Theme) || "light";
     setTheme(saved);
   }, []);
-  useEffect(() => {
-    localStorage.setItem("gmc-model-theme", theme);
-  }, [theme]);
 
   useEffect(() => {
     const onThemeChange = (event: Event) => {

@@ -5,6 +5,7 @@ import hubPage from "@/data/hubPage.json";
 import listingPage from "@/data/listingPage.json";
 import modelPage from "@/data/modelPage.json";
 import { listingFoldersForEngine } from "@/lib/links";
+import { engineHubHref } from "@/lib/engineRoutes";
 
 export type ListingReference = {
   engineSlug: string;
@@ -325,7 +326,7 @@ export function brandHubs(brandSlug: string): { code: string; spec: string; href
     const sameBrand = brand === hubBrand || (brand === "mercedesbenz" && hubBrand === "mercedes") || (brand === "volkswagen" && hubBrand === "vw");
     if (!sameBrand) continue;
     const specs = (hub.hero?.quickSpecs ?? []).map((item: any) => `${item.value} ${item.label.toLowerCase()}`);
-    out.push({ code: String(slug).toUpperCase(), spec: specs.join(" · ") || "Engine family · view compatible applications", href: `/engines/${slug}`, image: hub.hero?.heroImage });
+    out.push({ code: String(slug).toUpperCase(), spec: specs.join(" · ") || "Engine family · view compatible applications", href: engineHubHref(slug), image: hub.hero?.heroImage });
   }
   return out;
 }
