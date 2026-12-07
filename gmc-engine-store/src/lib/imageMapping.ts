@@ -887,7 +887,23 @@ export function resolveHubImages<T extends Record<string, any>>(data: T, engineS
   const engineImage = engineImageFor(engineSlug, data.hero?.brand);
   const sourceUnits: Array<Record<string, unknown>> = data.applications?.units ?? [];
   const defaultBrand = String(data.hero?.brand ?? "");
-  const imageOptions: Array<ReturnType<typeof hubUnitModelImageOptions>> = sourceUnits.map((unit) => hubUnitModelImageOptions(unit, defaultBrand));
+  const hubUnitImageOverrides: Record<string, Record<string, string>> = {
+    dv6: {
+      "citroen-passenger": "/images/models/Citreon/citroën-c3-rounded modern supermini-4th gen-2025-c3-45-angle-front-view.webp",
+      "citroen-berlingo": "/images/models/Citreon/citroën-berlingo-practical modern compact van mpv-3rd gen-2022-berlingo-45-angle-front-view.webp",
+      "psa-fiat-vans": "/images/models/Fiat/fiat-scudo-medium commercial van-290-van-2019-scudo-45-angle-front-view.webp",
+      "peugeot-passenger": "/images/models/peugeot-dv6-passenger-cutout.webp",
+      "peugeot-partner": "/images/models/peugeot-dv6-partner-silver-cutout.webp",
+      "ford-duratorq": "/images/models/Ford/ford-focus-mk2-st-hatchback-2006-2000s icon-electric orange-focus st-45-angle-front-view.webp",
+      "volvo-mazda": "/images/models/Volvo/volvo-s40-compact volvo saloon-ii-saloon-2008-silver-s40-45-angle-front-view.webp",
+    },
+  };
+  const imageOptions: Array<ReturnType<typeof hubUnitModelImageOptions>> = sourceUnits.map((unit) => {
+    const override = hubUnitImageOverrides[engineSlug]?.[String(unit.id ?? "")];
+    return override
+      ? { familyKey: `${engineSlug}|${String(unit.id)}`, images: [override] }
+      : hubUnitModelImageOptions(unit, defaultBrand);
+  });
   const familyPools = new Map<string, string[]>();
   const familyHashes = new Map<string, Set<string>>();
   for (const options of imageOptions) {

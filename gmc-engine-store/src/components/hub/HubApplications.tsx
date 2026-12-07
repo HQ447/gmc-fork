@@ -11,12 +11,14 @@ type Data = HubPageData["applications"];
 type Unit = Data["units"][number];
 
 function imageKey(image: string, fallback: number) {
-  const source = image.trim().split(/[?#]/, 1)[0].replace(/\\/g, "/");
+  const source = image.trim().replace(/\\/g, "/");
   if (!source) return `missing-image-${fallback}`;
   try {
-    return new URL(source, "https://engined.local").pathname.toLowerCase();
+    const parsed = new URL(source, "https://engined.local");
+    const cutoutSource = parsed.pathname === "/api/images/cutout" ? parsed.searchParams.get("src") : null;
+    return new URL(cutoutSource ?? parsed.pathname, "https://engined.local").pathname.toLowerCase();
   } catch {
-    return source.toLowerCase();
+    return source.split(/[?#]/, 1)[0].toLowerCase();
   }
 }
 
@@ -44,10 +46,14 @@ function separateRepeatedImages(units: Unit[]) {
 }
 
 function brandIdentity(brand: string) {
-  const key = brand.normalize("NFKD").replace(/[\u0300-\u036f]/g, "").toLowerCase().replace(/[^a-z0-9]/g, "");
+  const key = brandTextKey(brand).replace(/ /g, "");
   if (key === "vw") return "volkswagen";
   if (key === "mercedes") return "mercedesbenz";
   return key;
+}
+
+function brandTextKey(value: string) {
+  return value.normalize("NFKD").replace(/[\u0300-\u036f]/g, "").toLowerCase().replace(/[^a-z0-9]+/g, " ").trim();
 }
 
 function titleHasBrand(title: string, brand: string) {
@@ -57,10 +63,10 @@ function titleHasBrand(title: string, brand: string) {
     : identity === "mercedesbenz"
       ? ["Mercedes-Benz", "Mercedes"]
       : [brand];
-
+  const titleKey = ` ${brandTextKey(title)} `;
   return aliases.some((alias) => {
-    const escaped = alias.trim().replace(/[.*+?^${}()|[\]\\]/g, "\\$&").replace(/\s+/g, "[\\s-]+");
-    return escaped.length > 0 && new RegExp(`(^|[^\\p{L}\\p{N}])${escaped}(?=$|[^\\p{L}\\p{N}])`, "iu").test(title);
+    const aliasKey = brandTextKey(alias);
+    return aliasKey.length > 0 && titleKey.includes(` ${aliasKey} `);
   });
 }
 
@@ -78,7 +84,13 @@ function cardBrandName(hubBrand: string, listingBrand: string) {
 
 function displayUnitTitle(title: string, brandName: string, knownBrands: string[]) {
   const formattedTitle = capitalizeTitleWords(title);
-  const alreadyBranded = knownBrands.some((knownBrand) => titleHasBrand(formattedTitle, knownBrand));
+  const titleBrandAliases = [
+    "Alfa Romeo", "Aston Martin", "BMW", "Citroen", "Citroën", "Dacia", "Fiat", "Ford", "Honda", "Hyundai",
+    "Jaguar", "Jeep", "Kia", "Land Rover", "Lexus", "Mazda", "Mercedes-Benz", "Mercedes", "MG", "MINI",
+    "Mitsubishi", "Nissan", "Opel", "Peugeot", "Porsche", "Renault", "SEAT", "Skoda", "Suzuki", "Toyota",
+    "Vauxhall", "Volkswagen", "VW", "Volvo",
+  ];
+  const alreadyBranded = [...knownBrands, ...titleBrandAliases].some((knownBrand) => titleHasBrand(formattedTitle, knownBrand));
   return brandName && !alreadyBranded ? `${brandName} ${formattedTitle}` : formattedTitle;
 }
 
