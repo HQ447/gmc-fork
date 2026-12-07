@@ -1,6 +1,6 @@
 "use client";
 
-import { useEffect, useRef, useState, type KeyboardEvent as ReactKeyboardEvent } from "react";
+import { useEffect, useMemo, useRef, useState, type KeyboardEvent as ReactKeyboardEvent } from "react";
 import Link from "next/link";
 import Icon from "../Icon";
 import type { HubPageData } from "@/lib/hub";
@@ -10,7 +10,79 @@ import { capitalizeTitleWords, formatEngineConditionText } from "@/lib/presentat
 type Data = HubPageData["applications"];
 type Unit = Data["units"][number];
 
-function UnitCard({ u, ctaText, fav, onFav }: { u: Unit; ctaText: string; fav: boolean; onFav: () => void }) {
+function imageKey(image: string, fallback: number) {
+  const source = image.trim().split(/[?#]/, 1)[0].replace(/\\/g, "/");
+  if (!source) return `missing-image-${fallback}`;
+  try {
+    return new URL(source, "https://engined.local").pathname.toLowerCase();
+  } catch {
+    return source.toLowerCase();
+  }
+}
+
+function separateRepeatedImages(units: Unit[]) {
+  const groups = new Map<string, { key: string; firstIndex: number; items: Unit[] }>();
+  units.forEach((unit, index) => {
+    const key = imageKey(unit.image, index);
+    const group = groups.get(key);
+    if (group) group.items.push(unit);
+    else groups.set(key, { key, firstIndex: index, items: [unit] });
+  });
+
+  const remaining = [...groups.values()];
+  const ordered: Unit[] = [];
+  let previousKey: string | undefined;
+  while (remaining.length) {
+    remaining.sort((a, b) => b.items.length - a.items.length || a.firstIndex - b.firstIndex);
+    const differentImageIndex = remaining.findIndex((group) => group.key !== previousKey);
+    const [group] = remaining.splice(differentImageIndex >= 0 ? differentImageIndex : 0, 1);
+    ordered.push(group.items.shift()!);
+    previousKey = group.key;
+    if (group.items.length) remaining.push(group);
+  }
+  return ordered;
+}
+
+function brandIdentity(brand: string) {
+  const key = brand.normalize("NFKD").replace(/[\u0300-\u036f]/g, "").toLowerCase().replace(/[^a-z0-9]/g, "");
+  if (key === "vw") return "volkswagen";
+  if (key === "mercedes") return "mercedesbenz";
+  return key;
+}
+
+function titleHasBrand(title: string, brand: string) {
+  const identity = brandIdentity(brand);
+  const aliases = identity === "volkswagen"
+    ? ["Volkswagen", "VW"]
+    : identity === "mercedesbenz"
+      ? ["Mercedes-Benz", "Mercedes"]
+      : [brand];
+
+  return aliases.some((alias) => {
+    const escaped = alias.trim().replace(/[.*+?^${}()|[\]\\]/g, "\\$&").replace(/\s+/g, "[\\s-]+");
+    return escaped.length > 0 && new RegExp(`(^|[^\\p{L}\\p{N}])${escaped}(?=$|[^\\p{L}\\p{N}])`, "iu").test(title);
+  });
+}
+
+function cardBrandName(hubBrand: string, listingBrand: string) {
+  const selected = listingBrand && brandIdentity(listingBrand) !== brandIdentity(hubBrand)
+    ? listingBrand
+    : hubBrand || listingBrand;
+  const identity = brandIdentity(selected);
+  if (identity === "mercedesbenz") return "Mercedes-Benz";
+  if (identity === "volkswagen") return "Volkswagen";
+  if (identity === "seat") return "SEAT";
+  if (identity === "citroen") return "Citroën";
+  return selected;
+}
+
+function displayUnitTitle(title: string, brandName: string, knownBrands: string[]) {
+  const formattedTitle = capitalizeTitleWords(title);
+  const alreadyBranded = knownBrands.some((knownBrand) => titleHasBrand(formattedTitle, knownBrand));
+  return brandName && !alreadyBranded ? `${brandName} ${formattedTitle}` : formattedTitle;
+}
+
+function UnitCard({ u, title, ctaText, fav, onFav }: { u: Unit; title: string; ctaText: string; fav: boolean; onFav: () => void }) {
   const recon = /reconditioned/i.test(u.condition);
   return (
     <div className="group flex h-full flex-col rounded-xl border border-line dark:border-white/12 bg-white dark:bg-white/[0.03] p-2 pb-3 transition-all duration-300 hover:border-primary-400/70 hover:shadow-[0_0_0_1px_rgba(59,130,246,0.25),0_14px_36px_-14px_rgba(8,16,32,0.35)]">
@@ -37,7 +109,7 @@ function UnitCard({ u, ctaText, fav, onFav }: { u: Unit; ctaText: string; fav: b
       </div>
 
       <div className="mt-1 flex flex-1 flex-col text-center lg:text-left">
-        <p className="text-[16px] font-bold leading-tight text-ink-900 dark:text-white lg:text-[15px]">{capitalizeTitleWords(u.title)}</p>
+        <p className="text-[16px] font-bold leading-tight text-ink-900 dark:text-white lg:text-[15px]">{title}</p>
         <p className="mt-1 text-[12px] leading-snug text-ink-500 dark:text-white/60 lg:text-[11.5px]">{u.subtitle}</p>
         <p className="mt-auto pt-2 text-[21px] font-extrabold leading-none text-ink-900 dark:text-white lg:text-[20px]">{u.price}</p>
         <Link href={u.href} className="mt-2 inline-flex items-center justify-center gap-1.5 text-[13px] font-bold text-primary-600 hover:text-primary-500 dark:text-primary-400 lg:justify-start lg:text-[13px]">
@@ -49,8 +121,10 @@ function UnitCard({ u, ctaText, fav, onFav }: { u: Unit; ctaText: string; fav: b
   );
 }
 
-export default function HubApplications({ data, listings = [] }: { data: Data; listings?: ListingReference[] }) {
-  const units = data.units;
+export default function HubApplications({ data, listings = [], brandName = "" }: { data: Data; listings?: ListingReference[]; brandName?: string }) {
+  const units = useMemo(() => separateRepeatedImages(data.units), [data.units]);
+  const listingBrandByHref = useMemo(() => new Map(listings.map((listing) => [listing.href, listing.brandName ?? ""])), [listings]);
+  const knownBrands = useMemo(() => [...new Set([brandName, ...listings.map((listing) => listing.brandName ?? "")].filter(Boolean))], [brandName, listings]);
   const n = units.length;
   const [favs, setFavs] = useState<Set<string>>(new Set());
   const toggle = (id: string) =>
@@ -137,17 +211,27 @@ export default function HubApplications({ data, listings = [] }: { data: Data; l
             onKeyDown={handleCarouselKeyDown}
             className="flex w-full min-w-0 snap-x snap-mandatory gap-3 overflow-x-auto overscroll-x-contain scroll-smooth pb-2 focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-primary-500 [scrollbar-width:none] [&::-webkit-scrollbar]:hidden sm:gap-4"
           >
-            {units.map((u, index) => (
-              <div
-                key={`${u.id}-${index}`}
-                role="group"
-                aria-roledescription="slide"
-                aria-label={`${index + 1} of ${n}: ${u.title}`}
-                className="w-[82vw] max-w-[290px] shrink-0 snap-start sm:w-[42vw] sm:max-w-[320px] lg:w-[calc(25%_-_12px)] lg:min-w-[220px] lg:max-w-none xl:w-[calc((100%-6rem)/7)] xl:min-w-0"
-              >
-                <UnitCard u={u} ctaText={data.ctaText} fav={favs.has(u.id)} onFav={() => toggle(u.id)} />
-              </div>
-            ))}
+            {units.map((u, index) => {
+              const brand = cardBrandName(brandName, listingBrandByHref.get(u.href) ?? "");
+              const title = displayUnitTitle(u.title, brand, knownBrands);
+              return (
+                <div
+                  key={`${u.id}-${index}`}
+                  role="group"
+                  aria-roledescription="slide"
+                  aria-label={`${index + 1} of ${n}: ${title}`}
+                  className="w-[82vw] max-w-[290px] shrink-0 snap-start sm:w-[42vw] sm:max-w-[320px] lg:w-[calc(25%_-_12px)] lg:min-w-[220px] lg:max-w-none xl:w-[calc((100%-6rem)/7)] xl:min-w-0"
+                >
+                  <UnitCard
+                    u={u}
+                    title={title}
+                    ctaText={data.ctaText}
+                    fav={favs.has(u.id)}
+                    onFav={() => toggle(u.id)}
+                  />
+                </div>
+              );
+            })}
           </div>
         </div>
 

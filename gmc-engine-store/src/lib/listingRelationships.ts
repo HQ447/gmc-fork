@@ -11,6 +11,7 @@ export type ListingReference = {
   engineSlug: string;
   applicationSlug: string;
   href: string;
+  brandName?: string;
   engineCode: string;
   condition: string;
   title: string;
@@ -58,6 +59,7 @@ function readListings(): ListingReference[] {
             engineSlug,
             applicationSlug,
             href: `/engines/${engineSlug}/${applicationSlug}`,
+            brandName: String(data.brandName ?? "").trim() || undefined,
             engineCode: String(data.engineCode ?? engineSlug).toUpperCase(),
             condition: String(data.condition ?? "used"),
             title: String(data.hero?.title ?? fitments[0] ?? applicationSlug),
@@ -81,6 +83,7 @@ function readListings(): ListingReference[] {
       engineSlug: data.engineSlug,
       applicationSlug: data.applicationSlug,
       href: `/engines/${data.engineSlug}/${data.applicationSlug}`,
+      brandName: String(data.brandName ?? "").trim() || undefined,
       engineCode: String(data.hero?.specCards?.find((card: any) => /engine code/i.test(card.label))?.value ?? data.engineSlug).toUpperCase(),
       condition: "used",
       title: String(data.hero?.title ?? fitments[0] ?? data.applicationSlug),

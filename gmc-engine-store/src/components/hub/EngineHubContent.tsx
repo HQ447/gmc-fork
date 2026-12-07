@@ -42,7 +42,7 @@ export default function EngineHubContent({ engineSlug, data }: { engineSlug: str
       <ModelThemeShell>
         <main id="main-content">
           <HubHero data={data} />
-          <HubApplications data={data.applications} listings={getListingsForEngine(engineSlug)} />
+          <HubApplications data={data.applications} listings={getListingsForEngine(engineSlug)} brandName={data.hero.brand} />
           <HubTables compatibility={data.compatibility} prices={data.prices} />
           <HubWhatYouGet data={data.whatYouGet} />
           <BrandBuyingSections
