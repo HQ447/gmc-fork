@@ -7,18 +7,24 @@ type Compat = Omit<HubPageData["compatibility"], "rows"> & { rows: HubCompatibil
 type Prices = HubPageData["prices"];
 
 const PANEL =
-  "rounded-xl border border-line dark:border-white/10 bg-[#f7f9fc] dark:bg-white/[0.02] p-4 sm:p-5 lg:p-6";
+  "min-w-0 rounded-xl border border-line dark:border-white/10 bg-[#f7f9fc] dark:bg-white/[0.02] p-4 sm:p-5 lg:p-6";
 const TH =
   "px-3 py-2.5 text-[12px] font-semibold leading-tight text-ink-800 dark:text-white/90 lg:px-4 lg:whitespace-nowrap lg:text-[13px]";
 // lg:whitespace-nowrap + the wider column below is what keeps every row to a
 // single line; py is tightened so 12 rows stay close to the price table's height
 const TD =
   "px-3 py-2.5 text-[12px] leading-snug text-ink-700 dark:text-white/75 lg:whitespace-nowrap lg:px-4 lg:py-[7px] lg:text-[13px]";
+const PRICE_TH =
+  "px-2.5 py-2.5 text-[12px] font-semibold leading-tight text-ink-800 dark:text-white/90 whitespace-normal break-words sm:px-3 lg:px-3 lg:text-[13px]";
+const PRICE_APP_TD =
+  "px-2.5 py-2.5 text-[12px] leading-snug text-ink-700 dark:text-white/75 whitespace-normal break-words sm:px-3 lg:px-3 lg:py-[7px] lg:text-[13px]";
+const PRICE_VALUE_TD =
+  "px-2.5 py-2.5 text-[12px] leading-snug text-ink-700 dark:text-white/75 whitespace-nowrap sm:px-3 lg:px-3 lg:py-[7px] lg:text-[13px]";
 
 export default function HubTables({ compatibility, prices }: { compatibility: Compat; prices: Prices }) {
   return (
     <section className="bg-white dark:bg-[#070c18] py-6 lg:py-7">
-      <div className="mx-auto grid w-full max-w-[1440px] grid-cols-1 gap-5 px-4 sm:px-6 lg:grid-cols-[1.62fr_1fr] lg:gap-6 lg:px-10 xl:px-14">
+      <div className="mx-auto grid w-full max-w-[1440px] grid-cols-1 gap-5 px-4 sm:px-6 lg:grid-cols-[minmax(0,1.62fr)_minmax(0,1fr)] lg:gap-6 lg:px-10 xl:px-14">
         {/* ================= COMPATIBILITY ================= */}
         <div className={PANEL}>
           <h2 className="text-[21px] font-bold tracking-tight text-ink-900 dark:text-white sm:text-[24px]">{capitalizeTitleWords(compatibility.title)}</h2>
@@ -75,20 +81,25 @@ export default function HubTables({ compatibility, prices }: { compatibility: Co
           <p className="mt-2 text-[13px] leading-[1.65] text-ink-600 dark:text-white/65">{prices.intro}</p>
 
           <div className="mt-4 overflow-x-auto overflow-y-hidden rounded-xl border border-line dark:border-white/10">
-            <table className="w-full min-w-[320px] border-collapse text-left">
+            <table className="w-full min-w-[320px] table-fixed border-collapse text-left">
+              <colgroup>
+                <col style={{ width: "56%" }} />
+                <col style={{ width: "22%" }} />
+                <col style={{ width: "22%" }} />
+              </colgroup>
               <thead>
                 <tr className="bg-[#eef2f8] dark:bg-white/[0.06]">
                   {prices.columns.map((c) => (
-                    <th key={c} className={TH}>{formatEngineConditionText(capitalizeTitleWords(c))}</th>
+                    <th key={c} className={PRICE_TH}>{formatEngineConditionText(capitalizeTitleWords(c))}</th>
                   ))}
                 </tr>
               </thead>
               <tbody>
                 {prices.rows.map((r) => (
                   <tr key={r.application} className="border-t border-line dark:border-white/[0.08] bg-white dark:bg-transparent">
-                    <td className={`${TD} font-medium text-ink-900 dark:text-white/90`}>{r.application}</td>
-                    <td className={TD}>{r.used}</td>
-                    <td className={TD}>{r.recon}</td>
+                    <td className={`${PRICE_APP_TD} font-medium text-ink-900 dark:text-white/90`}>{r.application}</td>
+                    <td className={PRICE_VALUE_TD}>{r.used}</td>
+                    <td className={PRICE_VALUE_TD}>{r.recon}</td>
                   </tr>
                 ))}
               </tbody>

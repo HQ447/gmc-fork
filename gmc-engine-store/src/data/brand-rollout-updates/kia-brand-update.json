@@ -1,0 +1,362 @@
+{
+  "brand": "Kia",
+  "brandUrl": "/kia-engines",
+  "priceGuide": {
+    "heading": "Kia Replacement Engine Price Guide",
+    "intro": "Compare indicative engine-only starting prices for selected Kia engine families. Request a supplier quote for your exact vehicle and specification.",
+    "columns": [
+      "Engine family",
+      "Used from",
+      "Reconditioned from",
+      "Application note"
+    ],
+    "updated": "December 2026",
+    "rows": [
+      {
+        "id": "HUB-0053",
+        "engine": "Hyundai/Kia U2 D4FB",
+        "used": 1098,
+        "reconditioned": 1700,
+        "href": "/engines/hyundai-kia-u2-d4fb",
+        "note": "Approved Ceed/Rio/Soul/Venga 1.6 CRDi family guide; code check",
+        "stage": "live",
+        "status": "Approved"
+      },
+      {
+        "id": "HUB-0046",
+        "engine": "Hyundai/Kia Gamma G4FD",
+        "used": 700,
+        "reconditioned": 1200,
+        "href": null,
+        "note": "Check exact engine code and application",
+        "stage": "planned",
+        "status": "Approved"
+      },
+      {
+        "id": "HUB-0048",
+        "engine": "Hyundai/Kia Kappa 1.0 T-GDi",
+        "used": 925,
+        "reconditioned": 1750,
+        "href": "/engines/hyundai-kia-kappa-1-0-t-gdi",
+        "note": "Check exact engine code and application",
+        "stage": "live",
+        "status": "Approved"
+      },
+      {
+        "id": "HUB-0051",
+        "engine": "Hyundai/Kia Smartstream 1.6 T-GDi",
+        "used": 1200,
+        "reconditioned": 2125,
+        "href": "/engines/hyundai-kia-smartstream-1-6-t-gdi",
+        "note": "Check exact engine code and application",
+        "stage": "live",
+        "status": "Approved"
+      },
+      {
+        "id": "HUB-0054",
+        "engine": "Hyundai/Kia U2 D4FD",
+        "used": 620,
+        "reconditioned": 1700,
+        "href": "/engines/hyundai-kia-u2-d4fd",
+        "note": "Check exact engine code and application",
+        "stage": "live",
+        "status": "Approved"
+      },
+      {
+        "id": "HUB-0047",
+        "engine": "Hyundai/Kia Gamma G4FJ",
+        "used": 1200,
+        "reconditioned": 2125,
+        "href": "/engines/hyundai-kia-gamma-g4fj",
+        "note": "Check exact engine code and application",
+        "stage": "live",
+        "status": "Approved"
+      },
+      {
+        "id": "HUB-0052",
+        "engine": "Hyundai/Kia Theta II G4KD",
+        "used": 1075,
+        "reconditioned": 1950,
+        "href": null,
+        "note": "Check exact engine code and application",
+        "stage": "planned",
+        "status": "Approved"
+      },
+      {
+        "id": "HUB-0092",
+        "engine": "Nu G4NC 2.0 GDI",
+        "used": null,
+        "reconditioned": null,
+        "href": null,
+        "note": "Check exact engine code and application",
+        "stage": "planned",
+        "status": "Request a quote"
+      },
+      {
+        "id": "HUB-0118",
+        "engine": "Smartstream 1.5",
+        "used": null,
+        "reconditioned": null,
+        "href": "/engines/smartstream-1-5",
+        "note": "Ceed 1.5 T-GDi confirmed; source price scope Hyundai only. Request Kia quote.",
+        "stage": "live",
+        "status": "Request a quote"
+      },
+      {
+        "id": "HUB-0040",
+        "engine": "Epsilon 1.1",
+        "used": null,
+        "reconditioned": null,
+        "href": null,
+        "note": "Check exact engine code and application",
+        "stage": "planned",
+        "status": "Request a quote"
+      },
+      {
+        "id": "HUB-0050",
+        "engine": "Hyundai/Kia R D4HB",
+        "used": 1250,
+        "reconditioned": 2600,
+        "href": "/engines/hyundai-kia-r-d4hb",
+        "note": "Check exact engine code and application",
+        "stage": "live",
+        "status": "Approved"
+      },
+      {
+        "id": "HUB-0049",
+        "engine": "Hyundai/Kia R D4HA",
+        "used": 950,
+        "reconditioned": 2150,
+        "href": "/engines/hyundai-kia-r-d4ha",
+        "note": "Check exact engine code and application",
+        "stage": "live",
+        "status": "Approved"
+      },
+      {
+        "id": "HUB-0019",
+        "engine": "Beta 2.0",
+        "used": null,
+        "reconditioned": null,
+        "href": "/engines/beta-2-0",
+        "note": "Check exact engine code and application",
+        "stage": "live",
+        "status": "Request a quote"
+      },
+      {
+        "id": "HUB-0031",
+        "engine": "Delta 2.7",
+        "used": null,
+        "reconditioned": null,
+        "href": "/engines/delta-2-7",
+        "note": "Check exact engine code and application",
+        "stage": "live",
+        "status": "Request a quote"
+      },
+      {
+        "id": "NEW-KIA-NIRO-GDI",
+        "engine": "Niro 1.6 GDi hybrid petrol",
+        "used": null,
+        "reconditioned": null,
+        "href": "/engines/hyundai-kia-1-6-gdi-hybrid",
+        "note": "Code and assembly must be confirmed; no family price transferred",
+        "stage": "live",
+        "status": "Request a quote"
+      },
+      {
+        "id": "NEW-KIA-U3-CRDI",
+        "engine": "U3 1.6 CRDi diesel",
+        "used": null,
+        "reconditioned": null,
+        "href": "/engines/hyundai-kia-u3-1-6-crdi",
+        "note": "Code and assembly must be confirmed; no family price transferred",
+        "stage": "live",
+        "status": "Request a quote"
+      },
+      {
+        "id": "NEW-KIA-PICANTO-MPI-10",
+        "engine": "Picanto 1.0 MPI petrol",
+        "used": null,
+        "reconditioned": null,
+        "href": "/engines/hyundai-kia-kappa-1-0-mpi",
+        "note": "Code and assembly must be confirmed; no family price transferred",
+        "stage": "live",
+        "status": "Request a quote"
+      },
+      {
+        "id": "NEW-KIA-PICANTO-MPI-125",
+        "engine": "Picanto 1.25 MPI petrol",
+        "used": null,
+        "reconditioned": null,
+        "href": "/engines/hyundai-kia-kappa-1-25-mpi",
+        "note": "Code and assembly must be confirmed; no family price transferred",
+        "stage": "live",
+        "status": "Request a quote"
+      },
+      {
+        "id": "NEW-KIA-STINGER-V6",
+        "engine": "Stinger 3.3 T-GDi V6 petrol",
+        "used": null,
+        "reconditioned": null,
+        "href": "/engines/kia-stinger-3-3-t-gdi-v6",
+        "note": "Code and assembly must be confirmed; no family price transferred",
+        "stage": "live",
+        "status": "Request a quote"
+      },
+      {
+        "id": "NEW-KIA-STINGER-20-PETROL",
+        "engine": "Stinger 2.0 turbo petrol",
+        "used": null,
+        "reconditioned": null,
+        "href": "/engines/kia-stinger-2-0-t-gdi",
+        "note": "Code and assembly must be confirmed; no family price transferred",
+        "stage": "live",
+        "status": "Request a quote"
+      },
+      {
+        "id": "NEW-KIA-STINGER-22-DIESEL",
+        "engine": "Stinger 2.2 CRDi diesel",
+        "used": null,
+        "reconditioned": null,
+        "href": null,
+        "note": "Code and assembly must be confirmed; no family price transferred",
+        "stage": "research",
+        "status": "Request a quote"
+      }
+    ],
+    "footnote": "Indicative engine-only starting guides for the stated price scope. Same-family reuse is not proof that complete engines interchange. Supplier confirms specification, total payable and delivery. Quote-only rows have no approved static guide for this application."
+  },
+  "beforeYouOrder": {
+    "label": "Before you order",
+    "sections": [
+      {
+        "heading": "How Much Does a Replacement Kia Engine Cost?",
+        "paragraphs": [
+          "These are indicative engine-only starting prices for selected applications. Compare the exact engine code and what is supplied before accepting a supplier quote."
+        ],
+        "after": [
+          "See the full Kia engine price guide above, then enter your registration or engine code to request a supplier quote."
+        ]
+      },
+      {
+        "heading": "What Components Come With a Replacement Kia Engine?",
+        "paragraphs": [
+          "A replacement Kia engine is typically supplied as a long block, with the cylinder block and cylinder head assembled. Used engines are removed from donor vehicles, often vehicles that were running before dismantling. This does not mean the engine has been independently tested. Donor mileage, service history and testing records may be incomplete or unavailable. Reconditioned engine preparation and testing also vary by supplier."
+        ],
+        "listLabel": "Not normally included in a long-block engine price:",
+        "items": [
+          "Turbocharger, where applicable",
+          "Fuel injectors and high-pressure fuel pump, where applicable",
+          "Ancillaries such as the alternator, starter motor and air-conditioning compressor",
+          "Fitting or installation labour"
+        ],
+        "after": [
+          "Your garage may be able to transfer suitable components from your original engine. Ask the supplier to confirm the exact components, condition, any available history and testing evidence, and the price of any additional parts before you buy."
+        ]
+      },
+      {
+        "heading": "Can I Have My Kia Engine Delivered to My Garage?",
+        "paragraphs": [
+          "Yes. You can request delivery directly to your garage or workshop, or another suitable UK address. Arrange delivery directly with your chosen supplier and confirm availability for your postcode.",
+          "Engines are usually transported on a pallet. Check that your garage or delivery address has suitable access and unloading arrangements. Agree delivery charges, timescales and unloading requirements with the supplier before you order."
+        ]
+      },
+      {
+        "heading": "Do I Need to Return My Old Kia Engine?",
+        "paragraphs": [
+          "Not necessarily. For a non-exchange engine purchase, you can normally keep your old engine. Some suppliers offer replacement engines on an exchange basis, which may require the old unit to be returned or an additional surcharge to be paid.",
+          "If you arrange fitting separately with a supplier or garage, confirm who will keep, return or dispose of your old engine. Check any collection charges, return requirements and refundable deposits before ordering.",
+          "Do not send your old engine to ENGINED; arrange any return or collection directly with your supplier."
+        ]
+      }
+    ],
+    "closingNote": "ENGINED connects buyers with independent UK engine suppliers. Purchases, warranty, delivery, returns and other terms are agreed directly with your chosen supplier, subject to applicable law.",
+    "displayTitle": "Buying a Kia engine – what to know before you enquire",
+    "intro": "Check guide pricing, included components, delivery arrangements and old-engine return terms before choosing a supplier.",
+    "summaryGuide": {
+      "rows": [
+        {
+          "id": "HUB-0054",
+          "label": "Hyundai/Kia U2 D4FD"
+        },
+        {
+          "id": "HUB-0053",
+          "label": "Hyundai/Kia U2 D4FB"
+        },
+        {
+          "id": "HUB-0051",
+          "label": "Hyundai/Kia Smartstream 1.6 T-GDi"
+        },
+        {
+          "id": "HUB-0050",
+          "label": "Hyundai/Kia R D4HB"
+        },
+        {
+          "id": "HUB-0046",
+          "label": "Hyundai/Kia Gamma G4FD"
+        }
+      ],
+      "footnote": "Indicative engine-only starting prices for the selected engine families. These are not averages or confirmed offers. Final terms are agreed with the supplier."
+    }
+  },
+  "additionalFaqs": [
+    {
+      "question": "Does it cost anything to request Kia engine quotes?",
+      "answer": "No. An ENGINED enquiry is free for buyers and you are not obliged to purchase."
+    },
+    {
+      "question": "Can I enquire about a Kia model not listed?",
+      "answer": "Yes. Enter the registration or provide the model and engine details. A suitable supplier can confirm availability and quote for the correct unit."
+    }
+  ],
+  "heldRecords": [
+    {
+      "id": "HUB-0092",
+      "reason": "Check exact engine code and application"
+    },
+    {
+      "id": "HUB-0118",
+      "reason": "Ceed 1.5 T-GDi confirmed; source price scope Hyundai only. Request Kia quote."
+    },
+    {
+      "id": "HUB-0040",
+      "reason": "Check exact engine code and application"
+    },
+    {
+      "id": "HUB-0019",
+      "reason": "Check exact engine code and application"
+    },
+    {
+      "id": "HUB-0031",
+      "reason": "Check exact engine code and application"
+    },
+    {
+      "id": "NEW-KIA-NIRO-GDI",
+      "reason": "Code and assembly must be confirmed; no family price transferred"
+    },
+    {
+      "id": "NEW-KIA-U3-CRDI",
+      "reason": "Code and assembly must be confirmed; no family price transferred"
+    },
+    {
+      "id": "NEW-KIA-PICANTO-MPI-10",
+      "reason": "Code and assembly must be confirmed; no family price transferred"
+    },
+    {
+      "id": "NEW-KIA-PICANTO-MPI-125",
+      "reason": "Code and assembly must be confirmed; no family price transferred"
+    },
+    {
+      "id": "NEW-KIA-STINGER-V6",
+      "reason": "Code and assembly must be confirmed; no family price transferred"
+    },
+    {
+      "id": "NEW-KIA-STINGER-20-PETROL",
+      "reason": "Code and assembly must be confirmed; no family price transferred"
+    },
+    {
+      "id": "NEW-KIA-STINGER-22-DIESEL",
+      "reason": "Code and assembly must be confirmed; no family price transferred"
+    }
+  ],
+  "waveOneSourceVersion": "Expansion staging V2; pricing lineage corrected"
+}

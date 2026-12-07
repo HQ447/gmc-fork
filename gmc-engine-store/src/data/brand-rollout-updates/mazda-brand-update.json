@@ -1,0 +1,268 @@
+{
+  "brand": "Mazda",
+  "brandUrl": "/mazda-engines",
+  "priceGuide": {
+    "heading": "Mazda Replacement Engine Price Guide",
+    "intro": "Compare indicative engine-only starting prices for selected Mazda engine families. Request a supplier quote for your exact vehicle and specification.",
+    "columns": [
+      "Engine family",
+      "Used from",
+      "Reconditioned from",
+      "Application note"
+    ],
+    "updated": "December 2026",
+    "rows": [
+      {
+        "id": "HUB-0066",
+        "engine": "Mazda Skyactiv-D 2.2",
+        "used": 2350,
+        "reconditioned": 3525,
+        "href": "/engines/mazda-skyactiv-d-2-2",
+        "note": "Mazda3/Mazda6/CX-5 family guide; match exact diesel code",
+        "stage": "live",
+        "status": "Approved"
+      },
+      {
+        "id": "HUB-0068",
+        "engine": "Mazda Skyactiv-G 2.0",
+        "used": 1350,
+        "reconditioned": 3250,
+        "href": "/engines/mazda-skyactiv-g-2-0",
+        "note": "Check exact engine code and application",
+        "stage": "live",
+        "status": "Approved"
+      },
+      {
+        "id": "HUB-0063",
+        "engine": "Mazda MZR petrol",
+        "used": 700,
+        "reconditioned": 1550,
+        "href": "/engines/mazda-mzr-petrol",
+        "note": "Check exact engine code and application",
+        "stage": "live",
+        "status": "Approved"
+      },
+      {
+        "id": "HUB-0064",
+        "engine": "Mazda MZR-CD diesel",
+        "used": 700,
+        "reconditioned": 1550,
+        "href": "/engines/mazda-mzr-cd-diesel",
+        "note": "Check exact engine code and application",
+        "stage": "live",
+        "status": "Approved"
+      },
+      {
+        "id": "HUB-0070",
+        "engine": "Mazda Skyactiv-X 2.0",
+        "used": 1900,
+        "reconditioned": 3600,
+        "href": "/engines/mazda-skyactiv-x-2-0",
+        "note": "Check exact engine code and application",
+        "stage": "live",
+        "status": "Approved"
+      },
+      {
+        "id": "HUB-0069",
+        "engine": "Mazda Skyactiv-G 2.5",
+        "used": 1650,
+        "reconditioned": 3650,
+        "href": "/engines/mazda-skyactiv-g-2-5",
+        "note": "Check exact engine code and application",
+        "stage": "live",
+        "status": "Approved"
+      },
+      {
+        "id": "HUB-0067",
+        "engine": "Mazda Skyactiv-D 3.3",
+        "used": 3650,
+        "reconditioned": 5200,
+        "href": "/engines/mazda-skyactiv-d-3-3",
+        "note": "Check exact engine code and application",
+        "stage": "live",
+        "status": "Approved"
+      },
+      {
+        "id": "HUB-0032",
+        "engine": "Duratorq 2.2",
+        "used": null,
+        "reconditioned": null,
+        "href": "/engines/duratorq-2-2",
+        "note": "Check exact engine code and application",
+        "stage": "live",
+        "status": "Request a quote"
+      },
+      {
+        "id": "HUB-0034",
+        "engine": "Duratorq 3.2",
+        "used": null,
+        "reconditioned": null,
+        "href": "/engines/duratorq-3-2",
+        "note": "Check exact engine code and application",
+        "stage": "live",
+        "status": "Request a quote"
+      },
+      {
+        "id": "EH041",
+        "engine": "DV6",
+        "used": null,
+        "reconditioned": null,
+        "href": "/engines/dv6",
+        "note": "Check exact engine code and application",
+        "stage": "live",
+        "status": "Request a quote"
+      },
+      {
+        "id": "HUB-0062",
+        "engine": "Mazda 13B rotary",
+        "used": 2000,
+        "reconditioned": 3350,
+        "href": "/engines/mazda-13b-rotary",
+        "note": "Check exact engine code and application",
+        "stage": "live",
+        "status": "Approved"
+      },
+      {
+        "id": "NEW-MAZDA-25-PHEV",
+        "engine": "CX-60/CX-80 2.5 Skyactiv-G PHEV",
+        "used": null,
+        "reconditioned": null,
+        "href": "/engines/mazda-2-5-skyactiv-g-phev",
+        "note": "Distinct hybrid or 1.5-litre assembly; quote for exact unit",
+        "stage": "live",
+        "status": "Request a quote"
+      },
+      {
+        "id": "NEW-MAZDA-15-DIESEL",
+        "engine": "Skyactiv-D 1.5",
+        "used": null,
+        "reconditioned": null,
+        "href": "/engines/mazda-skyactiv-d-1-5",
+        "note": "Distinct hybrid or 1.5-litre assembly; quote for exact unit",
+        "stage": "live",
+        "status": "Request a quote"
+      },
+      {
+        "id": "NEW-MAZDA-15-PETROL",
+        "engine": "Skyactiv-G 1.5",
+        "used": null,
+        "reconditioned": null,
+        "href": "/engines/mazda-skyactiv-g-1-5",
+        "note": "Distinct hybrid or 1.5-litre assembly; quote for exact unit",
+        "stage": "live",
+        "status": "Request a quote"
+      }
+    ],
+    "footnote": "Indicative engine-only starting guides for the stated price scope. Same-family reuse is not proof that complete engines interchange. Supplier confirms specification, total payable and delivery. Quote-only rows have no approved static guide for this application."
+  },
+  "beforeYouOrder": {
+    "label": "Before you order",
+    "sections": [
+      {
+        "heading": "How Much Does a Replacement Mazda Engine Cost?",
+        "paragraphs": [
+          "These are indicative engine-only starting prices for selected applications. Compare the exact engine code and what is supplied before accepting a supplier quote."
+        ],
+        "after": [
+          "See the full Mazda engine price guide above, then enter your registration or engine code to request a supplier quote."
+        ]
+      },
+      {
+        "heading": "What Components Come With a Replacement Mazda Engine?",
+        "paragraphs": [
+          "A replacement Mazda engine is typically supplied as a long block, with the cylinder block and cylinder head assembled. Used engines are removed from donor vehicles, often vehicles that were running before dismantling. This does not mean the engine has been independently tested. Donor mileage, service history and testing records may be incomplete or unavailable. Reconditioned engine preparation and testing also vary by supplier."
+        ],
+        "listLabel": "Not normally included in a long-block engine price:",
+        "items": [
+          "Turbocharger, where applicable",
+          "Fuel injectors and high-pressure fuel pump, where applicable",
+          "Ancillaries such as the alternator, starter motor and air-conditioning compressor",
+          "Fitting or installation labour"
+        ],
+        "after": [
+          "Your garage may be able to transfer suitable components from your original engine. Ask the supplier to confirm the exact components, condition, any available history and testing evidence, and the price of any additional parts before you buy."
+        ]
+      },
+      {
+        "heading": "Can I Have My Mazda Engine Delivered to My Garage?",
+        "paragraphs": [
+          "Yes. You can request delivery directly to your garage or workshop, or another suitable UK address. Arrange delivery directly with your chosen supplier and confirm availability for your postcode.",
+          "Engines are usually transported on a pallet. Check that your garage or delivery address has suitable access and unloading arrangements. Agree delivery charges, timescales and unloading requirements with the supplier before you order."
+        ]
+      },
+      {
+        "heading": "Do I Need to Return My Old Mazda Engine?",
+        "paragraphs": [
+          "Not necessarily. For a non-exchange engine purchase, you can normally keep your old engine. Some suppliers offer replacement engines on an exchange basis, which may require the old unit to be returned or an additional surcharge to be paid.",
+          "If you arrange fitting separately with a supplier or garage, confirm who will keep, return or dispose of your old engine. Check any collection charges, return requirements and refundable deposits before ordering.",
+          "Do not send your old engine to ENGINED; arrange any return or collection directly with your supplier."
+        ]
+      }
+    ],
+    "closingNote": "ENGINED connects buyers with independent UK engine suppliers. Purchases, warranty, delivery, returns and other terms are agreed directly with your chosen supplier, subject to applicable law.",
+    "displayTitle": "Buying a Mazda engine – what to know before you enquire",
+    "intro": "Check guide pricing, included components, delivery arrangements and old-engine return terms before choosing a supplier.",
+    "summaryGuide": {
+      "rows": [
+        {
+          "id": "HUB-0063",
+          "label": "Mazda MZR petrol"
+        },
+        {
+          "id": "HUB-0068",
+          "label": "Mazda Skyactiv-G 2.0"
+        },
+        {
+          "id": "HUB-0066",
+          "label": "Mazda Skyactiv-D 2.2"
+        },
+        {
+          "id": "HUB-0067",
+          "label": "Mazda Skyactiv-D 3.3"
+        },
+        {
+          "id": "HUB-0070",
+          "label": "Mazda Skyactiv-X 2.0"
+        }
+      ],
+      "footnote": "Indicative engine-only starting prices for the selected engine families. These are not averages or confirmed offers. Final terms are agreed with the supplier."
+    }
+  },
+  "additionalFaqs": [
+    {
+      "question": "Does it cost anything to request Mazda engine quotes?",
+      "answer": "No. An ENGINED enquiry is free for buyers and you are not obliged to purchase."
+    },
+    {
+      "question": "Can I enquire about a Mazda model not listed?",
+      "answer": "Yes. Enter the registration or provide the model and engine details. A suitable supplier can confirm availability and quote for the correct unit."
+    }
+  ],
+  "heldRecords": [
+    {
+      "id": "HUB-0032",
+      "reason": "Check exact engine code and application"
+    },
+    {
+      "id": "HUB-0034",
+      "reason": "Check exact engine code and application"
+    },
+    {
+      "id": "EH041",
+      "reason": "Check exact engine code and application"
+    },
+    {
+      "id": "NEW-MAZDA-25-PHEV",
+      "reason": "Distinct hybrid or 1.5-litre assembly; quote for exact unit"
+    },
+    {
+      "id": "NEW-MAZDA-15-DIESEL",
+      "reason": "Distinct hybrid or 1.5-litre assembly; quote for exact unit"
+    },
+    {
+      "id": "NEW-MAZDA-15-PETROL",
+      "reason": "Distinct hybrid or 1.5-litre assembly; quote for exact unit"
+    }
+  ],
+  "waveOneSourceVersion": "Expansion staging V2; pricing lineage corrected"
+}

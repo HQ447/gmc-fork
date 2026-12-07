@@ -54,6 +54,10 @@ const MODEL_FOLDER_BY_BRAND: Record<string, string> = {
   vw: "Volkswagen",
   volvo: "Volvo",
   fiat: "Fiat",
+  ford: "Ford",
+  kia: "Kia",
+  mazda: "Mazda",
+  skoda: "Skoda",
   honda: "Honda",
   mg: "MG",
   mitsubishi: "Mitsubishi",
@@ -80,6 +84,10 @@ const BRAND_REPRESENTATIVES: Record<string, string[]> = {
   "volkswagen-engines": ["golf", "passat", "tiguan"],
   "volvo-engines": ["xc60", "xc90", "s60"],
   "fiat-engines": ["500", "panda", "tipo"],
+  "ford-engines": ["fiesta", "focus", "kuga"],
+  "kia-engines": ["sportage", "ceed", "niro"],
+  "mazda-engines": ["cx-30", "mazda3", "mx-5"],
+  "skoda-engines": ["octavia", "fabia", "kodiaq"],
   // Honda's old representative image was visually dated; CR-V has current
   // 2024 assets and is a better brand-level representative.
   "honda-engines": ["cr-v", "civic", "accord"],
@@ -243,6 +251,12 @@ function containsAssetToken(asset: string, token: string): boolean {
   return ` ${asset} `.includes(` ${token} `);
 }
 
+function matchesModelTerm(asset: string, term: string): boolean {
+  // Numeric model names need token boundaries: “CX-3” must not match “CX-30”,
+  // and “Mazda 6” must not match the older “Mazda 626”.
+  return /\d/.test(term) ? containsAssetToken(asset, term) : asset.includes(term);
+}
+
 function viewScore(asset: Asset): number {
   if (asset.normalized.includes("45 angle front view")) return 40;
   if (asset.normalized.includes("front view")) return 30;
@@ -279,7 +293,7 @@ function findModelAsset(brand: string, modelSlug: string, modelName?: string, pr
     .map((asset) => {
       let matchScore = 0;
       for (const term of terms) {
-        if (asset.normalized.includes(term)) matchScore = Math.max(matchScore, 200 + term.length * 3);
+        if (matchesModelTerm(asset.normalized, term)) matchScore = Math.max(matchScore, 200 + term.length * 3);
         const tokens = term.split(" ").filter((token) => token.length > 1);
         if (tokens.length > 1 && tokens.every((token) => asset.normalized.includes(token))) matchScore = Math.max(matchScore, 120 + tokens.length * 4);
       }
@@ -318,7 +332,7 @@ function selectModelAssetVariants(files: Asset[], modelSlug: string, modelName?:
       if (tokens.length === 1 && containsAssetToken(asset.normalized, tokens[0])) {
         matchScore = Math.max(matchScore, 200 + term.length * 3);
       }
-      if (tokens.length > 1 && asset.normalized.includes(term)) matchScore = Math.max(matchScore, 200 + term.length * 3);
+      if (tokens.length > 1 && matchesModelTerm(asset.normalized, term)) matchScore = Math.max(matchScore, 200 + term.length * 3);
       if (tokens.length > 1 && tokens.every((token) => containsAssetToken(asset.normalized, token))) {
         matchScore = Math.max(matchScore, 120 + tokens.length * 4);
       }
@@ -690,6 +704,13 @@ function engineBrandTerms(brand?: string): string[] {
 
 function brandEngineFallbacks(brand?: string): string[] {
   const key = pageBrandKey(brand ?? "");
+  if (key === "mazda") {
+    return [
+      "/images/engines/Mazda/mazda-skyactiv-engine-family-engine-hero.webp",
+      "/images/engines/Mazda/mazda-mzr-cd-diesel-engine-hero.webp",
+      "/images/engines/Mazda/mazda-mzr-petrol-engine-family-engine.webp",
+    ].filter(exists);
+  }
   const names = key === "mercedes-benz"
     ? ["mercedes"]
     : key === "land-rover"
@@ -702,6 +723,17 @@ export function brandEngineImagesFor(brand: string): string[] {
   return brandEngineFallbacks(brand).slice(0, 2);
 }
 
+function mazdaEngineImage(identifier: string, brand?: string): string | undefined {
+  if (pageBrandKey(brand ?? "") !== "mazda") return undefined;
+  const code = normalize(identifier);
+  if (/\b(?:13b|renesis|rotary)\b/.test(code)) return ENGINE_FALLBACK;
+  if (/\bdv6\b/.test(code)) return "/images/engines/Citroen/citroen-psa-dv6-1-6-hdi-diesel-engine-hero.webp";
+  if (/\b(?:mzr\s*cd|diesel|turbo diesel|bt 50)\b/.test(code)) return "/images/engines/Mazda/mazda-mzr-cd-diesel-engine-hero.webp";
+  if (/\b(?:mzr|disi|petrol)\b/.test(code)) return "/images/engines/Mazda/mazda-mzr-petrol-engine-family-engine.webp";
+  if (/skyactiv|phev/.test(code)) return "/images/engines/Mazda/mazda-skyactiv-engine-family-engine-hero.webp";
+  return undefined;
+}
+
 function stableIndex(value: string, length: number): number {
   let hash = 0;
   for (const character of value) hash = (hash * 31 + character.charCodeAt(0)) >>> 0;
@@ -712,6 +744,11 @@ function findEngineAsset(identifier: string, brand?: string): string | undefined
   const cacheKey = `${normalize(identifier)}|${brand ?? ""}`;
   const cached = ENGINE_RESULT_CACHE.get(cacheKey);
   if (cached) return cached === ENGINE_FALLBACK ? undefined : cached;
+  const mazdaImage = mazdaEngineImage(identifier, brand);
+  if (mazdaImage && exists(mazdaImage)) {
+    ENGINE_RESULT_CACHE.set(cacheKey, mazdaImage);
+    return mazdaImage;
+  }
   const keys = engineKeys(identifier);
   // Do not use trim/configuration words such as V10 or TDI as engine IDs. A
   // generic V10 asset (for example a Dodge Viper image) must never be selected

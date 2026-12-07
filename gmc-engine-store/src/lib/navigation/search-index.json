@@ -3159,5 +3159,1111 @@
       "what is a rebuilt engine",
       "rebuilt vs reconditioned"
     ]
+  },
+  {
+    "label": "Ford B-MAX engines",
+    "href": "/ford-engines/b-max",
+    "kind": "Model",
+    "aliases": [
+      "B-MAX",
+      "Ford B-MAX",
+      "B-MAX engines"
+    ]
+  },
+  {
+    "label": "Ford C-MAX engines",
+    "href": "/ford-engines/c-max",
+    "kind": "Model",
+    "aliases": [
+      "C-MAX",
+      "Ford C-MAX",
+      "C-MAX engines"
+    ]
+  },
+  {
+    "label": "Ford EcoSport engines",
+    "href": "/ford-engines/ecosport",
+    "kind": "Model",
+    "aliases": [
+      "EcoSport",
+      "Ford EcoSport",
+      "EcoSport engines"
+    ]
+  },
+  {
+    "label": "Ford Edge engines",
+    "href": "/ford-engines/edge",
+    "kind": "Model",
+    "aliases": [
+      "Edge",
+      "Ford Edge",
+      "Edge engines"
+    ]
+  },
+  {
+    "label": "Ford Fiesta engines",
+    "href": "/ford-engines/fiesta",
+    "kind": "Model",
+    "aliases": [
+      "Fiesta",
+      "Ford Fiesta",
+      "Fiesta engines"
+    ]
+  },
+  {
+    "label": "Ford Focus engines",
+    "href": "/ford-engines/focus",
+    "kind": "Model",
+    "aliases": [
+      "Focus",
+      "Ford Focus",
+      "Focus engines"
+    ]
+  },
+  {
+    "label": "Ford Galaxy engines",
+    "href": "/ford-engines/galaxy",
+    "kind": "Model",
+    "aliases": [
+      "Galaxy",
+      "Ford Galaxy",
+      "Galaxy engines"
+    ]
+  },
+  {
+    "label": "Ford Ka engines",
+    "href": "/ford-engines/ka",
+    "kind": "Model",
+    "aliases": [
+      "Ka",
+      "Ford Ka",
+      "Ka engines"
+    ]
+  },
+  {
+    "label": "Ford Kuga engines",
+    "href": "/ford-engines/kuga",
+    "kind": "Model",
+    "aliases": [
+      "Kuga",
+      "Ford Kuga",
+      "Kuga engines"
+    ]
+  },
+  {
+    "label": "Ford Mondeo engines",
+    "href": "/ford-engines/mondeo",
+    "kind": "Model",
+    "aliases": [
+      "Mondeo",
+      "Ford Mondeo",
+      "Mondeo engines"
+    ]
+  },
+  {
+    "label": "Ford Mustang engines",
+    "href": "/ford-engines/mustang",
+    "kind": "Model",
+    "aliases": [
+      "Mustang",
+      "Ford Mustang",
+      "Mustang engines"
+    ]
+  },
+  {
+    "label": "Ford Puma engines",
+    "href": "/ford-engines/puma",
+    "kind": "Model",
+    "aliases": [
+      "Puma",
+      "Ford Puma",
+      "Puma engines"
+    ]
+  },
+  {
+    "label": "Ford Ranger engines",
+    "href": "/ford-engines/ranger",
+    "kind": "Model",
+    "aliases": [
+      "Ranger",
+      "Ford Ranger",
+      "Ranger engines"
+    ]
+  },
+  {
+    "label": "Ford S-MAX engines",
+    "href": "/ford-engines/s-max",
+    "kind": "Model",
+    "aliases": [
+      "S-MAX",
+      "Ford S-MAX",
+      "S-MAX engines"
+    ]
+  },
+  {
+    "label": "Ford Tourneo Connect engines",
+    "href": "/ford-engines/tourneo-connect",
+    "kind": "Model",
+    "aliases": [
+      "Tourneo Connect",
+      "Ford Tourneo Connect",
+      "Tourneo Connect engines"
+    ]
+  },
+  {
+    "label": "Ford Tourneo Courier engines",
+    "href": "/ford-engines/tourneo-courier",
+    "kind": "Model",
+    "aliases": [
+      "Tourneo Courier",
+      "Ford Tourneo Courier",
+      "Tourneo Courier engines"
+    ]
+  },
+  {
+    "label": "Ford Tourneo Custom engines",
+    "href": "/ford-engines/tourneo-custom",
+    "kind": "Model",
+    "aliases": [
+      "Tourneo Custom",
+      "Ford Tourneo Custom",
+      "Tourneo Custom engines"
+    ]
+  },
+  {
+    "label": "Ford Transit engines",
+    "href": "/ford-engines/transit",
+    "kind": "Model",
+    "aliases": [
+      "Transit",
+      "Ford Transit",
+      "Transit engines"
+    ]
+  },
+  {
+    "label": "Ford Transit Connect engines",
+    "href": "/ford-engines/transit-connect",
+    "kind": "Model",
+    "aliases": [
+      "Transit Connect",
+      "Ford Transit Connect",
+      "Transit Connect engines"
+    ]
+  },
+  {
+    "label": "Ford Transit Courier engines",
+    "href": "/ford-engines/transit-courier",
+    "kind": "Model",
+    "aliases": [
+      "Transit Courier",
+      "Ford Transit Courier",
+      "Transit Courier engines"
+    ]
+  },
+  {
+    "label": "Ford Transit Custom engines",
+    "href": "/ford-engines/transit-custom",
+    "kind": "Model",
+    "aliases": [
+      "Transit Custom",
+      "Ford Transit Custom",
+      "Transit Custom engines"
+    ]
+  },
+  {
+    "label": "Ford engines",
+    "href": "/ford-engines",
+    "kind": "Brand",
+    "aliases": [
+      "Ford",
+      "Ford engine replacement"
+    ]
+  },
+  {
+    "label": "Kia Carens engines",
+    "href": "/kia-engines/carens",
+    "kind": "Model",
+    "aliases": [
+      "Carens",
+      "Kia Carens",
+      "Carens engines"
+    ]
+  },
+  {
+    "label": "Kia Ceed engines",
+    "href": "/kia-engines/ceed",
+    "kind": "Model",
+    "aliases": [
+      "Ceed",
+      "Kia Ceed",
+      "Ceed engines"
+    ]
+  },
+  {
+    "label": "Kia Magentis engines",
+    "href": "/kia-engines/magentis",
+    "kind": "Model",
+    "aliases": [
+      "Magentis",
+      "Kia Magentis",
+      "Magentis engines"
+    ]
+  },
+  {
+    "label": "Kia Niro engines",
+    "href": "/kia-engines/niro",
+    "kind": "Model",
+    "aliases": [
+      "Niro",
+      "Kia Niro",
+      "Niro engines"
+    ]
+  },
+  {
+    "label": "Kia Optima engines",
+    "href": "/kia-engines/optima",
+    "kind": "Model",
+    "aliases": [
+      "Optima",
+      "Kia Optima",
+      "Optima engines"
+    ]
+  },
+  {
+    "label": "Kia Picanto engines",
+    "href": "/kia-engines/picanto",
+    "kind": "Model",
+    "aliases": [
+      "Picanto",
+      "Kia Picanto",
+      "Picanto engines"
+    ]
+  },
+  {
+    "label": "Kia ProCeed engines",
+    "href": "/kia-engines/proceed",
+    "kind": "Model",
+    "aliases": [
+      "ProCeed",
+      "Kia ProCeed",
+      "ProCeed engines"
+    ]
+  },
+  {
+    "label": "Kia Rio engines",
+    "href": "/kia-engines/rio",
+    "kind": "Model",
+    "aliases": [
+      "Rio",
+      "Kia Rio",
+      "Rio engines"
+    ]
+  },
+  {
+    "label": "Kia Sorento engines",
+    "href": "/kia-engines/sorento",
+    "kind": "Model",
+    "aliases": [
+      "Sorento",
+      "Kia Sorento",
+      "Sorento engines"
+    ]
+  },
+  {
+    "label": "Kia Soul engines",
+    "href": "/kia-engines/soul",
+    "kind": "Model",
+    "aliases": [
+      "Soul",
+      "Kia Soul",
+      "Soul engines"
+    ]
+  },
+  {
+    "label": "Kia Sportage engines",
+    "href": "/kia-engines/sportage",
+    "kind": "Model",
+    "aliases": [
+      "Sportage",
+      "Kia Sportage",
+      "Sportage engines"
+    ]
+  },
+  {
+    "label": "Kia Stinger engines",
+    "href": "/kia-engines/stinger",
+    "kind": "Model",
+    "aliases": [
+      "Stinger",
+      "Kia Stinger",
+      "Stinger engines"
+    ]
+  },
+  {
+    "label": "Kia Stonic engines",
+    "href": "/kia-engines/stonic",
+    "kind": "Model",
+    "aliases": [
+      "Stonic",
+      "Kia Stonic",
+      "Stonic engines"
+    ]
+  },
+  {
+    "label": "Kia Venga engines",
+    "href": "/kia-engines/venga",
+    "kind": "Model",
+    "aliases": [
+      "Venga",
+      "Kia Venga",
+      "Venga engines"
+    ]
+  },
+  {
+    "label": "Kia XCeed engines",
+    "href": "/kia-engines/xceed",
+    "kind": "Model",
+    "aliases": [
+      "XCeed",
+      "Kia XCeed",
+      "XCeed engines"
+    ]
+  },
+  {
+    "label": "Kia engines",
+    "href": "/kia-engines",
+    "kind": "Brand",
+    "aliases": [
+      "Kia",
+      "Kia engine replacement"
+    ]
+  },
+  {
+    "label": "Mazda BT-50 engines",
+    "href": "/mazda-engines/bt-50",
+    "kind": "Model",
+    "aliases": [
+      "BT-50",
+      "Mazda BT-50",
+      "BT-50 engines"
+    ]
+  },
+  {
+    "label": "Mazda CX-3 engines",
+    "href": "/mazda-engines/cx-3",
+    "kind": "Model",
+    "aliases": [
+      "CX-3",
+      "Mazda CX-3",
+      "CX-3 engines"
+    ]
+  },
+  {
+    "label": "Mazda CX-30 engines",
+    "href": "/mazda-engines/cx-30",
+    "kind": "Model",
+    "aliases": [
+      "CX-30",
+      "Mazda CX-30",
+      "CX-30 engines"
+    ]
+  },
+  {
+    "label": "Mazda CX-5 engines",
+    "href": "/mazda-engines/cx-5",
+    "kind": "Model",
+    "aliases": [
+      "CX-5",
+      "Mazda CX-5",
+      "CX-5 engines"
+    ]
+  },
+  {
+    "label": "Mazda CX-60 engines",
+    "href": "/mazda-engines/cx-60",
+    "kind": "Model",
+    "aliases": [
+      "CX-60",
+      "Mazda CX-60",
+      "CX-60 engines"
+    ]
+  },
+  {
+    "label": "Mazda CX-7 engines",
+    "href": "/mazda-engines/cx-7",
+    "kind": "Model",
+    "aliases": [
+      "CX-7",
+      "Mazda CX-7",
+      "CX-7 engines"
+    ]
+  },
+  {
+    "label": "Mazda CX-80 engines",
+    "href": "/mazda-engines/cx-80",
+    "kind": "Model",
+    "aliases": [
+      "CX-80",
+      "Mazda CX-80",
+      "CX-80 engines"
+    ]
+  },
+  {
+    "label": "Mazda Mazda2 engines",
+    "href": "/mazda-engines/mazda2",
+    "kind": "Model",
+    "aliases": [
+      "Mazda2",
+      "Mazda Mazda2",
+      "Mazda2 engines"
+    ]
+  },
+  {
+    "label": "Mazda Mazda3 engines",
+    "href": "/mazda-engines/mazda3",
+    "kind": "Model",
+    "aliases": [
+      "Mazda3",
+      "Mazda Mazda3",
+      "Mazda3 engines"
+    ]
+  },
+  {
+    "label": "Mazda Mazda5 engines",
+    "href": "/mazda-engines/mazda5",
+    "kind": "Model",
+    "aliases": [
+      "Mazda5",
+      "Mazda Mazda5",
+      "Mazda5 engines"
+    ]
+  },
+  {
+    "label": "Mazda Mazda6 engines",
+    "href": "/mazda-engines/mazda6",
+    "kind": "Model",
+    "aliases": [
+      "Mazda6",
+      "Mazda Mazda6",
+      "Mazda6 engines"
+    ]
+  },
+  {
+    "label": "Mazda MX-5 engines",
+    "href": "/mazda-engines/mx-5",
+    "kind": "Model",
+    "aliases": [
+      "MX-5",
+      "Mazda MX-5",
+      "MX-5 engines"
+    ]
+  },
+  {
+    "label": "Mazda RX-8 engines",
+    "href": "/mazda-engines/rx-8",
+    "kind": "Model",
+    "aliases": [
+      "RX-8",
+      "Mazda RX-8",
+      "RX-8 engines"
+    ]
+  },
+  {
+    "label": "Mazda engines",
+    "href": "/mazda-engines",
+    "kind": "Brand",
+    "aliases": [
+      "Mazda",
+      "Mazda engine replacement"
+    ]
+  },
+  {
+    "label": "Škoda Citigo engines",
+    "href": "/skoda-engines/citigo",
+    "kind": "Model",
+    "aliases": [
+      "Citigo",
+      "Škoda Citigo",
+      "Citigo engines"
+    ]
+  },
+  {
+    "label": "Škoda Fabia engines",
+    "href": "/skoda-engines/fabia",
+    "kind": "Model",
+    "aliases": [
+      "Fabia",
+      "Škoda Fabia",
+      "Fabia engines"
+    ]
+  },
+  {
+    "label": "Škoda Kamiq engines",
+    "href": "/skoda-engines/kamiq",
+    "kind": "Model",
+    "aliases": [
+      "Kamiq",
+      "Škoda Kamiq",
+      "Kamiq engines"
+    ]
+  },
+  {
+    "label": "Škoda Karoq engines",
+    "href": "/skoda-engines/karoq",
+    "kind": "Model",
+    "aliases": [
+      "Karoq",
+      "Škoda Karoq",
+      "Karoq engines"
+    ]
+  },
+  {
+    "label": "Škoda Kodiaq engines",
+    "href": "/skoda-engines/kodiaq",
+    "kind": "Model",
+    "aliases": [
+      "Kodiaq",
+      "Škoda Kodiaq",
+      "Kodiaq engines"
+    ]
+  },
+  {
+    "label": "Škoda Octavia engines",
+    "href": "/skoda-engines/octavia",
+    "kind": "Model",
+    "aliases": [
+      "Octavia",
+      "Škoda Octavia",
+      "Octavia engines"
+    ]
+  },
+  {
+    "label": "Škoda Praktik engines",
+    "href": "/skoda-engines/praktik",
+    "kind": "Model",
+    "aliases": [
+      "Praktik",
+      "Škoda Praktik",
+      "Praktik engines"
+    ]
+  },
+  {
+    "label": "Škoda Rapid engines",
+    "href": "/skoda-engines/rapid",
+    "kind": "Model",
+    "aliases": [
+      "Rapid",
+      "Škoda Rapid",
+      "Rapid engines"
+    ]
+  },
+  {
+    "label": "Škoda Roomster engines",
+    "href": "/skoda-engines/roomster",
+    "kind": "Model",
+    "aliases": [
+      "Roomster",
+      "Škoda Roomster",
+      "Roomster engines"
+    ]
+  },
+  {
+    "label": "Škoda Scala engines",
+    "href": "/skoda-engines/scala",
+    "kind": "Model",
+    "aliases": [
+      "Scala",
+      "Škoda Scala",
+      "Scala engines"
+    ]
+  },
+  {
+    "label": "Škoda Superb engines",
+    "href": "/skoda-engines/superb",
+    "kind": "Model",
+    "aliases": [
+      "Superb",
+      "Škoda Superb",
+      "Superb engines"
+    ]
+  },
+  {
+    "label": "Škoda Yeti engines",
+    "href": "/skoda-engines/yeti",
+    "kind": "Model",
+    "aliases": [
+      "Yeti",
+      "Škoda Yeti",
+      "Yeti engines"
+    ]
+  },
+  {
+    "label": "Škoda engines",
+    "href": "/skoda-engines",
+    "kind": "Brand",
+    "aliases": [
+      "Škoda",
+      "Škoda engine replacement"
+    ]
+  },
+  {
+    "label": "Beta 2.0 engines",
+    "href": "/engines/beta-2-0",
+    "kind": "Engine",
+    "aliases": [
+      "beta-2-0",
+      "Beta 2.0",
+      "Beta 2.0 engine"
+    ]
+  },
+  {
+    "label": "Ford Coyote 5.0 engines",
+    "href": "/engines/coyote-5-0",
+    "kind": "Engine",
+    "aliases": [
+      "coyote-5-0",
+      "Ford Coyote 5.0",
+      "Ford Coyote 5.0 engine"
+    ]
+  },
+  {
+    "label": "Delta 2.7 engines",
+    "href": "/engines/delta-2-7",
+    "kind": "Engine",
+    "aliases": [
+      "delta-2-7",
+      "Delta 2.7",
+      "Delta 2.7 engine"
+    ]
+  },
+  {
+    "label": "Duratorq 2.2 engines",
+    "href": "/engines/duratorq-2-2",
+    "kind": "Engine",
+    "aliases": [
+      "duratorq-2-2",
+      "Duratorq 2.2",
+      "Duratorq 2.2 engine"
+    ]
+  },
+  {
+    "label": "Duratorq 3.2 engines",
+    "href": "/engines/duratorq-3-2",
+    "kind": "Engine",
+    "aliases": [
+      "duratorq-3-2",
+      "Duratorq 3.2",
+      "Duratorq 3.2 engine"
+    ]
+  },
+  {
+    "label": "EcoBlue 2.0 engines",
+    "href": "/engines/ecoblue-2-0",
+    "kind": "Engine",
+    "aliases": [
+      "ecoblue-2-0",
+      "EcoBlue 2.0",
+      "EcoBlue 2.0 engine"
+    ]
+  },
+  {
+    "label": "EcoBoost 1.0 engines",
+    "href": "/engines/ecoboost-1-0",
+    "kind": "Engine",
+    "aliases": [
+      "ecoboost-1-0",
+      "EcoBoost 1.0",
+      "EcoBoost 1.0 engine"
+    ]
+  },
+  {
+    "label": "EcoBoost 1.5 engines",
+    "href": "/engines/ecoboost-1-5",
+    "kind": "Engine",
+    "aliases": [
+      "ecoboost-1-5",
+      "EcoBoost 1.5",
+      "EcoBoost 1.5 engine"
+    ]
+  },
+  {
+    "label": "EcoBoost 1.6 engines",
+    "href": "/engines/ecoboost-1-6",
+    "kind": "Engine",
+    "aliases": [
+      "ecoboost-1-6",
+      "EcoBoost 1.6",
+      "EcoBoost 1.6 engine"
+    ]
+  },
+  {
+    "label": "Ford 1.1 Ti-VCT engines",
+    "href": "/engines/ford-1-1-ti-vct",
+    "kind": "Engine",
+    "aliases": [
+      "ford-1-1-ti-vct",
+      "Ford 1.1 Ti-VCT",
+      "Ford 1.1 Ti-VCT engine"
+    ]
+  },
+  {
+    "label": "Ford 1.2 Ti-VCT (Ka+) engines",
+    "href": "/engines/ford-1-2-ti-vct-ka",
+    "kind": "Engine",
+    "aliases": [
+      "ford-1-2-ti-vct-ka",
+      "Ford 1.2 Ti-VCT (Ka+)",
+      "Ford 1.2 Ti-VCT (Ka+) engine"
+    ]
+  },
+  {
+    "label": "Ford 1.5 TDCi engines",
+    "href": "/engines/ford-1-5-tdci",
+    "kind": "Engine",
+    "aliases": [
+      "ford-1-5-tdci",
+      "Ford 1.5 TDCi",
+      "Ford 1.5 TDCi engine"
+    ]
+  },
+  {
+    "label": "Ford 2.5 Atkinson PHEV engines",
+    "href": "/engines/ford-2-5-atkinson-phev",
+    "kind": "Engine",
+    "aliases": [
+      "ford-2-5-atkinson-phev",
+      "Ford 2.5 Atkinson PHEV",
+      "Ford 2.5 Atkinson PHEV engine"
+    ]
+  },
+  {
+    "label": "Ford Duratec 1.4 petrol engines",
+    "href": "/engines/ford-duratec-1-4-petrol",
+    "kind": "Engine",
+    "aliases": [
+      "ford-duratec-1-4-petrol",
+      "Ford Duratec 1.4 petrol",
+      "Ford Duratec 1.4 petrol engine"
+    ]
+  },
+  {
+    "label": "Ford EcoBlue 1.5 engines",
+    "href": "/engines/ford-ecoblue-1-5",
+    "kind": "Engine",
+    "aliases": [
+      "ford-ecoblue-1-5",
+      "Ford EcoBlue 1.5",
+      "Ford EcoBlue 1.5 engine"
+    ]
+  },
+  {
+    "label": "Ford EcoBoost 2.3 engines",
+    "href": "/engines/ford-ecoboost-2-3",
+    "kind": "Engine",
+    "aliases": [
+      "ford-ecoboost-2-3",
+      "Ford EcoBoost 2.3",
+      "Ford EcoBoost 2.3 engine"
+    ]
+  },
+  {
+    "label": "Hyundai/Kia 1.6 GDi hybrid engines",
+    "href": "/engines/hyundai-kia-1-6-gdi-hybrid",
+    "kind": "Engine",
+    "aliases": [
+      "hyundai-kia-1-6-gdi-hybrid",
+      "Hyundai/Kia 1.6 GDi hybrid",
+      "Hyundai/Kia 1.6 GDi hybrid engine"
+    ]
+  },
+  {
+    "label": "Hyundai/Kia D4EA 2.0 CRDi engines",
+    "href": "/engines/hyundai-kia-d4ea-2-0-crdi",
+    "kind": "Engine",
+    "aliases": [
+      "hyundai-kia-d4ea-2-0-crdi",
+      "Hyundai/Kia D4EA 2.0 CRDi",
+      "Hyundai/Kia D4EA 2.0 CRDi engine"
+    ]
+  },
+  {
+    "label": "Hyundai/Kia Gamma G4FJ engines",
+    "href": "/engines/hyundai-kia-gamma-g4fj",
+    "kind": "Engine",
+    "aliases": [
+      "hyundai-kia-gamma-g4fj",
+      "Hyundai/Kia Gamma G4FJ",
+      "Hyundai/Kia Gamma G4FJ engine"
+    ]
+  },
+  {
+    "label": "Hyundai/Kia Kappa 1.0 MPI engines",
+    "href": "/engines/hyundai-kia-kappa-1-0-mpi",
+    "kind": "Engine",
+    "aliases": [
+      "hyundai-kia-kappa-1-0-mpi",
+      "Hyundai/Kia Kappa 1.0 MPI",
+      "Hyundai/Kia Kappa 1.0 MPI engine"
+    ]
+  },
+  {
+    "label": "Hyundai/Kia Kappa 1.0 T-GDi engines",
+    "href": "/engines/hyundai-kia-kappa-1-0-t-gdi",
+    "kind": "Engine",
+    "aliases": [
+      "hyundai-kia-kappa-1-0-t-gdi",
+      "Hyundai/Kia Kappa 1.0 T-GDi",
+      "Hyundai/Kia Kappa 1.0 T-GDi engine"
+    ]
+  },
+  {
+    "label": "Hyundai/Kia Kappa 1.25 MPI engines",
+    "href": "/engines/hyundai-kia-kappa-1-25-mpi",
+    "kind": "Engine",
+    "aliases": [
+      "hyundai-kia-kappa-1-25-mpi",
+      "Hyundai/Kia Kappa 1.25 MPI",
+      "Hyundai/Kia Kappa 1.25 MPI engine"
+    ]
+  },
+  {
+    "label": "Hyundai/Kia R D4HA engines",
+    "href": "/engines/hyundai-kia-r-d4ha",
+    "kind": "Engine",
+    "aliases": [
+      "hyundai-kia-r-d4ha",
+      "Hyundai/Kia R D4HA",
+      "Hyundai/Kia R D4HA engine"
+    ]
+  },
+  {
+    "label": "Hyundai/Kia R D4HB engines",
+    "href": "/engines/hyundai-kia-r-d4hb",
+    "kind": "Engine",
+    "aliases": [
+      "hyundai-kia-r-d4hb",
+      "Hyundai/Kia R D4HB",
+      "Hyundai/Kia R D4HB engine"
+    ]
+  },
+  {
+    "label": "Hyundai/Kia Smartstream 1.6 T-GDi engines",
+    "href": "/engines/hyundai-kia-smartstream-1-6-t-gdi",
+    "kind": "Engine",
+    "aliases": [
+      "hyundai-kia-smartstream-1-6-t-gdi",
+      "Hyundai/Kia Smartstream 1.6 T-GDi",
+      "Hyundai/Kia Smartstream 1.6 T-GDi engine"
+    ]
+  },
+  {
+    "label": "Hyundai/Kia U2 D4FB engines",
+    "href": "/engines/hyundai-kia-u2-d4fb",
+    "kind": "Engine",
+    "aliases": [
+      "hyundai-kia-u2-d4fb",
+      "Hyundai/Kia U2 D4FB",
+      "Hyundai/Kia U2 D4FB engine"
+    ]
+  },
+  {
+    "label": "Hyundai/Kia U2 D4FC 1.4 CRDi engines",
+    "href": "/engines/hyundai-kia-u2-d4fc-1-4-crdi",
+    "kind": "Engine",
+    "aliases": [
+      "hyundai-kia-u2-d4fc-1-4-crdi",
+      "Hyundai/Kia U2 D4FC 1.4 CRDi",
+      "Hyundai/Kia U2 D4FC 1.4 CRDi engine"
+    ]
+  },
+  {
+    "label": "Hyundai/Kia U2 D4FD engines",
+    "href": "/engines/hyundai-kia-u2-d4fd",
+    "kind": "Engine",
+    "aliases": [
+      "hyundai-kia-u2-d4fd",
+      "Hyundai/Kia U2 D4FD",
+      "Hyundai/Kia U2 D4FD engine"
+    ]
+  },
+  {
+    "label": "Hyundai/Kia U3 1.6 CRDi engines",
+    "href": "/engines/hyundai-kia-u3-1-6-crdi",
+    "kind": "Engine",
+    "aliases": [
+      "hyundai-kia-u3-1-6-crdi",
+      "Hyundai/Kia U3 1.6 CRDi",
+      "Hyundai/Kia U3 1.6 CRDi engine"
+    ]
+  },
+  {
+    "label": "Kia Stinger 2.0 T-GDi engines",
+    "href": "/engines/kia-stinger-2-0-t-gdi",
+    "kind": "Engine",
+    "aliases": [
+      "kia-stinger-2-0-t-gdi",
+      "Kia Stinger 2.0 T-GDi",
+      "Kia Stinger 2.0 T-GDi engine"
+    ]
+  },
+  {
+    "label": "Kia Stinger 3.3 T-GDi V6 engines",
+    "href": "/engines/kia-stinger-3-3-t-gdi-v6",
+    "kind": "Engine",
+    "aliases": [
+      "kia-stinger-3-3-t-gdi-v6",
+      "Kia Stinger 3.3 T-GDi V6",
+      "Kia Stinger 3.3 T-GDi V6 engine"
+    ]
+  },
+  {
+    "label": "Mazda 13B RENESIS rotary engines",
+    "href": "/engines/mazda-13b-rotary",
+    "kind": "Engine",
+    "aliases": [
+      "mazda-13b-rotary",
+      "Mazda 13B RENESIS rotary",
+      "Mazda 13B RENESIS rotary engine"
+    ]
+  },
+  {
+    "label": "Mazda 2.5 Skyactiv-G PHEV engines",
+    "href": "/engines/mazda-2-5-skyactiv-g-phev",
+    "kind": "Engine",
+    "aliases": [
+      "mazda-2-5-skyactiv-g-phev",
+      "Mazda 2.5 Skyactiv-G PHEV",
+      "Mazda 2.5 Skyactiv-G PHEV engine"
+    ]
+  },
+  {
+    "label": "Mazda BT-50 2.5 MZR turbo diesel engines",
+    "href": "/engines/mazda-bt-50-2-5-mzr-turbo-diesel",
+    "kind": "Engine",
+    "aliases": [
+      "mazda-bt-50-2-5-mzr-turbo-diesel",
+      "Mazda BT-50 2.5 MZR turbo diesel",
+      "Mazda BT-50 2.5 MZR turbo diesel engine"
+    ]
+  },
+  {
+    "label": "Mazda BT-50 3.0 turbo diesel engines",
+    "href": "/engines/mazda-bt-50-3-0-turbo-diesel",
+    "kind": "Engine",
+    "aliases": [
+      "mazda-bt-50-3-0-turbo-diesel",
+      "Mazda BT-50 3.0 turbo diesel",
+      "Mazda BT-50 3.0 turbo diesel engine"
+    ]
+  },
+  {
+    "label": "Mazda MZR 2.3 DISI turbo engines",
+    "href": "/engines/mazda-mzr-2-3-disi-turbo",
+    "kind": "Engine",
+    "aliases": [
+      "mazda-mzr-2-3-disi-turbo",
+      "Mazda MZR 2.3 DISI turbo",
+      "Mazda MZR 2.3 DISI turbo engine"
+    ]
+  },
+  {
+    "label": "Mazda MZR-CD diesel engines",
+    "href": "/engines/mazda-mzr-cd-diesel",
+    "kind": "Engine",
+    "aliases": [
+      "mazda-mzr-cd-diesel",
+      "Mazda MZR-CD diesel",
+      "Mazda MZR-CD diesel engine"
+    ]
+  },
+  {
+    "label": "Mazda MZR petrol engines",
+    "href": "/engines/mazda-mzr-petrol",
+    "kind": "Engine",
+    "aliases": [
+      "mazda-mzr-petrol",
+      "Mazda MZR petrol",
+      "Mazda MZR petrol engine"
+    ]
+  },
+  {
+    "label": "Mazda Skyactiv-D 1.5 engines",
+    "href": "/engines/mazda-skyactiv-d-1-5",
+    "kind": "Engine",
+    "aliases": [
+      "mazda-skyactiv-d-1-5",
+      "Mazda Skyactiv-D 1.5",
+      "Mazda Skyactiv-D 1.5 engine"
+    ]
+  },
+  {
+    "label": "Mazda Skyactiv-D 2.2 engines",
+    "href": "/engines/mazda-skyactiv-d-2-2",
+    "kind": "Engine",
+    "aliases": [
+      "mazda-skyactiv-d-2-2",
+      "Mazda Skyactiv-D 2.2",
+      "Mazda Skyactiv-D 2.2 engine"
+    ]
+  },
+  {
+    "label": "Mazda Skyactiv-D 3.3 engines",
+    "href": "/engines/mazda-skyactiv-d-3-3",
+    "kind": "Engine",
+    "aliases": [
+      "mazda-skyactiv-d-3-3",
+      "Mazda Skyactiv-D 3.3",
+      "Mazda Skyactiv-D 3.3 engine"
+    ]
+  },
+  {
+    "label": "Mazda Skyactiv-G 1.5 engines",
+    "href": "/engines/mazda-skyactiv-g-1-5",
+    "kind": "Engine",
+    "aliases": [
+      "mazda-skyactiv-g-1-5",
+      "Mazda Skyactiv-G 1.5",
+      "Mazda Skyactiv-G 1.5 engine"
+    ]
+  },
+  {
+    "label": "Mazda Skyactiv-G 2.0 engines",
+    "href": "/engines/mazda-skyactiv-g-2-0",
+    "kind": "Engine",
+    "aliases": [
+      "mazda-skyactiv-g-2-0",
+      "Mazda Skyactiv-G 2.0",
+      "Mazda Skyactiv-G 2.0 engine"
+    ]
+  },
+  {
+    "label": "Mazda Skyactiv-G 2.5 engines",
+    "href": "/engines/mazda-skyactiv-g-2-5",
+    "kind": "Engine",
+    "aliases": [
+      "mazda-skyactiv-g-2-5",
+      "Mazda Skyactiv-G 2.5",
+      "Mazda Skyactiv-G 2.5 engine"
+    ]
+  },
+  {
+    "label": "Mazda Skyactiv-X 2.0 engines",
+    "href": "/engines/mazda-skyactiv-x-2-0",
+    "kind": "Engine",
+    "aliases": [
+      "mazda-skyactiv-x-2-0",
+      "Mazda Skyactiv-X 2.0",
+      "Mazda Skyactiv-X 2.0 engine"
+    ]
+  },
+  {
+    "label": "Smartstream 1.5 engines",
+    "href": "/engines/smartstream-1-5",
+    "kind": "Engine",
+    "aliases": [
+      "smartstream-1-5",
+      "Smartstream 1.5",
+      "Smartstream 1.5 engine"
+    ]
   }
 ]

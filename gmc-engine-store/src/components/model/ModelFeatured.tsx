@@ -91,13 +91,18 @@ export default function ModelFeatured({ data }: { data: Data }) {
             <h2 className="max-w-[270px] text-[24px] font-extrabold leading-tight tracking-tight text-ink-900 dark:text-white sm:text-[28px]">{(() => { const parts = data.title.split(/(engines? in stock)/i); return parts.map((part, index) => /engines? in stock/i.test(part) ? <span key={index} className="block text-primary-700 dark:text-blue-300">{part}</span> : part); })()}</h2>
             <p className="mt-3 max-w-[300px] text-[13px] leading-relaxed text-ink-600 dark:text-white/70">{data.subtitle || "Browse available engines for your vehicle, with fitment details and prices shown on each listing."}</p>
           </div>
-          <button type="button" onClick={() => setShowAll((value) => !value)} aria-expanded={showAll} className="hidden shrink-0 whitespace-nowrap text-[13px] font-bold text-primary-700 transition hover:text-primary-600 dark:text-blue-300 dark:hover:text-blue-200 sm:inline-flex sm:items-center sm:gap-1.5 lg:hidden">
+          {data.engines.length > 0 && <button type="button" onClick={() => setShowAll((value) => !value)} aria-expanded={showAll} className="hidden shrink-0 whitespace-nowrap text-[13px] font-bold text-primary-700 transition hover:text-primary-600 dark:text-blue-300 dark:hover:text-blue-200 sm:inline-flex sm:items-center sm:gap-1.5 lg:hidden">
             {showAll ? "Show fewer engines" : data.viewAllText}
             <Icon name={showAll ? "chevron-up" : "arrow-right"} className="h-4 w-4" />
-          </button>
+          </button>}
         </div>
 
-        {showAll ? (
+        {data.engines.length === 0 ? (
+          <div className="mt-4 rounded-xl border border-dashed border-line bg-[#f7f9fc] px-4 py-5 text-[13px] leading-relaxed text-ink-600 dark:border-white/10 dark:bg-white/[0.03] dark:text-white/65 sm:mt-5 sm:px-5">
+            <p>No live supplier listings are included for this model yet. The engine options below are documented applications; ask a supplier to confirm availability, exact fitment and current pricing.</p>
+            <Link href="#supplier-quote" className="mt-3 inline-flex font-bold text-primary-700 underline underline-offset-4 hover:text-primary-600 dark:text-blue-300 dark:hover:text-blue-200">Request a supplier quote</Link>
+          </div>
+        ) : showAll ? (
           <div className="grid grid-cols-1 gap-3 sm:grid-cols-2 lg:grid-cols-4">
             {data.engines.map((engine) => <EngineCard key={engine.id} engine={engine} saved={favs.has(engine.id)} onToggle={() => toggle(engine.id)} buyButtonText={data.buyButtonText} />)}
           </div>
@@ -115,10 +120,10 @@ export default function ModelFeatured({ data }: { data: Data }) {
           </div>
         )}
 
-        <button type="button" onClick={() => setShowAll((value) => !value)} aria-expanded={showAll} className="inline-flex w-full items-center justify-center gap-1.5 text-[13px] font-bold text-primary-700 dark:text-blue-300 sm:hidden lg:inline-flex">
+        {data.engines.length > 0 && <button type="button" onClick={() => setShowAll((value) => !value)} aria-expanded={showAll} className="inline-flex w-full items-center justify-center gap-1.5 text-[13px] font-bold text-primary-700 dark:text-blue-300 sm:hidden lg:inline-flex">
           {showAll ? "Show fewer engines" : data.viewAllText}
           <Icon name={showAll ? "chevron-up" : "arrow-right"} className="h-4 w-4" />
-        </button>
+        </button>}
       </div>
     </section>
   );

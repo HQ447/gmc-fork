@@ -54,12 +54,32 @@ export default function BrandPage({ params }: { params: { brandSlug: string } })
   if (!data) notFound();
   const schema = (data as typeof data & { schema?: string | Record<string, unknown> }).schema;
   const brandUpdate = params.brandSlug === "bmw-engines" ? bmwBrandUpdate : getBrandRolloutUpdate(params.brandSlug);
+  const waveOneBrands = new Set(["ford-engines", "kia-engines", "mazda-engines", "skoda-engines"]);
+  const isWaveOneBrand = waveOneBrands.has(params.brandSlug);
+  const heroModels = data.shopByModel.models.map((model) => {
+    const imageUrl = new URL(model.image, "https://engined.local");
+    const source = imageUrl.searchParams.get("src") ?? model.image;
+    return { image: model.image, imageUrl, source };
+  });
+  const unsafeHeroSource = (source: string) =>
+    /(?:white|silver|platinum|pearl|modelpage_car)/i.test(source) ||
+    (params.brandSlug === "kia-engines" && /kia-carens/i.test(source));
+  const nonPaleHeroModels = heroModels.filter(({ source }) => !unsafeHeroSource(source));
+  const heroCarImages = (isWaveOneBrand && nonPaleHeroModels.length >= 5 ? nonPaleHeroModels : heroModels)
+    .map(({ image, imageUrl, source }) => {
+      if (isWaveOneBrand && !unsafeHeroSource(source) && imageUrl.pathname === "/api/images/cutout") {
+        imageUrl.searchParams.set("variant", "hero");
+        return `${imageUrl.pathname}${imageUrl.search}`;
+      }
+      return image;
+    })
+    .slice(0, 5);
 
   return (
     <>
       {schema && <PageJsonLd schema={schema} />}
       <main id="main-content">
-        <BrandHero data={data.hero as typeof data.hero & { heading?: string }} carImages={data.shopByModel.models.slice(0, 5).map((model) => model.image)} />
+        <BrandHero data={data.hero as typeof data.hero & { heading?: string }} carImages={heroCarImages} />
         <BrandShopByModel data={data.shopByModel} brand={data.hero.brand} />
         <BrandFeaturedEngines data={data.featuredEngines} brand={data.hero.brand} brandSlug={params.brandSlug} />
         <BrandEngineFamilies data={data.engineFamilies} brand={data.hero.brand} brandSlug={params.brandSlug} />

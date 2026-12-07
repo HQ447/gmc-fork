@@ -1,0 +1,198 @@
+{
+  "brand": "Škoda",
+  "brandUrl": "/skoda-engines",
+  "priceGuide": {
+    "heading": "Škoda Replacement Engine Price Guide",
+    "intro": "Compare indicative engine-only starting prices for selected Škoda engine families. Request a supplier quote for your exact vehicle and specification.",
+    "columns": [
+      "Engine family",
+      "Used from",
+      "Reconditioned from",
+      "Application note"
+    ],
+    "updated": "December 2026",
+    "rows": [
+      {
+        "id": "EH046",
+        "engine": "EA211",
+        "used": 895,
+        "reconditioned": 1450,
+        "href": "/engines/ea211",
+        "note": "Indicative same-family guide; check engine code, capacity and assembly",
+        "stage": "live",
+        "status": "Approved"
+      },
+      {
+        "id": "EH047",
+        "engine": "EA288",
+        "used": 1695,
+        "reconditioned": 2595,
+        "href": "/engines/ea288",
+        "note": "Approved guide names Škoda applications; check exact configuration",
+        "stage": "live",
+        "status": "Approved"
+      },
+      {
+        "id": "EH043",
+        "engine": "EA111",
+        "used": 895,
+        "reconditioned": 1650,
+        "href": "/engines/ea111",
+        "note": "Indicative same-family guide; check engine code, capacity and assembly",
+        "stage": "live",
+        "status": "Approved"
+      },
+      {
+        "id": "EH045",
+        "engine": "EA189",
+        "used": 1295,
+        "reconditioned": 2150,
+        "href": "/engines/ea189",
+        "note": "Approved guide names Škoda applications; check exact configuration",
+        "stage": "live",
+        "status": "Approved"
+      },
+      {
+        "id": "EH049",
+        "engine": "EA888",
+        "used": 895,
+        "reconditioned": 1800,
+        "href": "/engines/ea888",
+        "note": "Indicative same-family guide; check engine code, capacity and assembly",
+        "stage": "live",
+        "status": "Approved"
+      },
+      {
+        "id": "EH001",
+        "engine": "1-0-MPI",
+        "used": 805,
+        "reconditioned": 1305,
+        "href": "/engines/1-0-mpi",
+        "note": "Indicative same-family guide; check engine code, capacity and assembly",
+        "stage": "live",
+        "status": "Approved"
+      },
+      {
+        "id": "EH044",
+        "engine": "EA113",
+        "used": 750,
+        "reconditioned": 1800,
+        "href": "/engines/ea113",
+        "note": "Indicative same-family guide; check engine code, capacity and assembly",
+        "stage": "live",
+        "status": "Approved"
+      },
+      {
+        "id": "EH131",
+        "engine": "VR6",
+        "used": null,
+        "reconditioned": null,
+        "href": "/engines/vr6",
+        "note": "3.6 FSI Superb; A098 2.8/2.9 12v guide is a different configuration",
+        "stage": "live",
+        "status": "Request a quote"
+      },
+      {
+        "id": "HUB-0002",
+        "engine": "2.8 V6",
+        "used": 1075,
+        "reconditioned": 2200,
+        "href": null,
+        "note": "Superb Mk1 2.8 V6; check exact configuration",
+        "stage": "planned",
+        "status": "Approved"
+      }
+    ],
+    "footnote": "Indicative engine-only starting guides for the stated price scope. Same-family reuse is not proof that complete engines interchange. Supplier confirms specification, total payable and delivery. Quote-only rows have no approved static guide for this application."
+  },
+  "beforeYouOrder": {
+    "label": "Before you order",
+    "sections": [
+      {
+        "heading": "How Much Does a Replacement Škoda Engine Cost?",
+        "paragraphs": [
+          "These are indicative engine-only starting prices for selected applications. Compare the exact engine code and what is supplied before accepting a supplier quote."
+        ],
+        "after": [
+          "See the full Škoda engine price guide above, then enter your registration or engine code to request a supplier quote."
+        ]
+      },
+      {
+        "heading": "What Components Come With a Replacement Škoda Engine?",
+        "paragraphs": [
+          "A replacement Škoda engine is typically supplied as a long block, with the cylinder block and cylinder head assembled. Used engines are removed from donor vehicles, often vehicles that were running before dismantling. This does not mean the engine has been independently tested. Donor mileage, service history and testing records may be incomplete or unavailable. Reconditioned engine preparation and testing also vary by supplier."
+        ],
+        "listLabel": "Not normally included in a long-block engine price:",
+        "items": [
+          "Turbocharger, where applicable",
+          "Fuel injectors and high-pressure fuel pump, where applicable",
+          "Ancillaries such as the alternator, starter motor and air-conditioning compressor",
+          "Fitting or installation labour"
+        ],
+        "after": [
+          "Your garage may be able to transfer suitable components from your original engine. Ask the supplier to confirm the exact components, condition, any available history and testing evidence, and the price of any additional parts before you buy."
+        ]
+      },
+      {
+        "heading": "Can I Have My Škoda Engine Delivered to My Garage?",
+        "paragraphs": [
+          "Yes. You can request delivery directly to your garage or workshop, or another suitable UK address. Arrange delivery directly with your chosen supplier and confirm availability for your postcode.",
+          "Engines are usually transported on a pallet. Check that your garage or delivery address has suitable access and unloading arrangements. Agree delivery charges, timescales and unloading requirements with the supplier before you order."
+        ]
+      },
+      {
+        "heading": "Do I Need to Return My Old Škoda Engine?",
+        "paragraphs": [
+          "Not necessarily. For a non-exchange engine purchase, you can normally keep your old engine. Some suppliers offer replacement engines on an exchange basis, which may require the old unit to be returned or an additional surcharge to be paid.",
+          "If you arrange fitting separately with a supplier or garage, confirm who will keep, return or dispose of your old engine. Check any collection charges, return requirements and refundable deposits before ordering.",
+          "Do not send your old engine to ENGINED; arrange any return or collection directly with your supplier."
+        ]
+      }
+    ],
+    "closingNote": "ENGINED connects buyers with independent UK engine suppliers. Purchases, warranty, delivery, returns and other terms are agreed directly with your chosen supplier, subject to applicable law.",
+    "displayTitle": "Buying a Škoda engine – what to know before you enquire",
+    "intro": "Check guide pricing, included components, delivery arrangements and old-engine return terms before choosing a supplier.",
+    "summaryGuide": {
+      "rows": [
+        {
+          "id": "EH001",
+          "label": "1-0-MPI"
+        },
+        {
+          "id": "EH046",
+          "label": "EA211"
+        },
+        {
+          "id": "EH045",
+          "label": "EA189"
+        },
+        {
+          "id": "EH047",
+          "label": "EA288"
+        },
+        {
+          "id": "EH049",
+          "label": "EA888"
+        }
+      ],
+      "footnote": "Indicative engine-only starting prices for the selected engine families. These are not averages or confirmed offers. Final terms are agreed with the supplier."
+    }
+  },
+  "additionalFaqs": [
+    {
+      "question": "Does it cost anything to request Škoda engine quotes?",
+      "answer": "No. An ENGINED enquiry is free for buyers and you are not obliged to purchase."
+    },
+    {
+      "question": "Can I enquire about a Škoda model not listed?",
+      "answer": "Yes. Enter the registration or provide the model and engine details. A suitable supplier can confirm availability and quote for the correct unit."
+    }
+  ],
+  "heldRecords": [
+    {
+      "id": "EH131",
+      "reason": "3.6 FSI Superb; A098 2.8/2.9 12v guide is a different configuration"
+    }
+  ],
+  "waveOneSourceVersion": "Expansion staging V2; pricing lineage corrected"
+}

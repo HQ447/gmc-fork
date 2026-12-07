@@ -113,6 +113,26 @@
       "name": "All brands",
       "logo": "",
       "href": "/brands"
+    },
+    {
+      "name": "Ford",
+      "logo": "/images/brands/logos/ford-logo-small.webp.webp",
+      "href": "/ford-engines"
+    },
+    {
+      "name": "Kia",
+      "logo": "/images/brands/logos/kia-logo-small.webp.webp",
+      "href": "/kia-engines"
+    },
+    {
+      "name": "Mazda",
+      "logo": "/images/brands/logos/mazda-logo-small.webp.webp",
+      "href": "/mazda-engines"
+    },
+    {
+      "name": "Škoda",
+      "logo": "/images/brands/logos/skoda-logo-small.webp.webp",
+      "href": "/skoda-engines"
     }
   ]
 }
