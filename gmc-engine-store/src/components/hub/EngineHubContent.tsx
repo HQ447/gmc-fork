@@ -12,6 +12,7 @@ import PageJsonLd from "@/components/PageJsonLd";
 import type { ResolvedHubPageData } from "@/lib/hub";
 import { getListingsForEngine, modelLinksForCompatibility } from "@/lib/listingRelationships";
 import { brandLogoForName } from "@/lib/brandLogos";
+import { withApplicationModelImages } from "@/lib/applicationModelImages";
 
 const sharedBeforeYouOrderArtwork = {
   components: {
@@ -35,6 +36,7 @@ export default function EngineHubContent({ engineSlug, data }: { engineSlug: str
   const engineArtwork = engineSlug === "om651"
     ? "/images/engines/Mercedes/mercedes-om651-engine-hub-cropped.webp"
     : data.hero.heroImage;
+  const applications = withApplicationModelImages(data.applications, data.hero.brand);
 
   return (
     <>
@@ -42,7 +44,7 @@ export default function EngineHubContent({ engineSlug, data }: { engineSlug: str
       <ModelThemeShell>
         <main id="main-content">
           <HubHero data={data} />
-          <HubApplications data={data.applications} listings={getListingsForEngine(engineSlug)} brandName={data.hero.brand} />
+          <HubApplications data={applications} listings={getListingsForEngine(engineSlug)} brandName={data.hero.brand} />
           <HubTables compatibility={data.compatibility} prices={data.prices} />
           <HubWhatYouGet data={data.whatYouGet} />
           <BrandBuyingSections

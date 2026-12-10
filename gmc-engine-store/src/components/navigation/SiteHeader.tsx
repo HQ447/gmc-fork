@@ -32,8 +32,8 @@ export function SiteHeader() {
             <EngineBrandCards groups={engineGroups} />
           </CatalogueFilter>
         </Disclosure>
-        <Link href="/how-it-works">How it works</Link>
-        <Link href="/buying-help">Buying help</Link>
+        <Link href="/how-it-works">How it Works</Link>
+        <Link href="/buying-help">Buying Help</Link>
         <Link href="/blog">Blog</Link>
       </nav>
       </ResponsiveNavigation>

@@ -40,6 +40,7 @@ export type HomepageEngineFamily = {
   fuel: string;
   image: string;
   href: string;
+  searchTerms: string[];
 };
 
 export type HomepageDiscoveryData = {
@@ -84,6 +85,24 @@ function brandRecord(slug: string, raw: JsonRecord): HomepageBrand {
 function engineFamilyRecord(slug: string, raw: JsonRecord): HomepageEngineFamily {
   const brand = String(raw.hero?.brand ?? "");
   const specs = (raw.hero?.quickSpecs ?? []) as JsonRecord[];
+  const unitTerms = (Array.isArray(raw.applications?.units) ? raw.applications.units : [])
+    .flatMap((unit: JsonRecord) => [unit.title, unit.subtitle, unit.price]);
+  const compatibilityTerms = (Array.isArray(raw.compatibility?.rows) ? raw.compatibility.rows : [])
+    .flatMap((row: JsonRecord) => [row.model, row.chassis, row.variants, row.years, row.application]);
+  const quickSpecTerms = specs.flatMap((spec) => [spec.label, spec.value]);
+  const searchTerms = [...new Set([
+    brand,
+    raw.hero?.title,
+    raw.hero?.titleLead,
+    raw.hero?.alsoKnownAs,
+    raw.hero?.description,
+    raw.engineSlug,
+    ...(Array.isArray(raw.hero?.bullets) ? raw.hero.bullets : []),
+    raw.applications?.subtitle,
+    ...quickSpecTerms,
+    ...unitTerms,
+    ...compatibilityTerms,
+  ].filter((term): term is string => typeof term === "string" && term.trim().length > 0))];
 
   return {
     slug,
@@ -93,6 +112,7 @@ function engineFamilyRecord(slug: string, raw: JsonRecord): HomepageEngineFamily
     fuel: specValue(specs, "Fuel"),
     image: engineImageFor(slug, brand),
     href: engineHubHref(slug),
+    searchTerms,
   };
 }
 

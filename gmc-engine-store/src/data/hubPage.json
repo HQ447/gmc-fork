@@ -34544,8 +34544,8 @@
           "id": "mercedes-c-class-w203",
           "condition": "Used",
           "title": "C-Class W203 Kompressor",
-          "subtitle": "",
-          "price": "Fits C180K 1.8, C200K, C230K (2002–2007)",
+          "subtitle": "Fits C180K 1.8, C200K, C230K (2002–2007)",
+          "price": "",
           "image": "/images/listings/engine_trim.png",
           "href": "/engines/m271/mercedes-c-class-w203"
         },
@@ -34553,8 +34553,8 @@
           "id": "mercedes-c-class-w204-kompressor",
           "condition": "Used",
           "title": "C-Class W204 Kompressor",
-          "subtitle": "",
-          "price": "Fits C180K 1.6/1.8, C200K (2007–2011)",
+          "subtitle": "Fits C180K 1.6/1.8, C200K (2007–2011)",
+          "price": "",
           "image": "/images/listings/engine_trim.png",
           "href": "/engines/m271/mercedes-c-class-w204-kompressor"
         },
@@ -34562,8 +34562,8 @@
           "id": "mercedes-c-class-w204-evo",
           "condition": "Used",
           "title": "C-Class W204 Turbo (EVO)",
-          "subtitle": "",
-          "price": "Fits C180/C200/C250 1.8T (2011–2014)",
+          "subtitle": "Fits C180/C200/C250 1.8T (2011–2014)",
+          "price": "",
           "image": "/images/listings/engine_trim.png",
           "href": "/engines/m271/mercedes-c-class-w204-evo"
         },
@@ -34571,8 +34571,8 @@
           "id": "mercedes-e-class-w211",
           "condition": "Used",
           "title": "E-Class W211 Kompressor",
-          "subtitle": "",
-          "price": "Fits E200 Kompressor (2002–2009)",
+          "subtitle": "Fits E200 Kompressor (2002–2009)",
+          "price": "",
           "image": "/images/listings/engine_trim.png",
           "href": "/engines/m271/mercedes-e-class-w211"
         },
@@ -34580,8 +34580,8 @@
           "id": "mercedes-e-class-w212",
           "condition": "Used",
           "title": "E-Class W212 Turbo (EVO)",
-          "subtitle": "",
-          "price": "Fits E200/E250 1.8T (2009–2013)",
+          "subtitle": "Fits E200/E250 1.8T (2009–2013)",
+          "price": "",
           "image": "/images/listings/engine_trim.png",
           "href": "/engines/m271/mercedes-e-class-w212"
         },
@@ -34589,8 +34589,8 @@
           "id": "mercedes-clk-slk",
           "condition": "Used",
           "title": "CLK W209 / SLK R171",
-          "subtitle": "",
-          "price": "Fits CLK200K (2002–2009) and SLK200K (2004–2011)",
+          "subtitle": "Fits CLK200K (2002–2009) and SLK200K (2004–2011)",
+          "price": "",
           "image": "/images/listings/engine_trim.png",
           "href": "/engines/m271/mercedes-clk-slk"
         }

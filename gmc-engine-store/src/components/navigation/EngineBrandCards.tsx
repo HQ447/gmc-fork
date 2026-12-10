@@ -27,7 +27,7 @@ export function EngineBrandCards({ groups }: { groups: EngineMenuGroup[] }) {
           <section
             key={group.id}
             data-catalogue-group
-            className={`en-engine-brand-card flex min-w-0 self-start flex-col overflow-hidden rounded-lg border border-white/10 bg-[#0d1425] ${isOpen ? "h-[430px]" : "h-auto"}`}
+            className="en-engine-brand-card flex min-w-0 self-start flex-col overflow-hidden rounded-lg border border-white/10 bg-[#0d1425]"
           >
             <button
               type="button"
@@ -48,7 +48,7 @@ export function EngineBrandCards({ groups }: { groups: EngineMenuGroup[] }) {
             <ul
               id={listId}
               hidden={!isOpen}
-              className="en-engine-list-scroll h-[386px] min-h-0 shrink-0 overflow-y-auto overscroll-y-auto px-3 py-1.5"
+              className="en-engine-list-scroll max-h-[292px] min-h-0 overflow-y-auto overscroll-y-auto px-3 py-1.5"
             >
               {group.engines.map((engine) => (
                 <li key={engine.href}>

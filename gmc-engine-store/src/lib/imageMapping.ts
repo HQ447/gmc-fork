@@ -200,7 +200,7 @@ function vehicleImageColor(url: string): string | undefined {
   return VEHICLE_IMAGE_COLORS.find((color) => filename.includes(color));
 }
 
-function modelCutoutUrl(url: string, variant?: "hero"): string {
+export function modelCutoutUrl(url: string, variant?: "hero"): string {
   const params = new URLSearchParams({ src: url, v: modelAssetVersion(url) });
   if (variant) params.set("variant", variant);
   return `/api/images/cutout?${params.toString()}`;

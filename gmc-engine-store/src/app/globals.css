@@ -5,6 +5,10 @@
 :root {
   --bg: #ffffff;
   --ink: #0b1220;
+  --hero-dark-bg:
+    radial-gradient(900px 520px at 78% 34%, rgba(37, 99, 235, 0.14) 0%, transparent 62%),
+    radial-gradient(700px 500px at 8% 12%, rgba(37, 99, 235, 0.06) 0%, transparent 60%),
+    linear-gradient(180deg, #04060d 0%, #050913 55%, #03050a 100%);
 }
 
 * {
@@ -65,10 +69,12 @@ summary {
 
 /* ---- Hero dark background field ---- */
 .hero-bg {
-  background:
-    radial-gradient(900px 520px at 78% 34%, rgba(37, 99, 235, 0.14) 0%, transparent 62%),
-    radial-gradient(700px 500px at 8% 12%, rgba(37, 99, 235, 0.06) 0%, transparent 60%),
-    linear-gradient(180deg, #04060d 0%, #050913 55%, #03050a 100%);
+  background: var(--hero-dark-bg);
+}
+
+/* Keep top-level page sections on the hero's blue-black field in dark mode. */
+html.dark body main > section[class]:not(.hero-bg) {
+  background: var(--hero-dark-bg) !important;
 }
 
 /* subtle connecting-dot texture behind hero cards */
