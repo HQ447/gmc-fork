@@ -1,14 +1,39 @@
 "use client";
 
-import { useMemo, useState } from "react";
+import { useEffect, useMemo, useRef, useState, type KeyboardEvent } from "react";
 import Link from "next/link";
+import { useRouter } from "next/navigation";
 import Icon from "../Icon";
 import { useQuoteModal } from "../quote/QuoteModal";
 import type { BrandPageData } from "@/lib/brand";
 
 type Data = BrandPageData["engineFamilies"];
-type Family = Data["families"][number] & { image?: string };
+type Family = Data["families"][number] & { image?: string; searchTerms?: string[] };
 type Filter = "All engines" | "Diesel" | "Petrol" | "Shared Platform" | "AMG";
+
+function normalizedSearchText(value: string) {
+  return value.normalize("NFKD").replace(/[\u0300-\u036f]/g, "").toLowerCase().replace(/[^a-z0-9]+/g, " ").trim();
+}
+
+function matchesFamilySearch(family: Family, brand: string, query: string) {
+  const normalizedQuery = normalizedSearchText(query);
+  if (!normalizedQuery) return true;
+  const searchableText = normalizedSearchText([brand, family.code, family.spec, ...(family.searchTerms ?? [])].join(" "));
+  const compactQuery = normalizedQuery.replace(/\s/g, "");
+  const compactText = searchableText.replace(/\s/g, "");
+  return searchableText.includes(normalizedQuery)
+    || compactText.includes(compactQuery)
+    || normalizedQuery.split(/\s+/).every((term) => searchableText.includes(term));
+}
+
+function suggestionScore(family: Family, query: string) {
+  const compactQuery = normalizedSearchText(query).replace(/\s/g, "");
+  const compactCode = normalizedSearchText(family.code).replace(/\s/g, "");
+  if (compactCode === compactQuery) return 0;
+  if (compactCode.startsWith(compactQuery)) return 1;
+  if (compactCode.includes(compactQuery)) return 2;
+  return 3;
+}
 
 function familyType(family: Family): Filter {
   const code = family.code.toLowerCase();
@@ -52,19 +77,66 @@ function FamilyCard({ family, brand, onOpen, id }: { family: Family; brand: stri
 
 export default function BrandEngineFamilies({ data, brand, brandSlug }: { data: Data; brand: string; brandSlug: string }) {
   const families = data.families as Family[];
+  const router = useRouter();
+  const searchContainerRef = useRef<HTMLDivElement>(null);
   const [filter, setFilter] = useState<Filter>("All engines");
   const [search, setSearch] = useState("");
+  const [suggestionsOpen, setSuggestionsOpen] = useState(false);
+  const [activeSuggestion, setActiveSuggestion] = useState(-1);
   const { open } = useQuoteModal();
   const filters = ["All engines", ...(["Diesel", "Petrol", "Shared Platform", "AMG"] as Filter[]).filter((item) => families.some((family) => familyType(family) === item))] as Filter[];
   const filtered = useMemo(() => {
-    const term = search.trim().toLowerCase();
     return families.filter((family) => {
       const filterMatch = filter === "All engines" || familyType(family) === filter;
-      const searchMatch = !term || `${family.code} ${family.spec}`.toLowerCase().includes(term);
-      return filterMatch && searchMatch;
+      return filterMatch && matchesFamilySearch(family, brand, search);
     });
-  }, [families, filter, search]);
+  }, [families, filter, search, brand]);
+  const suggestions = useMemo(() => search.trim()
+    ? [...filtered].sort((a, b) => suggestionScore(a, search) - suggestionScore(b, search) || a.code.localeCompare(b.code)).slice(0, 6)
+    : [], [filtered, search]);
   const displayFamilies = [...filtered.filter((family) => Boolean(family.href)), ...filtered.filter((family) => !family.href)];
+
+  useEffect(() => {
+    if (!suggestionsOpen) return;
+    const closeIfOutside = (event: Event) => {
+      if (!searchContainerRef.current?.contains(event.target as Node)) {
+        setSuggestionsOpen(false);
+        setActiveSuggestion(-1);
+      }
+    };
+    document.addEventListener("pointerdown", closeIfOutside);
+    document.addEventListener("focusin", closeIfOutside);
+    return () => {
+      document.removeEventListener("pointerdown", closeIfOutside);
+      document.removeEventListener("focusin", closeIfOutside);
+    };
+  }, [suggestionsOpen]);
+
+  function selectFamily(family: Family) {
+    setSearch(family.code);
+    setSuggestionsOpen(false);
+    setActiveSuggestion(-1);
+    if (family.href) router.push(family.href);
+    else openFamily(family);
+  }
+
+  function handleSearchKeyDown(event: KeyboardEvent<HTMLInputElement>) {
+    if (event.key === "ArrowDown" && suggestions.length) {
+      event.preventDefault();
+      setSuggestionsOpen(true);
+      setActiveSuggestion((current) => (current + 1) % suggestions.length);
+    } else if (event.key === "ArrowUp" && suggestions.length) {
+      event.preventDefault();
+      setSuggestionsOpen(true);
+      setActiveSuggestion((current) => current <= 0 ? suggestions.length - 1 : current - 1);
+    } else if (event.key === "Enter" && suggestionsOpen && suggestions.length) {
+      event.preventDefault();
+      selectFamily(suggestions[activeSuggestion >= 0 ? activeSuggestion : 0]);
+    } else if (event.key === "Escape") {
+      setSuggestionsOpen(false);
+      setActiveSuggestion(-1);
+    }
+  }
 
   function openFamily(family: Family) {
     const { displacement, fuel } = details(family);
@@ -89,13 +161,60 @@ export default function BrandEngineFamilies({ data, brand, brandSlug }: { data: 
           </div>
 
           <div className="mt-4 grid gap-3 sm:mt-5 sm:grid-cols-[minmax(0,1fr)_auto]">
-            <label className="relative block">
-              <span className="sr-only">Search {brand} engine codes</span>
+            <div ref={searchContainerRef} className="relative min-w-0">
+              <label htmlFor={`engine-family-search-${brandSlug}`} className="sr-only">Search {brand} engine codes or vehicles</label>
               <Icon name="search" className="pointer-events-none absolute left-3 top-1/2 h-4 w-4 -translate-y-1/2 text-white/45" />
-              <input value={search} onChange={(event) => setSearch(event.target.value)} placeholder="Search engine code or specification" className="w-full rounded-lg border border-white/15 bg-white/[0.08] py-2.5 pl-9 pr-3 text-sm text-white outline-none placeholder:text-white/45 focus:border-primary-400 focus:ring-2 focus:ring-primary-400/30" />
-            </label>
+              <input
+                id={`engine-family-search-${brandSlug}`}
+                type="search"
+                role="combobox"
+                aria-autocomplete="list"
+                aria-expanded={suggestionsOpen && Boolean(search.trim())}
+                aria-controls={suggestions.length ? `engine-family-search-options-${brandSlug}` : undefined}
+                aria-activedescendant={activeSuggestion >= 0 && activeSuggestion < suggestions.length ? `engine-family-search-option-${brandSlug}-${activeSuggestion}` : undefined}
+                autoComplete="off"
+                value={search}
+                onFocus={() => setSuggestionsOpen(Boolean(search.trim()))}
+                onChange={(event) => {
+                  setSearch(event.target.value);
+                  setSuggestionsOpen(true);
+                  setActiveSuggestion(-1);
+                }}
+                onKeyDown={handleSearchKeyDown}
+                placeholder="Search engine code or vehicle, e.g. N47 or 320d"
+                className="w-full rounded-lg border border-white/15 bg-white/[0.08] py-2.5 pl-9 pr-3 text-sm text-white outline-none placeholder:text-white/45 focus:border-primary-400 focus:ring-2 focus:ring-primary-400/30"
+              />
+              {suggestionsOpen && search.trim() && (
+                <div className="absolute inset-x-0 top-full z-30 mt-2 overflow-hidden rounded-xl border border-white/15 bg-[#0b1425] shadow-[0_18px_45px_rgba(0,0,0,0.45)]">
+                  {suggestions.length ? (
+                    <ul id={`engine-family-search-options-${brandSlug}`} role="listbox" aria-label={`${brand} engine family suggestions`} className="max-h-80 overflow-y-auto p-1.5">
+                      {suggestions.map((family, index) => (
+                        <li
+                          key={family.code}
+                          id={`engine-family-search-option-${brandSlug}-${index}`}
+                          role="option"
+                          aria-selected={activeSuggestion === index}
+                          onMouseEnter={() => setActiveSuggestion(index)}
+                          onMouseDown={(event) => event.preventDefault()}
+                          onClick={() => selectFamily(family)}
+                          className={`flex cursor-pointer items-center justify-between gap-3 rounded-lg px-3 py-2.5 text-left transition ${activeSuggestion === index ? "bg-white/10" : "hover:bg-white/[0.06]"}`}
+                        >
+                          <span className="min-w-0">
+                            <span className="block truncate text-[13px] font-extrabold text-white">{family.code}</span>
+                            <span className="mt-0.5 block truncate text-[11px] text-white/60">{family.spec}</span>
+                          </span>
+                          <span className="shrink-0 text-[10px] font-semibold text-primary-300">{family.href ? "View family" : "Get a quote"}</span>
+                        </li>
+                      ))}
+                    </ul>
+                  ) : (
+                    <p role="status" className="px-4 py-3 text-[12px] text-white/65">No matching engine family or vehicle. Try another code or model.</p>
+                  )}
+                </div>
+              )}
+            </div>
             <div className="flex flex-nowrap gap-1.5 overflow-hidden sm:flex-wrap sm:gap-2" role="tablist" aria-label={`${brand} engine family filters`}>
-              {filters.map((item) => <button key={item} type="button" role="tab" aria-selected={filter === item} onClick={() => setFilter(item)} className={`min-w-0 flex-1 rounded-lg border px-1.5 py-2 text-[9px] font-bold transition sm:flex-none sm:px-3.5 sm:text-[12px] ${filter === item ? "border-primary-500 bg-primary-600 text-white" : "border-white/25 bg-white/[0.04] text-white/75 hover:border-primary-400 hover:text-white"}`}><span className="sm:hidden">{filterLabel(item)}</span><span className="hidden sm:inline">{item}</span></button>)}
+              {filters.map((item) => <button key={item} type="button" role="tab" aria-selected={filter === item} onClick={() => { setFilter(item); setActiveSuggestion(-1); }} className={`min-w-0 flex-1 rounded-lg border px-1.5 py-2 text-[9px] font-bold transition sm:flex-none sm:px-3.5 sm:text-[12px] ${filter === item ? "border-primary-500 bg-primary-600 text-white" : "border-white/25 bg-white/[0.04] text-white/75 hover:border-primary-400 hover:text-white"}`}><span className="sm:hidden">{filterLabel(item)}</span><span className="hidden sm:inline">{item}</span></button>)}
             </div>
           </div>
 
@@ -104,13 +223,13 @@ export default function BrandEngineFamilies({ data, brand, brandSlug }: { data: 
               {displayFamilies.map((family, index) => {
                 const id = `brand-family-${brandSlug}-${family.code.replace(/[^a-z0-9]+/gi, "-").toLowerCase()}`;
                 return (
-                  <div key={family.code} role="listitem" className={index >= 4 ? "lg:hidden" : ""}>
+                  <div key={family.code} role="listitem" className={!search.trim() && index >= 4 ? "lg:hidden" : ""}>
                     <FamilyCard id={id} family={family} brand={brand} onOpen={() => openFamily(family)} />
                   </div>
                 );
               })}
             </div>
-          ) : <div className="mt-4 rounded-xl border border-dashed border-white/20 px-4 py-8 text-center text-[13px] text-white/65 sm:mt-5">No engine families match this search and filter. Clear the search to restore the featured families.</div>}
+          ) : <div className="mt-4 rounded-xl border border-dashed border-white/20 px-4 py-8 text-center text-[13px] text-white/65 sm:mt-5">No engine families or vehicle applications match this search and filter. Try another code or vehicle.</div>}
           <p className="mt-4 text-[11px] leading-relaxed text-white/60 sm:mt-5">{data.description} Engine family alone does not confirm fitment. Your supplier checks the exact specification before purchase.</p>
         </div>
       </div>

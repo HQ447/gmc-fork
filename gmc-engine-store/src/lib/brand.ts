@@ -206,14 +206,37 @@ export function getBrandData(slug: string): BrandPageData | undefined {
   const priced = resolveBrandPrices(resolvedImages, String(resolvedImages.hero?.brand ?? slug)) as AnyRecord;
   const families = Array.isArray(priced.engineFamilies?.families) ? priced.engineFamilies.families as AnyRecord[] : [];
   const hubs = brandHubs(slug);
+  const hubPages = hubPage as Record<string, AnyRecord>;
+  const hubSearchTerms = (href: string) => {
+    const routeParts = href.split(/[?#]/, 1)[0].split("/").filter(Boolean);
+    const hubSlug = routeParts[routeParts.length - 1] ?? "";
+    const hub = hubPages[hubSlug];
+    if (!hub) return [] as string[];
+    const unitTerms = (Array.isArray(hub.applications?.units) ? hub.applications.units : [])
+      .flatMap((unit: AnyRecord) => [unit.title, unit.subtitle, unit.price]);
+    const compatibilityTerms = (Array.isArray(hub.compatibility?.rows) ? hub.compatibility.rows : [])
+      .flatMap((row: AnyRecord) => [row.model, row.chassis, row.years, row.application]);
+    const quickSpecTerms = (Array.isArray(hub.hero?.quickSpecs) ? hub.hero.quickSpecs : [])
+      .flatMap((item: AnyRecord) => [item.label, item.value]);
+    return [...new Set([
+      hub.hero?.brand,
+      hub.hero?.title,
+      hub.hero?.titleLead,
+      ...quickSpecTerms,
+      ...unitTerms,
+      ...compatibilityTerms,
+    ].filter((term): term is string => typeof term === "string" && term.trim().length > 0))];
+  };
   const represented = new Set<string>();
   const linkedFamilies = families.map((family) => {
     const hub = hubs.find((candidate) => compact(candidate.code) === compact(String(family.code ?? "")) || candidate.href === String(family.href ?? "").replace(/\/$/, ""));
-    if (!hub) return family;
+    if (!hub) return family.href ? { ...family, searchTerms: hubSearchTerms(String(family.href)) } : family;
     represented.add(hub.href);
-    return { ...family, href: hub.href };
+    return { ...family, href: hub.href, searchTerms: hubSearchTerms(hub.href) };
   });
-  const missingHubs = hubs.filter((hub) => !represented.has(hub.href));
+  const missingHubs = hubs
+    .filter((hub) => !represented.has(hub.href))
+    .map((hub) => ({ ...hub, searchTerms: hubSearchTerms(hub.href) }));
   return {
     ...priced,
     engineFamilies: {

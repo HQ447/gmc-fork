@@ -8,7 +8,7 @@ import type { ListingReference } from "@/lib/listingRelationships";
 import { capitalizeTitleWords, formatEngineConditionText } from "@/lib/presentation";
 
 type Data = HubPageData["applications"];
-type Unit = Data["units"][number];
+type Unit = Data["units"][number] & { fallbackImage?: string };
 
 function imageKey(image: string, fallback: number) {
   const source = image.trim().replace(/\\/g, "/");
@@ -97,7 +97,7 @@ function displayUnitTitle(title: string, brandName: string, knownBrands: string[
 function UnitCard({ u, title, ctaText, fav, onFav }: { u: Unit; title: string; ctaText: string; fav: boolean; onFav: () => void }) {
   const recon = /reconditioned/i.test(u.condition);
   return (
-    <div className="group flex h-full flex-col rounded-xl border border-line dark:border-white/12 bg-white dark:bg-white/[0.03] p-2 pb-3 transition-all duration-300 hover:border-primary-400/70 hover:shadow-[0_0_0_1px_rgba(59,130,246,0.25),0_14px_36px_-14px_rgba(8,16,32,0.35)]">
+    <div className="group flex h-full min-w-0 flex-col overflow-hidden rounded-xl border border-line dark:border-white/12 bg-white dark:bg-white/[0.03] p-2 pb-3 transition-all duration-300 hover:border-primary-400/70 hover:shadow-[0_0_0_1px_rgba(59,130,246,0.25),0_14px_36px_-14px_rgba(8,16,32,0.35)]">
       {/* badge + heart float over the artwork instead of occupying their own row,
           so the full card width and height go to the engine */}
       <div className="relative z-10 -mb-6 flex items-start justify-between gap-2">
@@ -117,14 +117,25 @@ function UnitCard({ u, title, ctaText, fav, onFav }: { u: Unit; title: string; c
           of the engine runs into the pill */}
       <div className="relative -mx-2 h-[168px] pt-9 sm:h-[186px] lg:h-[110px] lg:pt-7">
         {/* eslint-disable-next-line @next/next/no-img-element */}
-        <img src={u.image} alt={u.title} draggable={false} className="h-full w-full object-contain" />
+        <img
+          src={u.image}
+          alt={u.title}
+          draggable={false}
+          className="h-full w-full object-contain"
+          onError={(event) => {
+            const image = event.currentTarget;
+            const fallback = u.fallbackImage;
+            if (fallback && image.getAttribute("src") !== fallback) image.src = fallback;
+            else image.hidden = true;
+          }}
+        />
       </div>
 
       <div className="mt-1 flex flex-1 flex-col text-center lg:text-left">
-        <p className="text-[16px] font-bold leading-tight text-ink-900 dark:text-white lg:text-[15px]">{title}</p>
-        <p className="mt-1 text-[12px] leading-snug text-ink-500 dark:text-white/60 lg:text-[11.5px]">{u.subtitle}</p>
-        <p className="mt-auto pt-2 text-[21px] font-extrabold leading-none text-ink-900 dark:text-white lg:text-[20px]">{u.price}</p>
-        <Link href={u.href} className="mt-2 inline-flex items-center justify-center gap-1.5 text-[13px] font-bold text-primary-600 hover:text-primary-500 dark:text-primary-400 lg:justify-start lg:text-[13px]">
+        <p className="min-w-0 break-words text-[16px] font-bold leading-tight text-ink-900 dark:text-white [overflow-wrap:anywhere] lg:text-[15px]">{title}</p>
+        {u.subtitle && <p className="mt-1 min-w-0 break-words text-[12px] leading-snug text-ink-500 dark:text-white/60 [overflow-wrap:anywhere] lg:text-[11.5px]">{u.subtitle}</p>}
+        {u.price && <p className="mt-auto pt-2 text-[21px] font-extrabold leading-none text-ink-900 dark:text-white lg:text-[20px]">{u.price}</p>}
+        <Link href={u.href} className={`${u.price ? "mt-2" : "mt-auto"} pt-2 inline-flex items-center justify-center gap-1.5 text-[13px] font-bold text-primary-600 hover:text-primary-500 dark:text-primary-400 lg:justify-start lg:text-[13px]`}>
           {ctaText}
           <Icon name="arrow-right" className="h-4 w-4" />
         </Link>
