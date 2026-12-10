@@ -5,11 +5,13 @@ import hubPage from "@/data/hubPage.json";
 import listingPage from "@/data/listingPage.json";
 import modelPage from "@/data/modelPage.json";
 import { listingFoldersForEngine } from "@/lib/links";
+import { engineHubHref } from "@/lib/engineRoutes";
 
 export type ListingReference = {
   engineSlug: string;
   applicationSlug: string;
   href: string;
+  brandName?: string;
   engineCode: string;
   condition: string;
   title: string;
@@ -57,6 +59,7 @@ function readListings(): ListingReference[] {
             engineSlug,
             applicationSlug,
             href: `/engines/${engineSlug}/${applicationSlug}`,
+            brandName: String(data.brandName ?? "").trim() || undefined,
             engineCode: String(data.engineCode ?? engineSlug).toUpperCase(),
             condition: String(data.condition ?? "used"),
             title: String(data.hero?.title ?? fitments[0] ?? applicationSlug),
@@ -80,6 +83,7 @@ function readListings(): ListingReference[] {
       engineSlug: data.engineSlug,
       applicationSlug: data.applicationSlug,
       href: `/engines/${data.engineSlug}/${data.applicationSlug}`,
+      brandName: String(data.brandName ?? "").trim() || undefined,
       engineCode: String(data.hero?.specCards?.find((card: any) => /engine code/i.test(card.label))?.value ?? data.engineSlug).toUpperCase(),
       condition: "used",
       title: String(data.hero?.title ?? fitments[0] ?? data.applicationSlug),
@@ -325,7 +329,7 @@ export function brandHubs(brandSlug: string): { code: string; spec: string; href
     const sameBrand = brand === hubBrand || (brand === "mercedesbenz" && hubBrand === "mercedes") || (brand === "volkswagen" && hubBrand === "vw");
     if (!sameBrand) continue;
     const specs = (hub.hero?.quickSpecs ?? []).map((item: any) => `${item.value} ${item.label.toLowerCase()}`);
-    out.push({ code: String(slug).toUpperCase(), spec: specs.join(" · ") || "Engine family · view compatible applications", href: `/engines/${slug}`, image: hub.hero?.heroImage });
+    out.push({ code: String(slug).toUpperCase(), spec: specs.join(" · ") || "Engine family · view compatible applications", href: engineHubHref(slug), image: hub.hero?.heroImage });
   }
   return out;
 }

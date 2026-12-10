@@ -21,7 +21,7 @@ export function ModelThemeToggle() {
   }, []);
 
   const toggleTheme = () => {
-    const next = !isDark;
+    const next = !document.documentElement.classList.contains("dark");
     window.localStorage.setItem("gmc-model-theme", next ? "dark" : "light");
     document.documentElement.classList.toggle("dark", next);
     setIsDark(next);

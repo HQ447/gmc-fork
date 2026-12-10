@@ -14,7 +14,7 @@ type Artwork = {
   engine?: ThemeArtwork;
   components?: ThemeArtwork;
   delivery?: ThemeArtwork;
-  returns?: ThemeArtwork;
+  returns?: ThemeArtwork | null;
 };
 type SectionCopy = BuyingData["sections"][number];
 
@@ -192,10 +192,13 @@ function resolveHubSummary(data: HubBeforeYouOrderData): SummaryRow[] {
 }
 
 function LinkedCopy({ text, quoteHref = "#supplier-quote" }: { text: string; quoteHref?: string }) {
-  const pieces = text.split(/(full engine price guide|request a used or reconditioned engine quote|request quotes)/gi);
+  const pieces = text.split(/(full engine price guide|engine family table|request a used or reconditioned engine quote|request quotes)/gi);
   return <>{pieces.map((piece, index) => {
     if (/^full engine price guide$/i.test(piece)) {
       return <Link key={index} href="#engine-price-guide">{piece}</Link>;
+    }
+    if (/^engine family table$/i.test(piece)) {
+      return <Link key={index} href="#engine-family-table">{piece}</Link>;
     }
     if (/^(?:request quotes|request a used or reconditioned engine quote)$/i.test(piece)) {
       return <Link key={index} href={quoteHref}>{piece}</Link>;
@@ -251,7 +254,7 @@ export default function BrandBuyingSections(props: BuyingSectionsProps) {
   const [cost, ...rightSections] = data.sections;
   const headingPrefix = `buying-${useId().replace(/:/g, "")}`;
   const displayTitle = capitalizeTitleWords(data.displayTitle.replace(/^Buying a (?=(?:Audi|MG)\b)/i, "Buying an "));
-  const sideArtwork: Array<ThemeArtwork | undefined> = [artwork.components, artwork.delivery, artwork.returns];
+  const sideArtwork: Array<ThemeArtwork | null | undefined> = [artwork.components, artwork.delivery, artwork.returns];
   const fallbackTypes = ["engine", "garage", "returns"] as const;
   const summaryText = brandData?.summaryGuide.summaryText;
   const guideFootnote = hubData?.footnote ?? brandData?.summaryGuide.footnote ?? "";
@@ -327,8 +330,8 @@ export default function BrandBuyingSections(props: BuyingSectionsProps) {
 
           <div className={styles.stack}>
             {rightSections.map((section, index) => (
-              <section className={`${styles.card} ${styles.side}`} key={section.heading} aria-labelledby={`${headingPrefix}-${index + 2}`}>
-                {sideArtwork[index]
+              <section className={`${styles.card} ${styles.side} ${sideArtwork[index] === null ? styles.sideNoArt : ""}`} key={section.heading} aria-labelledby={`${headingPrefix}-${index + 2}`}>
+                {sideArtwork[index] === null ? null : sideArtwork[index]
                   ? <ThemeArtworkImage source={sideArtwork[index]!} className={styles.sideArt} sizes="96px" />
                   : <span className={`${styles.sideArt} ${styles.fallbackArt}`} aria-hidden="true"><FallbackArtwork type={fallbackTypes[index]} /></span>}
                 <div className={styles.sideCopy}>

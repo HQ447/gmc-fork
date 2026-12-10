@@ -93,6 +93,46 @@
       "glow": "#6aa4ff",
       "glowBright": "#b3d6ff",
       "href": "/mitsubishi-engines"
+    },
+    {
+      "name": "Ford",
+      "logo": "/images/brands/logos/ford-logo-small.webp.webp",
+      "car": "/images/brands/Brandpage_car.png",
+      "engineCount": 17,
+      "caption": "21 model guides",
+      "glow": "#3b82f6",
+      "glowBright": "#93c5fd",
+      "href": "/ford-engines"
+    },
+    {
+      "name": "Kia",
+      "logo": "/images/brands/logos/kia-logo-small.webp.webp",
+      "car": "/images/brands/Brandpage_car.png",
+      "engineCount": 18,
+      "caption": "15 model guides",
+      "glow": "#e11d48",
+      "glowBright": "#fda4af",
+      "href": "/kia-engines"
+    },
+    {
+      "name": "Mazda",
+      "logo": "/images/brands/logos/mazda-logo-small.webp.webp",
+      "car": "/images/brands/Brandpage_car.png",
+      "engineCount": 15,
+      "caption": "13 model guides",
+      "glow": "#dc2626",
+      "glowBright": "#fca5a5",
+      "href": "/mazda-engines"
+    },
+    {
+      "name": "Škoda",
+      "logo": "/images/brands/logos/skoda-logo-small.webp.webp",
+      "car": "/images/brands/Brandpage_car.png",
+      "engineCount": 8,
+      "caption": "12 model guides",
+      "glow": "#16a34a",
+      "glowBright": "#86efac",
+      "href": "/skoda-engines"
     }
   ],
   "allBrandsCard": {

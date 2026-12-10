@@ -42,10 +42,10 @@ function ModelCard({ model }: { model: HomepageModel }) {
   return (
     <Link
       href={model.href}
-      className="group flex min-h-[84px] items-center gap-1.5 rounded-xl border border-line bg-white px-2.5 py-2 shadow-card transition hover:-translate-y-0.5 hover:border-primary-300 hover:shadow-card-hover sm:min-h-[92px] sm:gap-2 sm:px-4 sm:py-3 lg:min-h-[80px]"
+      className="group flex min-h-[84px] items-center gap-1.5 rounded-xl border border-line bg-white px-2.5 py-2 shadow-card transition hover:-translate-y-0.5 hover:border-primary-300 hover:shadow-card-hover dark:border-white/10 dark:bg-[#0b1528] dark:hover:border-primary-400/50 sm:min-h-[92px] sm:gap-2 sm:px-4 sm:py-3 lg:min-h-[80px]"
     >
       <span className="min-w-0 flex-1">
-        <h3 className="text-[12px] font-extrabold leading-tight text-ink-900 sm:text-[15px]">{model.name}</h3>
+        <h3 className="text-[12px] font-extrabold leading-tight text-ink-900 dark:text-white sm:text-[15px]">{model.name}</h3>
       </span>
       {/* eslint-disable-next-line @next/next/no-img-element */}
       <img src={model.image} alt={`${model.name} vehicle`} className="h-11 w-[43%] object-contain object-center sm:h-14 sm:w-[56%]" loading="lazy" />
@@ -65,19 +65,19 @@ export default function FindEngineForVehicleSection({ data }: { data: HomepageDi
   if (!selected) return null;
 
   return (
-    <section className="bg-[#f5f7fb] py-8 sm:py-10 lg:py-12" aria-labelledby="find-engine-heading">
+    <section className="bg-[#f5f7fb] py-8 dark:bg-[#0a1120] sm:py-10 lg:py-12" aria-labelledby="find-engine-heading">
       <div className="mx-auto max-w-content px-4 sm:px-6 lg:px-0">
         <div className="flex items-end justify-between gap-4">
           <div>
-            <h2 id="find-engine-heading" className="text-[24px] font-extrabold leading-[1.08] tracking-tight text-ink-900 sm:text-[30px] lg:text-[34px]">Find Replacement Engines For Your Vehicle</h2>
-            <p className="mt-1.5 text-[13px] text-ink-600 sm:text-[14px]">Browse By Manufacturer And Model To Explore Compatible Engine Applications.</p>
+            <h2 id="find-engine-heading" className="text-[24px] font-extrabold leading-[1.08] tracking-tight text-ink-900 dark:text-white sm:text-[30px] lg:text-[34px]">Find Replacement Engines For Your Vehicle</h2>
+            <p className="mt-1.5 text-[13px] text-ink-600 dark:text-white/80 sm:text-[14px]">Browse By Manufacturer And Model To Explore Compatible Engine Applications.</p>
           </div>
           <button
             type="button"
             onClick={() => setShowAdditional((value) => !value)}
             aria-expanded={showAdditional}
             aria-controls="additional-brand-links"
-            className="inline-flex shrink-0 items-center gap-2 pb-1 text-[13px] font-extrabold text-primary-700 hover:text-primary-600 sm:text-[14px]"
+            className="inline-flex shrink-0 items-center gap-2 pb-1 text-[13px] font-extrabold text-primary-700 hover:text-primary-600 dark:text-primary-300 dark:hover:text-primary-200 sm:text-[14px]"
           >
             Explore All Brands
             <Icon name={showAdditional ? "chevron-up" : "chevron-down"} className="h-5 w-5" />
@@ -93,7 +93,7 @@ export default function FindEngineForVehicleSection({ data }: { data: HomepageDi
                 type="button"
                 onClick={() => setSelectedSlug(brand.slug)}
                 aria-pressed={active}
-                className={`flex min-w-[178px] shrink-0 items-center justify-center gap-2 rounded-xl border px-3 py-3 text-[13px] font-bold transition sm:min-w-[205px] sm:text-[14px] lg:min-w-0 ${active ? "border-navy-950 bg-[#071a34] text-white shadow-lg" : "border-line bg-white text-ink-900 hover:border-primary-300 hover:shadow-card"}`}
+                className={`flex min-w-[178px] shrink-0 items-center justify-center gap-2 rounded-xl border px-3 py-3 text-[13px] font-bold transition sm:min-w-[205px] sm:text-[14px] lg:min-w-0 ${active ? "border-navy-950 bg-[#071a34] text-white shadow-lg dark:border-primary-400/60 dark:bg-[#16345b]" : "border-line bg-white text-ink-900 hover:border-primary-300 hover:shadow-card dark:border-white/10 dark:bg-[#0b1528] dark:text-white dark:hover:border-primary-400/50"}`}
               >
                 <BrandMark brand={brand} dark={active} />
                 <span className="truncate">{brand.name}</span>
@@ -107,7 +107,7 @@ export default function FindEngineForVehicleSection({ data }: { data: HomepageDi
               aria-label={showAdditional ? "Collapse Additional Brands" : "Expand Additional Brands"}
               aria-expanded={showAdditional}
               aria-controls="additional-brand-links"
-              className="flex min-w-[40px] shrink-0 items-center justify-center rounded-xl border border-line bg-white px-2 py-2 text-primary-700 transition hover:border-primary-300 hover:shadow-card sm:min-w-[44px] sm:px-2.5 lg:min-w-0 lg:px-1.5"
+              className="flex min-w-[40px] shrink-0 items-center justify-center rounded-xl border border-line bg-white px-2 py-2 text-primary-700 transition hover:border-primary-300 hover:shadow-card dark:border-white/10 dark:bg-[#0b1528] dark:text-primary-300 dark:hover:border-primary-400/50 sm:min-w-[44px] sm:px-2.5 lg:min-w-0 lg:px-1.5"
             >
               <Icon name={showAdditional ? "chevron-up" : "chevron-down"} className="h-4 w-4" />
             </button>
@@ -120,7 +120,7 @@ export default function FindEngineForVehicleSection({ data }: { data: HomepageDi
               <Link
                 key={brand.slug}
                 href={brand.href}
-                className="group flex min-w-0 items-center gap-2 rounded-lg border border-line bg-white px-3 py-2.5 text-left text-sm font-bold text-ink-800 transition hover:-translate-y-0.5 hover:border-primary-300 hover:text-primary-700 hover:shadow-card"
+                className="group flex min-w-0 items-center gap-2 rounded-lg border border-line bg-white px-3 py-2.5 text-left text-sm font-bold text-ink-800 transition hover:-translate-y-0.5 hover:border-primary-300 hover:text-primary-700 hover:shadow-card dark:border-white/10 dark:bg-[#0b1528] dark:text-white dark:hover:border-primary-400/50 dark:hover:text-primary-300"
               >
                 <BrandMark brand={brand} />
                 <span className="min-w-0 flex-1 truncate">{brand.name}</span>
@@ -154,9 +154,9 @@ export default function FindEngineForVehicleSection({ data }: { data: HomepageDi
               {models.map((model) => <ModelCard key={`${selected.slug}-${model.name}`} model={model} />)}
               <Link
                 href={selected.modelPageHref}
-                className="group col-span-2 flex min-h-[84px] items-center justify-between rounded-xl border border-line bg-white px-3 py-2 shadow-card transition hover:-translate-y-0.5 hover:border-primary-300 hover:shadow-card-hover sm:col-span-1 sm:min-h-[92px] sm:px-4 sm:py-3 lg:min-h-[80px]"
+                className="group col-span-2 flex min-h-[84px] items-center justify-between rounded-xl border border-line bg-white px-3 py-2 shadow-card transition hover:-translate-y-0.5 hover:border-primary-300 hover:shadow-card-hover dark:border-white/10 dark:bg-[#0b1528] dark:hover:border-primary-400/50 sm:col-span-1 sm:min-h-[92px] sm:px-4 sm:py-3 lg:min-h-[80px]"
               >
-                <h3 className="max-w-[150px] text-[13px] font-extrabold leading-tight text-ink-900 sm:text-[15px]">View All {selected.name} Models</h3>
+                <h3 className="max-w-[150px] text-[13px] font-extrabold leading-tight text-ink-900 dark:text-white sm:text-[15px]">View All {selected.name} Models</h3>
                 <Icon name="arrow-right" className="h-4 w-4 shrink-0 text-primary-600 transition group-hover:translate-x-0.5 sm:h-5 sm:w-5" />
               </Link>
             </div>

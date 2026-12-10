@@ -62,6 +62,9 @@
 @media(max-width:599px){.en-header-inner{gap:8px}.en-logo-copy strong{font-size:16px}.en-logo-copy span{display:none}.en-header .en-logo img{width:42px;height:29px}.en-header-actions{gap:6px}.en-search{width:min(160px,calc(100vw - 185px))}.en-search input{padding:9px 7px}.en-search button{padding:0 8px}.en-theme-toggle{width:36px;height:36px}}
 @media(max-width:599px){.en-cookie-dialog-inner{padding:20px}.en-cookie-actions button{flex:1 1 42%}}
 
+/* Let wheel and touch scrolling flow from engine lists to the menu and page. */
+.en-header .en-catalogue-scroll,.en-header .en-mobile-panel{overscroll-behavior-y:auto}
+
 /* Keep the global navigation above page heroes and give its controls clear icons. */
 .en-header{z-index:1000;isolation:isolate}
 .en-header .en-mega{z-index:1010}
@@ -82,8 +85,7 @@
 /* Tablet and phone navigation stays on one centered, horizontally scrollable row. */
 @media(max-width:1199px){
   .en-header-inner{flex-wrap:wrap;gap:8px 20px}
-  .en-primary{order:3;width:100%;flex:0 0 100%;justify-content:center;flex-wrap:nowrap;gap:clamp(12px,2.3vw,24px);overflow-x:auto;overflow-y:hidden;scrollbar-width:none;overscroll-behavior-x:contain;padding:0 2px}
-  .en-primary::-webkit-scrollbar{display:none}
+  .en-primary{order:3;width:100%;flex:0 0 100%;justify-content:center;flex-wrap:nowrap;gap:clamp(12px,2.3vw,24px);overflow-x:auto;overflow-y:hidden;overscroll-behavior-x:contain;padding:0 2px}
   .en-header-actions{margin-left:auto}
   .en-search{margin-left:0}
 }
@@ -108,10 +110,10 @@
 
 /* The global theme control also applies on routes outside the model shell. */
 html.dark body{background-color:#070c18;color:#e2e8f0}
-html.dark body .bg-white{background-color:#0b1226!important}
-html.dark body .bg-slate-50,html.dark body .bg-slate-100{background-color:#111827!important}
-html.dark body .text-ink-900,html.dark body .text-slate-900,html.dark body .text-slate-800,html.dark body .text-slate-700{color:#e2e8f0!important}
-html.dark body .border-line,html.dark body .border-slate-100,html.dark body .border-slate-200{border-color:#26364b!important}
+html.dark body .bg-white:not([class*="dark:bg-"]){background-color:#0b1226!important}
+html.dark body .bg-slate-50:not([class*="dark:bg-"]),html.dark body .bg-slate-100:not([class*="dark:bg-"]){background-color:#111827!important}
+html.dark body .text-ink-900:not([class*="dark:text-"]),html.dark body .text-slate-900:not([class*="dark:text-"]),html.dark body .text-slate-800:not([class*="dark:text-"]),html.dark body .text-slate-700:not([class*="dark:text-"]){color:#e2e8f0!important}
+html.dark body .border-line:not([class*="dark:border-"]),html.dark body .border-slate-100:not([class*="dark:border-"]),html.dark body .border-slate-200:not([class*="dark:border-"]){border-color:#26364b!important}
 
 /* Share one navigation tree on desktop and place it in an accessible drawer on phones. */
 .en-responsive-menu,.en-mobile-panel{display:contents}
@@ -180,3 +182,13 @@ html.dark body .border-line,html.dark body .border-slate-100,html.dark body .bor
   .en-mobile-panel .en-brand-grid li a,.en-mobile-panel .en-engine-grid li a{font-size:14px}
   .en-mobile-panel .en-engine-grid h3{font-size:17px}
 }
+
+/* Apply the compact dark scrollbar treatment to every scroll area in the navbar. */
+.en-header *{scrollbar-width:thin;scrollbar-color:rgba(148,163,184,.42) rgba(255,255,255,.04)}
+.en-header *::-webkit-scrollbar{width:5px;height:5px}
+.en-header *::-webkit-scrollbar-track{background:rgba(255,255,255,.035);border-radius:999px}
+.en-header *::-webkit-scrollbar-thumb{background:rgba(148,163,184,.4);border:1px solid #0d1425;border-radius:999px}
+.en-header *::-webkit-scrollbar-thumb:hover{background:rgba(191,219,254,.7)}
+.en-header .en-engine-list-scroll{height:386px;min-height:0;flex:0 0 386px;overflow-y:auto;overscroll-behavior-y:auto;touch-action:pan-y}
+.en-header .en-engine-brand-toggle{flex:none;color:#94a3b8}
+.en-header .en-engine-brand-summary:hover .en-engine-brand-toggle{color:#fff}

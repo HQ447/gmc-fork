@@ -1,4 +1,5 @@
 import metadataSource from "@/data/model-engine-family-metadata.json";
+import { engineHubHref } from "@/lib/engineRoutes";
 import { hubSlugs } from "@/lib/hub";
 import type { ModelPageData } from "@/lib/model";
 import type { ModelEngineApplication, ModelEngineCompatibilityData, ModelEngineFamily } from "@/lib/modelEngineCompatibility";
@@ -16,12 +17,12 @@ const badEngineRows = /no core engines|\(excluded\)/i;
 function localHubHref(href: string | undefined): string | null {
   if (!href) return null;
   const match = /^\/engines\/([a-z0-9-]+)\/?$/.exec(href);
-  return match && localHubRoutes.has(match[1].toLowerCase()) ? href : null;
+  return match && localHubRoutes.has(match[1].toLowerCase()) ? engineHubHref(match[1]) : null;
 }
 
 function hubHrefForCode(code: string): string | null {
   const slug = hubSlugsByEngineCode.get(code.toLowerCase().replace(/[^a-z0-9]/g, ""));
-  return slug ? `/engines/${slug}` : null;
+  return slug ? engineHubHref(slug) : null;
 }
 
 function parseYears(value: string | undefined) {

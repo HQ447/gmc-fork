@@ -42,8 +42,8 @@ function HowItWorksStep({ step, index }: { step: (typeof steps)[number]; index: 
           <img src={step.image} alt="" className="h-full w-full object-contain object-center lg:object-left" loading="lazy" />
         </div>
       </div>
-      <h3 className="mt-3 text-[17px] font-extrabold leading-tight tracking-tight text-ink-900 sm:text-[18px]">{step.title}</h3>
-      <p className="mt-1.5 text-[13px] leading-5 text-ink-700">{step.description}</p>
+      <h3 className="mt-3 text-[17px] font-extrabold leading-tight tracking-tight text-ink-900 dark:text-white sm:text-[18px]">{step.title}</h3>
+      <p className="mt-1.5 text-[13px] leading-5 text-ink-700 dark:text-white/80">{step.description}</p>
     </li>
   );
 }
@@ -52,10 +52,10 @@ export default function HowItWorksSection() {
   const { open } = useQuoteModal();
 
   return (
-    <section id="how-it-works" className="scroll-mt-24 bg-white py-8 sm:py-10 lg:py-12" aria-labelledby="how-it-works-heading">
+    <section id="how-it-works" className="scroll-mt-24 bg-white py-8 dark:bg-[#070c18] sm:py-10 lg:py-12" aria-labelledby="how-it-works-heading">
       <div className="mx-auto max-w-content px-4 sm:px-6 lg:px-0">
-        <p className="text-[13px] font-extrabold uppercase tracking-[0.12em] text-primary-600">How It Works</p>
-        <h2 id="how-it-works-heading" className="mt-2.5 max-w-4xl text-[24px] font-extrabold leading-[1.08] tracking-tight text-ink-900 sm:text-[30px] lg:text-[34px]">How To Find And Order Your Replacement Engine</h2>
+        <p className="text-[13px] font-extrabold uppercase tracking-[0.12em] text-primary-600 dark:text-primary-300">How It Works</p>
+        <h2 id="how-it-works-heading" className="mt-2.5 max-w-4xl text-[24px] font-extrabold leading-[1.08] tracking-tight text-ink-900 dark:text-white sm:text-[30px] lg:text-[34px]">How To Find And Order Your Replacement Engine</h2>
 
         <ol className="mt-7 grid gap-7 lg:grid-cols-3 lg:gap-6">
           {steps.map((step, index) => <HowItWorksStep key={step.number} step={step} index={index} />)}
@@ -70,8 +70,8 @@ export default function HowItWorksSection() {
             Request replacement engine quotes
             <Icon name="arrow-right" className="h-5 w-5" />
           </button>
-          <span aria-hidden="true" className="hidden h-10 w-px bg-line sm:block" />
-          <p className="max-w-2xl text-[13px] leading-5 text-ink-700">Submitting an enquiry does not place an order. Any purchase or service agreement is made directly with the supplier.</p>
+          <span aria-hidden="true" className="hidden h-10 w-px bg-line dark:bg-white/20 sm:block" />
+          <p className="max-w-2xl text-[13px] leading-5 text-ink-700 dark:text-white/80">Submitting an enquiry does not place an order. Any purchase or service agreement is made directly with the supplier.</p>
         </div>
       </div>
     </section>

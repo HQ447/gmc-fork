@@ -7,8 +7,11 @@ import { EngineSearch } from './EngineSearch';
 import { ModelThemeToggle } from './ModelThemeToggle';
 import { ResponsiveNavigation } from './ResponsiveNavigation';
 import { BrandMenuList } from './BrandMenuList';
+import { EngineBrandCards } from './EngineBrandCards';
+import { getNavMenu } from '@/lib/navMenu';
 
 export function SiteHeader() {
+  const engineGroups = getNavMenu().engineGroups;
   return <header className="en-header">
     <a className="en-skip" href="#main-content">Skip to content</a>
     <div className="en-header-inner">
@@ -26,7 +29,7 @@ export function SiteHeader() {
           <div className="en-mega-title"><h2>Find An Engine Code</h2><Link prefetch={false} href="/engines">Browse all engine hubs →</Link></div>
           <p className="en-menu-note">Engine codes help narrow your search. Confirm exact compatibility with your supplier.</p>
           <CatalogueFilter label="Filter engine codes and families">
-            <div className="en-engine-grid">{catalogue.engineGroups.map(group => <section key={group.id} data-catalogue-group><h3>{group.label}</h3><ul>{group.engines.map(engine => <li key={engine.href}><Link data-catalogue-link data-search={`${engine.label} ${engine.aliases.join(' ')}`} prefetch={false} href={engine.href}>{engine.label}</Link></li>)}</ul></section>)}</div>
+            <EngineBrandCards groups={engineGroups} />
           </CatalogueFilter>
         </Disclosure>
         <Link href="/how-it-works">How it works</Link>

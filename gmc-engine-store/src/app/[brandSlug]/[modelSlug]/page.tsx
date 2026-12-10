@@ -8,13 +8,12 @@ import ModelEngineFitted from "@/components/model/ModelEngineFitted";
 import ModelCompatibleListings from "@/components/model/ModelCompatibleListings";
 import ModelPriceGuide from "@/components/model/ModelPriceGuide";
 import Bmw1SeriesEngineCompatibility from "@/components/model/Bmw1SeriesEngineCompatibility";
-import Bmw1SeriesPriceGuide from "@/components/model/Bmw1SeriesPriceGuide";
 import Bmw1SeriesBeforeYouBuy from "@/components/model/Bmw1SeriesBeforeYouBuy";
 import ModelBeforeYouBuy from "@/components/model/ModelBeforeYouBuy";
 import ModelUsedGenerations from "@/components/model/ModelUsedGenerations";
 import ModelFaqs from "@/components/model/ModelFaqs";
-import ModelRelated from "@/components/model/ModelRelated";
 import ModelCta from "@/components/model/ModelCta";
+import type { QuoteOptions } from "@/components/quote/QuoteForm";
 import PageJsonLd from "@/components/PageJsonLd";
 import { getModelData, modelSlugs } from "@/lib/model";
 import { buildModelFittedEngineData } from "@/lib/modelFittedEngineData";
@@ -54,10 +53,21 @@ export default function ModelPage({ params }: { params: Params }) {
     rows: withModelEngineRowLinks(data.engineTable.rows, compatibleListings),
   };
   const sourceSchema = (data as typeof data & { schema?: string | Record<string, unknown> }).schema;
-  const faqs = isBmw1Series ? applyBmw1SeriesFaqPatches(data.faqs) : data.faqs;
+  const patchedFaqs = isBmw1Series ? applyBmw1SeriesFaqPatches(data.faqs) : data.faqs;
+  const faqs = isBmw1Series
+    ? { ...patchedFaqs, items: patchedFaqs.items.filter((_item, index) => [0, 1, 2, 4].includes(index)) }
+    : patchedFaqs;
   const schema = isBmw1Series && sourceSchema
     ? buildBmw1SeriesSchema(sourceSchema, faqs.items)
     : sourceSchema;
+  const bmwQuoteOptions: QuoteOptions | undefined = isBmw1Series ? {
+    brand: "BMW",
+    heading: "Get Supplier Quotes For Your BMW 1 Series Engine",
+    note: "BMW 1 Series replacement engine enquiry. Confirm the generation, full engine code, exact specification and included components with your chosen supplier.",
+    requestService: true,
+    returnFocusId: "bmw1-series-model-quote",
+  } : undefined;
+  const faqFitmentOptions = bmwQuoteOptions ? { ...bmwQuoteOptions, returnFocusId: "bmw1-series-faq-fitment" } : undefined;
 
   return (
     <>
@@ -71,11 +81,9 @@ export default function ModelPage({ params }: { params: Params }) {
             : fittedEngineData
               ? <ModelEngineFitted data={fittedEngineData} brand={data.hero.brand} model={data.hero.model} subject={`${data.hero.brand} ${data.hero.model}`} />
               : <ModelEngineTable data={engineTable} />}
-          <ModelCompatibleListings brand={data.hero.brand} model={data.hero.model} listings={compatibleListings} />
-          {isBmw1Series
-            ? <Bmw1SeriesPriceGuide data={bmw1SeriesModelUpdate.priceGuide} compatibility={bmw1SeriesModelUpdate.compatibility} />
-            : <ModelPriceGuide data={data.priceGuide} />}
-          <ModelUsedGenerations usedVsRecon={data.usedVsRecon} generations={data.generations} />
+          <ModelCompatibleListings brand={data.hero.brand} model={data.hero.model} listings={compatibleListings} headerImage={isBmw1Series ? "/images/models/generic-compatibility-engine.png" : data.featured.engines[0]?.image} />
+          {!isBmw1Series && <ModelPriceGuide data={data.priceGuide} />}
+          {!isBmw1Series && <ModelUsedGenerations usedVsRecon={data.usedVsRecon} generations={data.generations} />}
           {isBmw1Series && (
             <Bmw1SeriesBeforeYouBuy
               data={bmw1SeriesModelUpdate.beforeYouOrder}
@@ -90,19 +98,14 @@ export default function ModelPage({ params }: { params: Params }) {
               subject={modelBeforeYouOrder.subject}
             />
           )}
-          <ModelFaqs data={faqs} />
-          <ModelRelated data={data.related} image={data.hero.carImage} imageLight={data.hero.carImageLight} />
-          <ModelCta
-            data={data.cta}
-            id={isBmw1Series || modelBeforeYouOrder ? "supplier-quote" : undefined}
-            quoteOptions={isBmw1Series ? {
-              brand: "BMW",
-              heading: "Get Supplier Quotes For Your BMW 1 Series Engine",
-              note: "BMW 1 Series replacement engine enquiry. Confirm the generation, full engine code, exact specification and included components with your chosen supplier.",
-              requestService: true,
-              returnFocusId: "bmw1-series-model-quote",
-            } : undefined}
+          <ModelFaqs
+            data={faqs}
+            related={data.related}
+            artwork={isBmw1Series ? "/images/models/bmw-front-faq-artwork.jpeg" : undefined}
+            fitmentOptions={faqFitmentOptions}
+            fitmentHeading={isBmw1Series ? "Find the right BMW 1 Series engine in under a minute" : undefined}
           />
+          {!isBmw1Series && <ModelCta data={data.cta} id={modelBeforeYouOrder ? "supplier-quote" : undefined} quoteOptions={bmwQuoteOptions} />}
         </main>
       </ModelThemeShell>
     </>

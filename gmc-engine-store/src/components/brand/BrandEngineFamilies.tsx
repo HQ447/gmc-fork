@@ -39,7 +39,7 @@ function FamilyCard({ family, brand, onOpen, id }: { family: Family; brand: stri
   const content = (
     <>
       <span className="relative z-10 min-w-0 pr-2">
-        <span className="block text-[24px] font-extrabold leading-none tracking-tight text-white">{family.code}</span>
+        <span className="block text-[19px] font-extrabold leading-tight tracking-tight text-white sm:text-[21px]">{family.code}</span>
         <span className="mt-2 block text-[12px] font-semibold text-white/85">{displacement} {fuel}</span>
         <span className="mt-5 inline-flex items-center gap-1.5 text-[11px] font-semibold text-primary-300">{family.href ? "Explore applications" : "Get engine quotes"} <Icon name="arrow-right" className="h-4 w-4 transition group-hover:translate-x-0.5" /></span>
       </span>

@@ -13,8 +13,8 @@ export function EngineSearch() {
     if (!event.currentTarget.contains(event.relatedTarget as Node | null)) setOpen(false);
   }} onKeyDown={(event) => { if (event.key === 'Escape') setOpen(false); }}>
     <form action="/search" method="get" role="search">
-      <label htmlFor={id} className="en-sr-only">Search engine codes, brands or models</label>
-      <input id={id} name="q" type="search" autoComplete="off" placeholder="Engine code or model" value={query} maxLength={120} onFocus={() => setOpen(true)} onChange={(event) => { setQuery(event.target.value); setOpen(true); }} />
+      <label htmlFor={id} className="en-sr-only">Search Engine Codes, Brands Or Models</label>
+      <input id={id} name="q" type="search" autoComplete="off" placeholder="Search Code Or Model" value={query} maxLength={120} onFocus={() => setOpen(true)} onChange={(event) => { setQuery(event.target.value); setOpen(true); }} />
       <button type="submit" aria-label="Search"><svg aria-hidden="true" viewBox="0 0 24 24" fill="none">
         <circle cx="10.8" cy="10.8" r="6.3" stroke="currentColor" strokeWidth="1.8" />
         <path d="m15.5 15.5 4 4" stroke="currentColor" strokeWidth="1.8" strokeLinecap="round" />

@@ -52,13 +52,13 @@ function ServiceOptionCard({ card }: { card: (typeof cards)[number] }) {
   const { open } = useQuoteModal();
 
   return (
-    <article className="flex h-full flex-col overflow-hidden rounded-xl border border-line bg-white shadow-card">
+    <article className="flex h-full flex-col overflow-hidden rounded-xl border border-line bg-white shadow-card dark:border-white/10 dark:bg-[#0b1528]">
       <ServiceImage card={card} />
       <div className="flex flex-1 flex-col p-4 sm:p-5">
-        <p className="text-[11px] font-extrabold uppercase tracking-[0.12em] text-primary-600">Service Option</p>
-        <h3 className="mt-2 text-[17px] font-extrabold leading-tight tracking-tight text-ink-900 sm:text-[18px]">{card.title}</h3>
-        <p className="mt-2 text-[13px] leading-5 text-ink-700">{card.description}</p>
-        <button type="button" onClick={() => open({ heading: card.cta, part: "Engine", requestService: true, service: card.service, note: `Preferred service: ${card.service}.` })} className="mt-auto inline-flex items-center gap-2 pt-4 text-left text-[13px] font-extrabold text-primary-700 hover:text-primary-500 focus-visible:outline-none focus-visible:ring-4 focus-visible:ring-primary-100">
+        <p className="text-[11px] font-extrabold uppercase tracking-[0.12em] text-primary-600 dark:text-primary-300">Service Option</p>
+        <h3 className="mt-2 text-[17px] font-extrabold leading-tight tracking-tight text-ink-900 dark:text-white sm:text-[18px]">{card.title}</h3>
+        <p className="mt-2 text-[13px] leading-5 text-ink-700 dark:text-white/80">{card.description}</p>
+        <button type="button" onClick={() => open({ heading: card.cta, part: "Engine", requestService: true, service: card.service, note: `Preferred service: ${card.service}.` })} className="mt-auto inline-flex items-center gap-2 pt-4 text-left text-[13px] font-extrabold text-primary-700 hover:text-primary-500 focus-visible:outline-none focus-visible:ring-4 focus-visible:ring-primary-100 dark:text-primary-300 dark:hover:text-primary-200">
           {card.cta}
           <Icon name="arrow-right" className="h-5 w-5" />
         </button>
@@ -69,14 +69,14 @@ function ServiceOptionCard({ card }: { card: (typeof cards)[number] }) {
 
 export default function BuyingEssentialsSection() {
   return (
-    <section id="buying-essentials" className="scroll-mt-24 bg-[#f4f7fb] py-8 sm:py-10 lg:py-12" aria-labelledby="buying-essentials-heading">
+    <section id="buying-essentials" className="scroll-mt-24 bg-[#f4f7fb] py-8 dark:bg-[#0a1120] sm:py-10 lg:py-12" aria-labelledby="buying-essentials-heading">
       <div className="mx-auto max-w-content px-4 sm:px-6 lg:px-0">
-        <p className="text-[13px] font-extrabold uppercase tracking-[0.12em] text-primary-600">Buying essentials</p>
-        <h2 id="buying-essentials-heading" className="mt-2.5 max-w-4xl text-[24px] font-extrabold leading-[1.08] tracking-tight text-ink-900 sm:text-[30px] lg:text-[34px]">Choose Supply-Only, Supply And Fit, Or An Engine Rebuild</h2>
+        <p className="text-[13px] font-extrabold uppercase tracking-[0.12em] text-primary-600 dark:text-primary-300">Buying essentials</p>
+        <h2 id="buying-essentials-heading" className="mt-2.5 max-w-4xl text-[24px] font-extrabold leading-[1.08] tracking-tight text-ink-900 dark:text-white sm:text-[30px] lg:text-[34px]">Choose Supply-Only, Supply And Fit, Or An Engine Rebuild</h2>
         <div className="mt-6 grid gap-4 lg:grid-cols-3">
           {cards.map((card) => <ServiceOptionCard key={card.title} card={card} />)}
         </div>
-        <p className="mt-4 text-[12px] leading-5 text-ink-700">Warranty, delivery, returns and refunds are determined by your chosen supplier. Confirm the applicable terms before purchasing or authorising work. Engined does not supply engines, carry out services or arbitrate disputes between buyers and suppliers.</p>
+        <p className="mt-4 text-[12px] leading-5 text-ink-700 dark:text-white/75">Warranty, delivery, returns and refunds are determined by your chosen supplier. Confirm the applicable terms before purchasing or authorising work. Engined does not supply engines, carry out services or arbitrate disputes between buyers and suppliers.</p>
       </div>
     </section>
   );

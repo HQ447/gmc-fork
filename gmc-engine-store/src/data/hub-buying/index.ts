@@ -1,4 +1,5 @@
 import type { HubBeforeYouOrderData } from "@/components/brand/BrandBuyingSections";
+import waveOneHubBuying from './waveOneHubBuying.json';
 import hubData0 from './1-0-mpi.json';
 import hubData1 from './1-3.json';
 import hubData2 from './1-3-cdti-multijet.json';
@@ -265,6 +266,7 @@ const hubBuyingDataBySlug: Record<string, HubBeforeYouOrderData> = {
   'vr6': hubData129 as HubBeforeYouOrderData,
   'w8': hubData130 as HubBeforeYouOrderData,
   'yd25ddti': hubData131 as HubBeforeYouOrderData,
+  ...(waveOneHubBuying as unknown as Record<string, HubBeforeYouOrderData>),
 };
 
 export default hubBuyingDataBySlug;

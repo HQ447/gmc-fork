@@ -53,27 +53,27 @@ export default function EngineBuyingFaqSection() {
   }, []);
 
   return (
-    <section id="faq" className="scroll-mt-24 bg-white py-8 sm:py-10 lg:py-12" aria-labelledby="engine-faq-heading">
+    <section id="faq" className="scroll-mt-24 bg-white py-8 dark:bg-[#070c18] sm:py-10 lg:py-12" aria-labelledby="engine-faq-heading">
       <div className="mx-auto max-w-content px-4 sm:px-6 lg:px-0">
         <div className="grid gap-6 lg:grid-cols-[.72fr_1.28fr] lg:gap-10">
           <div>
-            <span className="grid h-10 w-10 place-items-center rounded-full border-2 border-primary-500 text-primary-600"><Icon name="chat" className="h-6 w-6" /></span>
-            <h2 id="engine-faq-heading" className="mt-3 max-w-sm text-[24px] font-extrabold leading-[1.06] tracking-tight text-ink-900 sm:text-[30px]">Questions About Buying A Replacement Engine</h2>
-            <p className="mt-3 max-w-sm text-[13px] leading-5 text-ink-600">Understand the listing, the quote and who you buy from.</p>
+            <span className="grid h-10 w-10 place-items-center rounded-full border-2 border-primary-500 text-primary-600 dark:text-primary-300"><Icon name="chat" className="h-6 w-6" /></span>
+            <h2 id="engine-faq-heading" className="mt-3 max-w-sm text-[24px] font-extrabold leading-[1.06] tracking-tight text-ink-900 dark:text-white sm:text-[30px]">Questions About Buying A Replacement Engine</h2>
+            <p className="mt-3 max-w-sm text-[13px] leading-5 text-ink-600 dark:text-white/80">Understand the listing, the quote and who you buy from.</p>
           </div>
 
-          <div className="border-t border-line">
+          <div className="border-t border-line dark:border-white/15">
             {faqs.map((faq) => {
               const open = openId === faq.id;
               const buttonId = `${faq.id}-button`;
               const panelId = `${faq.id}-panel`;
               return (
-                <div id={faq.id} key={faq.id} className="scroll-mt-24 border-b border-line">
-                  <button id={buttonId} type="button" onClick={() => setOpenId(open ? "" : faq.id)} aria-expanded={open} aria-controls={panelId} className="flex min-h-[48px] w-full items-center justify-between gap-5 py-3 text-left text-[14px] font-extrabold leading-5 text-ink-900 focus-visible:outline-none focus-visible:ring-4 focus-visible:ring-primary-100 sm:text-[15px]">
+                <div id={faq.id} key={faq.id} className="scroll-mt-24 border-b border-line dark:border-white/15">
+                  <button id={buttonId} type="button" onClick={() => setOpenId(open ? "" : faq.id)} aria-expanded={open} aria-controls={panelId} className="flex min-h-[48px] w-full items-center justify-between gap-5 py-3 text-left text-[14px] font-extrabold leading-5 text-ink-900 focus-visible:outline-none focus-visible:ring-4 focus-visible:ring-primary-100 dark:text-white sm:text-[15px]">
                     <span>{faq.question}</span>
-                    <span aria-hidden="true" className="grid h-5 w-5 shrink-0 place-items-center text-[22px] font-normal leading-none text-primary-600">{open ? "−" : "+"}</span>
+                    <span aria-hidden="true" className="grid h-5 w-5 shrink-0 place-items-center text-[22px] font-normal leading-none text-primary-600 dark:text-primary-300">{open ? "−" : "+"}</span>
                   </button>
-                  <div id={panelId} role="region" aria-labelledby={buttonId} hidden={!open} className="pb-3 pr-10 text-[13px] leading-5 text-ink-700">
+                  <div id={panelId} role="region" aria-labelledby={buttonId} hidden={!open} className="pb-3 pr-10 text-[13px] leading-5 text-ink-700 dark:text-white/80">
                     {faq.answer}
                   </div>
                 </div>

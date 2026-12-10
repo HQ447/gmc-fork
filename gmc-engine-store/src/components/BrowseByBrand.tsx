@@ -8,6 +8,10 @@ import { brandLogoForName } from "@/lib/brandLogos";
 
 type Brand = (typeof brands.brands)[number];
 
+function brandCaption(brand: Brand): string {
+  return (brand as Brand & { caption?: string }).caption ?? `${brand.engineCount} Engines`;
+}
+
 // Radiating, non-uniform illumination: brightest at the bottom-left, blue halo along the
 // bottom, medium on the sides, weakest at the top. Soft blends, no hard circular halos.
 function haze(glow: string, bright: string): string {
@@ -53,7 +57,7 @@ export default function BrowseByBrand({ data }: { data: typeof brands }) {
                     {/* eslint-disable-next-line @next/next/no-img-element */}
                     <img src={brandLogoForName(brand.name) || brand.logo} alt={`${brand.name} logo`} className="h-11 w-auto object-contain" />
                     <p className="mt-2.5 text-[13px] font-bold text-white text-center px-2 leading-tight">{brand.name}</p>
-                    <p className="mt-1 text-[11px] text-white/55">{brand.engineCount} Engines</p>
+                    <p className="mt-1 text-[11px] text-white/55">{brandCaption(brand)}</p>
                   </div>
                   {/* eslint-disable-next-line @next/next/no-img-element */}
                   <img src={brand.car} alt="" className="vehicle-cutout absolute bottom-7 left-0 w-full h-[84px] object-contain object-center" />
@@ -97,7 +101,7 @@ export default function BrowseByBrand({ data }: { data: typeof brands }) {
                   <img src={brandLogoForName(brand.name) || brand.logo} alt={`${brand.name} logo`} className="relative h-12 w-14 object-contain shrink-0" />
                   <div className="relative ml-3 min-w-0 max-w-[44%]">
                     <p className="text-[15px] font-bold text-white leading-tight">{brand.name}</p>
-                    <p className="text-[12px] text-white/55">{brand.engineCount} Engines</p>
+                    <p className="text-[12px] text-white/55">{brandCaption(brand)}</p>
                   </div>
                   <span className="absolute right-3.5 bottom-2.5 z-40 text-white group-hover:text-white transition-colors drop-shadow-[0_1px_3px_rgba(0,0,0,0.7)]">
                     <Icon name="arrow-right" className="w-4 h-4" />

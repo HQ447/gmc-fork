@@ -604,6 +604,33 @@ summary {
   line-height: 1.6;
 }
 
+html.dark .essential-page-copy .text-ink-700,
+html.dark .essential-page-copy .text-ink-600 {
+  color: #cbd5e1;
+}
+
+html.dark .essential-page-copy .text-ink-500,
+html.dark .essential-page-copy .text-ink-400 {
+  color: #aebed2;
+}
+
+html.dark .essential-page-copy .text-primary-700,
+html.dark .essential-page-copy .text-primary-600 {
+  color: #93c5fd;
+}
+
+html.dark .essential-page-copy .hover\:text-primary-900:hover {
+  color: #bfdbfe;
+}
+
+html.dark .essential-page-copy tbody tr:nth-child(odd) {
+  background-color: #0f1b2d;
+}
+
+html.dark .essential-page-copy tbody tr:nth-child(even) {
+  background-color: #142238;
+}
+
 @media (max-width: 639px) {
   .essential-page-copy p,
   .essential-page-copy li {

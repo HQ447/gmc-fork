@@ -3,6 +3,7 @@ import hubPage from "@/data/hubPage.json";
 import { brandLogoForName } from "@/lib/brandLogos";
 import { brandImageFor, engineImageFor, resolveBrandImages } from "@/lib/imageMapping";
 import { resolveHref, resolveLinks } from "@/lib/links";
+import { engineHubHref } from "@/lib/engineRoutes";
 
 const PRIMARY_BRAND_SLUGS = [
   "bmw-engines",
@@ -91,7 +92,7 @@ function engineFamilyRecord(slug: string, raw: JsonRecord): HomepageEngineFamily
     displacement: specValue(specs, "Displacement"),
     fuel: specValue(specs, "Fuel"),
     image: engineImageFor(slug, brand),
-    href: resolveHref(`/engines/${slug}`),
+    href: engineHubHref(slug),
   };
 }
 

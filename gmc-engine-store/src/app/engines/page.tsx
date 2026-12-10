@@ -1,6 +1,9 @@
 import type { Metadata } from "next";
 import Link from "next/link";
 import hubPage from "@/data/hubPage.json";
+import EngineCatalogueClient, { type EngineCatalogueBrand, type EngineCatalogueItem } from "@/components/EngineCatalogueClient";
+import { getNavMenu } from "@/lib/navMenu";
+import { engineHubHref } from "@/lib/engineRoutes";
 
 export const metadata: Metadata = {
   title: "All Engine Families | GMC Engine Store",
@@ -9,17 +12,26 @@ export const metadata: Metadata = {
 };
 
 export default function EnginesPage() {
-  const hubs = Object.entries(hubPage as Record<string, any>).sort(([, a], [, b]) => {
-    const left = `${a.hero.brand} ${a.engineSlug}`;
-    const right = `${b.hero.brand} ${b.engineSlug}`;
-    return left.localeCompare(right);
-  });
+  const menu = getNavMenu();
+  const brands: EngineCatalogueBrand[] = menu.engineGroups.map((group) => ({ id: group.id, name: group.label, logo: group.logo }));
+  const hubs: EngineCatalogueItem[] = Object.entries(hubPage as Record<string, any>).map(([slug, page]) => {
+    const brand = String(page.hero.brand ?? "");
+    const group = menu.engineGroups.find((item) => item.label === brand);
+    return {
+      slug,
+      code: slug.toUpperCase(),
+      brandId: group?.id ?? "",
+      brand,
+      description: String(page.hero.description ?? ""),
+      href: engineHubHref(slug),
+    };
+  }).sort((a, b) => `${a.brand} ${a.code}`.localeCompare(`${b.brand} ${b.code}`, undefined, { numeric: true }));
 
   return (
     <>
-      <main id="main-content" className="min-h-screen bg-[#f7f9fc]">
+      <main id="main-content" className="min-h-screen bg-[#f7f9fc] dark:bg-[#070c18]">
         <section className="navy-panel">
-          <div className="mx-auto max-w-content px-3 py-10 lg:px-0 lg:py-14">
+          <div className="mx-auto max-w-content px-3 pt-10 pb-4 lg:px-0 lg:pt-14 lg:pb-4">
             <nav aria-label="Breadcrumb" className="text-[12px] text-ink-400">
               <Link href="/" className="hover:text-white">Home</Link>
               <span className="mx-1.5 opacity-50">/</span>
@@ -33,21 +45,8 @@ export default function EnginesPage() {
           </div>
         </section>
 
-        <section className="mx-auto max-w-content px-3 py-8 lg:px-0 lg:py-12">
-          <div className="grid grid-cols-1 gap-4 sm:grid-cols-2 lg:grid-cols-3">
-            {hubs.map(([slug, page]) => (
-              <Link
-                key={slug}
-                href={`/engines/${slug}`}
-                className="group rounded-2xl border border-line bg-white p-5 shadow-card transition-all hover:-translate-y-0.5 hover:border-primary-300 hover:shadow-card-hover"
-              >
-                <p className="text-[11px] font-bold uppercase tracking-[0.16em] text-primary-600">{page.hero.brand}</p>
-                <h2 className="mt-2 text-[19px] font-extrabold text-ink-900 group-hover:text-primary-600">{slug.toUpperCase()}</h2>
-                <p className="mt-2 line-clamp-3 text-[13px] leading-relaxed text-ink-500">{page.hero.description}</p>
-                <span className="mt-4 inline-flex text-[12px] font-bold text-primary-600">View engine hub →</span>
-              </Link>
-            ))}
-          </div>
+        <section className="mx-auto max-w-content min-w-0 px-3 pt-2 pb-8 lg:px-0 lg:pt-2 lg:pb-12">
+          <EngineCatalogueClient brands={brands} engines={hubs} />
         </section>
       </main>
     </>

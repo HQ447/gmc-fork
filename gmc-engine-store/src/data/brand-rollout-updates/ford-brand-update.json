@@ -1,0 +1,342 @@
+{
+  "brand": "Ford",
+  "brandUrl": "/ford-engines",
+  "priceGuide": {
+    "heading": "Ford Replacement Engine Price Guide",
+    "intro": "Compare indicative engine-only starting prices for selected Ford engine families. Request a supplier quote for your exact vehicle and specification.",
+    "columns": [
+      "Engine family",
+      "Used from",
+      "Reconditioned from",
+      "Application note"
+    ],
+    "updated": "December 2026",
+    "rows": [
+      {
+        "id": "HUB-0036",
+        "engine": "EcoBlue 2.0",
+        "used": 850,
+        "reconditioned": 2225,
+        "href": "/engines/ecoblue-2-0",
+        "note": "Ford family guide; exact van/car assembly requires confirmation",
+        "stage": "live",
+        "status": "Approved"
+      },
+      {
+        "id": "HUB-0037",
+        "engine": "EcoBoost 1.0",
+        "used": 1050,
+        "reconditioned": 2500,
+        "href": "/engines/ecoboost-1-0",
+        "note": "Check exact engine code and application",
+        "stage": "live",
+        "status": "Approved"
+      },
+      {
+        "id": "EH041",
+        "engine": "DV6",
+        "used": null,
+        "reconditioned": null,
+        "href": "/engines/dv6",
+        "note": "Check exact engine code and application",
+        "stage": "live",
+        "status": "Request a quote"
+      },
+      {
+        "id": "HUB-0032",
+        "engine": "Duratorq 2.2",
+        "used": 1100,
+        "reconditioned": 2150,
+        "href": "/engines/duratorq-2-2",
+        "note": "Check exact engine code and application",
+        "stage": "live",
+        "status": "Approved"
+      },
+      {
+        "id": "HUB-0038",
+        "engine": "EcoBoost 1.5",
+        "used": 1375,
+        "reconditioned": 2700,
+        "href": "/engines/ecoboost-1-5",
+        "note": "Check exact engine code and application",
+        "stage": "live",
+        "status": "Approved"
+      },
+      {
+        "id": "HUB-0039",
+        "engine": "EcoBoost 1.6",
+        "used": 1225,
+        "reconditioned": 2400,
+        "href": "/engines/ecoboost-1-6",
+        "note": "Check exact engine code and application",
+        "stage": "live",
+        "status": "Approved"
+      },
+      {
+        "id": "HUB-0042",
+        "engine": "Ford Duratorq 1.8 TDCi",
+        "used": 700,
+        "reconditioned": 1475,
+        "href": null,
+        "note": "Check exact engine code and application",
+        "stage": "planned",
+        "status": "Approved"
+      },
+      {
+        "id": "GAP-H136",
+        "engine": "Ford 2.0 GTDi engine (dedicated hub not confirmed)",
+        "used": null,
+        "reconditioned": null,
+        "href": null,
+        "note": "Check exact engine code and application",
+        "stage": "planned",
+        "status": "Request a quote"
+      },
+      {
+        "id": "HUB-0034",
+        "engine": "Duratorq 3.2",
+        "used": 2200,
+        "reconditioned": 3600,
+        "href": "/engines/duratorq-3-2",
+        "note": "Check exact engine code and application",
+        "stage": "live",
+        "status": "Approved"
+      },
+      {
+        "id": "HUB-0099",
+        "engine": "PSA DV4",
+        "used": null,
+        "reconditioned": null,
+        "href": null,
+        "note": "Check exact engine code and application",
+        "stage": "planned",
+        "status": "Request a quote"
+      },
+      {
+        "id": "HUB-0199",
+        "engine": "Fiat FIRE",
+        "used": null,
+        "reconditioned": null,
+        "href": null,
+        "note": "Check exact engine code and application",
+        "stage": "planned",
+        "status": "Request a quote"
+      },
+      {
+        "id": "GAP-H115",
+        "engine": "DW12 2.2 HDi",
+        "used": null,
+        "reconditioned": null,
+        "href": null,
+        "note": "Check exact engine code and application",
+        "stage": "planned",
+        "status": "Request a quote"
+      },
+      {
+        "id": "HUB-0030",
+        "engine": "Coyote 5.0",
+        "used": 4650,
+        "reconditioned": 7000,
+        "href": "/engines/coyote-5-0",
+        "note": "Check exact engine code and application",
+        "stage": "live",
+        "status": "Approved"
+      },
+      {
+        "id": "EH114",
+        "engine": "PUMA-2-4-TDCI",
+        "used": null,
+        "reconditioned": null,
+        "href": "/engines/puma-2-4-tdci",
+        "note": "Check exact engine code and application",
+        "stage": "live",
+        "status": "Request a quote"
+      },
+      {
+        "id": "NEW-FORD-23-ECOBOOST",
+        "engine": "EcoBoost 2.3",
+        "used": null,
+        "reconditioned": null,
+        "href": "/engines/ford-ecoboost-2-3",
+        "note": "Mustang application; separate guide pending",
+        "stage": "live",
+        "status": "Request a quote"
+      },
+      {
+        "id": "NEW-FORD-ECOBLUE-15",
+        "engine": "EcoBlue 1.5",
+        "used": null,
+        "reconditioned": null,
+        "href": "/engines/ford-ecoblue-1-5",
+        "note": "Focus 1.5 diesel; distinct from EcoBlue 2.0",
+        "stage": "live",
+        "status": "Request a quote"
+      },
+      {
+        "id": "NEW-FORD-15-TDCI",
+        "engine": "1.5 TDCi",
+        "used": null,
+        "reconditioned": null,
+        "href": "/engines/ford-1-5-tdci",
+        "note": "Exact code, suffix and generation; distinct from later 1.5 EcoBlue",
+        "stage": "live",
+        "status": "Request a quote"
+      },
+      {
+        "id": "NEW-FORD-25-PHEV",
+        "engine": "Kuga 2.5 petrol PHEV",
+        "used": null,
+        "reconditioned": null,
+        "href": "/engines/ford-2-5-atkinson-phev",
+        "note": "PHEV assembly; do not reuse a standard 2.5 petrol guide",
+        "stage": "live",
+        "status": "Request a quote"
+      },
+      {
+        "id": "NEW-FORD-DURATEC-PETROL",
+        "engine": "Duratec petrol",
+        "used": null,
+        "reconditioned": null,
+        "href": null,
+        "note": "Resolve 1.1/1.25/1.6 and exact assembly before pricing",
+        "stage": "research",
+        "status": "Request a quote"
+      }
+    ],
+    "footnote": "Indicative engine-only starting guides for the stated price scope. Same-family reuse is not proof that complete engines interchange. Supplier confirms specification, total payable and delivery. Quote-only rows have no approved static guide for this application."
+  },
+  "beforeYouOrder": {
+    "label": "Before you order",
+    "sections": [
+      {
+        "heading": "How Much Does a Replacement Ford Engine Cost?",
+        "paragraphs": [
+          "These are indicative engine-only starting prices for selected applications. Compare the exact engine code and what is supplied before accepting a supplier quote."
+        ],
+        "after": [
+          "See the full Ford engine price guide above, then enter your registration or engine code to request a supplier quote."
+        ]
+      },
+      {
+        "heading": "What Components Come With a Replacement Ford Engine?",
+        "paragraphs": [
+          "A replacement Ford engine is typically supplied as a long block, with the cylinder block and cylinder head assembled. Used engines are removed from donor vehicles, often vehicles that were running before dismantling. This does not mean the engine has been independently tested. Donor mileage, service history and testing records may be incomplete or unavailable. Reconditioned engine preparation and testing also vary by supplier."
+        ],
+        "listLabel": "Not normally included in a long-block engine price:",
+        "items": [
+          "Turbocharger, where applicable",
+          "Fuel injectors and high-pressure fuel pump, where applicable",
+          "Ancillaries such as the alternator, starter motor and air-conditioning compressor",
+          "Fitting or installation labour"
+        ],
+        "after": [
+          "Your garage may be able to transfer suitable components from your original engine. Ask the supplier to confirm the exact components, condition, any available history and testing evidence, and the price of any additional parts before you buy."
+        ]
+      },
+      {
+        "heading": "Can I Have My Ford Engine Delivered to My Garage?",
+        "paragraphs": [
+          "Yes. You can request delivery directly to your garage or workshop, or another suitable UK address. Arrange delivery directly with your chosen supplier and confirm availability for your postcode.",
+          "Engines are usually transported on a pallet. Check that your garage or delivery address has suitable access and unloading arrangements. Agree delivery charges, timescales and unloading requirements with the supplier before you order."
+        ]
+      },
+      {
+        "heading": "Do I Need to Return My Old Ford Engine?",
+        "paragraphs": [
+          "Not necessarily. For a non-exchange engine purchase, you can normally keep your old engine. Some suppliers offer replacement engines on an exchange basis, which may require the old unit to be returned or an additional surcharge to be paid.",
+          "If you arrange fitting separately with a supplier or garage, confirm who will keep, return or dispose of your old engine. Check any collection charges, return requirements and refundable deposits before ordering.",
+          "Do not send your old engine to ENGINED; arrange any return or collection directly with your supplier."
+        ]
+      }
+    ],
+    "closingNote": "ENGINED connects buyers with independent UK engine suppliers. Purchases, warranty, delivery, returns and other terms are agreed directly with your chosen supplier, subject to applicable law.",
+    "displayTitle": "Buying a Ford engine – what to know before you enquire",
+    "intro": "Check guide pricing, included components, delivery arrangements and old-engine return terms before choosing a supplier.",
+    "summaryGuide": {
+      "rows": [
+        {
+          "id": "HUB-0036",
+          "label": "EcoBlue 2.0"
+        },
+        {
+          "id": "HUB-0037",
+          "label": "EcoBoost 1.0"
+        },
+        {
+          "id": "HUB-0032",
+          "label": "Duratorq 2.2"
+        },
+        {
+          "id": "HUB-0034",
+          "label": "Duratorq 3.2"
+        },
+        {
+          "id": "HUB-0030",
+          "label": "Coyote 5.0"
+        }
+      ],
+      "footnote": "Indicative engine-only starting prices for the selected engine families. These are not averages or confirmed offers. Final terms are agreed with the supplier."
+    }
+  },
+  "additionalFaqs": [
+    {
+      "question": "Does it cost anything to request Ford engine quotes?",
+      "answer": "No. An ENGINED enquiry is free for buyers and you are not obliged to purchase."
+    },
+    {
+      "question": "Can I enquire about a Ford model not listed?",
+      "answer": "Yes. Enter the registration or provide the model and engine details. A suitable supplier can confirm availability and quote for the correct unit."
+    }
+  ],
+  "heldRecords": [
+    {
+      "id": "EH041",
+      "reason": "Check exact engine code and application"
+    },
+    {
+      "id": "GAP-H136",
+      "reason": "Check exact engine code and application"
+    },
+    {
+      "id": "HUB-0099",
+      "reason": "Check exact engine code and application"
+    },
+    {
+      "id": "HUB-0199",
+      "reason": "Check exact engine code and application"
+    },
+    {
+      "id": "GAP-H115",
+      "reason": "Check exact engine code and application"
+    },
+    {
+      "id": "EH114",
+      "reason": "Check exact engine code and application"
+    },
+    {
+      "id": "NEW-FORD-23-ECOBOOST",
+      "reason": "Mustang application; separate guide pending"
+    },
+    {
+      "id": "NEW-FORD-ECOBLUE-15",
+      "reason": "Focus 1.5 diesel; distinct from EcoBlue 2.0"
+    },
+    {
+      "id": "NEW-FORD-15-TDCI",
+      "reason": "Exact code, suffix and generation; distinct from later 1.5 EcoBlue"
+    },
+    {
+      "id": "NEW-FORD-25-PHEV",
+      "reason": "PHEV assembly; do not reuse a standard 2.5 petrol guide"
+    },
+    {
+      "id": "NEW-FORD-DURATEC-PETROL",
+      "reason": "Resolve 1.1/1.25/1.6 and exact assembly before pricing"
+    },
+    {
+      "id": "EH042",
+      "reason": "Withheld from public Ford catalogue: Q011 proposal and erroneous Mondeo RHBA fitment"
+    }
+  ],
+  "waveOneSourceVersion": "Expansion staging V2; pricing lineage corrected"
+}

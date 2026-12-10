@@ -5,6 +5,7 @@ import modelPage from "@/data/modelPage.json";
 import hubPage from "@/data/hubPage.json";
 import listingPage from "@/data/listingPage.json";
 import { STATIC_FALLBACK, STATIC_PAGES, brandSlugFor } from "./slugs";
+import { engineForBrandRoute, engineHubHref, isEngineBrandSlug } from "@/lib/engineRoutes";
 
 /**
  * Internal link resolver: every internal link on the site goes somewhere real, never to a 404.
@@ -190,7 +191,7 @@ function resolveModel(brandSlug: string, model: string): string {
   if (byEngine.size) {
     const ranked = [...byEngine.entries()].sort((a, b) => b[1].length - a[1].length || a[0].localeCompare(b[0]));
     const withHub = ranked.find(([engine]) => hubs.has(engine.replace(/-recon$/, "")));
-    if (withHub) return `/engines/${withHub[0].replace(/-recon$/, "")}`;
+    if (withHub) return engineHubHref(withHub[0].replace(/-recon$/, ""));
     const [engine, apps] = ranked[0];
     return `/engines/${engine}/${apps.sort((a, b) => a.length - b.length)[0]}`;
   }
@@ -207,7 +208,7 @@ for (const key of hubs) {
 function resolveEngine(engine: string | undefined, app: string | undefined, context: string[]): string {
   if (!engine) return "/engines";
   const alias = hubAlias.get(engine);
-  if (alias && !app) return `/engines/${alias}`;
+  if (alias && !app) return engineHubHref(alias);
   // no page context (e.g. the home page): use the brand whose page lists this engine
   const brand = brandOfEngine(engine);
   const ctx = context.length ? context : brand ? listingPrefixes(brand) : [];
@@ -216,7 +217,7 @@ function resolveEngine(engine: string | undefined, app: string | undefined, cont
     const folders = foldersFor(base);
     if (hubs.has(base)) {
       const pick = hint.length ? bestListing(folders, hint, ctx) : null;
-      return pick && pick.score > 0 ? pick.href : `/engines/${base}`;
+      return pick && pick.score > 0 ? pick.href : engineHubHref(base);
     }
     const pick = folders.length ? bestListing(folders, hint, ctx) : null;
     if (pick) return pick.href;
@@ -232,8 +233,11 @@ export function pageExists(p: string): boolean {
   if (STATIC_PAGES.has(pathOnly)) return true;
   const seg = pathOnly.split("/").filter(Boolean);
   if (seg[0] === "engines") {
-    if (seg.length === 2) return hubs.has(seg[1]);
-    if (seg.length === 3) return (listings().get(seg[1]) ?? []).includes(seg[2]);
+    if (seg.length === 2) return false; // legacy engine hubs redirect to their brand route
+    if (seg.length === 3) {
+      if (isEngineBrandSlug(seg[1])) return Boolean(engineForBrandRoute(seg[1], seg[2]));
+      return (listings().get(seg[1]) ?? []).includes(seg[2]);
+    }
     return false;
   }
   if (seg.length === 1) return brands.has(seg[0]);
