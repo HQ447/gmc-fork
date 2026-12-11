@@ -437,6 +437,12 @@ export function modelImageFor(brand: string, modelSlug: string, modelName?: stri
   );
 }
 
+/** Resolve a vehicle image only when a matching project asset exists. */
+export function modelImageIfAvailable(brand: string, modelSlug: string, modelName?: string, variant: "default" | "hero" = "default"): string | undefined {
+  const image = findModelAsset(brand, modelSlug, modelName);
+  return image ? modelCutoutUrl(image, variant === "hero" ? "hero" : undefined) : undefined;
+}
+
 const MODEL_BRAND_ALIASES = Object.keys(MODEL_FOLDER_BY_BRAND).sort((a, b) => normalize(b).length - normalize(a).length);
 
 function hubUnitBrand(defaultBrand: string, text: string): string {

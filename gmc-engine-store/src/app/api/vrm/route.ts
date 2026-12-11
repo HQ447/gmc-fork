@@ -1,5 +1,7 @@
 // Server-side proxy for the vehicle-data (plate look-up) provider, so the API key never reaches the browser.
 // The key lives in the VRM_API_KEY environment variable (Vercel project settings / .env.local).
+import { modelImageIfAvailable } from "@/lib/imageMapping";
+
 const API_URL = "https://api.checkcardetails.co.uk/vehicledata/vehicleregistration";
 const WINDOW_MS = 10 * 60 * 1000;
 const MAX_PER_WINDOW = 30; // look-ups per IP per window (per server instance: a brake, not a guarantee)
@@ -56,14 +58,42 @@ export async function GET(request: Request) {
     });
     const data = await res.json().catch(() => ({}));
     if (!res.ok) return json({ message: data.message || "Please enter a valid UK registration number." }, res.status === 429 ? 429 : 404);
-    // pass on only what the site uses
+    const make = data.make || "";
+    const model = data.model || "";
+    const modelSlug = String(model).normalize("NFKD").replace(/[\u0300-\u036f]/g, "").toLowerCase().replace(/[^a-z0-9]+/g, "-").replace(/^-|-$/g, "");
+    const vehicleImage = make && model ? modelImageIfAvailable(String(make), modelSlug, String(model), "hero") ?? "" : "";
+    const optional = (...keys: string[]) => {
+      for (const field of keys) {
+        const value = data[field];
+        if (value != null && String(value).trim()) return String(value).trim();
+      }
+      return "";
+    };
+
+    // Return the vehicle facts used by the result card, omitting provider data that the UI does not need.
     return json({
-      make: data.make || "",
-      model: data.model || "",
+      make,
+      model,
       yearOfManufacture: data.yearOfManufacture || "",
       engineCapacity: data.engineCapacity || "",
       fuelType: data.fuelType || "",
       colour: data.colour || data.color || "",
+      engineDescription: optional("engineDescription", "engineSize"),
+      engineCode: optional("engineCode", "engineCodeDescription"),
+      bodyType: optional("bodyType", "vehicleType"),
+      transmission: optional("transmission", "gearbox"),
+      doors: optional("doors", "numberOfDoors"),
+      seats: optional("seats", "seatingCapacity", "numberOfSeats"),
+      registrationDate: optional("dateOfFirstRegistration", "monthOfFirstRegistration"),
+      co2Emissions: optional("co2Emissions", "co2"),
+      euroStatus: optional("euroStatus", "euro"),
+      motStatus: optional("motStatus"),
+      motExpiryDate: optional("motExpiryDate", "motExpiry"),
+      taxStatus: optional("taxStatus"),
+      taxDueDate: optional("taxDueDate"),
+      vehicleClass: optional("vehicleClass", "typeApproval"),
+      wheelplan: optional("wheelplan", "wheelPlan"),
+      vehicleImage,
     });
   } catch (err) {
     console.error("vrm lookup failed:", (err as Error).message);

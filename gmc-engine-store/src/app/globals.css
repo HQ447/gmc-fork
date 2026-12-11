@@ -67,6 +67,19 @@ summary {
   background: #2563eb;
 }
 
+.brand-selector-scroll {
+  scrollbar-width: thin;
+  scrollbar-color: #94a3b8 #e2e8f0;
+}
+.brand-selector-scroll::-webkit-scrollbar { height: 7px; }
+.brand-selector-scroll::-webkit-scrollbar-track { background: #e2e8f0; border-radius: 999px; }
+.brand-selector-scroll::-webkit-scrollbar-thumb { background: #94a3b8; border-radius: 999px; }
+.brand-selector-scroll::-webkit-scrollbar-thumb:hover { background: #64748b; }
+html.dark .brand-selector-scroll { scrollbar-color: rgba(148, 163, 184, .5) rgba(255, 255, 255, .06); }
+html.dark .brand-selector-scroll::-webkit-scrollbar-track { background: rgba(255, 255, 255, .06); }
+html.dark .brand-selector-scroll::-webkit-scrollbar-thumb { background: rgba(148, 163, 184, .5); }
+html.dark .brand-selector-scroll::-webkit-scrollbar-thumb:hover { background: rgba(203, 213, 225, .7); }
+
 /* ---- Hero dark background field ---- */
 .hero-bg {
   background: var(--hero-dark-bg);

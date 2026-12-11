@@ -62,7 +62,7 @@ function RegistrationForm() {
             value={rc.reg} onChange={rc.onChange} name="reg" autoComplete="off" aria-label="Vehicle registration"
             /* text-base on mobile: iOS Safari auto-zooms the viewport on focus for
                any input under 16px, which pans the page and clips the hero */
-            className="min-w-0 flex-1 bg-transparent px-3 py-1.5 text-base sm:text-sm font-semibold tracking-wide text-ink-900 outline-none placeholder:text-ink-400 dark:bg-[#ffcc00] dark:text-black dark:placeholder:text-black/60 lg:px-4 lg:text-[16px]"
+            className="min-w-0 flex-1 bg-transparent px-3 py-1.5 text-center text-base font-semibold tracking-wide text-ink-900 outline-none placeholder:text-center placeholder:text-ink-400 dark:bg-[#ffcc00] dark:text-black dark:placeholder:text-black/60 sm:text-left sm:text-sm lg:px-4 lg:text-center lg:text-[16px]"
           />
         </div>
 
@@ -110,11 +110,9 @@ export default function Hero({ cardHrefs }: { cardHrefs: Record<string, string> 
             </p>
 
             {/* Main heading */}
-            <h1 className="mt-1 text-[1.35rem] font-extrabold leading-[0.92] tracking-tight text-white sm:text-6xl lg:mt-4 lg:text-[4rem]">
+            <h1 className="mt-1 text-left text-[1.35rem] font-extrabold leading-[0.92] tracking-tight text-white sm:text-6xl lg:mt-4 lg:text-[4rem]">
               {hero.titleLine1}
-
-              <br />
-
+              {" "}
               <span className="text-primary-500">
                 {hero.titleHighlight}
               </span>

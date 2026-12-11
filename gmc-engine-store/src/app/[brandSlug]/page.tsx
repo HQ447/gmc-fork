@@ -31,7 +31,10 @@ const bmwBuyingArtwork = {
     light: "/images/brand-buying/shared/garage-light.jpg",
     dark: "/images/brand-buying/shared/garage-dark.jpg",
   },
-  returns: null,
+  returns: {
+    light: "/images/brand-buying/shared/returns-light.jpg",
+    dark: "/images/brand-buying/shared/returns-dark.jpg",
+  },
 };
 
 export function generateStaticParams() {

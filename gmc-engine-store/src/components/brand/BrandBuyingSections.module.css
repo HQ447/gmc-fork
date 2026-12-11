@@ -326,7 +326,7 @@
 .sideCopy { min-width: 0; }
 .sideCopy h2 { margin: 0 0 6px; font-size: clamp(15px, 1.25vw, 18px); }
 .sideCopy p,
-.sideCopy li { font-size: 14px; }
+.sideCopy li { font-size: 14px; overflow-wrap: normal; word-break: normal; }
 
 .disclaimer {
   display: flex;
@@ -430,7 +430,7 @@
     opacity: .2;
   }
   .layout { grid-template-columns: minmax(0, 1fr); }
-  .side { grid-template-columns: 82px minmax(0, 1fr); height: 148px; max-height: 148px; }
+  .side { grid-template-columns: 82px minmax(0, 1fr); height: auto; max-height: none; overflow: visible; align-items: start; }
   .sideNoArt { grid-template-columns: minmax(0, 1fr); }
   .section[data-buying-scope="hub"] .sideCopy h2 { font-size: calc(clamp(15px, 1.25vw, 18px) - 1px); }
 }
@@ -472,6 +472,9 @@
   .side { grid-template-columns: 58px minmax(0, 1fr); gap: 9px; }
   .sideCopy h2 { font-size: 16px; }
   .section[data-buying-scope="hub"] .sideCopy h2 { font-size: 15px; }
+  .side { align-items: start; }
+  .sideCopy p,
+  .sideCopy li { font-size: 13px; line-height: 1.4; }
   .disclaimer { align-items: flex-start; padding: 8px 9px; font-size: 12px; }
   .vehicleCell { gap: 5px; }
   .vehicleLogo { width: 20px; flex-basis: 20px; }

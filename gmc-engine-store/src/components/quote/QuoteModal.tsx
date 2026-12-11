@@ -2,6 +2,7 @@
 
 import { createContext, useCallback, useContext, useEffect, useMemo, useRef, useState } from "react";
 import type { ReactNode } from "react";
+import { createPortal } from "react-dom";
 import Icon from "../Icon";
 import QuoteForm from "./QuoteForm";
 import type { QuoteOptions } from "./QuoteForm";
@@ -49,15 +50,21 @@ function QuotePopup({ onClose, opts }: { onClose: () => void; opts: QuoteOptions
   }
 
   return (
-    <div className="relative max-h-[92dvh] overflow-y-auto rounded-2xl bg-white p-5 shadow-2xl sm:p-7">
-      <button type="button" onClick={onClose} aria-label="Close" className="absolute right-3 top-3 grid h-9 w-9 place-items-center rounded-full text-ink-500 hover:bg-[#eef1f6]">
-        <Icon name="x-circle" className="h-6 w-6" />
-      </button>
-
-      <h2 className="pr-8 text-[22px] font-extrabold leading-tight tracking-tight text-ink-900">{opts.heading || "Get Your Free Engine Quote"}</h2>
-      <p className="mb-4 mt-1 text-[13px] text-ink-500">Enter your registration and postcode, then tell us what you need so suitable suppliers can respond.</p>
-
-      <QuoteForm opts={opts} source="quote-popup" idPrefix="popup" />
+    <div className="relative max-h-[calc(100dvh-1rem)] overflow-y-auto overscroll-contain rounded-2xl border border-line bg-white text-ink-900 shadow-2xl dark:border-white/15 dark:bg-[#0b1226] dark:text-white sm:max-h-[94dvh]">
+      <div className="relative bg-[#06172e] px-5 pb-4 pt-5 text-white sm:px-8 sm:pb-5 sm:pt-6">
+        <button type="button" onClick={onClose} aria-label="Close" className="absolute right-3 top-3 grid h-9 w-9 place-items-center rounded-full text-white/80 hover:bg-white/10 hover:text-white sm:right-5 sm:top-5">
+          <Icon name="close" className="h-6 w-6" />
+        </button>
+        <h2 className="pr-10 text-[22px] font-extrabold leading-tight tracking-tight sm:text-[26px]">
+          {opts.heading || (opts.reg ? "Get My Vehicle Information" : "Get Your Free Engine Quote")}
+        </h2>
+        <p className="mt-2 max-w-3xl pr-6 text-[13px] leading-relaxed text-white/80 sm:text-[14px]">
+          Review the available vehicle details, then share your request with suitable UK engine suppliers.
+        </p>
+      </div>
+      <div className="p-4 sm:p-6">
+        <QuoteForm opts={opts} source="quote-popup" idPrefix="popup" />
+      </div>
     </div>
   );
 }
@@ -96,19 +103,19 @@ export default function QuoteModalProvider({ children }: { children: ReactNode }
   return (
     <QuoteModalContext.Provider value={value}>
       {children}
-      {opts && (
+      {opts && typeof document !== "undefined" && createPortal((
         <div
           role="dialog"
           aria-modal="true"
           aria-label="Get your free engine quote"
-          className="fixed inset-x-0 top-0 z-[100] flex h-dvh items-center justify-center bg-black/40 p-3 backdrop-blur-md"
+          className="fixed inset-0 z-[9999] flex h-dvh items-start justify-center overflow-y-auto bg-black/60 p-2 pt-3 backdrop-blur-md sm:items-center sm:p-5"
           onClick={close}
         >
-          <div className={`relative w-full ${opts.engine ? "max-w-4xl" : "max-w-lg sm:max-w-xl"}`} onClick={(e) => e.stopPropagation()}>
+          <div className="relative w-full max-w-4xl" onClick={(e) => e.stopPropagation()}>
             <QuotePopup onClose={close} opts={opts} />
           </div>
         </div>
-      )}
+      ), document.body)}
     </QuoteModalContext.Provider>
   );
 }

@@ -85,13 +85,22 @@ export default function BrandHero({ data, carImages = [] }: { data: HeroData; ca
         <nav aria-label="Breadcrumb" className="flex items-center gap-2 text-[11px] font-semibold text-white/55"><Link href="/" className="transition-colors hover:text-white">Home</Link><span aria-hidden>/</span><Link href="/brands" className="transition-colors hover:text-white">Brands</Link><span aria-hidden>/</span><span aria-current="page" className="text-white/85">{data.brand}</span></nav>
         <div className="mt-3 grid grid-cols-1 items-center gap-2 sm:mt-6 lg:mt-8 lg:grid-cols-5 lg:gap-0">
           <div className="relative z-10 lg:col-span-2 lg:-translate-y-6">
-            <h1 className="text-[30px] font-extrabold leading-[1.05] tracking-tight text-white sm:text-4xl lg:text-[46px]">{data.heading ? <span className="flex items-center gap-3 lg:gap-4"><img src={data.logo} alt="" draggable={false} className="h-11 w-11 object-contain drop-shadow-[0_4px_12px_rgba(0,0,0,0.5)] lg:h-[60px] lg:w-[60px]" /><span>{data.heading}</span></span> : <><span className="flex items-center gap-3 lg:gap-4"><img src={data.logo} alt={`${data.name} logo`} draggable={false} className="h-11 w-11 object-contain drop-shadow-[0_4px_12px_rgba(0,0,0,0.5)] lg:h-[60px] lg:w-[60px]" /><span>{data.name}</span></span><span className="mt-1 block">{data.title}</span></>}</h1>
-            <p className="mt-3 text-[22px] font-bold leading-tight text-primary-400 sm:text-[26px]">{data.highlight}</p>
+            <h1 className="text-[clamp(18px,5vw,30px)] font-extrabold leading-[1.08] tracking-tight text-white sm:text-4xl lg:text-[46px]">
+              <span className="flex min-w-0 items-center gap-2 sm:gap-3 lg:gap-4">
+                <img src={data.logo} alt="" draggable={false} className="h-9 w-9 shrink-0 object-contain drop-shadow-[0_4px_12px_rgba(0,0,0,0.5)] sm:h-11 sm:w-11 lg:h-[60px] lg:w-[60px]" />
+                <span className="min-w-0">
+                  <span className="lg:hidden">{data.heading || `${data.name} ${data.title}`}</span>
+                  <span className="hidden lg:block">{data.name}</span>
+                </span>
+              </span>
+              <span className="mt-1 hidden lg:block">{data.title}</span>
+              <span className="mt-1 block text-[clamp(18px,5vw,30px)] leading-[1.08] text-primary-400 sm:mt-2 sm:text-[26px] lg:text-[30px]">{data.highlight}</span>
+            </h1>
             <p className="mt-3 max-w-md text-[13px] leading-relaxed text-white/75 sm:text-[14px]">{data.description}</p>
-            <form id="reg-check" onSubmit={rc.onSubmit} className="mt-4 flex max-w-[560px] items-stretch overflow-hidden rounded-xl border border-line bg-white p-1 shadow-[0_18px_40px_-18px_rgba(8,16,32,0.45)] dark:min-h-[68px] dark:rounded-[10px] dark:border-[3px] dark:border-black dark:bg-[#ffcc00] dark:p-0 dark:shadow-none lg:mt-5">
-              <span className="flex shrink-0 items-center gap-1.5 rounded-lg border border-line px-2.5 dark:w-[58px] dark:flex-col dark:justify-center dark:gap-1 dark:self-stretch dark:rounded-none dark:border-0 dark:bg-[#0751a0] dark:px-1">
-                <UkFlag className="h-4 w-6 rounded-sm dark:h-5 dark:w-7" />
-                <span className="text-[12px] font-bold text-ink-700 dark:text-[16px] dark:leading-none dark:text-[#ffcc00]">{data.regCheck.countryFlag === "GB" ? "UK" : data.regCheck.countryFlag}</span>
+            <form id="reg-check" onSubmit={rc.onSubmit} className="mt-4 flex w-full max-w-[560px] items-stretch overflow-hidden rounded-xl border border-line bg-white p-1 shadow-[0_18px_40px_-18px_rgba(8,16,32,0.45)] dark:min-h-[46px] dark:rounded-[10px] dark:border-[3px] dark:border-black dark:bg-[#ffcc00] dark:p-0 dark:shadow-none sm:dark:min-h-[56px] lg:mt-5 lg:dark:min-h-[60px]">
+              <span className="flex shrink-0 items-center gap-1.5 rounded-lg border border-line px-2.5 dark:w-[54px] dark:flex-col dark:justify-center dark:gap-1 dark:self-stretch dark:rounded-none dark:border-0 dark:bg-[#0751a0] dark:px-1 sm:dark:w-[58px]">
+                <UkFlag className="h-4 w-6 rounded-sm dark:h-[14px] dark:w-[22px] sm:dark:h-4 sm:dark:w-6" />
+                <span className="text-[12px] font-bold text-ink-700 dark:text-[14px] dark:leading-none dark:text-[#ffcc00] sm:dark:text-[16px]">{data.regCheck.countryFlag === "GB" ? "UK" : data.regCheck.countryFlag}</span>
                 <Icon name="chevron-down" className="h-3.5 w-3.5 text-ink-500 dark:hidden" />
               </span>
               <label htmlFor="brand-hero-reg" className="sr-only">Vehicle registration</label>
@@ -103,12 +112,10 @@ export default function BrandHero({ data, carImages = [] }: { data: HeroData; ca
                 onChange={rc.onChange}
                 name="reg"
                 autoComplete="off"
-                className="min-w-0 flex-1 bg-transparent px-3 text-base font-semibold tracking-wide text-ink-900 outline-none placeholder:text-ink-400 dark:bg-[#ffcc00] dark:px-4 dark:text-[17px] dark:font-extrabold dark:text-black dark:placeholder:text-black/55 sm:text-[14px] lg:text-center lg:text-[24px] lg:placeholder:text-[24px] dark:lg:text-[24px] dark:lg:placeholder:text-[24px]"
+                className="min-w-0 flex-1 bg-transparent px-2 text-center text-[18px] font-semibold tracking-wide text-ink-900 outline-none placeholder:text-center placeholder:text-ink-400 dark:bg-[#ffcc00] dark:px-3 dark:text-[19px] dark:font-extrabold dark:text-black dark:placeholder:text-black/55 sm:px-3 sm:text-[16px] lg:text-[24px] lg:placeholder:text-[24px] dark:lg:text-[24px] dark:lg:placeholder:text-[24px]"
               />
-              <button type="submit" className="inline-flex shrink-0 items-center gap-2 rounded-lg bg-primary-600 px-4 py-2.5 text-[14px] font-bold text-white transition-colors hover:bg-primary-500 dark:rounded-none dark:bg-[#0751a0] dark:px-3 dark:text-white dark:hover:bg-[#0b63c0] sm:px-5">
-                <span className="sm:hidden">Find engine</span>
-                <span className="hidden sm:inline">{data.regCheck.buttonText}</span>
-                <Icon name="arrow-right" className="h-4 w-4" />
+              <button type="submit" className="inline-flex shrink-0 items-center justify-center whitespace-nowrap rounded-lg bg-primary-600 px-2.5 py-1.5 text-[12px] font-bold text-white transition-colors hover:bg-primary-500 dark:rounded-none dark:bg-[#0751a0] dark:px-2.5 dark:text-white dark:hover:bg-[#0b63c0] sm:px-5 sm:py-2.5 sm:text-[14px]">
+                Find My Engine
               </button>
             </form>
             <Link href="#shop-by-model" className="mt-4 inline-flex items-center gap-1.5 text-[12px] font-semibold text-white/70 transition-colors hover:text-white">{data.regCheck.helpText}<Icon name="chevron-right" className="h-3 w-3" /></Link>

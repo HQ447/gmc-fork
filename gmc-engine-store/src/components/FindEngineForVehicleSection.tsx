@@ -67,8 +67,8 @@ export default function FindEngineForVehicleSection({ data }: { data: HomepageDi
   return (
     <section className="bg-[#f5f7fb] py-8 dark:bg-[#0a1120] sm:py-10 lg:py-12" aria-labelledby="find-engine-heading">
       <div className="mx-auto max-w-content px-4 sm:px-6 lg:px-0">
-        <div className="flex items-end justify-between gap-4">
-          <div>
+        <div className="flex flex-col gap-3 sm:flex-row sm:items-end sm:justify-between sm:gap-4">
+          <div className="min-w-0 flex-1">
             <h2 id="find-engine-heading" className="text-[24px] font-extrabold leading-[1.08] tracking-tight text-ink-900 dark:text-white sm:text-[30px] lg:text-[34px]">Find Replacement Engines For Your Vehicle</h2>
             <p className="mt-1.5 text-[13px] text-ink-600 dark:text-white/80 sm:text-[14px]">Browse By Manufacturer And Model To Explore Compatible Engine Applications.</p>
           </div>
@@ -77,14 +77,14 @@ export default function FindEngineForVehicleSection({ data }: { data: HomepageDi
             onClick={() => setShowAdditional((value) => !value)}
             aria-expanded={showAdditional}
             aria-controls="additional-brand-links"
-            className="inline-flex shrink-0 items-center gap-2 pb-1 text-[13px] font-extrabold text-primary-700 hover:text-primary-600 dark:text-primary-300 dark:hover:text-primary-200 sm:text-[14px]"
+            className="inline-flex shrink-0 items-center gap-2 self-end pb-1 text-[13px] font-extrabold text-primary-700 hover:text-primary-600 dark:text-primary-300 dark:hover:text-primary-200 sm:text-[14px]"
           >
             Explore All Brands
             <Icon name={showAdditional ? "chevron-up" : "chevron-down"} className="h-5 w-5" />
           </button>
         </div>
 
-        <div className="mt-5 flex gap-2 overflow-x-auto pb-1 lg:mt-6 lg:grid lg:grid-cols-7 lg:overflow-visible">
+        <div className="brand-selector-scroll mt-5 flex gap-2 overflow-x-auto pb-2 lg:mt-6 lg:grid lg:grid-cols-7 lg:overflow-visible lg:pb-1">
           {primaryBrands.map((brand) => {
             const active = brand.slug === selected.slug;
             return (
@@ -154,9 +154,12 @@ export default function FindEngineForVehicleSection({ data }: { data: HomepageDi
               {models.map((model) => <ModelCard key={`${selected.slug}-${model.name}`} model={model} />)}
               <Link
                 href={selected.modelPageHref}
-                className="group col-span-2 flex min-h-[84px] items-center justify-between rounded-xl border border-line bg-white px-3 py-2 shadow-card transition hover:-translate-y-0.5 hover:border-primary-300 hover:shadow-card-hover dark:border-white/10 dark:bg-[#0b1528] dark:hover:border-primary-400/50 sm:col-span-1 sm:min-h-[92px] sm:px-4 sm:py-3 lg:min-h-[80px]"
+                className="group col-span-1 flex min-h-[84px] min-w-0 items-center justify-between rounded-xl border border-line bg-white px-3 py-2 shadow-card transition hover:-translate-y-0.5 hover:border-primary-300 hover:shadow-card-hover dark:border-white/10 dark:bg-[#0b1528] dark:hover:border-primary-400/50 sm:min-h-[92px] sm:px-4 sm:py-3 lg:min-h-[80px]"
               >
-                <h3 className="max-w-[150px] text-[13px] font-extrabold leading-tight text-ink-900 dark:text-white sm:text-[15px]">View All {selected.name} Models</h3>
+                <h3 className="min-w-0 whitespace-nowrap text-[13px] font-extrabold leading-tight text-ink-900 dark:text-white sm:text-[15px]">
+                  <span className="sm:hidden">View All</span>
+                  <span className="hidden sm:inline">View All {selected.name} Models</span>
+                </h3>
                 <Icon name="arrow-right" className="h-4 w-4 shrink-0 text-primary-600 transition group-hover:translate-x-0.5 sm:h-5 sm:w-5" />
               </Link>
             </div>

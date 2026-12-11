@@ -1,6 +1,6 @@
 "use client";
 
-import { useEffect, useState } from "react";
+import { useEffect, useRef, useState } from "react";
 import UkFlag from "../UkFlag";
 import Icon from "../Icon";
 import useLeadForm, { LeadStatus } from "./useLeadForm";
@@ -32,12 +32,28 @@ export type QuoteOptions = {
 };
 
 const FIELD =
-  "w-full rounded-lg border border-line bg-white px-3 py-2 text-base sm:text-sm text-ink-900 outline-none transition-colors placeholder:text-ink-400 focus:border-primary-500 focus:ring-2 focus:ring-primary-500/25";
+  "w-full rounded-lg border border-line bg-white px-3 py-2 text-base text-ink-900 outline-none transition-colors placeholder:text-ink-400 focus:border-primary-500 focus:ring-2 focus:ring-primary-500/25 dark:border-white/15 dark:bg-[#101b2c] dark:text-white dark:placeholder:text-white/45 sm:text-sm";
 
 const litres = (cc: string) => {
   const n = Number(cc);
   return n > 0 ? `${(n / 1000).toFixed(1)}L` : cc;
 };
+
+const engineCapacityLabel = (cc: string) => {
+  const value = Number(cc);
+  return value > 0 ? `${value.toLocaleString("en-GB")} cc (${litres(cc)})` : cc;
+};
+
+function RegistrationPlate({ value }: { value: string }) {
+  const registration = value.replace(/\s+/g, "").toUpperCase();
+  if (!registration) return null;
+  return (
+    <div aria-label={`Vehicle registration ${registration}`} className="inline-flex max-w-full items-stretch overflow-hidden rounded-md border-[3px] border-black bg-[#ffcc00] shadow-sm">
+      <span className="flex w-9 shrink-0 flex-col items-center justify-center gap-0.5 bg-[#0751a0] px-1 py-1 text-center text-[10px] font-extrabold leading-tight text-white"><UkFlag className="h-3.5 w-5 rounded-sm" /><span>GB</span></span>
+      <span className="min-w-0 flex-1 px-3 py-1 text-center text-[19px] font-extrabold uppercase tracking-[0.08em] text-black sm:text-[22px]">{registration}</span>
+    </div>
+  );
+}
 
 /**
  * The lead form: registration lookup, then contact details. Used by the site-wide quote popup and the
@@ -52,20 +68,28 @@ export default function QuoteForm({ opts = {}, source = "quote-popup", idPrefix 
   const [vehicle, setVehicle] = useState<VehicleDetails | null>(null);
   const [looking, setLooking] = useState(false);
   const [lookupError, setLookupError] = useState("");
+  const lastLookupRef = useRef("");
+  const lookupSequenceRef = useRef(0);
 
   async function lookup(plate: string) {
-    if (!plate.trim()) return;
+    const normalized = plate.replace(/\s+/g, "").toUpperCase();
+    if (!normalized || lastLookupRef.current === normalized) return;
+    lastLookupRef.current = normalized;
+    const sequence = ++lookupSequenceRef.current;
     setLooking(true);
     setLookupError("");
     try {
-      const v = await lookupVrm(plate);
+      const v = await lookupVrm(normalized);
+      if (sequence !== lookupSequenceRef.current) return;
       setVehicle(v);
       setReg(v.vrm);
     } catch (err) {
+      if (sequence !== lookupSequenceRef.current) return;
       setVehicle(null);
       setLookupError((err as Error).message || "Please enter a valid UK registration number.");
     } finally {
-      setLooking(false);
+      if (sequence === lookupSequenceRef.current) setLooking(false);
+      if (lastLookupRef.current === normalized) lastLookupRef.current = "";
     }
   }
 
@@ -77,17 +101,19 @@ export default function QuoteForm({ opts = {}, source = "quote-popup", idPrefix 
 
   // custom fields clear their own state when the form resets (after a successful send)
   function onReset() {
-    setReg("");
+    setReg(opts.reg || "");
     setEngineCode("");
     setService("");
     setVehicle(null);
     setLookupError("");
+    lastLookupRef.current = "";
+    lookupSequenceRef.current += 1;
   }
 
   const id = (n: string) => `${idPrefix}-${n}`;
 
   return (
-    <form onSubmit={lead.handleSubmit} onReset={onReset} className="space-y-3">
+    <form onSubmit={lead.handleSubmit} onReset={onReset} aria-busy={looking} className="space-y-3">
       {opts.engineCode ? (
         <div className="rounded-lg border border-primary-200 bg-[#f4f7fc] px-3 py-2.5">
           <label htmlFor={id("engine-code")} className="mb-1 block text-sm font-bold text-ink-900">Engine code</label>
@@ -101,44 +127,88 @@ export default function QuoteForm({ opts = {}, source = "quote-popup", idPrefix 
           />
           <p className="mt-1 text-[12px] text-ink-600">Engine code carried over from your supplier search.</p>
         </div>
-      ) : (
+      ) : !opts.reg && !vehicle ? (
         <div>
           <label htmlFor={id("reg")} className="mb-1 block text-sm font-bold text-ink-900">Vehicle registration</label>
-          <div className="flex items-stretch gap-2">
-            <span className="flex min-w-0 flex-1 items-stretch overflow-hidden rounded-lg border border-line bg-white">
-              <span className="flex shrink-0 items-center gap-1.5 border-r border-line bg-[#eef1f6] px-2.5">
-                <UkFlag className="h-4 w-6 rounded-sm" />
-                <span className="text-[11px] font-bold text-ink-700">UK</span>
-              </span>
-              <input
-                id={id("reg")}
-                type="text"
-                value={reg}
-                onChange={(e) => setReg(e.target.value.toUpperCase())}
-                autoComplete="off"
-                placeholder="e.g. AB12 CDE"
-                className="min-w-0 flex-1 bg-transparent px-3 py-2 text-base font-semibold tracking-wide text-ink-900 outline-none placeholder:text-ink-400 sm:text-sm"
-              />
+          <div className="flex min-h-[48px] min-w-0 items-stretch overflow-hidden rounded-lg border border-line bg-white dark:border-white/15 dark:bg-[#101b2c]">
+            <span className="flex shrink-0 items-center gap-1.5 border-r border-line bg-[#eef1f6] px-2.5 dark:border-white/10 dark:bg-white/5">
+              <UkFlag className="h-4 w-6 rounded-sm" />
+              <span className="text-[11px] font-bold text-ink-700 dark:text-white/75">UK</span>
             </span>
-            <button
-              type="button"
-              disabled={looking}
-              onClick={() => lookup(reg)}
-              className="shrink-0 rounded-lg bg-primary-600 px-4 text-sm font-bold text-white transition-colors hover:bg-primary-500 disabled:opacity-60"
-            >
-              {looking ? "Checking..." : "Look Up"}
-            </button>
+            <input
+              id={id("reg")}
+              type="text"
+              value={reg}
+              onChange={(e) => { setReg(e.target.value.toUpperCase()); setVehicle(null); setLookupError(""); }}
+              onBlur={() => { if (reg.trim()) void lookup(reg); }}
+              onKeyDown={(event) => { if (event.key === "Enter") { event.preventDefault(); void lookup(reg); } }}
+              autoComplete="off"
+              placeholder="ENTER REGISTRATION"
+              aria-describedby={id("reg-help")}
+              className="min-w-0 flex-1 bg-transparent px-3 py-2 text-center text-[17px] font-extrabold uppercase tracking-wide text-ink-900 outline-none placeholder:text-ink-400 dark:text-white dark:placeholder:text-white/45 sm:text-[18px]"
+            />
           </div>
-          {lookupError && <p role="alert" className="mt-1.5 text-[12.5px] font-semibold text-red-600">{lookupError}</p>}
+          <p id={id("reg-help")} className="mt-1 text-[11px] text-ink-500 dark:text-white/55">Vehicle details are checked when you leave this field or press Enter.</p>
+        </div>
+      ) : null}
+
+      {looking && !vehicle && (
+        <div role="status" aria-live="polite" className="flex flex-wrap items-center gap-3 rounded-xl border border-primary-200 bg-[#f4f7fc] p-3 dark:border-primary-400/25 dark:bg-[#101b2c]">
+          <RegistrationPlate value={reg} />
+          <p className="text-sm font-semibold text-ink-700 dark:text-white/80">Checking vehicle details…</p>
+        </div>
+      )}
+      {lookupError && !vehicle && (
+        <div role="alert" className="flex flex-wrap items-center gap-3 rounded-xl border border-red-200 bg-red-50 p-3 dark:border-red-400/25 dark:bg-red-950/25">
+          <RegistrationPlate value={reg} />
+          <p className="min-w-0 flex-1 text-[12.5px] font-semibold text-red-700 dark:text-red-300">{lookupError}</p>
         </div>
       )}
 
       {vehicle && (
-        <div className="rounded-lg border border-primary-200 bg-[#f4f7fc] px-3 py-2.5 text-[13px] text-ink-800">
-          <p className="font-bold text-ink-900">{[vehicle.make, vehicle.model].filter(Boolean).join(" ") || vehicle.vrm}</p>
-          <p className="mt-0.5 text-ink-500">
-            {[vehicle.year, vehicle.engineCapacity && litres(vehicle.engineCapacity), vehicle.fuelType, vehicle.colour].filter(Boolean).join(" · ")}
-          </p>
+        <div className="grid gap-4 rounded-xl border border-primary-200 bg-[#f4f7fc] p-3 text-[13px] text-ink-800 dark:border-primary-400/25 dark:bg-[#101b2c] sm:grid-cols-[minmax(150px,.8fr)_minmax(0,1.2fr)] sm:p-4">
+          <figure className="flex min-w-0 flex-col items-center justify-center gap-2">
+            {/* eslint-disable-next-line @next/next/no-img-element */}
+            <img
+              src={vehicle.vehicleImage || "/images/models/Modelpage_car.png"}
+              alt={vehicle.vehicleImage ? `${[vehicle.make, vehicle.model].filter(Boolean).join(" ")} vehicle` : "Vehicle image unavailable"}
+              onError={(event) => { event.currentTarget.src = "/images/models/Modelpage_car.png"; event.currentTarget.onerror = null; }}
+              className="h-[150px] w-full rounded-lg object-contain sm:h-[170px]"
+            />
+            {!vehicle.vehicleImage && <figcaption className="text-[11px] text-ink-500 dark:text-white/55">Vehicle image unavailable</figcaption>}
+          </figure>
+          <div className="min-w-0">
+            <RegistrationPlate value={vehicle.vrm || reg} />
+            <h3 className="mt-2 border-b border-line pb-2 text-[16px] font-extrabold uppercase leading-tight text-ink-900 dark:border-white/10 dark:text-white sm:text-[18px]">
+              {[vehicle.make, vehicle.model].filter(Boolean).join(" ") || "Vehicle details"}
+            </h3>
+            <dl className="mt-2 grid grid-cols-2 gap-x-3 gap-y-2">
+              {([
+                ["Year", vehicle.year],
+                ["Engine", [vehicle.engineDescription, vehicle.engineCode, vehicle.engineCapacity && engineCapacityLabel(vehicle.engineCapacity)].filter(Boolean).join(" · ")],
+                ["Fuel type", vehicle.fuelType],
+                ["Body type", vehicle.bodyType],
+                ["Transmission", vehicle.transmission],
+                ["Colour", vehicle.colour],
+                ["Doors", vehicle.doors],
+                ["Seats", vehicle.seats],
+                ["First registered", vehicle.registrationDate],
+                ["CO₂ emissions", vehicle.co2Emissions],
+                ["Euro status", vehicle.euroStatus],
+                ["MOT status", vehicle.motStatus],
+                ["MOT expiry", vehicle.motExpiryDate],
+                ["Tax status", vehicle.taxStatus],
+                ["Tax due", vehicle.taxDueDate],
+                ["Vehicle class", vehicle.vehicleClass],
+                ["Wheel plan", vehicle.wheelplan],
+              ] as Array<[string, string | undefined]>).filter(([, value]) => Boolean(value)).map(([label, value]) => (
+                <div key={label} className="min-w-0">
+                  <dt className="text-[10px] font-semibold uppercase tracking-wide text-ink-500 dark:text-white/55">{label}</dt>
+                  <dd className="break-words text-[12px] font-semibold leading-snug text-ink-900 dark:text-white sm:text-[13px]">{value}</dd>
+                </div>
+              ))}
+            </dl>
+          </div>
         </div>
       )}
 
@@ -205,7 +275,7 @@ export default function QuoteForm({ opts = {}, source = "quote-popup", idPrefix 
 
       <button
         type="submit"
-        disabled={lead.status === "loading"}
+        disabled={lead.status === "loading" || looking}
         className="inline-flex h-[46px] w-full items-center justify-center gap-2 rounded-xl bg-primary-600 text-[15px] font-bold text-white transition-colors hover:bg-primary-500 disabled:opacity-60"
       >
         {lead.status === "loading" ? "Sending..." : "Get My Free Quote"}

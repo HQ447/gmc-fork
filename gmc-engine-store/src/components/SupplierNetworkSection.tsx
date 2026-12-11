@@ -88,7 +88,7 @@ export default function SupplierNetworkSection() {
                     placeholder="REG HERE"
                     aria-label="Vehicle registration"
                     autoComplete="off"
-                    className="min-w-0 flex-1 bg-transparent px-3 py-1.5 text-base font-semibold tracking-wide text-ink-900 outline-none placeholder:text-ink-400 dark:bg-[#ffcc00] dark:text-black dark:placeholder:text-black/60 lg:px-4 lg:text-[16px]"
+                    className="min-w-0 flex-1 bg-transparent px-3 py-1.5 text-center text-base font-semibold tracking-wide text-ink-900 outline-none placeholder:text-center placeholder:text-ink-400 dark:bg-[#ffcc00] dark:text-black dark:placeholder:text-black/60 lg:px-4 lg:text-left lg:text-[16px]"
                   />
                 </div>
                 <button type="submit" className="inline-flex h-[46px] shrink-0 items-center justify-center gap-2 rounded-lg border border-transparent bg-white px-4 text-[15px] font-bold text-[#071a34] transition-all duration-200 ease-out hover:bg-primary-50 focus-visible:outline-none focus-visible:ring-4 focus-visible:ring-primary-200 dark:border-primary-400 dark:bg-primary-600 dark:text-white dark:hover:bg-primary-500 lg:h-[54px] lg:px-5 lg:text-[16px]">

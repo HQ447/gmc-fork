@@ -223,7 +223,7 @@ export default function BrandEngineFamilies({ data, brand, brandSlug }: { data: 
               {displayFamilies.map((family, index) => {
                 const id = `brand-family-${brandSlug}-${family.code.replace(/[^a-z0-9]+/gi, "-").toLowerCase()}`;
                 return (
-                  <div key={family.code} role="listitem" className={!search.trim() && index >= 4 ? "lg:hidden" : ""}>
+                  <div key={family.code} role="listitem" className={index >= 4 ? `${!search.trim() ? "lg:hidden " : ""}max-sm:hidden` : ""}>
                     <FamilyCard id={id} family={family} brand={brand} onOpen={() => openFamily(family)} />
                   </div>
                 );

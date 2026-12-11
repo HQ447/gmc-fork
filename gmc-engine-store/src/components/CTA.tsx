@@ -28,7 +28,7 @@ export default function CTA() {
                 type="text"
                 placeholder={data.placeholder}
                 value={rc.reg} onChange={rc.onChange} name="reg" autoComplete="off" aria-label="Vehicle registration"
-                className="flex-1 min-w-0 px-3 py-2.5 text-base sm:text-sm font-semibold tracking-wide text-white placeholder:text-white/60 outline-none bg-transparent"
+                className="min-w-0 flex-1 bg-transparent px-3 py-2.5 text-center text-base font-semibold tracking-wide text-white outline-none placeholder:text-center placeholder:text-white/60 sm:text-left sm:text-sm"
               />
             </div>
             <input
