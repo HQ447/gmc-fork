@@ -47,10 +47,10 @@ function RegistrationForm() {
       <form onSubmit={rc.onSubmit} className="relative mt-2.5 flex flex-col gap-2 sm:flex-row lg:mt-5 lg:gap-3">
         <div className="flex h-[50px] shrink-0 items-center overflow-hidden rounded-lg bg-white dark:border-[3px] dark:border-black dark:bg-[#ffcc00] sm:flex-1 lg:h-[54px]">
           {/* Country */}
-          <span className="flex items-center gap-1.5 self-stretch border-r border-line bg-[#eef1f6] px-2.5 py-1.5 dark:border-black dark:bg-[#0751a0] lg:gap-2 lg:px-3">
-            <UkFlag className="h-[18px] w-7 rounded-sm lg:h-5 lg:w-8" />
+          <span className="flex w-10 flex-col items-center justify-center gap-0.5 self-stretch border-r border-line bg-[#eef1f6] px-1 dark:border-black dark:bg-[#0751a0] sm:w-11 sm:gap-0.5 sm:px-1 sm:py-1 lg:w-12 lg:px-1.5">
+            <UkFlag className="h-3.5 w-[22px] rounded-sm sm:h-4 sm:w-6" />
 
-            <span className="text-[13px] font-bold text-ink-700 dark:text-[#ffcc00] lg:text-[15px]">
+            <span className="text-[9px] font-bold leading-none text-ink-700 dark:text-[#ffcc00] sm:text-[10px]">
               {hero.form.countryFlag}
             </span>
           </span>
