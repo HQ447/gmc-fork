@@ -1,22 +1,14 @@
 "use client";
 
-import { useState } from "react";
 import Icon from "../Icon";
 import UkFlag from "../UkFlag";
-import { useQuoteModal } from "../quote/QuoteModal";
+import { RegCheckMessage, useRegCheck } from "../quote/QuoteModal";
 import type { BrandPageData } from "@/lib/brand";
 
 type Data = BrandPageData["cta"];
 
 export default function BrandCta({ data, brand }: { data: Data; brand: string }) {
-  const { open } = useQuoteModal();
-  const [reg, setReg] = useState("");
-  const [postcode, setPostcode] = useState("");
-
-  function submit(event: React.FormEvent<HTMLFormElement>) {
-    event.preventDefault();
-    open({ reg: reg.trim(), postcode: postcode.trim(), brand, requestService: true, heading: `Get quotes for your ${brand} replacement engine` });
-  }
+  const rc = useRegCheck({ brand, requestService: true, heading: `Get quotes for your ${brand} replacement engine` });
 
   return (
     <section id="supplier-quote" className="scroll-mt-20 bg-white py-5 sm:py-6">
@@ -28,13 +20,14 @@ export default function BrandCta({ data, brand }: { data: Data; brand: string })
               <p className="text-[12px] font-extrabold uppercase tracking-[0.12em] text-primary-400">Request supplier quotes</p>
               <h2 className="mt-2 max-w-xl text-[27px] font-extrabold leading-tight tracking-tight text-white sm:text-[34px]">Get Quotes For Your {brand}  Replacement Engine</h2>
               <p className="mt-3 max-w-xl text-[13px] leading-relaxed text-white/75">Enter your registration and postcode to find suitable UK suppliers. Choose supply only, supply and fit, or a rebuild of your existing engine.</p>
-              <form onSubmit={submit} className="mt-5 max-w-[620px]">
+              <form onSubmit={rc.onSubmit} className="mt-5 max-w-[620px]">
                 <div className="grid gap-3 sm:grid-cols-2">
-                  <div className="flex min-w-0 overflow-hidden rounded-lg bg-white dark:min-h-[54px] dark:border-2 dark:border-black dark:bg-[#ffcc00]"><label htmlFor="supplier-quote-reg" className="sr-only">Vehicle registration</label><span className="flex shrink-0 items-center gap-1.5 bg-primary-600 px-2.5 text-[11px] font-bold text-white dark:bg-[#0751a0] dark:px-3"><UkFlag className="h-4 w-6 rounded-sm" />{data.countryFlag}</span><input id="supplier-quote-reg" value={reg} onChange={(event) => setReg(event.target.value.toUpperCase())} autoComplete="off" placeholder="REG HERE" className="min-w-0 flex-1 bg-transparent px-2 py-3 text-center text-[17px] font-extrabold uppercase tracking-wide text-black outline-none placeholder:text-center placeholder:uppercase placeholder:text-black/55 dark:bg-[#ffcc00] dark:text-black dark:placeholder:text-black/55 sm:px-3" /></div>
-                  <div><label htmlFor="supplier-quote-postcode" className="sr-only">Postcode</label><input id="supplier-quote-postcode" value={postcode} onChange={(event) => setPostcode(event.target.value)} autoComplete="postal-code" placeholder="POSTCODE" className="w-full rounded-lg bg-white px-3 py-3 text-sm font-semibold tracking-wide text-ink-900 outline-none placeholder:text-ink-400" /></div>
+                  <div className="flex min-w-0 overflow-hidden rounded-lg bg-white dark:min-h-[54px] dark:border-2 dark:border-black dark:bg-[#ffcc00]"><label htmlFor="supplier-quote-reg" className="sr-only">Vehicle registration</label><span className="flex shrink-0 items-center gap-1.5 bg-primary-600 px-2.5 text-[11px] font-bold text-white dark:bg-[#0751a0] dark:px-3"><UkFlag className="h-4 w-6 rounded-sm" />{data.countryFlag}</span><input id="supplier-quote-reg" value={rc.reg} onChange={rc.onChange} autoComplete="off" placeholder="REG HERE" className="min-w-0 flex-1 bg-transparent px-2 py-3 text-center text-[17px] font-extrabold uppercase tracking-wide text-black outline-none placeholder:text-center placeholder:uppercase placeholder:text-black/55 dark:bg-[#ffcc00] dark:text-black dark:placeholder:text-black/55 sm:px-3" /></div>
+                  <div><label htmlFor="supplier-quote-postcode" className="sr-only">Postcode</label><input id="supplier-quote-postcode" value={rc.postcode} onChange={rc.onPostcodeChange} autoComplete="postal-code" placeholder="POSTCODE" className="w-full rounded-lg bg-white px-3 py-3 text-sm font-semibold tracking-wide text-ink-900 outline-none placeholder:text-ink-400" /></div>
                 </div>
-                <button type="submit" className="mt-3 inline-flex w-full items-center justify-center gap-2 rounded-lg bg-primary-600 px-5 py-3 text-[14px] font-extrabold text-white transition hover:bg-primary-500">Get Free Engine Quotes <Icon name="arrow-right" className="h-5 w-5" /></button>
+                <button type="submit" disabled={rc.loading} className="mt-3 inline-flex w-full items-center justify-center gap-2 rounded-lg bg-primary-600 px-5 py-3 text-[14px] font-extrabold text-white transition hover:bg-primary-500 disabled:cursor-wait disabled:opacity-70">{rc.loading ? "Searching..." : "Get Free Engine Quotes"} <Icon name="arrow-right" className="h-5 w-5" /></button>
               </form>
+              <RegCheckMessage error={rc.error} />
               <p className="mt-3 text-[12px] font-bold text-white">Your enquiry is shared with a small number of suitable suppliers who may contact you.</p>
               <p className="mt-1 text-[12px] leading-relaxed text-white/70">Your supplier confirms compatibility, availability, final pricing and all service terms.</p>
               <p className="mt-2 text-[11px] leading-relaxed text-white/65">We use your details to match your enquiry and share it with suitable suppliers. Read our <a href="/privacy" className="font-semibold text-white underline underline-offset-2">Privacy Policy</a>.</p>

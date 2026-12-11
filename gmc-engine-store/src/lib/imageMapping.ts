@@ -443,6 +443,65 @@ export function modelImageIfAvailable(brand: string, modelSlug: string, modelNam
   return image ? modelCutoutUrl(image, variant === "hero" ? "hero" : undefined) : undefined;
 }
 
+/** Choose an existing vehicle photo using the identifying details returned by
+ * a registration lookup, then use the shared transparent-background image
+ * endpoint for display in the quote popup. */
+export function registrationVehicleImage(
+  brand: string,
+  model: string,
+  year: string,
+  fuelType = "",
+  colour = "",
+): string | undefined {
+  const folder = modelFolder(brand);
+  if (!folder || !model.trim()) return undefined;
+
+  const files = readAssets(path.join(PUBLIC_DIR, "images", "models", folder)).filter((asset) =>
+    /(?:45 angle front view|front view)/.test(asset.normalized),
+  );
+  const terms = modelSearchTerms(model, model);
+  const targetYear = Number.parseInt(year, 10);
+  const normalizedColour = normalize(colour);
+  const colourTerms = normalizedColour === "grey" || normalizedColour === "gray"
+    ? ["grey", "gray"]
+    : normalizedColour ? [normalizedColour] : [];
+  const isHybrid = /hybrid|electric/i.test(fuelType);
+
+  const candidates = files.map((asset) => {
+    let modelScore = 0;
+    for (const term of terms) {
+      if (matchesModelTerm(asset.normalized, term)) modelScore = Math.max(modelScore, 200 + term.length * 3);
+      const tokens = term.split(" ").filter((token) => token.length > 1);
+      if (tokens.length > 1 && tokens.every((token) => containsAssetToken(asset.normalized, token))) {
+        modelScore = Math.max(modelScore, 120 + tokens.length * 4);
+      }
+    }
+    const years = asset.name.match(/(?:19|20)\d{2}/g)?.map(Number) ?? [];
+    const yearDistance = targetYear > 0 && years.length ? Math.min(...years.map((item) => Math.abs(item - targetYear))) : 1000;
+    const colourScore = colourTerms.some((term) => containsAssetToken(asset.normalized, term)) ? 30 : 0;
+    const hybridScore = isHybrid && /\b(?:phev|hybrid|gx4h)\b/.test(asset.normalized) ? 25 : 0;
+    const yearScore = yearDistance === 1000 ? 0 : Math.max(0, 100 - yearDistance * 10);
+    return {
+      asset,
+      modelScore,
+      score: yearScore + colourScore + hybridScore + viewScore(asset) / 4 + formatScore(asset),
+    };
+  }).filter((item) => item.modelScore > 0);
+
+  candidates.sort((a, b) =>
+    b.modelScore - a.modelScore ||
+    b.score - a.score ||
+    a.asset.url.localeCompare(b.asset.url),
+  );
+  const source = candidates[0]?.asset.url;
+  if (!source) return undefined;
+
+  // Use the existing edge-connected cutout endpoint so the studio-white
+  // background is transparent on the popup's dark surface. Skip file hashing
+  // here; image processing is requested by the browser after vehicle lookup.
+  return `/api/images/cutout?${new URLSearchParams({ src: source }).toString()}`;
+}
+
 const MODEL_BRAND_ALIASES = Object.keys(MODEL_FOLDER_BY_BRAND).sort((a, b) => normalize(b).length - normalize(a).length);
 
 function hubUnitBrand(defaultBrand: string, text: string): string {

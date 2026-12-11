@@ -4,7 +4,7 @@ import { useEffect, useRef, useState } from "react";
 import UkFlag from "../UkFlag";
 import Icon from "../Icon";
 import useLeadForm, { LeadStatus } from "./useLeadForm";
-import { lookupVrm } from "@/lib/vrmLookup";
+import { isPlausibleUkVrm, lookupVrm, normalizeVrm } from "@/lib/vrmLookup";
 import type { VehicleDetails } from "@/lib/vrmLookup";
 
 export type QuoteEngineDetails = {
@@ -29,20 +29,12 @@ export type QuoteOptions = {
   requestService?: boolean;
   service?: "Replacement engine" | "Supply-only engine" | "Supply and fit" | "Engine rebuild";
   returnFocusId?: string;
+  vehicle?: VehicleDetails;
+  lookupError?: string;
 };
 
 const FIELD =
   "w-full rounded-lg border border-line bg-white px-3 py-2 text-base text-ink-900 outline-none transition-colors placeholder:text-ink-400 focus:border-primary-500 focus:ring-2 focus:ring-primary-500/25 dark:border-white/15 dark:bg-[#101b2c] dark:text-white dark:placeholder:text-white/45 sm:text-sm";
-
-const litres = (cc: string) => {
-  const n = Number(cc);
-  return n > 0 ? `${(n / 1000).toFixed(1)}L` : cc;
-};
-
-const engineCapacityLabel = (cc: string) => {
-  const value = Number(cc);
-  return value > 0 ? `${value.toLocaleString("en-GB")} cc (${litres(cc)})` : cc;
-};
 
 function RegistrationPlate({ value }: { value: string }) {
   const registration = value.replace(/\s+/g, "").toUpperCase();
@@ -65,15 +57,23 @@ export default function QuoteForm({ opts = {}, source = "quote-popup", idPrefix 
   const [reg, setReg] = useState(opts.reg || "");
   const [engineCode, setEngineCode] = useState(opts.engineCode || "");
   const [service, setService] = useState(opts.service || "");
-  const [vehicle, setVehicle] = useState<VehicleDetails | null>(null);
+  const [vehicle, setVehicle] = useState<VehicleDetails | null>(opts.vehicle || null);
   const [looking, setLooking] = useState(false);
-  const [lookupError, setLookupError] = useState("");
+  const [lookupError, setLookupError] = useState(opts.lookupError || "");
   const lastLookupRef = useRef("");
   const lookupSequenceRef = useRef(0);
 
   async function lookup(plate: string) {
-    const normalized = plate.replace(/\s+/g, "").toUpperCase();
-    if (!normalized || lastLookupRef.current === normalized) return;
+    const normalized = normalizeVrm(plate);
+    if (!normalized) {
+      setLookupError("Please enter a vehicle registration number.");
+      return;
+    }
+    if (!isPlausibleUkVrm(normalized)) {
+      setLookupError("Please enter a valid UK registration number.");
+      return;
+    }
+    if (lastLookupRef.current === normalized) return;
     lastLookupRef.current = normalized;
     const sequence = ++lookupSequenceRef.current;
     setLooking(true);
@@ -93,9 +93,9 @@ export default function QuoteForm({ opts = {}, source = "quote-popup", idPrefix 
     }
   }
 
-  // a plate handed in by the page's own registration box is looked up straight away
+  // Registration CTAs open the popup first and look up the passed plate here.
   useEffect(() => {
-    if (opts.reg) void lookup(opts.reg);
+    if (opts.reg && !opts.vehicle && !opts.lookupError) void lookup(opts.reg);
     // eslint-disable-next-line react-hooks/exhaustive-deps
   }, []);
 
@@ -104,7 +104,7 @@ export default function QuoteForm({ opts = {}, source = "quote-popup", idPrefix 
     setReg(opts.reg || "");
     setEngineCode("");
     setService("");
-    setVehicle(null);
+    setVehicle(opts.vehicle || null);
     setLookupError("");
     lastLookupRef.current = "";
     lookupSequenceRef.current += 1;
@@ -127,7 +127,7 @@ export default function QuoteForm({ opts = {}, source = "quote-popup", idPrefix 
           />
           <p className="mt-1 text-[12px] text-ink-600">Engine code carried over from your supplier search.</p>
         </div>
-      ) : !opts.reg && !vehicle ? (
+      ) : !vehicle ? (
         <div>
           <label htmlFor={id("reg")} className="mb-1 block text-sm font-bold text-ink-900">Vehicle registration</label>
           <div className="flex min-h-[48px] min-w-0 items-stretch overflow-hidden rounded-lg border border-line bg-white dark:border-white/15 dark:bg-[#101b2c]">
@@ -139,7 +139,14 @@ export default function QuoteForm({ opts = {}, source = "quote-popup", idPrefix 
               id={id("reg")}
               type="text"
               value={reg}
-              onChange={(e) => { setReg(e.target.value.toUpperCase()); setVehicle(null); setLookupError(""); }}
+              onChange={(e) => {
+                lookupSequenceRef.current += 1;
+                lastLookupRef.current = "";
+                setLooking(false);
+                setReg(e.target.value.toUpperCase());
+                setVehicle(null);
+                setLookupError("");
+              }}
               onBlur={() => { if (reg.trim()) void lookup(reg); }}
               onKeyDown={(event) => { if (event.key === "Enter") { event.preventDefault(); void lookup(reg); } }}
               autoComplete="off"
@@ -147,8 +154,16 @@ export default function QuoteForm({ opts = {}, source = "quote-popup", idPrefix 
               aria-describedby={id("reg-help")}
               className="min-w-0 flex-1 bg-transparent px-3 py-2 text-center text-[17px] font-extrabold uppercase tracking-wide text-ink-900 outline-none placeholder:text-ink-400 dark:text-white dark:placeholder:text-white/45 sm:text-[18px]"
             />
+            <button
+              type="button"
+              onClick={() => void lookup(reg)}
+              disabled={looking || !reg.trim()}
+              className="shrink-0 border-l border-line px-3 text-[12px] font-bold text-primary-700 disabled:opacity-50 dark:border-white/10 dark:text-primary-300"
+            >
+              {looking ? "Checking…" : "Check"}
+            </button>
           </div>
-          <p id={id("reg-help")} className="mt-1 text-[11px] text-ink-500 dark:text-white/55">Vehicle details are checked when you leave this field or press Enter.</p>
+          <p id={id("reg-help")} className="mt-1 text-[11px] text-ink-500 dark:text-white/55">Vehicle details are checked when you leave this field, press Enter or choose Check.</p>
         </div>
       ) : null}
 
@@ -166,45 +181,35 @@ export default function QuoteForm({ opts = {}, source = "quote-popup", idPrefix 
       )}
 
       {vehicle && (
-        <div className="grid gap-4 rounded-xl border border-primary-200 bg-[#f4f7fc] p-3 text-[13px] text-ink-800 dark:border-primary-400/25 dark:bg-[#101b2c] sm:grid-cols-[minmax(150px,.8fr)_minmax(0,1.2fr)] sm:p-4">
-          <figure className="flex min-w-0 flex-col items-center justify-center gap-2">
+        <div className={`grid gap-4 rounded-xl border border-primary-200 bg-[#f4f7fc] p-3 text-[13px] text-ink-800 dark:border-primary-400/25 dark:bg-[#101b2c] sm:p-4 ${vehicle.vehicleImage ? "sm:grid-cols-[minmax(150px,.8fr)_minmax(0,1.2fr)]" : ""}`}>
+          {vehicle.vehicleImage && <figure className="flex min-w-0 items-center justify-center">
             {/* eslint-disable-next-line @next/next/no-img-element */}
             <img
-              src={vehicle.vehicleImage || "/images/models/Modelpage_car.png"}
-              alt={vehicle.vehicleImage ? `${[vehicle.make, vehicle.model].filter(Boolean).join(" ")} vehicle` : "Vehicle image unavailable"}
-              onError={(event) => { event.currentTarget.src = "/images/models/Modelpage_car.png"; event.currentTarget.onerror = null; }}
+              src={vehicle.vehicleImage}
+              alt={`${[vehicle.make, vehicle.model, vehicle.year].filter(Boolean).join(" ")} vehicle`}
+              onError={(event) => { event.currentTarget.style.display = "none"; }}
               className="h-[150px] w-full rounded-lg object-contain sm:h-[170px]"
             />
-            {!vehicle.vehicleImage && <figcaption className="text-[11px] text-ink-500 dark:text-white/55">Vehicle image unavailable</figcaption>}
-          </figure>
+          </figure>}
           <div className="min-w-0">
-            <RegistrationPlate value={vehicle.vrm || reg} />
-            <h3 className="mt-2 border-b border-line pb-2 text-[16px] font-extrabold uppercase leading-tight text-ink-900 dark:border-white/10 dark:text-white sm:text-[18px]">
+            <div className="flex justify-center sm:justify-start">
+              <RegistrationPlate value={vehicle.vrm || reg} />
+            </div>
+            <h3 className="mt-2 border-b border-line pb-2 text-center text-[16px] font-extrabold uppercase leading-tight text-ink-900 dark:border-white/10 dark:text-white sm:text-left sm:text-[18px]">
               {[vehicle.make, vehicle.model].filter(Boolean).join(" ") || "Vehicle details"}
             </h3>
-            <dl className="mt-2 grid grid-cols-2 gap-x-3 gap-y-2">
+            <dl className="mt-2 flex flex-col">
               {([
-                ["Year", vehicle.year],
-                ["Engine", [vehicle.engineDescription, vehicle.engineCode, vehicle.engineCapacity && engineCapacityLabel(vehicle.engineCapacity)].filter(Boolean).join(" · ")],
-                ["Fuel type", vehicle.fuelType],
-                ["Body type", vehicle.bodyType],
-                ["Transmission", vehicle.transmission],
-                ["Colour", vehicle.colour],
-                ["Doors", vehicle.doors],
-                ["Seats", vehicle.seats],
-                ["First registered", vehicle.registrationDate],
-                ["CO₂ emissions", vehicle.co2Emissions],
-                ["Euro status", vehicle.euroStatus],
-                ["MOT status", vehicle.motStatus],
-                ["MOT expiry", vehicle.motExpiryDate],
-                ["Tax status", vehicle.taxStatus],
-                ["Tax due", vehicle.taxDueDate],
-                ["Vehicle class", vehicle.vehicleClass],
-                ["Wheel plan", vehicle.wheelplan],
-              ] as Array<[string, string | undefined]>).filter(([, value]) => Boolean(value)).map(([label, value]) => (
-                <div key={label} className="min-w-0">
-                  <dt className="text-[10px] font-semibold uppercase tracking-wide text-ink-500 dark:text-white/55">{label}</dt>
-                  <dd className="break-words text-[12px] font-semibold leading-snug text-ink-900 dark:text-white sm:text-[13px]">{value}</dd>
+                ["Year", vehicle.year, "calendar"],
+                ["Fuel type", vehicle.fuelType, "fuel"],
+                ["Capacity", vehicle.engineCapacity ? `${vehicle.engineCapacity} cc` : "", "gauge"],
+              ] as Array<[string, string | undefined, string]>).filter(([, value]) => Boolean(value)).map(([label, value, icon]) => (
+                <div key={label} className="flex min-w-0 items-center gap-3 border-b border-line/70 py-2 last:border-b-0 dark:border-white/10">
+                  <Icon name={icon} className="h-5 w-5 shrink-0 text-[#bd8b4d]" />
+                  <div className="min-w-0">
+                    <dt className="text-[10px] font-semibold uppercase tracking-wide text-ink-500 dark:text-white/55">{label}</dt>
+                    <dd className="break-words text-[13px] font-semibold leading-snug text-ink-900 dark:text-white sm:text-sm">{value}</dd>
+                  </div>
                 </div>
               ))}
             </dl>

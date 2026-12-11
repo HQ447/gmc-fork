@@ -3,7 +3,7 @@
 import Icon from "./Icon";
 import UkFlag from "./UkFlag";
 import data from "@/data/cta.json";
-import { useRegCheck } from "./quote/QuoteModal";
+import { RegCheckMessage, useRegCheck } from "./quote/QuoteModal";
 
 export default function CTA() {
   const rc = useRegCheck();
@@ -28,7 +28,7 @@ export default function CTA() {
                 type="text"
                 placeholder={data.placeholder}
                 value={rc.reg} onChange={rc.onChange} name="reg" autoComplete="off" aria-label="Vehicle registration"
-                className="min-w-0 flex-1 bg-transparent px-3 py-2.5 text-center text-base font-semibold tracking-wide text-white outline-none placeholder:text-center placeholder:text-white/60 sm:text-left sm:text-sm"
+                className="min-w-0 flex-1 bg-transparent px-3 py-2.5 text-center text-base font-semibold tracking-wide text-white outline-none placeholder:text-center placeholder:text-white/60 sm:text-sm"
               />
             </div>
             <input
@@ -43,12 +43,14 @@ export default function CTA() {
             />
             <button
               type="submit"
-              className="shrink-0 inline-flex items-center justify-center gap-2 rounded-lg bg-white px-6 py-2.5 text-sm font-bold text-ink-900 transition-all duration-200 ease-out hover:-translate-y-0.5 hover:shadow-[0_10px_30px_-8px_rgba(255,255,255,0.4)]"
+              disabled={rc.loading}
+              className="shrink-0 inline-flex items-center justify-center gap-2 rounded-lg bg-white px-6 py-2.5 text-sm font-bold text-ink-900 transition-all duration-200 ease-out hover:-translate-y-0.5 hover:shadow-[0_10px_30px_-8px_rgba(255,255,255,0.4)] disabled:cursor-wait disabled:opacity-70"
             >
-              {data.buttonText}
+              {rc.loading ? "Searching..." : data.buttonText}
               <Icon name="arrow-right" className="w-4 h-4" />
             </button>
             </div>
+            <RegCheckMessage error={rc.error} />
             <p className="text-[12px] leading-5 text-white/70">Supply-only <span aria-hidden> | </span> Supply and fit <span aria-hidden> | </span> Rebuild your engine</p>
           </form>
         </div>

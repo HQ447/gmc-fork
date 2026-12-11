@@ -1,6 +1,10 @@
 // Server-side proxy for the vehicle-data (plate look-up) provider, so the API key never reaches the browser.
 // The key lives in the VRM_API_KEY environment variable (Vercel project settings / .env.local).
-import { modelImageIfAvailable } from "@/lib/imageMapping";
+import { isPlausibleUkVrm, normalizeVrm } from "@/lib/vrmLookup";
+import { registrationVehicleImage } from "@/lib/imageMapping";
+
+// Allow for the vehicle-data provider's variable response time on serverless hosts.
+export const maxDuration = 35;
 
 const API_URL = "https://api.checkcardetails.co.uk/vehicledata/vehicleregistration";
 const WINDOW_MS = 10 * 60 * 1000;
@@ -45,23 +49,37 @@ export async function GET(request: Request) {
     return json({ message: "Registration look-up is not available right now." }, 503);
   }
 
-  const vrm = (new URL(request.url).searchParams.get("vrm") || "").replace(/\s+/g, "").toUpperCase();
-  if (!/^[A-Z0-9]{2,8}$/.test(vrm)) return json({ message: "Please enter a valid UK registration number." }, 400);
+  const vrm = normalizeVrm(new URL(request.url).searchParams.get("vrm") || "");
+  if (!isPlausibleUkVrm(vrm)) return json({ message: "Please enter a valid UK registration number." }, 400);
 
   const ip = (request.headers.get("x-forwarded-for") || "").split(",")[0].trim() || "unknown";
   if (rateLimited(ip)) return json({ message: "Too many look-ups. Please try again in a few minutes." }, 429);
 
+  const upstreamController = new AbortController();
+  const timeoutId = setTimeout(() => upstreamController.abort(new DOMException("Lookup timed out", "TimeoutError")), 30000);
+  const abortUpstream = () => upstreamController.abort(request.signal.reason);
+  if (request.signal.aborted) abortUpstream();
+  else request.signal.addEventListener("abort", abortUpstream, { once: true });
+
   try {
     const res = await fetch(`${API_URL}?apikey=${encodeURIComponent(key)}&vrm=${encodeURIComponent(vrm)}`, {
       cache: "no-store",
-      signal: AbortSignal.timeout(10000),
+      signal: upstreamController.signal,
     });
     const data = await res.json().catch(() => ({}));
-    if (!res.ok) return json({ message: data.message || "Please enter a valid UK registration number." }, res.status === 429 ? 429 : 404);
+    if (!res.ok) {
+      const invalidRegistration = res.status === 400 || res.status === 404;
+      const status = invalidRegistration ? 404 : res.status === 429 ? 503 : 502;
+      const message = invalidRegistration
+        ? "No vehicle found for this registration. Please check it and try again."
+        : "The vehicle lookup service is temporarily unavailable. Please try again.";
+      return json({ message }, status);
+    }
     const make = data.make || "";
     const model = data.model || "";
-    const modelSlug = String(model).normalize("NFKD").replace(/[\u0300-\u036f]/g, "").toLowerCase().replace(/[^a-z0-9]+/g, "-").replace(/^-|-$/g, "");
-    const vehicleImage = make && model ? modelImageIfAvailable(String(make), modelSlug, String(model), "hero") ?? "" : "";
+    const yearOfManufacture = data.yearOfManufacture || "";
+    const fuelType = data.fuelType || "";
+    const colour = data.colour || data.color || "";
     const optional = (...keys: string[]) => {
       for (const field of keys) {
         const value = data[field];
@@ -74,29 +92,48 @@ export async function GET(request: Request) {
     return json({
       make,
       model,
-      yearOfManufacture: data.yearOfManufacture || "",
+      yearOfManufacture,
       engineCapacity: data.engineCapacity || "",
-      fuelType: data.fuelType || "",
-      colour: data.colour || data.color || "",
+      fuelType,
+      colour,
       engineDescription: optional("engineDescription", "engineSize"),
       engineCode: optional("engineCode", "engineCodeDescription"),
       bodyType: optional("bodyType", "vehicleType"),
       transmission: optional("transmission", "gearbox"),
       doors: optional("doors", "numberOfDoors"),
       seats: optional("seats", "seatingCapacity", "numberOfSeats"),
-      registrationDate: optional("dateOfFirstRegistration", "monthOfFirstRegistration"),
+      registrationDate: optional("dateOfFirstRegistration", "monthOfFirstRegistration", "registrationDate"),
       co2Emissions: optional("co2Emissions", "co2"),
       euroStatus: optional("euroStatus", "euro"),
-      motStatus: optional("motStatus"),
-      motExpiryDate: optional("motExpiryDate", "motExpiry"),
-      taxStatus: optional("taxStatus"),
-      taxDueDate: optional("taxDueDate"),
+      motStatus: optional("motStatus") || optionalFrom(data.mot, "motStatus"),
+      motExpiryDate: optional("motExpiryDate", "motExpiry", "motDueDate") || optionalFrom(data.mot, "motDueDate", "motExpiryDate"),
+      taxStatus: optional("taxStatus") || optionalFrom(data.tax, "taxStatus"),
+      taxDueDate: optional("taxDueDate") || optionalFrom(data.tax, "taxDueDate"),
       vehicleClass: optional("vehicleClass", "typeApproval"),
       wheelplan: optional("wheelplan", "wheelPlan"),
-      vehicleImage,
+      // Return a real model photo that matches the provider's year/colour where
+      // possible. This only searches cached filenames; it doesn't hash assets.
+      vehicleImage: registrationVehicleImage(String(make), String(model), String(yearOfManufacture), String(fuelType), String(colour)) || "",
     });
   } catch (err) {
-    console.error("vrm lookup failed:", (err as Error).message);
-    return json({ message: "Registration look-up is not available right now." }, 502);
+    const error = err as Error;
+    console.error("vrm lookup failed:", error.message);
+    const timedOut = error.name === "TimeoutError" || error.name === "AbortError";
+    return json({ message: timedOut
+      ? "The vehicle lookup took too long. Please try again."
+      : "The vehicle lookup service is temporarily unavailable. Please try again." }, timedOut ? 504 : 502);
+  } finally {
+    clearTimeout(timeoutId);
+    request.signal.removeEventListener("abort", abortUpstream);
   }
+}
+
+function optionalFrom(value: unknown, ...keys: string[]): string {
+  if (!value || typeof value !== "object") return "";
+  const fields = value as Record<string, unknown>;
+  for (const key of keys) {
+    const item = fields[key];
+    if (item != null && String(item).trim()) return String(item).trim();
+  }
+  return "";
 }

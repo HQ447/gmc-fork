@@ -7,6 +7,7 @@ import Icon from "../Icon";
 import QuoteForm from "./QuoteForm";
 import type { QuoteOptions } from "./QuoteForm";
 import EngineFamilyQuoteForm from "./EngineFamilyQuoteForm";
+import { isPlausibleUkVrm, lookupVrm, normalizeVrm } from "@/lib/vrmLookup";
 
 export type { QuoteOptions };
 
@@ -15,21 +16,75 @@ const QuoteModalContext = createContext<{ open: (opts?: QuoteOptions) => void }>
 // Any client component can call `useQuoteModal().open()` to show the shared quote popup.
 export const useQuoteModal = () => useContext(QuoteModalContext);
 
-/** Registration box that opens the quote popup (with the lookup already running) on submit. */
+/** Shared registration lookup for every page CTA. The popup opens only after
+ * the server returns a vehicle for the entered registration. */
 export function useRegCheck(extra: QuoteOptions = {}) {
   const { open } = useQuoteModal();
   const [reg, setReg] = useState("");
   const [postcode, setPostcode] = useState("");
+  const [loading, setLoading] = useState(false);
+  const [error, setError] = useState("");
+  const sequence = useRef(0);
+  const activeRequest = useRef<AbortController | null>(null);
+  const loadingRef = useRef(false);
+
+  useEffect(() => () => activeRequest.current?.abort(), []);
+
+  async function submitRegistration() {
+    if (loadingRef.current) return;
+    const normalized = normalizeVrm(reg);
+    if (!isPlausibleUkVrm(normalized)) {
+      setError("Please enter a valid UK registration number.");
+      return;
+    }
+
+    const requestId = ++sequence.current;
+    const controller = new AbortController();
+    activeRequest.current = controller;
+    loadingRef.current = true;
+    setLoading(true);
+    setError("");
+    try {
+      const vehicle = await lookupVrm(normalized, controller.signal);
+      if (requestId !== sequence.current) return;
+      open({ ...extra, reg: vehicle.vrm, postcode: postcode.trim(), vehicle });
+    } catch (caught) {
+      if (requestId !== sequence.current || controller.signal.aborted) return;
+      setError((caught as Error).message || "The vehicle lookup service is temporarily unavailable. Please try again.");
+    } finally {
+      if (requestId === sequence.current) {
+        activeRequest.current = null;
+        loadingRef.current = false;
+        setLoading(false);
+      }
+    }
+  }
+
   return {
     reg,
     postcode,
-    onChange: (e: React.ChangeEvent<HTMLInputElement>) => setReg(e.target.value.toUpperCase()),
+    loading,
+    error,
+    onChange: (e: React.ChangeEvent<HTMLInputElement>) => {
+      activeRequest.current?.abort();
+      activeRequest.current = null;
+      sequence.current += 1;
+      loadingRef.current = false;
+      setLoading(false);
+      setError("");
+      setReg(e.target.value.toUpperCase());
+    },
     onPostcodeChange: (e: React.ChangeEvent<HTMLInputElement>) => setPostcode(e.target.value.toUpperCase()),
     onSubmit: (e: React.FormEvent) => {
       e.preventDefault();
-      open({ ...extra, reg: reg.trim(), postcode: postcode.trim() });
+      void submitRegistration();
     },
   };
+}
+
+export function RegCheckMessage({ error, className = "" }: { error: string; className?: string }) {
+  if (!error) return null;
+  return <p role="alert" aria-live="polite" className={`mt-2 text-sm font-semibold text-red-600 dark:text-red-300 ${className}`}>{error}</p>;
 }
 
 function QuotePopup({ onClose, opts }: { onClose: () => void; opts: QuoteOptions }) {
@@ -70,26 +125,27 @@ function QuotePopup({ onClose, opts }: { onClose: () => void; opts: QuoteOptions
 }
 
 export default function QuoteModalProvider({ children }: { children: ReactNode }) {
-  const [opts, setOpts] = useState<QuoteOptions | null>(null);
+  const [session, setSession] = useState<{ opts: QuoteOptions; id: number } | null>(null);
+  const sessionId = useRef(0);
   const previousOpts = useRef<QuoteOptions | null>(null);
   // open() may also be handed straight to onClick, so only a plain options object counts
   const open = useCallback((o?: QuoteOptions) => {
     const plain = o && typeof o === "object" && !("nativeEvent" in o) ? o : {};
-    setOpts({ ...plain });
+    setSession({ opts: { ...plain }, id: ++sessionId.current });
   }, []);
-  const close = useCallback(() => setOpts(null), []);
+  const close = useCallback(() => setSession(null), []);
   const value = useMemo(() => ({ open }), [open]);
 
   useEffect(() => {
-    if (!opts && previousOpts.current?.returnFocusId) {
+    if (!session && previousOpts.current?.returnFocusId) {
       const target = previousOpts.current.returnFocusId;
       window.setTimeout(() => document.getElementById(target)?.focus(), 0);
     }
-    previousOpts.current = opts;
-  }, [opts]);
+    previousOpts.current = session?.opts ?? null;
+  }, [session]);
 
   useEffect(() => {
-    if (!opts) return;
+    if (!session) return;
     const onKey = (e: KeyboardEvent) => e.key === "Escape" && close();
     const prev = document.body.style.overflow;
     document.body.style.overflow = "hidden";
@@ -98,12 +154,12 @@ export default function QuoteModalProvider({ children }: { children: ReactNode }
       document.body.style.overflow = prev;
       window.removeEventListener("keydown", onKey);
     };
-  }, [opts, close]);
+  }, [session, close]);
 
   return (
     <QuoteModalContext.Provider value={value}>
       {children}
-      {opts && typeof document !== "undefined" && createPortal((
+      {session && typeof document !== "undefined" && createPortal((
         <div
           role="dialog"
           aria-modal="true"
@@ -111,8 +167,8 @@ export default function QuoteModalProvider({ children }: { children: ReactNode }
           className="fixed inset-0 z-[9999] flex h-dvh items-start justify-center overflow-y-auto bg-black/60 p-2 pt-3 backdrop-blur-md sm:items-center sm:p-5"
           onClick={close}
         >
-          <div className="relative w-full max-w-4xl" onClick={(e) => e.stopPropagation()}>
-            <QuotePopup onClose={close} opts={opts} />
+          <div className={`relative w-full ${session.opts.engine ? "max-w-4xl" : "max-w-3xl"}`} onClick={(e) => e.stopPropagation()}>
+            <QuotePopup key={session.id} onClose={close} opts={session.opts} />
           </div>
         </div>
       ), document.body)}

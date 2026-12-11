@@ -5,7 +5,7 @@ import Link from "next/link";
 import { AnimatePresence, motion } from "framer-motion";
 import Icon from "./Icon";
 import UkFlag from "./UkFlag";
-import { useRegCheck } from "./quote/QuoteModal";
+import { RegCheckMessage, useRegCheck } from "./quote/QuoteModal";
 import type { BrandPageData } from "@/lib/brand";
 
 type HeroData = BrandPageData["hero"] & { heading?: string };
@@ -114,10 +114,11 @@ export default function BrandHero({ data, carImages = [] }: { data: HeroData; ca
                 autoComplete="off"
                 className="min-w-0 flex-1 bg-transparent px-2 text-center text-[18px] font-semibold tracking-wide text-ink-900 outline-none placeholder:text-center placeholder:text-ink-400 dark:bg-[#ffcc00] dark:px-3 dark:text-[19px] dark:font-extrabold dark:text-black dark:placeholder:text-black/55 sm:px-3 sm:text-[16px] lg:text-[24px] lg:placeholder:text-[24px] dark:lg:text-[24px] dark:lg:placeholder:text-[24px]"
               />
-              <button type="submit" className="inline-flex shrink-0 items-center justify-center whitespace-nowrap rounded-lg bg-primary-600 px-2.5 py-1.5 text-[12px] font-bold text-white transition-colors hover:bg-primary-500 dark:rounded-none dark:bg-[#0751a0] dark:px-2.5 dark:text-white dark:hover:bg-[#0b63c0] sm:px-5 sm:py-2.5 sm:text-[14px]">
-                Find My Engine
+              <button type="submit" disabled={rc.loading} className="inline-flex shrink-0 items-center justify-center whitespace-nowrap rounded-lg bg-primary-600 px-2.5 py-1.5 text-[12px] font-bold text-white transition-colors hover:bg-primary-500 disabled:cursor-wait disabled:opacity-70 dark:rounded-none dark:bg-[#0751a0] dark:px-2.5 dark:text-white dark:hover:bg-[#0b63c0] sm:px-5 sm:py-2.5 sm:text-[14px]">
+                {rc.loading ? "Searching..." : "Find My Engine"}
               </button>
             </form>
+            <RegCheckMessage error={rc.error} />
             <Link href="#shop-by-model" className="mt-4 inline-flex items-center gap-1.5 text-[12px] font-semibold text-white/70 transition-colors hover:text-white">{data.regCheck.helpText}<Icon name="chevron-right" className="h-3 w-3" /></Link>
             <div className="mt-3 flex flex-nowrap items-center gap-x-2 whitespace-nowrap text-[9px] text-white/75 sm:gap-x-3 sm:text-[11px]"><span>UK suppliers</span><span aria-hidden>•</span><span>Indicative prices</span><span aria-hidden>•</span><span>Supplier-confirmed specification</span></div>
           </div>

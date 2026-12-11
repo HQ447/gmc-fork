@@ -4,7 +4,7 @@ import { useState } from "react";
 import Link from "next/link";
 import Icon from "../Icon";
 import UkFlag from "../UkFlag";
-import { useQuoteModal, useRegCheck } from "../quote/QuoteModal";
+import { RegCheckMessage, useQuoteModal, useRegCheck } from "../quote/QuoteModal";
 import type { ListingPageData } from "@/lib/listing";
 import { capitalizeTitleWords, formatEngineConditionText } from "@/lib/presentation";
 
@@ -312,14 +312,15 @@ export default function ListingHero({ data }: { data: Data }) {
                   type="text"
                   placeholder={h.regCheck.placeholder}
                    value={rc.reg} onChange={rc.onChange} name="reg" autoComplete="off" aria-label="Vehicle registration"
-                  className="min-w-0 flex-1 bg-transparent px-2.5 sm:px-3 py-2.5 text-base sm:text-[14px] font-semibold tracking-wide text-ink-900 dark:text-white outline-none placeholder:text-ink-400 dark:placeholder:text-white/40"
+                  className="min-w-0 flex-1 bg-transparent px-2.5 sm:px-3 py-2.5 text-center text-base sm:text-[14px] font-semibold tracking-wide text-ink-900 dark:text-white outline-none placeholder:text-center placeholder:text-ink-400 dark:placeholder:text-white/40"
                 />
               </span>
-              <button type="submit" className="inline-flex shrink-0 items-center justify-center gap-1.5 rounded-xl bg-primary-600 px-2.5 sm:px-4 text-[11.5px] sm:text-[13.5px] font-bold leading-tight text-white transition-colors hover:bg-primary-500">
-                {h.regCheck.buttonText}
+              <button type="submit" disabled={rc.loading} className="inline-flex shrink-0 items-center justify-center gap-1.5 rounded-xl bg-primary-600 px-2.5 sm:px-4 text-[11.5px] sm:text-[13.5px] font-bold leading-tight text-white transition-colors hover:bg-primary-500 disabled:cursor-wait disabled:opacity-70">
+                {rc.loading ? "Searching..." : h.regCheck.buttonText}
                 <Icon name="arrow-right" className="h-4 w-4" />
               </button>
             </form>
+            <RegCheckMessage error={rc.error} />
 
             <p className="mt-1.5 lg:mt-2 inline-flex items-center gap-2 text-[11.5px] sm:text-[12.5px] text-ink-500 dark:text-white/55">
               <Icon name="lock" className="h-4 w-4" />

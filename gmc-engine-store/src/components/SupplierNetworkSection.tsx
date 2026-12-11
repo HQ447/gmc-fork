@@ -3,7 +3,7 @@
 import Link from "next/link";
 import Icon from "./Icon";
 import UkFlag from "./UkFlag";
-import { useRegCheck } from "./quote/QuoteModal";
+import { RegCheckMessage, useRegCheck } from "./quote/QuoteModal";
 
 function UkMapOutline() {
   return (
@@ -88,14 +88,15 @@ export default function SupplierNetworkSection() {
                     placeholder="REG HERE"
                     aria-label="Vehicle registration"
                     autoComplete="off"
-                    className="min-w-0 flex-1 bg-transparent px-3 py-1.5 text-center text-base font-semibold tracking-wide text-ink-900 outline-none placeholder:text-center placeholder:text-ink-400 dark:bg-[#ffcc00] dark:text-black dark:placeholder:text-black/60 lg:px-4 lg:text-left lg:text-[16px]"
+                    className="min-w-0 flex-1 bg-transparent px-3 py-1.5 text-center text-base font-semibold tracking-wide text-ink-900 outline-none placeholder:text-center placeholder:text-ink-400 dark:bg-[#ffcc00] dark:text-black dark:placeholder:text-black/60 lg:px-4 lg:text-[16px]"
                   />
                 </div>
-                <button type="submit" className="inline-flex h-[46px] shrink-0 items-center justify-center gap-2 rounded-lg border border-transparent bg-white px-4 text-[15px] font-bold text-[#071a34] transition-all duration-200 ease-out hover:bg-primary-50 focus-visible:outline-none focus-visible:ring-4 focus-visible:ring-primary-200 dark:border-primary-400 dark:bg-primary-600 dark:text-white dark:hover:bg-primary-500 lg:h-[50px] lg:px-4 lg:text-[14px]">
-                  Find Suitable Engine Suppliers
+                <button type="submit" disabled={supplierSearch.loading} className="inline-flex h-[46px] shrink-0 items-center justify-center gap-2 rounded-lg border border-transparent bg-white px-4 text-[15px] font-bold text-[#071a34] transition-all duration-200 ease-out hover:bg-primary-50 focus-visible:outline-none focus-visible:ring-4 focus-visible:ring-primary-200 disabled:cursor-wait disabled:opacity-70 dark:border-primary-400 dark:bg-primary-600 dark:text-white dark:hover:bg-primary-500 lg:h-[50px] lg:px-4 lg:text-[14px]">
+                  {supplierSearch.loading ? "Searching..." : "Find Suitable Engine Suppliers"}
                   <Icon name="arrow-right" className="h-5 w-5" />
                 </button>
               </form>
+              <RegCheckMessage error={supplierSearch.error} />
               <div className="mt-2 flex flex-wrap items-center gap-x-4 gap-y-1">
                 <p className="text-[12px] leading-5 text-white/70">Your enquiry is shared with a small number of suitable suppliers.</p>
                 <a href="#faq-match" className="text-[13px] font-bold text-white underline decoration-primary-400 underline-offset-4 hover:text-primary-300">How Supplier Matching Works</a>

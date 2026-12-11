@@ -4,7 +4,7 @@ import { useEffect, useId, useRef, useState } from "react";
 import Link from "next/link";
 import Icon from "../Icon";
 import UkFlag from "../UkFlag";
-import { useRegCheck } from "../quote/QuoteModal";
+import { RegCheckMessage, useRegCheck } from "../quote/QuoteModal";
 import type { HubPageData } from "@/lib/hub";
 import AccentHeading from "@/components/hero/AccentHeading";
 import HeroBulletList from "@/components/hero/HeroBulletList";
@@ -250,11 +250,12 @@ export default function HubHero({ data }: { data: HubPageData & { hero: Hero } }
                   // viewport on focus, which reads as a broken layout
                   className="min-w-0 flex-1 bg-transparent px-3 text-center text-base font-semibold tracking-wide text-ink-900 outline-none placeholder:text-center placeholder:text-ink-400 dark:bg-[#ffcc00] dark:px-4 dark:text-[17px] dark:font-extrabold dark:text-black dark:placeholder:text-black/55 sm:text-[14px] lg:text-[24px] lg:placeholder:text-[24px] dark:lg:text-[24px] dark:lg:placeholder:text-[24px]"
                 />
-                <button type="submit" className="inline-flex shrink-0 items-center gap-2 rounded-lg bg-primary-600 px-4 py-2.5 text-[14px] font-bold text-white transition-colors hover:bg-primary-500 dark:rounded-none dark:bg-[#0751a0] dark:px-3 dark:text-white dark:hover:bg-[#0b63c0] sm:px-5">
-                  {h.regCheck.buttonText}
+                <button type="submit" disabled={rc.loading} className="inline-flex shrink-0 items-center gap-2 rounded-lg bg-primary-600 px-4 py-2.5 text-[14px] font-bold text-white transition-colors hover:bg-primary-500 disabled:cursor-wait disabled:opacity-70 dark:rounded-none dark:bg-[#0751a0] dark:px-3 dark:text-white dark:hover:bg-[#0b63c0] sm:px-5">
+                  {rc.loading ? "Searching..." : h.regCheck.buttonText}
                   <Icon name="arrow-right" className="h-4 w-4" />
                 </button>
               </form>
+              <RegCheckMessage error={rc.error} />
 
               <div className="mt-3 flex flex-nowrap items-center gap-1 text-[10px] text-ink-500 dark:text-white/60 sm:flex-wrap sm:gap-x-2 sm:gap-y-1.5 sm:text-[13px]">
                 {h.microTrust.map((t) => (

@@ -7,7 +7,7 @@ import HeroOrbit from "./HeroOrbit";
 import HeroCarousel from "./HeroCarousel";
 import TrustBar from "./TrustBar";
 import hero from "@/data/hero.json";
-import { useRegCheck } from "./quote/QuoteModal";
+import { RegCheckMessage, useRegCheck } from "./quote/QuoteModal";
 
 /* =========================================================
    Registration Form
@@ -62,18 +62,20 @@ function RegistrationForm() {
             value={rc.reg} onChange={rc.onChange} name="reg" autoComplete="off" aria-label="Vehicle registration"
             /* text-base on mobile: iOS Safari auto-zooms the viewport on focus for
                any input under 16px, which pans the page and clips the hero */
-            className="min-w-0 flex-1 bg-transparent px-3 py-1.5 text-center text-base font-semibold tracking-wide text-ink-900 outline-none placeholder:text-center placeholder:text-ink-400 dark:bg-[#ffcc00] dark:text-black dark:placeholder:text-black/60 sm:text-left sm:text-sm lg:px-4 lg:text-center lg:text-[16px]"
+            className="min-w-0 flex-1 bg-transparent px-3 py-1.5 text-center text-base font-semibold tracking-wide text-ink-900 outline-none placeholder:text-center placeholder:text-ink-400 dark:bg-[#ffcc00] dark:text-black dark:placeholder:text-black/60 sm:text-sm lg:px-4 lg:text-[16px]"
           />
         </div>
 
         {/* Submit */}
         <button
           type="submit"
-          className="h-[46px] shrink-0 rounded-lg bg-primary-600 px-4 text-[15px] font-bold text-white transition-all duration-200 ease-out hover:bg-primary-500 lg:h-[54px] lg:px-5 lg:text-[16px]"
+          disabled={rc.loading}
+          className="h-[46px] shrink-0 rounded-lg bg-primary-600 px-4 text-[15px] font-bold text-white transition-all duration-200 ease-out hover:bg-primary-500 disabled:cursor-wait disabled:opacity-70 lg:h-[54px] lg:px-5 lg:text-[16px]"
         >
-          {hero.form.buttonText}
+          {rc.loading ? "Searching..." : hero.form.buttonText}
         </button>
       </form>
+      <RegCheckMessage error={rc.error} className="relative" />
 
       <Link href="/brands" className="relative mt-3 inline-flex items-center gap-1.5 text-[12px] font-bold text-white underline decoration-primary-400 underline-offset-4 hover:text-white">
         {hero.alternativeLinkText}
